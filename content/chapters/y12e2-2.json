@@ -1276,16 +1276,28 @@
           "hint": "For \\(P\\Rightarrow Q\\) the contrapositive is \\(\\neg Q\\Rightarrow\\neg P\\): REVERSE the two parts and NEGATE each.",
           "steps": [
             {
-              "explain": "Name the parts: \\(P\\): “an animal can fly”; \\(Q\\): “it is a bird”.",
+              "explain": "Write the statement in the form of an implication.",
               "work": "\\(P\\Rightarrow Q\\)"
             },
             {
-              "explain": "Reverse the order and negate both: \\(\\neg Q\\Rightarrow\\neg P\\).",
-              "work": "\\(\\neg Q:\\ \\text{not a bird},\\qquad\\neg P:\\ \\text{cannot fly}\\)"
+              "explain": "Identify the two parts from the English sentence here.",
+              "work": "\\(P:\\ \\text{can fly},\\quad Q:\\ \\text{is a bird}\\)"
             },
             {
-              "explain": "Write it out: “If an animal is not a bird then it cannot fly.”",
+              "explain": "The contrapositive negates both parts and swaps them.",
               "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
+            },
+            {
+              "explain": "Negate the conclusion about being a bird first.",
+              "work": "\\(\\neg Q:\\ \\text{not a bird}\\)"
+            },
+            {
+              "explain": "Negate the condition about being able to fly.",
+              "work": "\\(\\neg P:\\ \\text{cannot fly}\\)"
+            },
+            {
+              "explain": "Put these together to form the required sentence.",
+              "work": "\\(\\text{not a bird}\\Rightarrow\\text{cannot fly}\\)"
             },
             {
               "explain": "Why not the others: B is the CONVERSE \\(Q\\Rightarrow P\\); C negates only the conclusion; D is the INVERSE \\(\\neg P\\Rightarrow\\neg Q\\).",
@@ -1326,19 +1338,27 @@
           "hint": "A counterexample to “\\(P\\Rightarrow Q\\)” is a case where \\(P\\) is TRUE but \\(Q\\) is FALSE. So it must satisfy the “if” part and BREAK the “then” part.",
           "steps": [
             {
-              "explain": "Parts: \\(P\\): “not a perfect square”; \\(Q\\): “not prime”.",
+              "explain": "Write the proposition in the form of implication.",
               "work": "\\(P\\Rightarrow Q\\)"
             },
             {
-              "explain": "\\(P\\Rightarrow Q\\) fails exactly when \\(P\\) is true and \\(Q\\) is false: \\(P\\wedge\\neg Q\\).",
+              "explain": "A counterexample has the condition true and result false.",
               "work": "\\(\\neg(P\\Rightarrow Q)\\equiv P\\wedge\\neg Q\\)"
             },
             {
-              "explain": "\\(P\\): not a perfect square. \\(\\neg Q\\): NOT “not prime” \\(=\\) prime.",
-              "work": "\\(\\text{not a perfect square}\\ \\wedge\\ \\text{prime}\\)"
+              "explain": "The condition is that it is not a square.",
+              "work": "\\(P:\\ \\text{not a perfect square}\\)"
             },
             {
-              "explain": "Example: \\(2\\) is prime and is not a perfect square, so \\(2\\) is a counterexample ✓.",
+              "explain": "The result being false means the number is prime.",
+              "work": "\\(\\neg Q:\\ \\text{prime}\\)"
+            },
+            {
+              "explain": "So we need a number with both properties.",
+              "work": "\\(\\text{not a square and prime}\\)"
+            },
+            {
+              "explain": "An example of such a number is two.",
               "work": "\\(n=2\\)"
             },
             {
@@ -7005,20 +7025,28 @@
           "hint": "Split into TWO cases by parity of \\(n\\). Use: an even number to any positive power is even; an odd number to any power is odd; even \\(-\\) odd \\(=\\) odd and odd \\(-\\) even \\(=\\) odd.",
           "steps": [
             {
-              "explain": "One of \\(n\\) and \\(n+1\\) is even and the other is odd. Treat the two cases separately (they cover every positive integer \\(n\\)).",
-              "work": "\\(n\\text{ even}\\quad\\text{or}\\quad n\\text{ odd}\\)"
+              "explain": "Split the proof into even and odd values of n.",
+              "work": "\\(n\\ \\text{even or odd}\\)"
             },
             {
-              "explain": "Case 1: \\(n=2k+1\\) (odd). Then \\(n+1=2k+2=2(k+1)\\) is EVEN, so \\((n+1)^{n}\\) is even (even to a positive power). And \\(n^{n+1}\\) is odd (odd to any power).",
-              "work": "\\((n+1)^{n}-n^{n+1}=\\text{even}-\\text{odd}=\\text{odd}\\)"
+              "explain": "When n is odd the first term becomes even.",
+              "work": "\\((n+1)^{n}\\ \\text{even},\\ n^{n+1}\\ \\text{odd}\\)"
             },
             {
-              "explain": "Case 2: \\(n=2k\\) (even). Then \\(n+1=2k+1\\) is ODD, so \\((n+1)^{n}\\) is odd; and \\(n^{n+1}\\) is even (even to a positive power).",
-              "work": "\\((n+1)^{n}-n^{n+1}=\\text{odd}-\\text{even}=\\text{odd}\\)"
+              "explain": "Even minus odd always gives an odd number here.",
+              "work": "\\(\\text{odd result}\\)"
             },
             {
-              "explain": "In both cases the difference is odd. Since every positive integer is odd or even, \\((n+1)^{n}-n^{n+1}\\) is odd for all positive integers \\(n\\). ∎",
-              "work": "\\(\\forall n\\in\\mathbb{Z}^{+}:\\ (n+1)^{n}-n^{n+1}\\ \\text{odd}\\)"
+              "explain": "When n is even the first term is odd.",
+              "work": "\\((n+1)^{n}\\ \\text{odd},\\ n^{n+1}\\ \\text{even}\\)"
+            },
+            {
+              "explain": "Odd minus even also gives an odd number here.",
+              "work": "\\(\\text{odd result}\\)"
+            },
+            {
+              "explain": "Both cases give an odd value for all n.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -10052,24 +10080,32 @@
           "hint": "Proof by CONTRADICTION: assume the two sides ARE equal, simplify, and reach something impossible. Combine \\(\\dfrac{1}{a}-\\dfrac1{2b}\\) over the common denominator \\(2ab\\). Look at the SIGN of each side: \\(a,b>0\\) makes \\(-2ab\\) negative, but a square is never negative.",
           "steps": [
             {
-              "explain": "Assume the opposite: suppose \\(\\dfrac{1}{a-2b}=\\dfrac{1}{a}-\\dfrac{1}{2b}\\).",
-              "work": "\\(\\text{Suppose }\\dfrac{1}{a-2b}=\\dfrac{1}{a}-\\dfrac{1}{2b}\\)"
+              "explain": "Suppose for a contradiction that the two are equal.",
+              "work": "\\(\\dfrac{1}{a-2b}=\\dfrac{1}{a}-\\dfrac{1}{2b}\\)"
             },
             {
-              "explain": "Common denominator on the right: \\(\\dfrac{1}{a}-\\dfrac{1}{2b}=\\dfrac{2b-a}{2ab}=-\\dfrac{a-2b}{2ab}\\).",
-              "work": "\\(\\dfrac{1}{a-2b}=-\\dfrac{a-2b}{2ab}\\)"
+              "explain": "Combine the right hand side over one denominator.",
+              "work": "\\(\\dfrac{2b-a}{2ab}\\)"
             },
             {
-              "explain": "Cross-multiply (allowed since \\(a\\ne2b\\), \\(a,b\\ne0\\)): \\(2ab=-(a-2b)^{2}\\), i.e. \\(-2ab=(a-2b)^{2}\\).",
+              "explain": "Rewrite this so the same bracket appears on top.",
+              "work": "\\(-\\dfrac{a-2b}{2ab}\\)"
+            },
+            {
+              "explain": "Cross multiply, which is allowed since denominators nonzero.",
               "work": "\\(-2ab=(a-2b)^{2}\\)"
             },
             {
-              "explain": "LEFT side: \\(a>0\\) and \\(b>0\\) so \\(-2ab<0\\). RIGHT side: a real square is \\(\\ge0\\) (and \\(>0\\) here because \\(a\\ne2b\\)). A negative number cannot equal a positive one.",
-              "work": "\\(-2ab<0<(a-2b)^{2}\\ \\Rightarrow\\ \\text{contradiction}\\)"
+              "explain": "The left side is negative for positive numbers.",
+              "work": "\\(-2ab<0\\)"
             },
             {
-              "explain": "So the assumption is false: \\(\\dfrac{1}{a-2b}\\ne\\dfrac{1}{a}-\\dfrac{1}{2b}\\). ∎",
-              "work": "\\(\\dfrac{1}{a-2b}\\ne\\dfrac{1}{a}-\\dfrac{1}{2b}\\)"
+              "explain": "The right side is a square, so it is nonnegative.",
+              "work": "\\((a-2b)^{2}\\ge0\\)"
+            },
+            {
+              "explain": "These contradict each other, so the claim holds.",
+              "work": "\\(\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B drops the minus sign and finds no contradiction; C makes a sign slip so no contradiction appears; D checks one example (that is not a proof for ALL \\(a,b\\)).",
@@ -15576,20 +15612,28 @@
           "hint": "Choose \\(x\\) and \\(y\\) so that \\(2\\sqrt{xy}\\) becomes \\(2|a|\\): \\(x=a^{2}\\) and \\(y=1\\) are positive for every real \\(a\\neq0\\). Remember \\(\\sqrt{a^{2}}=|a|\\) (NOT just \\(a\\)), because \\(a\\) may be negative.",
           "steps": [
             {
-              "explain": "The given result needs positive \\(x,y\\). Take \\(x=a^{2}\\) (positive when \\(a\\ne0\\)) and \\(y=1\\).",
-              "work": "\\(x+y\\ge2\\sqrt{xy}\\ \\Rightarrow\\ a^{2}+1\\ge2\\sqrt{a^{2}\\times1}\\)"
+              "explain": "Choose x and y so the sum matches required form.",
+              "work": "\\(x=a^{2},\\quad y=1\\)"
             },
             {
-              "explain": "\\(\\sqrt{a^{2}}=|a|\\) (the principal square root is never negative, even if \\(a<0\\)).",
+              "explain": "Substitute these into the inequality given in question.",
+              "work": "\\(a^{2}+1\\ge2\\sqrt{a^{2}\\times1}\\)"
+            },
+            {
+              "explain": "The root of a square is the absolute value.",
               "work": "\\(a^{2}+1\\ge2|a|\\)"
             },
             {
-              "explain": "Divide both sides by 2.",
-              "work": "\\(|a|\\le\\dfrac{a^{2}+1}{2}\\ \\ \\blacksquare\\)"
+              "explain": "Divide both sides of the inequality by two.",
+              "work": "\\(|a|\\le\\dfrac{a^{2}+1}{2}\\)"
             },
             {
-              "explain": "Case \\(a=0\\) (not covered by \\(x>0\\)): \\(|0|=0\\le\\dfrac{0+1}{2}=\\dfrac{1}{2}\\) ✓. Alternatively: \\(\\dfrac{a^{2}+1}{2}-|a|=\\dfrac{(|a|-1)^{2}}{2}\\ge0\\).",
-              "work": ""
+              "explain": "Check the case a equals zero separately too.",
+              "work": "\\(0\\le\\dfrac12\\)"
+            },
+            {
+              "explain": "So the inequality holds for all real numbers.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -15622,20 +15666,28 @@
           "hint": "Start from \\((a-b)^{2}>0\\) and rearrange to \\(a^{2}-ab+b^{2}>ab\\) (add \\(ab\\) to both sides). Then multiply BOTH sides by \\((a+b)\\): you may do this without flipping the inequality because \\(a+b>0\\) (\\(a,b\\) are positive).",
           "steps": [
             {
-              "explain": "Expand the square.",
-              "work": "\\((a-b)^{2}=a^{2}-2ab+b^{2}>0\\)"
+              "explain": "Start from the given fact about a square.",
+              "work": "\\((a-b)^{2}>0\\)"
             },
             {
-              "explain": "Add \\(ab\\) to both sides to turn \\(-2ab\\) into \\(-ab\\).",
-              "work": "\\(a^{2}-ab+b^{2}>ab\\quad(1)\\)"
+              "explain": "Expand this square into three separate terms here.",
+              "work": "\\(a^{2}-2ab+b^{2}>0\\)"
             },
             {
-              "explain": "Multiply (1) by \\(a+b\\). Since \\(a>0\\) and \\(b>0\\), \\(a+b>0\\), so the inequality sign STAYS the same (multiplying by a positive keeps \\(>\\)).",
-              "work": "\\((a+b)\\left(a^{2}-ab+b^{2}\\right)>(a+b)\\,ab\\)"
+              "explain": "Add the product ab to both sides of it.",
+              "work": "\\(a^{2}-ab+b^{2}>ab\\)"
             },
             {
-              "explain": "The left side is \\(a^{3}+b^{3}\\) (given factorisation).",
-              "work": "\\(a^{3}+b^{3}>ab(a+b)\\ \\ \\blacksquare\\)"
+              "explain": "The sum of two positive numbers is positive.",
+              "work": "\\(a+b>0\\)"
+            },
+            {
+              "explain": "Multiply both sides by this positive sum now.",
+              "work": "\\((a+b)(a^{2}-ab+b^{2})>ab(a+b)\\)"
+            },
+            {
+              "explain": "Use the factorisation of a sum of cubes.",
+              "work": "\\(a^{3}+b^{3}>ab(a+b)\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B gets \\(-ab\\) (sign error when rearranging); C multiplies by 1 instead of \\(a+b\\); D never links to the required result.",
@@ -15670,16 +15722,28 @@
           "hint": "Apply part (i) to EACH of the three pairs \\((a,b)\\), \\((a,c)\\), \\((b,c)\\) (all different positive numbers), then ADD the three inequalities. Each cube appears in two of the pairs, which produces the factor 2.",
           "steps": [
             {
-              "explain": "Part (i) applies to any two different positive numbers. Use it three times.",
-              "work": "\\(a^{3}+b^{3}>ab(a+b),\\quad a^{3}+c^{3}>ac(a+c),\\quad b^{3}+c^{3}>bc(b+c)\\)"
+              "explain": "Apply part one to the pair a and b.",
+              "work": "\\(a^{3}+b^{3}>ab(a+b)\\)"
             },
             {
-              "explain": "Add the three inequalities (adding inequalities of the same direction keeps the direction). LEFT: each of \\(a^{3},b^{3},c^{3}\\) appears twice.",
-              "work": "\\(2\\left(a^{3}+b^{3}+c^{3}\\right)>ab(a+b)+ac(a+c)+bc(b+c)\\)"
+              "explain": "Apply it to the pair a and c as well.",
+              "work": "\\(a^{3}+c^{3}>ac(a+c)\\)"
             },
             {
-              "explain": "Expand the right side: \\(a^{2}b+ab^{2}+a^{2}c+ac^{2}+b^{2}c+bc^{2}\\), then group by the squared letter.",
-              "work": "\\(=a^{2}(b+c)+b^{2}(a+c)+c^{2}(a+b)\\ \\ \\blacksquare\\)"
+              "explain": "Apply it to the pair b and c too.",
+              "work": "\\(b^{3}+c^{3}>bc(b+c)\\)"
+            },
+            {
+              "explain": "Add the three inequalities together side by side.",
+              "work": "\\(2(a^{3}+b^{3}+c^{3})>ab(a+b)+ac(a+c)+bc(b+c)\\)"
+            },
+            {
+              "explain": "Expand and group by the squared letters here.",
+              "work": "\\(a^{2}(b+c)+b^{2}(a+c)+c^{2}(a+b)\\)"
+            },
+            {
+              "explain": "This is exactly the inequality required to show.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -23108,28 +23172,32 @@
           "hint": "Base case \\(n=1\\). Assume \\(P(k)\\): \\(a_{k}=2^{1-2^{1-k}}\\). Prove \\(P(k+1)\\): \\(a_{k+1}=2^{1-2^{-k}}\\) by substituting \\(a_{k}\\) into \\(a_{k+1}=\\sqrt{2a_{k}}\\) and using index laws (\\(\\sqrt{2^{m}}=2^{\\frac{m}{2}}\\)).",
           "steps": [
             {
-              "explain": "Base case \\(n=1\\): the formula gives \\(2^{1-2^{1-1}}=2^{1-2^{0}}=2^{1-1}=2^{0}=1\\), which equals \\(a_{1}=1\\) ✓.",
-              "work": "\\(P(1):\\ 2^{1-2^{0}}=2^{0}=1=a_{1}\\)"
+              "explain": "Check the first term using the formula given.",
+              "work": "\\(2^{1-2^{0}}=2^{0}=1=a_{1}\\)"
             },
             {
-              "explain": "Assume \\(P(k)\\) is true for some \\(k\\ge1\\).",
+              "explain": "Assume the formula holds for some integer k.",
               "work": "\\(a_{k}=2^{1-2^{1-k}}\\)"
             },
             {
-              "explain": "We must show \\(P(k+1)\\): \\(a_{k+1}=2^{1-2^{1-(k+1)}}=2^{1-2^{-k}}\\).",
-              "work": "\\(\\text{RTP: }a_{k+1}=2^{1-2^{-k}}\\)"
+              "explain": "State what we need to show for next one.",
+              "work": "\\(a_{k+1}=2^{1-2^{-k}}\\)"
             },
             {
-              "explain": "Use the recurrence and the assumption: \\(a_{k+1}=\\sqrt{2a_{k}}=\\sqrt{2\\times2^{1-2^{1-k}}}\\). Multiply powers of 2 by ADDING indices: \\(2^{1}\\times2^{1-2^{1-k}}=2^{2-2^{1-k}}\\).",
+              "explain": "Use the recurrence relation with the assumption.",
+              "work": "\\(a_{k+1}=\\sqrt{2\\times2^{1-2^{1-k}}}\\)"
+            },
+            {
+              "explain": "Add the powers under the square root sign.",
               "work": "\\(a_{k+1}=\\sqrt{2^{2-2^{1-k}}}\\)"
             },
             {
-              "explain": "A square root halves the index: \\(\\dfrac{2-2^{1-k}}{2}=1-\\dfrac{2^{1-k}}{2}=1-2^{1-k-1}=1-2^{-k}\\).",
-              "work": "\\(a_{k+1}=2^{\\frac{2-2^{1-k}}{2}}=2^{1-2^{-k}}\\)"
+              "explain": "The square root halves the whole power here.",
+              "work": "\\(a_{k+1}=2^{1-2^{-k}}\\)"
             },
             {
-              "explain": "This is \\(P(k+1)\\). \\(P(1)\\) is true and \\(P(k)\\Rightarrow P(k+1)\\), so \\(P(n)\\) is true for all \\(n\\ge1\\) by mathematical induction. ∎",
-              "work": "\\(a_{n}=2^{1-2^{1-n}}\\ \\ \\forall n\\ge1\\)"
+              "explain": "So the formula is true for all integers.",
+              "work": "\\(\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B forgets to halve the index (it drops the square root); C only square-roots one factor; D evaluates the base case incorrectly (\\(2^{1-1}=2^{0}\\), not \\(2^{1}\\)).",

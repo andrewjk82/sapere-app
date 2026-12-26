@@ -3381,27 +3381,31 @@
           "hint": "Substitute \\(u=e^{x}\\) (\\(du=e^{x}dx\\)). The numerator \\(e^{2x}-e^{x}=e^{x}(e^{x}-1)\\) so the integrand becomes \\(\\dfrac{u-1}{u+1}\\). Divide: \\(\\dfrac{u-1}{u+1}=1-\\dfrac{2}{u+1}\\).",
           "steps": [
             {
-              "explain": "Let \\(u=e^{x}\\). Then \\(du=e^{x}dx\\), so \\(dx=\\dfrac{du}{u}\\), and \\(e^{2x}=u^{2}\\).",
-              "work": "\\(\\int\\dfrac{u^{2}-u}{u+1}\\cdot\\dfrac{du}{u}\\)"
+              "explain": "Let u equal the exponential of x here.",
+              "work": "\\(u=e^{x},\\ dx=\\dfrac{du}{u}\\)"
             },
             {
-              "explain": "Cancel the \\(u\\): \\(\\dfrac{u^{2}-u}{u}=u-1\\).",
-              "work": "\\(=\\int\\dfrac{u-1}{u+1}\\,du\\)"
+              "explain": "Rewrite the integrand in terms of u only.",
+              "work": "\\(\\int\\dfrac{u^{2}-u}{(u+1)u}du\\)"
             },
             {
-              "explain": "Top and bottom have the same degree: rewrite the top as \\((u+1)-2\\) and split.",
-              "work": "\\(\\dfrac{u-1}{u+1}=\\dfrac{(u+1)-2}{u+1}=1-\\dfrac{2}{u+1}\\)"
+              "explain": "Cancel the common factor of u from fraction.",
+              "work": "\\(\\int\\dfrac{u-1}{u+1}du\\)"
             },
             {
-              "explain": "Integrate: \\(\\int1\\,du=u\\) and \\(\\int\\dfrac{2}{u+1}du=2\\ln|u+1|\\).",
-              "work": "\\(=u-2\\ln|u+1|+c\\)"
+              "explain": "Split the numerator to divide by denominator.",
+              "work": "\\(1-\\dfrac{2}{u+1}\\)"
             },
             {
-              "explain": "Put \\(u=e^{x}\\) back; \\(e^{x}+1>0\\) so the modulus is not needed.",
-              "work": "\\(=e^{x}-2\\ln\\left(e^{x}+1\\right)+c\\)"
+              "explain": "Integrate each term with respect to u.",
+              "work": "\\(u-2\\ln|u+1|+c\\)"
             },
             {
-              "explain": "Check: \\(\\dfrac{d}{dx}\\left[e^{x}-2\\ln(e^{x}+1)\\right]=e^{x}-\\dfrac{2e^{x}}{e^{x}+1}=\\dfrac{e^{2x}+e^{x}-2e^{x}}{e^{x}+1}=\\dfrac{e^{2x}-e^{x}}{e^{x}+1}\\) ✓. Why not the others: B loses the factor 2; C has the wrong sign; D just copies the integrand (not an integration).",
+              "explain": "Return to x to give the final answer.",
+              "work": "\\(e^{x}-2\\ln(e^{x}+1)+c\\)"
+            },
+            {
+              "explain": "Why not the others: B loses the factor 2; C has the wrong sign; D just copies the integrand (not an integration).",
               "work": ""
             },
             {
@@ -10653,28 +10657,28 @@
           "hint": "This form needs the denominator to FACTORISE into two real linear factors \\((x+b)(x+d)\\). A quadratic does so exactly when its discriminant \\(\\Delta=b^{2}-4ac\\ge0\\). Check each denominator.",
           "steps": [
             {
-              "explain": "The form \\(\\dfrac{a}{x+b}+\\dfrac{c}{x+d}\\) has common denominator \\((x+b)(x+d)\\), a product of real linear factors. So the denominator must factorise over the reals: \\(\\Delta\\ge0\\).",
-              "work": "\\(\\Delta=b^{2}-4ac\\ge0\\)"
+              "explain": "Partial fractions of this form need two real roots.",
+              "work": "\\(b^{2}-4ac>0\\)"
             },
             {
-              "explain": "A: \\(x^{2}+6x+5\\): \\(\\Delta=36-20=16\\ge0\\) ✓ — \\((x+1)(x+5)\\).",
-              "work": "\\(\\dfrac{2x+6}{(x+1)(x+5)}=\\dfrac{1}{x+5}+\\dfrac{1}{x+1}\\)"
+              "explain": "Check the denominator of the given chosen option.",
+              "work": "\\(x^{2}-4x+8\\)"
             },
             {
-              "explain": "B: \\(x^{2}-8x+16\\): \\(\\Delta=64-64=0\\) ✓ — \\((x-4)^{2}\\) (repeated factor, which still has the form with \\(b=d\\)): \\(\\dfrac{2x-8}{(x-4)^{2}}=\\dfrac{2}{x-4}\\), i.e. \\(\\dfrac{1}{x-4}+\\dfrac{1}{x-4}\\).",
-              "work": "\\(\\Delta=0\\)"
+              "explain": "Calculate the discriminant of this quadratic expression.",
+              "work": "\\((-4)^{2}-4(1)(8)=-16\\)"
             },
             {
-              "explain": "C: \\(x^{2}-4x+8\\): \\(\\Delta=16-32=-16<0\\). It does NOT factorise over the reals (\\(=(x-2)^{2}+4\\)), so it cannot be split into real linear partial fractions. ✗",
-              "work": "\\(\\Delta=(-4)^{2}-4(1)(8)=-16<0\\)"
+              "explain": "A negative discriminant means no real linear factors.",
+              "work": "\\(-16<0\\)"
             },
             {
-              "explain": "D: \\(x^{2}+2x-3\\): \\(\\Delta=4+12=16\\ge0\\) ✓ — \\((x-1)(x+3)\\): \\(\\dfrac{2x+2}{(x-1)(x+3)}=\\dfrac{1}{x-1}+\\dfrac{1}{x+3}\\).",
-              "work": "\\(\\Delta=16\\)"
+              "explain": "So this fraction cannot be split like that.",
+              "work": "\\(\\dfrac{2x+4}{x^{2}-4x+8}\\)"
             },
             {
-              "explain": "So only C cannot be written in that form.",
-              "work": ""
+              "explain": "The other options all have real factors available.",
+              "work": "\\(\\Delta\\ge0\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
@@ -10711,19 +10715,27 @@
           "hint": "Cover-up / substitution: multiply both sides by \\((x-2)(x+1)\\) to get \\(x+7=a(x+1)+b(x-2)\\), then substitute the values that make one bracket ZERO: \\(x=2\\) and \\(x=-1\\).",
           "steps": [
             {
-              "explain": "Multiply both sides by \\((x-2)(x+1)\\).",
+              "explain": "Multiply through by the common denominator to clear.",
               "work": "\\(x+7=a(x+1)+b(x-2)\\)"
             },
             {
-              "explain": "Let \\(x=2\\) (kills the \\(b\\) term): \\(2+7=a(3)+b(0)\\).",
-              "work": "\\(9=3a\\ \\Rightarrow\\ a=3\\)"
+              "explain": "Substitute x equals two so b vanishes.",
+              "work": "\\(9=3a,\\quad a=3\\)"
             },
             {
-              "explain": "Let \\(x=-1\\) (kills the \\(a\\) term): \\(-1+7=a(0)+b(-3)\\).",
-              "work": "\\(6=-3b\\ \\Rightarrow\\ b=-2\\)"
+              "explain": "Substitute x equals negative one so a vanishes.",
+              "work": "\\(6=-3b,\\quad b=-2\\)"
             },
             {
-              "explain": "Check by comparing the \\(x\\) coefficients: \\(a+b=3-2=1\\) ✓ and the constants: \\(a-2b=3+4=7\\) ✓. Why not the others: B swaps signs; C swaps the values; D has \\(a=1\\) (that is \\(a+b\\), the \\(x\\)-coefficient).",
+              "explain": "State both values of the constants found here.",
+              "work": "\\(a=3,\\ b=-2\\)"
+            },
+            {
+              "explain": "Check with x zero that both sides agree.",
+              "work": "\\(7=3+4\\)"
+            },
+            {
+              "explain": "Why not the others: B swaps signs; C swaps the values; D has \\(a=1\\) (that is \\(a+b\\), the \\(x\\)-coefficient).",
               "work": ""
             },
             {
@@ -10755,20 +10767,24 @@
           "hint": "Use the partial fractions from part (i): \\(\\dfrac{3}{x-2}-\\dfrac{2}{x+1}\\). Each integrates to a LOG: \\(\\int\\dfrac{k}{x+c}dx=k\\ln|x+c|\\). Use absolute values because \\(x-2<0\\) on \\([0,1]\\).",
           "steps": [
             {
-              "explain": "Rewrite the integrand with \\(a=3\\), \\(b=-2\\) from part (i).",
+              "explain": "Use the partial fractions found in the previous part.",
               "work": "\\(\\int_{0}^{1}\\left(\\dfrac{3}{x-2}-\\dfrac{2}{x+1}\\right)dx\\)"
             },
             {
-              "explain": "Integrate each term: \\(\\dfrac{3}{x-2}\\to3\\ln|x-2|\\) (the modulus is NEEDED: for \\(0\\le x\\le1\\), \\(x-2\\) is negative) and \\(\\dfrac{2}{x+1}\\to2\\ln|x+1|\\).",
-              "work": "\\(=\\Big[3\\ln|x-2|-2\\ln|x+1|\\Big]_{0}^{1}\\)"
+              "explain": "Integrate each term to obtain a logarithm form.",
+              "work": "\\(\\left[3\\ln|x-2|-2\\ln|x+1|\\right]_{0}^{1}\\)"
             },
             {
-              "explain": "Upper limit \\(x=1\\): \\(3\\ln|-1|-2\\ln2=3\\ln1-2\\ln2=-2\\ln2\\). Lower limit \\(x=0\\): \\(3\\ln|-2|-2\\ln1=3\\ln2-0\\).",
-              "work": "\\(=(-2\\ln2)-(3\\ln2)\\)"
+              "explain": "Substitute the upper limit into the expression.",
+              "work": "\\(3\\ln1-2\\ln2=-2\\ln2\\)"
             },
             {
-              "explain": "Combine.",
-              "work": "\\(=-5\\ln2\\ \\ \\blacksquare\\)"
+              "explain": "Substitute the lower limit into the same expression.",
+              "work": "\\(3\\ln2-2\\ln1=3\\ln2\\)"
+            },
+            {
+              "explain": "Subtract the two values to complete the proof.",
+              "work": "\\(-2\\ln2-3\\ln2=-5\\ln2\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -15778,20 +15794,28 @@
           "hint": "Split the numerator: \\(\\dfrac{1+x}{9+x^{2}}=\\dfrac{1}{9+x^{2}}+\\dfrac{x}{9+x^{2}}\\). The first part is a \\(\\tan^{-1}\\) integral (\\(a=3\\)) and the second a LOG integral (top is half the derivative of the bottom).",
           "steps": [
             {
-              "explain": "Split the fraction into two integrals that each have a standard form.",
+              "explain": "Split the fraction into two separate parts first.",
               "work": "\\(\\int_{0}^{3}\\left(\\dfrac{1}{9+x^{2}}+\\dfrac{x}{9+x^{2}}\\right)dx\\)"
             },
             {
-              "explain": "\\(\\displaystyle\\int\\dfrac{dx}{a^{2}+x^{2}}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{x}{a}\\) with \\(a=3\\); and \\(\\displaystyle\\int\\dfrac{x}{9+x^{2}}dx=\\dfrac{1}{2}\\ln(9+x^{2})\\) (since \\(\\dfrac{d}{dx}(9+x^{2})=2x\\)).",
-              "work": "\\(=\\left[\\dfrac{1}{3}\\tan^{-1}\\dfrac{x}{3}+\\dfrac{1}{2}\\ln(9+x^{2})\\right]_{0}^{3}\\)"
+              "explain": "Integrate the first part using inverse tangent form.",
+              "work": "\\(\\dfrac13\\tan^{-1}\\dfrac{x}{3}\\)"
             },
             {
-              "explain": "Upper limit \\(x=3\\): \\(\\dfrac{1}{3}\\tan^{-1}1+\\dfrac{1}{2}\\ln18=\\dfrac{1}{3}\\cdot\\dfrac{\\pi}{4}+\\dfrac{1}{2}\\ln18\\). Lower limit \\(x=0\\): \\(\\dfrac{1}{3}\\tan^{-1}0+\\dfrac{1}{2}\\ln9=\\dfrac{1}{2}\\ln9\\).",
-              "work": "\\(=\\dfrac{1}{3}\\left(\\dfrac{\\pi}{4}-0\\right)+\\dfrac{1}{2}\\left(\\ln18-\\ln9\\right)\\)"
+              "explain": "Integrate the second part using a logarithm here.",
+              "work": "\\(\\dfrac12\\ln(9+x^{2})\\)"
             },
             {
-              "explain": "Simplify: \\(\\dfrac{1}{3}\\cdot\\dfrac{\\pi}{4}=\\dfrac{\\pi}{12}\\) and \\(\\ln18-\\ln9=\\ln\\dfrac{18}{9}=\\ln2\\), so \\(\\dfrac{1}{2}\\ln2=\\ln2^{\\frac12}=\\ln\\sqrt2\\).",
-              "work": "\\(=\\dfrac{\\pi}{12}+\\dfrac{1}{2}\\ln2=\\dfrac{\\pi}{12}+\\ln\\sqrt2\\)"
+              "explain": "Evaluate the first part between both limits.",
+              "work": "\\(\\dfrac13\\times\\dfrac{\\pi}{4}=\\dfrac{\\pi}{12}\\)"
+            },
+            {
+              "explain": "Evaluate the second part between both limits.",
+              "work": "\\(\\dfrac12(\\ln18-\\ln9)=\\dfrac12\\ln2\\)"
+            },
+            {
+              "explain": "Add the two results and write as logarithm.",
+              "work": "\\(\\dfrac{\\pi}{12}+\\ln\\sqrt2\\)"
             },
             {
               "explain": "Why not the others: A and B have \\(\\dfrac{\\pi}{4}\\) (forgetting the \\(\\dfrac{1}{3}\\) from \\(\\dfrac{1}{a}\\)); A and C have \\(\\ln2\\sqrt3\\) (that would come from \\(\\ln\\dfrac{18}{\\ldots}\\) with a slip in the log rule). Note: the printed answer key first showed A and was corrected to D by hand.",
@@ -15832,27 +15856,31 @@
           "hint": "The denominator's derivative is \\(8x-4\\). Rewrite the numerator as a multiple of \\(8x-4\\) PLUS a constant: \\(4x-3=\\dfrac{1}{2}(8x-4)-1\\). The first part gives a log; the second a \\(\\tan^{-1}\\) after completing the square \\(4x^{2}-4x+5=(2x-1)^{2}+2^{2}\\).",
           "steps": [
             {
-              "explain": "\\(\\dfrac{d}{dx}\\left(4x^{2}-4x+5\\right)=8x-4\\). Write \\(4x-3=\\dfrac{1}{2}(8x-4)-1\\) (check: \\(4x-2-1=4x-3\\) ✓).",
-              "work": "\\(\\dfrac{4x-3}{4x^{2}-4x+5}=\\dfrac{1}{2}\\cdot\\dfrac{8x-4}{4x^{2}-4x+5}-\\dfrac{1}{4x^{2}-4x+5}\\)"
+              "explain": "Write the numerator using the derivative of denominator.",
+              "work": "\\(4x-3=\\dfrac12(8x-4)-1\\)"
             },
             {
-              "explain": "First part: top is the derivative of the bottom, so \\(\\displaystyle\\dfrac{1}{2}\\int\\dfrac{8x-4}{4x^{2}-4x+5}dx=\\dfrac{1}{2}\\ln\\left(4x^{2}-4x+5\\right)\\) (no modulus: \\(4x^{2}-4x+5>0\\) for all \\(x\\)).",
-              "work": "\\(\\dfrac{1}{2}\\ln\\left(4x^{2}-4x+5\\right)\\)"
+              "explain": "Split the integral into a logarithm and other.",
+              "work": "\\(\\dfrac12\\int\\dfrac{8x-4}{4x^{2}-4x+5}dx-\\int\\dfrac{dx}{4x^{2}-4x+5}\\)"
             },
             {
-              "explain": "Second part: complete the square: \\(4x^{2}-4x+5=(2x-1)^{2}+4\\). Let \\(u=2x-1\\), \\(du=2\\,dx\\).",
-              "work": "\\(\\int\\dfrac{dx}{(2x-1)^{2}+2^{2}}=\\dfrac{1}{2}\\int\\dfrac{du}{u^{2}+2^{2}}\\)"
+              "explain": "Integrate the first part as a natural logarithm.",
+              "work": "\\(\\dfrac12\\ln(4x^{2}-4x+5)\\)"
             },
             {
-              "explain": "\\(\\displaystyle\\int\\dfrac{du}{u^{2}+a^{2}}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{u}{a}\\) with \\(a=2\\): \\(\\dfrac{1}{2}\\cdot\\dfrac{1}{2}\\tan^{-1}\\dfrac{u}{2}=\\dfrac{1}{4}\\tan^{-1}\\dfrac{2x-1}{2}\\).",
-              "work": "\\(=\\dfrac{1}{4}\\tan^{-1}\\left(\\dfrac{2x-1}{2}\\right)\\)"
+              "explain": "Complete the square in the second denominator.",
+              "work": "\\((2x-1)^{2}+2^{2}\\)"
             },
             {
-              "explain": "Subtract (there was a MINUS sign in front of this part).",
-              "work": "\\(\\int\\dfrac{4x-3}{4x^{2}-4x+5}dx=\\dfrac{1}{2}\\ln\\left(4x^{2}-4x+5\\right)-\\dfrac{1}{4}\\tan^{-1}\\left(\\dfrac{2x-1}{2}\\right)+c\\)"
+              "explain": "Use inverse tangent with the chain rule factor.",
+              "work": "\\(\\dfrac14\\tan^{-1}\\dfrac{2x-1}{2}\\)"
             },
             {
-              "explain": "Check by differentiating: \\(\\dfrac{4x-2}{4x^{2}-4x+5}-\\dfrac{1}{4x^{2}-4x+5}=\\dfrac{4x-3}{4x^{2}-4x+5}\\) ✓. Why not the others: B has \\(\\dfrac{1}{2}\\) instead of \\(\\dfrac{1}{4}\\) (forgot the factor \\(2\\) from \\(du\\)); C forgets to divide the argument by \\(2\\); D has the wrong sign.",
+              "explain": "Subtract the second part and add constant.",
+              "work": "\\(\\dfrac12\\ln(4x^{2}-4x+5)-\\dfrac14\\tan^{-1}\\dfrac{2x-1}{2}+c\\)"
+            },
+            {
+              "explain": "Why not the others: B has \\(\\dfrac{1}{2}\\) instead of \\(\\dfrac{1}{4}\\) (forgot the factor \\(2\\) from \\(du\\)); C forgets to divide the argument by \\(2\\); D has the wrong sign.",
               "work": ""
             },
             {
@@ -19778,23 +19806,27 @@
           "hint": "Integration by parts \\(\\int u\\,dv=uv-\\int v\\,du\\). Choose \\(u=\\ln x\\) (it becomes simpler when differentiated) and \\(dv=x\\,dx\\).",
           "steps": [
             {
-              "explain": "Choose \\(u=\\ln x\\) and \\(\\dfrac{dv}{dx}=x\\). Then \\(\\dfrac{du}{dx}=\\dfrac{1}{x}\\) and \\(v=\\dfrac{x^{2}}{2}\\).",
-              "work": "\\(u=\\ln x,\\ \\ du=\\dfrac{dx}{x};\\qquad dv=x\\,dx,\\ \\ v=\\dfrac{x^{2}}{2}\\)"
+              "explain": "Choose the logarithm as u for this integral.",
+              "work": "\\(u=\\ln x,\\quad dv=x\\,dx\\)"
             },
             {
-              "explain": "Apply \\(\\int u\\,dv=uv-\\int v\\,du\\).",
-              "work": "\\(\\int x\\ln x\\,dx=\\dfrac{x^{2}}{2}\\ln x-\\int\\dfrac{x^{2}}{2}\\cdot\\dfrac{1}{x}\\,dx\\)"
+              "explain": "Differentiate u and integrate the other part.",
+              "work": "\\(du=\\dfrac{dx}{x},\\quad v=\\dfrac{x^{2}}{2}\\)"
             },
             {
-              "explain": "Simplify the new integrand: \\(\\dfrac{x^{2}}{2}\\cdot\\dfrac{1}{x}=\\dfrac{x}{2}\\).",
-              "work": "\\(=\\dfrac{x^{2}\\ln x}{2}-\\dfrac{1}{2}\\int x\\,dx\\)"
+              "explain": "Apply the integration by parts formula here.",
+              "work": "\\(\\dfrac{x^{2}}{2}\\ln x-\\int\\dfrac{x^{2}}{2}\\cdot\\dfrac{1}{x}\\,dx\\)"
             },
             {
-              "explain": "Integrate \\(\\int x\\,dx=\\dfrac{x^{2}}{2}\\), so \\(\\dfrac{1}{2}\\cdot\\dfrac{x^{2}}{2}=\\dfrac{x^{2}}{4}\\).",
-              "work": "\\(=\\dfrac{x^{2}\\ln x}{2}-\\dfrac{x^{2}}{4}+c\\)"
+              "explain": "Simplify the integrand in the remaining integral.",
+              "work": "\\(\\dfrac{x^{2}}{2}\\ln x-\\dfrac12\\int x\\,dx\\)"
             },
             {
-              "explain": "Check: \\(\\dfrac{d}{dx}\\left[\\dfrac{x^{2}\\ln x}{2}-\\dfrac{x^{2}}{4}\\right]=x\\ln x+\\dfrac{x}{2}-\\dfrac{x}{2}=x\\ln x\\) ✓. Why not the others: B has \\(\\dfrac{x^{2}}{2}\\) (forgot the extra \\(\\dfrac{1}{2}\\)); C has the wrong sign; D loses the \\(\\dfrac{1}{2}\\) in the first term.",
+              "explain": "Integrate and add the constant of integration.",
+              "work": "\\(\\dfrac{x^{2}\\ln x}{2}-\\dfrac{x^{2}}{4}+c\\)"
+            },
+            {
+              "explain": "Why not the others: B has \\(\\dfrac{x^{2}}{2}\\) (forgot the extra \\(\\dfrac{1}{2}\\)); C has the wrong sign; D loses the \\(\\dfrac{1}{2}\\) in the first term.",
               "work": ""
             },
             {
@@ -27808,24 +27840,28 @@
           "hint": "Integrate by parts with \\(u=(1-x)^{n}\\) (so the power drops to \\(n-1\\)) and \\(dv=\\sqrt x\\,dx\\). The new integrand contains \\(x^{\\frac{3}{2}}=x\\sqrt x\\): write \\(x=1-(1-x)\\) to split it into \\(I_{n-1}\\) and \\(I_{n}\\), then solve for \\(I_{n}\\).",
           "steps": [
             {
-              "explain": "Choose \\(u=(1-x)^{n}\\), \\(\\dfrac{du}{dx}=-n(1-x)^{n-1}\\); \\(\\dfrac{dv}{dx}=x^{\\frac12}\\), \\(v=\\dfrac23x^{\\frac32}\\).",
-              "work": "\\(I_{n}=\\left[\\dfrac23x^{\\frac32}(1-x)^{n}\\right]_{0}^{1}+\\dfrac{2n}{3}\\int_{0}^{1}x^{\\frac32}(1-x)^{n-1}dx\\)"
+              "explain": "Integrate by parts, taking the power as u.",
+              "work": "\\(u=(1-x)^{n},\\quad dv=x^{\\dfrac12}dx\\)"
             },
             {
-              "explain": "Boundary term: at \\(x=1\\), \\((1-x)^{n}=0\\) (\\(n\\ge1\\)); at \\(x=0\\), \\(x^{\\frac32}=0\\). So the bracket is \\(0-0=0\\).",
-              "work": "\\(I_{n}=\\dfrac{2n}{3}\\int_{0}^{1}x\\sqrt x\\,(1-x)^{n-1}dx\\)"
+              "explain": "The boundary term vanishes at both of limits.",
+              "work": "\\(\\dfrac{2n}{3}\\int_{0}^{1}x^{\\dfrac32}(1-x)^{n-1}dx\\)"
             },
             {
-              "explain": "Rewrite \\(x=1-(1-x)\\) so that the integrand splits into powers of \\((1-x)\\).",
-              "work": "\\(x\\sqrt x(1-x)^{n-1}=\\sqrt x\\left[1-(1-x)\\right](1-x)^{n-1}=\\sqrt x(1-x)^{n-1}-\\sqrt x(1-x)^{n}\\)"
+              "explain": "Split one power of x into two parts.",
+              "work": "\\(x^{\\dfrac32}=\\sqrt x\\,(1-(1-x))\\)"
             },
             {
-              "explain": "Integrate: the two pieces are \\(I_{n-1}\\) and \\(I_{n}\\).",
-              "work": "\\(I_{n}=\\dfrac{2n}{3}\\left(I_{n-1}-I_{n}\\right)\\)"
+              "explain": "Write the integral as difference of two integrals.",
+              "work": "\\(I_{n}=\\dfrac{2n}{3}(I_{n-1}-I_{n})\\)"
             },
             {
-              "explain": "Multiply by 3, collect the \\(I_{n}\\) terms: \\(3I_{n}+2nI_{n}=2nI_{n-1}\\), so \\((2n+3)I_{n}=2nI_{n-1}\\).",
-              "work": "\\(I_{n}=\\dfrac{2n}{2n+3}I_{n-1}\\ \\ \\blacksquare\\)"
+              "explain": "Collect the integrals of order n on one side.",
+              "work": "\\((2n+3)I_{n}=2nI_{n-1}\\)"
+            },
+            {
+              "explain": "Divide to make the integral the subject here.",
+              "work": "\\(I_{n}=\\dfrac{2n}{2n+3}I_{n-1}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -27858,19 +27894,27 @@
           "hint": "Put \\(n=1\\) in the formula to get \\(I_{1}=\\dfrac{2}{5}I_{0}\\). Then find \\(I_{0}=\\displaystyle\\int_{0}^{1}\\sqrt x\\,dx\\) directly.",
           "steps": [
             {
-              "explain": "With \\(n=1\\): \\(\\dfrac{2n}{2n+3}=\\dfrac{2}{5}\\).",
+              "explain": "Apply the reduction formula with n equal one.",
               "work": "\\(I_{1}=\\dfrac25I_{0}\\)"
             },
             {
-              "explain": "\\(I_{0}=\\displaystyle\\int_{0}^{1}\\sqrt x\\,(1-x)^{0}dx=\\int_{0}^{1}x^{\\frac12}dx\\) (anything to the power 0 is 1).",
-              "work": "\\(I_{0}=\\left[\\dfrac23x^{\\frac32}\\right]_{0}^{1}=\\dfrac{2}{3}\\)"
+              "explain": "Write the integral of order zero explicitly here.",
+              "work": "\\(I_{0}=\\int_{0}^{1}\\sqrt x\\,dx\\)"
             },
             {
-              "explain": "Multiply.",
-              "work": "\\(I_{1}=\\dfrac{2}{5}\\cdot\\dfrac{2}{3}=\\dfrac{4}{15}\\)"
+              "explain": "Integrate the square root using the power rule.",
+              "work": "\\(\\left[\\dfrac23x^{\\dfrac32}\\right]_{0}^{1}\\)"
             },
             {
-              "explain": "Check directly: \\(I_{1}=\\int_{0}^{1}\\left(x^{\\frac12}-x^{\\frac32}\\right)dx=\\dfrac{2}{3}-\\dfrac{2}{5}=\\dfrac{10-6}{15}=\\dfrac{4}{15}\\) ✓. Why not the others: B is \\(\\dfrac{2}{5}\\) alone (forgot to multiply by \\(I_{0}\\)); C is \\(I_{0}\\) itself; D is twice \\(\\dfrac{2}{5}\\).",
+              "explain": "Evaluate this between the two given limits.",
+              "work": "\\(I_{0}=\\dfrac23\\)"
+            },
+            {
+              "explain": "Multiply to find the value of required integral.",
+              "work": "\\(I_{1}=\\dfrac25\\times\\dfrac23=\\dfrac4{15}\\)"
+            },
+            {
+              "explain": "Why not the others: B is \\(\\dfrac{2}{5}\\) alone (forgot to multiply by \\(I_{0}\\)); C is \\(I_{0}\\) itself; D is twice \\(\\dfrac{2}{5}\\).",
               "work": ""
             },
             {
@@ -35885,27 +35929,31 @@
           "hint": "\\(A_{2}=\\displaystyle\\int_{0}^{\\frac{\\pi}{2}}xf(x)\\,dx\\) cannot be done directly. Use the KING PROPERTY \\(\\displaystyle\\int_{0}^{a}h(x)dx=\\int_{0}^{a}h(a-x)dx\\) with \\(a=\\dfrac{\\pi}{2}\\): \\(f\\) is symmetric because \\(f\\!\\left(\\dfrac\\pi2-x\\right)=\\dfrac{1}{1+\\sin x+\\cos x}=f(x)\\). Then ADD the two forms of \\(A_{2}\\).",
           "steps": [
             {
-              "explain": "Area of \\(R_{1}\\) is given: \\(A_{1}=\\displaystyle\\int_{0}^{\\frac{\\pi}{2}}f(x)dx=\\ln2\\). Area of \\(R_{2}\\): \\(A_{2}=\\displaystyle\\int_{0}^{\\frac{\\pi}{2}}xf(x)dx\\).",
-              "work": "\\(A_{1}=\\ln2,\\qquad A_{2}=\\int_{0}^{\\frac\\pi2}x f(x)\\,dx\\)",
+              "explain": "Write both areas as integrals over the interval.",
+              "work": "\\(A_{1}=\\ln2,\\quad A_{2}=\\int_{0}^{\\dfrac{\\pi}{2}}xf(x)\\,dx\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"100%\" height=\"auto\" style=\"max-width:330px;display:block;margin:0 auto\"><line x1=\"32.0\" y1=\"185.0\" x2=\"305.0\" y2=\"185.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"193.0\" x2=\"40.0\" y2=\"24.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"305.0\" y1=\"185.0\" x2=\"298.1\" y2=\"181.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"305.0\" y1=\"185.0\" x2=\"298.1\" y2=\"189.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"24.0\" x2=\"36.0\" y2=\"30.9\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"24.0\" x2=\"44.0\" y2=\"30.9\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polyline points=\"40.0,185.0 42.0,184.3 44.0,183.7 46.0,183.1 48.0,182.4 50.0,181.8 52.0,181.2 54.0,180.6 56.0,180.0 58.0,179.4 60.0,178.8 62.0,178.2 64.0,177.7 66.0,177.1 68.0,176.5 70.0,176.0 72.0,175.4 74.0,174.9 76.0,174.3 78.0,173.8 80.0,173.2 82.0,172.7 84.0,172.2 86.0,171.6 88.0,171.1 90.0,170.6 92.0,170.0 94.0,169.5 96.0,169.0 98.0,168.5 100.0,168.0 102.0,167.5 104.0,166.9 106.0,166.4 108.0,165.9 110.0,165.4 112.0,164.9 114.0,164.4 116.0,163.9 118.0,163.4 120.0,162.9 122.0,162.4 124.0,161.9 126.0,161.3 128.0,160.8 130.0,160.3 132.0,159.8 134.0,159.3 136.0,158.8 138.0,158.3 140.0,157.8 142.0,157.2 144.0,156.7 146.0,156.2 148.0,155.7 150.0,155.1 152.0,154.6 154.0,154.1 156.0,153.5 158.0,153.0 160.0,152.5 162.0,151.9 164.0,151.4 166.0,150.8 168.0,150.3 170.0,149.7 172.0,149.1 174.0,148.6 176.0,148.0 178.0,147.4 180.0,146.9 182.0,146.3 184.0,145.7 186.0,145.1 188.0,144.5 190.0,143.9 192.0,143.3 194.0,142.6 196.0,142.0 198.0,141.4 200.0,140.7 202.0,140.1 204.0,139.4 206.0,138.8 208.0,138.1 210.0,137.4 212.0,136.7 214.0,136.1 216.0,135.4 218.0,134.6 220.0,133.9 222.0,133.2 224.0,132.5 226.0,131.7 228.0,130.9 230.0,130.2 232.0,129.4 234.0,128.6 236.0,127.8 238.0,127.0 240.0,126.2 242.0,125.3 244.0,124.5 246.0,123.6 248.0,122.7 250.0,121.8 252.0,120.9 254.0,120.0 256.0,119.1 258.0,118.1 260.0,117.1 262.0,116.2 264.0,115.2 266.0,114.1 268.0,113.1 270.0,112.0 272.0,111.0 274.0,109.9 276.0,108.8 278.0,107.6 280.0,106.5\" fill=\"none\" stroke=\"#3b4ea8\" stroke-width=\"3\"/><polyline points=\"40.0,106.5 42.0,107.6 44.0,108.8 46.0,109.9 48.0,111.0 50.0,112.0 52.0,113.1 54.0,114.1 56.0,115.2 58.0,116.2 60.0,117.1 62.0,118.1 64.0,119.1 66.0,120.0 68.0,120.9 70.0,121.8 72.0,122.7 74.0,123.6 76.0,124.5 78.0,125.3 80.0,126.2 82.0,127.0 84.0,127.8 86.0,128.6 88.0,129.4 90.0,130.2 92.0,130.9 94.0,131.7 96.0,132.5 98.0,133.2 100.0,133.9 102.0,134.6 104.0,135.4 106.0,136.1 108.0,136.7 110.0,137.4 112.0,138.1 114.0,138.8 116.0,139.4 118.0,140.1 120.0,140.7 122.0,141.4 124.0,142.0 126.0,142.6 128.0,143.3 130.0,143.9 132.0,144.5 134.0,145.1 136.0,145.7 138.0,146.3 140.0,146.9 142.0,147.4 144.0,148.0 146.0,148.6 148.0,149.1 150.0,149.7 152.0,150.3 154.0,150.8 156.0,151.4 158.0,151.9 160.0,152.5 162.0,153.0 164.0,153.5 166.0,154.1 168.0,154.6 170.0,155.1 172.0,155.7 174.0,156.2 176.0,156.7 178.0,157.2 180.0,157.8 182.0,158.3 184.0,158.8 186.0,159.3 188.0,159.8 190.0,160.3 192.0,160.8 194.0,161.3 196.0,161.9 198.0,162.4 200.0,162.9 202.0,163.4 204.0,163.9 206.0,164.4 208.0,164.9 210.0,165.4 212.0,165.9 214.0,166.4 216.0,166.9 218.0,167.5 220.0,168.0 222.0,168.5 224.0,169.0 226.0,169.5 228.0,170.0 230.0,170.6 232.0,171.1 234.0,171.6 236.0,172.2 238.0,172.7 240.0,173.2 242.0,173.8 244.0,174.3 246.0,174.9 248.0,175.4 250.0,176.0 252.0,176.5 254.0,177.1 256.0,177.7 258.0,178.2 260.0,178.8 262.0,179.4 264.0,180.0 266.0,180.6 268.0,181.2 270.0,181.8 272.0,182.4 274.0,183.1 276.0,183.7 278.0,184.3 280.0,185.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"3\" stroke-dasharray=\"7 4\"/><line x1=\"160.0\" y1=\"185.0\" x2=\"160.0\" y2=\"107.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"160.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"800\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">π</text><line x1=\"153.9\" y1=\"208.0\" x2=\"166.1\" y2=\"208.0\" stroke=\"#334155\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"160.0\" y=\"218.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"800\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"280.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"800\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">π</text><line x1=\"273.9\" y1=\"208.0\" x2=\"286.1\" y2=\"208.0\" stroke=\"#334155\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"280.0\" y=\"218.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"800\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"305.0\" y=\"177.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">x</text><text x=\"206.8\" y=\"99.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">y = x f(x)</text><text x=\"55.6\" y=\"123.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">reflection</text></svg>"
               }
             },
             {
-              "explain": "Symmetry of \\(f\\): \\(f\\!\\left(\\dfrac\\pi2-x\\right)=\\dfrac{1}{1+\\cos\\left(\\dfrac\\pi2-x\\right)+\\sin\\left(\\dfrac\\pi2-x\\right)}=\\dfrac{1}{1+\\sin x+\\cos x}=f(x)\\).",
-              "work": "\\(f\\!\\left(\\dfrac\\pi2-x\\right)=f(x)\\)"
+              "explain": "Note that the function is symmetric about midpoint.",
+              "work": "\\(f\\left(\\dfrac{\\pi}{2}-x\\right)=f(x)\\)"
             },
             {
-              "explain": "King property with \\(a=\\dfrac\\pi2\\): replace \\(x\\) by \\(\\dfrac\\pi2-x\\) in the integrand of \\(A_{2}\\).",
-              "work": "\\(A_{2}=\\int_{0}^{\\frac\\pi2}\\left(\\dfrac\\pi2-x\\right)f\\!\\left(\\dfrac\\pi2-x\\right)dx=\\int_{0}^{\\frac\\pi2}\\left(\\dfrac\\pi2-x\\right)f(x)\\,dx\\)"
+              "explain": "Use the reflection property of the definite integral.",
+              "work": "\\(A_{2}=\\int_{0}^{\\dfrac{\\pi}{2}}\\left(\\dfrac{\\pi}{2}-x\\right)f(x)\\,dx\\)"
             },
             {
-              "explain": "Add the two expressions for \\(A_{2}\\): \\(x+\\left(\\dfrac\\pi2-x\\right)=\\dfrac\\pi2\\), so the \\(x\\) cancels.",
-              "work": "\\(2A_{2}=\\int_{0}^{\\frac\\pi2}\\dfrac\\pi2f(x)\\,dx=\\dfrac\\pi2A_{1}\\)"
+              "explain": "Add the two forms of the second area.",
+              "work": "\\(2A_{2}=\\dfrac{\\pi}{2}A_{1}\\)"
             },
             {
-              "explain": "So \\(A_{2}=\\dfrac\\pi4A_{1}\\). Ratio: \\(A_{1}:A_{2}=A_{1}:\\dfrac\\pi4A_{1}=1:\\dfrac\\pi4=4:\\pi\\). ∎ (\\(A_{2}=\\dfrac\\pi4\\ln2\\))",
-              "work": "\\(A_{1}:A_{2}=\\ln2:\\dfrac\\pi4\\ln2=4:\\pi\\)"
+              "explain": "Solve this to find the second area.",
+              "work": "\\(A_{2}=\\dfrac{\\pi}{4}\\ln2\\)"
+            },
+            {
+              "explain": "Compare the two areas as a ratio here.",
+              "work": "\\(A_{1}:A_{2}=4:\\pi\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [

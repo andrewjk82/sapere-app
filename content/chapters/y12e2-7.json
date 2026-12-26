@@ -947,27 +947,31 @@
           "hint": "Draw a force diagram for EACH mass along its slope. The component of weight DOWN a \\(30^{\\circ}\\) slope is \\(mg\\sin30^{\\circ}=\\dfrac{mg}{2}\\). The rope tension \\(T\\) is the same on both sides and both masses have the same acceleration \\(a\\). Add the two equations to eliminate \\(T\\).",
           "steps": [
             {
-              "explain": "Weight component along the slope: \\(mg\\sin30^{\\circ}\\) (with \\(\\sin30^{\\circ}=\\dfrac{1}{2}\\)). The 60 kg mass moves DOWN its slope; the 50 kg mass moves UP its slope; the rope (tension \\(T\\), same throughout) links them so both have acceleration \\(a\\) (red arrows).",
-              "work": "\\(60g\\sin30^{\\circ}=300\\ \\text{N},\\qquad50g\\sin30^{\\circ}=250\\ \\text{N}\\)",
+              "explain": "Resolve each weight along the slope of roof.",
+              "work": "\\(60g\\sin30^{\\circ}=300,\\quad50g\\sin30^{\\circ}=250\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 250\" width=\"100%\" height=\"auto\" style=\"max-width:470px;display:block;margin:0 auto\"><line x1=\"40.0\" y1=\"215.0\" x2=\"430.0\" y2=\"215.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"215.0\" x2=\"235.0\" y2=\"95.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"235.0\" y1=\"95.0\" x2=\"430.0\" y2=\"215.0\" stroke=\"#1e293b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"237\" cy=\"83\" r=\"9\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><g transform=\"translate(133.6,157.4) rotate(-31.6)\"><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"34\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"0\" y=\"-13\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\">60 kg</text></g><g transform=\"translate(367.6,176.6) rotate(31.6)\"><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"34\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"0\" y=\"-13\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\">50 kg</text></g><g transform=\"translate(54.0,206.4) rotate(-31.6)\"><rect x=\"-14\" y=\"-24\" width=\"28\" height=\"24\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/></g><text x=\"30.0\" y=\"178.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">Safety</text><text x=\"30.0\" y=\"190.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">stop</text><text x=\"92.0\" y=\"208.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">30°</text><text x=\"398.0\" y=\"208.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">30°</text><line x1=\"133.6\" y1=\"157.4\" x2=\"133.6\" y2=\"157.4\" stroke=\"#1e293b\" stroke-width=\"0.1\" stroke-linecap=\"round\"/><line x1=\"154.0\" y1=\"144.8\" x2=\"226.0\" y2=\"81.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"347.2\" y1=\"164.0\" x2=\"246.0\" y2=\"81.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"272.6\" y1=\"95.4\" x2=\"384.5\" y2=\"162.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"356.5\" y=\"120.7\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">3 metres</text><line x1=\"129.6\" y1=\"165.4\" x2=\"90.4\" y2=\"189.5\" stroke=\"#d97706\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"90.4\" y1=\"189.5\" x2=\"94.7\" y2=\"197.4\" stroke=\"#d97706\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"90.4\" y1=\"189.5\" x2=\"99.4\" y2=\"189.8\" stroke=\"#d97706\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"73.6\" y=\"165.4\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">a</text><line x1=\"375.6\" y1=\"182.6\" x2=\"336.4\" y2=\"158.5\" stroke=\"#3b4ea8\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"336.4\" y1=\"158.5\" x2=\"340.7\" y2=\"166.4\" stroke=\"#3b4ea8\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"336.4\" y1=\"158.5\" x2=\"345.4\" y2=\"158.7\" stroke=\"#3b4ea8\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"315.6\" y=\"158.6\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">a</text></svg>"
               }
             },
             {
-              "explain": "Newton's second law \\(F_{net}=ma\\) for the 60 kg mass (down the slope is positive): weight component \\(-\\) tension \\(=60a\\).",
-              "work": "\\(300-T=60a\\quad(1)\\)"
+              "explain": "Apply Newton law to the heavier sliding mass.",
+              "work": "\\(300-T=60a\\)"
             },
             {
-              "explain": "Newton's second law for the 50 kg mass (up the slope is positive): tension \\(-\\) weight component \\(=50a\\).",
-              "work": "\\(T-250=50a\\quad(2)\\)"
+              "explain": "Apply Newton law to the lighter box too.",
+              "work": "\\(T-250=50a\\)"
             },
             {
-              "explain": "Add (1) and (2): \\(T\\) cancels.",
-              "work": "\\(300-250=110a\\ \\Rightarrow\\ a=\\dfrac{50}{110}=\\dfrac{5}{11}\\ \\text{m\\,s}^{-2}\\)"
+              "explain": "Add the two equations so tension cancels out.",
+              "work": "\\(50=110a\\)"
             },
             {
-              "explain": "\\(a=\\dfrac{dv}{dt}\\) is constant, so \\(v=\\dfrac{5}{11}t+c\\). Released from rest: \\(v=0\\) when \\(t=0\\), so \\(c=0\\).",
-              "work": "\\(v=\\dfrac{5t}{11}\\ \\ \\blacksquare\\)"
+              "explain": "Solve for the common acceleration of the masses.",
+              "work": "\\(a=\\dfrac5{11}\\)"
+            },
+            {
+              "explain": "Both masses start at rest, so integrate once.",
+              "work": "\\(v=\\dfrac{5t}{11}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -1000,20 +1004,28 @@
           "hint": "Integrate \\(v=\\dfrac{dx}{dt}=\\dfrac{5t}{11}\\) to get the displacement \\(x(t)\\) (start \\(x=0\\) at \\(t=0\\)), then put \\(x=3\\) and solve for \\(t\\).",
           "steps": [
             {
-              "explain": "\\(v=\\dfrac{dx}{dt}\\), so integrate with respect to \\(t\\): \\(\\int\\dfrac{5t}{11}dt=\\dfrac{5t^{2}}{22}+c\\). At \\(t=0\\) the box is at \\(x=0\\), so \\(c=0\\).",
+              "explain": "Integrate the velocity to find the distance moved.",
               "work": "\\(x=\\dfrac{5t^{2}}{22}\\)"
             },
             {
-              "explain": "The box has moved 3 metres when \\(x=3\\).",
+              "explain": "The distance is zero when time is zero.",
+              "work": "\\(x(0)=0\\)"
+            },
+            {
+              "explain": "Set the distance equal to three metres here.",
               "work": "\\(3=\\dfrac{5t^{2}}{22}\\)"
             },
             {
-              "explain": "Solve for \\(t^{2}\\): multiply by \\(\\dfrac{22}{5}\\).",
-              "work": "\\(t^{2}=\\dfrac{66}{5}=13.2\\)"
+              "explain": "Make the time squared the subject of equation.",
+              "work": "\\(t^{2}=\\dfrac{66}{5}\\)"
             },
             {
-              "explain": "Take the positive root (time cannot be negative).",
-              "work": "\\(t=\\sqrt{13.2}=3.633\\ldots\\approx3.6\\ \\text{s}\\)"
+              "explain": "Take the positive square root for the time.",
+              "work": "\\(t=\\sqrt{13.2}\\)"
+            },
+            {
+              "explain": "Round the answer to one decimal place here.",
+              "work": "\\(t\\approx3.6\\ \\text{s}\\)"
             },
             {
               "explain": "Why not the others: D \\(=13.2\\) forgets the square root; B and C use a wrong constant (e.g. \\(\\dfrac{5t^{2}}{11}\\), forgetting the \\(\\dfrac{1}{2}\\) from integrating \\(t\\)).",
@@ -7672,23 +7684,31 @@
           "hint": "SHM about the origin: \\(\\ddot{x}=-n^{2}x\\) with period \\(T=\\dfrac{2\\pi}{n}\\). The force \\(F=m\\ddot{x}\\) is largest in size at the extremities \\(x=\\pm a\\) (where \\(|x|\\) is greatest), so \\(F_{max}=m\\,n^{2}a\\).",
           "steps": [
             {
-              "explain": "Period \\(T=\\dfrac{2\\pi}{n}=\\pi\\), so \\(n=2\\).",
-              "work": "\\(n=\\dfrac{2\\pi}{\\pi}=2\\)"
+              "explain": "Find n from the period of the motion.",
+              "work": "\\(\\dfrac{2\\pi}{n}=\\pi,\\quad n=2\\)"
             },
             {
-              "explain": "SHM about the origin satisfies \\(\\ddot{x}=-n^{2}x\\), so \\(\\ddot{x}=-4x\\) ✓.",
-              "work": "\\(\\ddot{x}=-n^{2}x=-4x\\)"
+              "explain": "Write the equation of simple harmonic motion.",
+              "work": "\\(\\ddot x=-n^{2}x=-4x\\)"
             },
             {
-              "explain": "Force \\(F=m\\ddot{x}=2(-4x)=-8x\\). Its magnitude \\(|F|=8|x|\\) is largest when \\(|x|\\) is largest, at the extremities \\(x=\\pm a\\) (amplitude \\(a\\)).",
-              "work": "\\(|F|_{max}=8a\\)"
+              "explain": "The greatest acceleration happens at the extremity.",
+              "work": "\\(|\\ddot x|_{\\max}=4a\\)"
             },
             {
-              "explain": "Set \\(8a=24\\).",
-              "work": "\\(a=3\\)"
+              "explain": "The greatest force equals mass times that.",
+              "work": "\\(|F|_{\\max}=2\\times4a\\)"
             },
             {
-              "explain": "So the extremities are at \\(x=\\pm3\\): 3 metres from the centre ∎. Why not the others: B uses \\(\\ddot{x}=-nx\\); C divides \\(24\\) by \\(2\\) instead of \\(8\\); D uses \\(T=2\\pi n\\) (wrong relationship).",
+              "explain": "Set this equal to twenty four newtons given.",
+              "work": "\\(8a=24,\\quad a=3\\)"
+            },
+            {
+              "explain": "So the extremities are three metres away.",
+              "work": "\\(x=\\pm3\\)"
+            },
+            {
+              "explain": "Why not the others: B uses \\(\\ddot{x}=-nx\\); C divides \\(24\\) by \\(2\\) instead of \\(8\\); D uses \\(T=2\\pi n\\) (wrong relationship).",
               "work": ""
             }
           ],
@@ -13093,20 +13113,28 @@
           "hint": "Use \\(\\ddot{x}=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)\\) when acceleration is given in terms of \\(x\\). Integrate with respect to \\(x\\), then find \\(c\\) with the extremity condition: \\(v=0\\) at \\(x=\\pm3\\).",
           "steps": [
             {
-              "explain": "Write the acceleration as a derivative of KINETIC ENERGY per unit mass.",
+              "explain": "Write acceleration as the derivative of half v squared.",
               "work": "\\(\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)=-4x\\)"
             },
             {
-              "explain": "Integrate both sides with respect to \\(x\\): \\(\\int-4x\\,dx=-2x^{2}\\).",
+              "explain": "Integrate both sides with respect to x.",
               "work": "\\(\\dfrac12v^{2}=-2x^{2}+c\\)"
             },
             {
-              "explain": "At an extremity the mass momentarily stops: \\(v=0\\) when \\(x=\\pm3\\) (part (i)). Use \\(x=3\\): \\(0=-2(9)+c\\), so \\(c=18\\).",
-              "work": "\\(c=18\\)"
+              "explain": "At an extremity the velocity is zero here.",
+              "work": "\\(x=-3,\\ v=0\\)"
             },
             {
-              "explain": "Multiply by 2 and factorise.",
-              "work": "\\(v^{2}=-4x^{2}+36=-4\\left(x^{2}-9\\right)\\ \\ \\blacksquare\\)"
+              "explain": "Substitute these values to find the constant.",
+              "work": "\\(0=-18+c,\\quad c=18\\)"
+            },
+            {
+              "explain": "Multiply through by two to simplify it.",
+              "work": "\\(v^{2}=-4x^{2}+36\\)"
+            },
+            {
+              "explain": "Factor out negative four to match form.",
+              "work": "\\(v^{2}=-4(x^{2}-9)\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B uses \\(x=0,\\ v=0\\) (the centre is where the speed is GREATEST, not zero); C integrates \\(-4x\\) as \\(-4x^{2}\\); D forgets the square on \\(v\\).",
@@ -20383,27 +20411,31 @@
           "hint": "Cancel one \\(v\\): \\(v\\dfrac{dv}{dx}=v(v-1)\\Rightarrow\\dfrac{dv}{dx}=v-1\\). Then SEPARATE the variables and use the initial condition \\(x=0\\) when \\(v=2\\) to find the constant.",
           "steps": [
             {
-              "explain": "Factor the right side: \\(v^{2}-v=v(v-1)\\). The particle has \\(v\\ne0\\) (it starts at 2), so divide both sides by \\(v\\).",
+              "explain": "Divide both sides by the velocity to simplify.",
               "work": "\\(\\dfrac{dv}{dx}=v-1\\)"
             },
             {
-              "explain": "Separate variables: all \\(v\\) on one side, \\(dx\\) on the other.",
-              "work": "\\(\\int\\dfrac{dv}{v-1}=\\int dx\\)"
+              "explain": "Separate the variables ready to be integrated.",
+              "work": "\\(\\dfrac{dv}{v-1}=dx\\)"
             },
             {
-              "explain": "Integrate: \\(\\int\\dfrac{dv}{v-1}=\\ln|v-1|\\).",
+              "explain": "Integrate both sides to get a logarithm.",
               "work": "\\(\\ln|v-1|=x+c\\)"
             },
             {
-              "explain": "Initial conditions: \\(x=0\\) when \\(v=2\\): \\(\\ln|2-1|=\\ln1=0=0+c\\), so \\(c=0\\).",
+              "explain": "Use the initial condition of velocity two.",
+              "work": "\\(\\ln1=0+c\\)"
+            },
+            {
+              "explain": "So the constant of integration is zero.",
               "work": "\\(c=0\\)"
             },
             {
-              "explain": "So \\(x=\\ln|v-1|\\). Since the velocity starts at 2 and \\(\\dfrac{dv}{dx}=v-1>0\\), \\(v\\ge2\\) always, so \\(v-1>0\\) and the modulus signs can be dropped.",
+              "explain": "The velocity stays above one, giving this.",
               "work": "\\(x=\\ln(v-1)\\)"
             },
             {
-              "explain": "Check: \\(v=2\\Rightarrow x=\\ln1=0\\) ✓. Why not the others: B and C add a wrong constant (ignoring or mis-using the initial condition); D integrates \\(v\\dfrac{dv}{dx}\\) without cancelling \\(v\\).",
+              "explain": "Why not the others: B and C add a wrong constant (ignoring or mis-using the initial condition); D integrates \\(v\\dfrac{dv}{dx}\\) without cancelling \\(v\\).",
               "work": ""
             },
             {
@@ -20438,27 +20470,31 @@
           "hint": "\\(\\ddot{x}=\\dfrac{dv}{dt}\\). Flip it to get \\(\\dfrac{dt}{dv}=\\dfrac{800}{1000-v}\\), integrate from \\(v=0\\) (at rest) to \\(v\\), and use \\(-\\ln A+\\ln B=\\ln\\dfrac{B}{A}\\). Note \\(1000-v>0\\) because \\(\\ddot{x}>0\\) when the mass starts moving.",
           "steps": [
             {
-              "explain": "The acceleration is \\(\\dfrac{dv}{dt}\\) when the variable we want is \\(t\\). Invert both sides.",
-              "work": "\\(\\dfrac{dv}{dt}=\\dfrac{1000-v}{800}\\ \\Rightarrow\\ \\dfrac{dt}{dv}=\\dfrac{800}{1000-v}\\)",
+              "explain": "Write acceleration as the rate of velocity change.",
+              "work": "\\(\\dfrac{dv}{dt}=\\dfrac{1000-v}{800}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 160\" width=\"100%\" height=\"auto\" style=\"max-width:430px;display:block;margin:0 auto\"><text x=\"215.0\" y=\"22.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">Forces along the line of motion (m = 80 kg)</text><rect x=\"165\" y=\"78\" width=\"46\" height=\"48\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"211.0\" y1=\"102.0\" x2=\"350.0\" y2=\"102.0\" stroke=\"#3b4ea8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"350.0\" y1=\"102.0\" x2=\"341.3\" y2=\"97.0\" stroke=\"#3b4ea8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"350.0\" y1=\"102.0\" x2=\"341.3\" y2=\"107.0\" stroke=\"#3b4ea8\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"300.0\" y=\"90.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">100 N</text><line x1=\"165.0\" y1=\"102.0\" x2=\"92.0\" y2=\"102.0\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"92.0\" y1=\"102.0\" x2=\"100.7\" y2=\"107.0\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"92.0\" y1=\"102.0\" x2=\"100.7\" y2=\"97.0\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"112.0\" y=\"90.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">0.1v</text><text x=\"215.0\" y=\"148.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">net force: 100 − 0.1v = 80 × acceleration</text></svg>"
               }
             },
             {
-              "explain": "Separate variables and integrate: at rest means \\(v=0\\) when \\(t=0\\).",
-              "work": "\\(\\int_{0}^{t}dt=\\int_{0}^{v}\\dfrac{800}{1000-v}\\,dv\\)"
+              "explain": "Turn this over to integrate for time.",
+              "work": "\\(\\dfrac{dt}{dv}=\\dfrac{800}{1000-v}\\)"
             },
             {
-              "explain": "\\(\\displaystyle\\int\\dfrac{800}{1000-v}dv=-800\\ln|1000-v|\\) (the derivative of \\(1000-v\\) is \\(-1\\), giving the minus sign).",
-              "work": "\\(\\Big[t\\Big]_{0}^{t}=-800\\Big[\\ln|1000-v|\\Big]_{0}^{v}\\)"
+              "explain": "Integrate from rest at time zero here.",
+              "work": "\\(t=\\int_{0}^{v}\\dfrac{800}{1000-v}dv\\)"
             },
             {
-              "explain": "Substitute the limits.",
-              "work": "\\(t-0=-800\\left(\\ln|1000-v|-\\ln1000\\right)\\)"
+              "explain": "Evaluate using a natural logarithm expression.",
+              "work": "\\(t=-800[\\ln(1000-v)]_{0}^{v}\\)"
             },
             {
-              "explain": "Since \\(\\ddot{x}>0\\) the velocity increases from \\(0\\) towards \\(1000\\), so \\(1000-v>0\\) and the modulus can be dropped. Use \\(\\ln A-\\ln B=\\ln\\dfrac{A}{B}\\) and the minus sign flips the fraction.",
-              "work": "\\(t=800\\left(\\ln1000-\\ln(1000-v)\\right)=800\\ln\\left(\\dfrac{1000}{1000-v}\\right)\\ \\ \\blacksquare\\)"
+              "explain": "Substitute the limits into this logarithm form.",
+              "work": "\\(t=800(\\ln1000-\\ln(1000-v))\\)"
+            },
+            {
+              "explain": "Combine the logarithms using the quotient law.",
+              "work": "\\(t=800\\ln\\dfrac{1000}{1000-v}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -20491,20 +20527,28 @@
           "hint": "Put \\(t=10\\) into \\(t=800\\ln\\left(\\dfrac{1000}{1000-v}\\right)\\), divide by 800, then remove the \\(\\ln\\) by taking \\(e\\) of both sides. Keep full calculator precision until the last step.",
           "steps": [
             {
-              "explain": "Substitute \\(t=10\\) and divide by 800.",
-              "work": "\\(10=800\\ln\\left(\\dfrac{1000}{1000-v}\\right)\\ \\Rightarrow\\ \\ln\\left(\\dfrac{1000}{1000-v}\\right)=\\dfrac{10}{800}=0.0125\\)"
+              "explain": "Substitute ten seconds into the time formula.",
+              "work": "\\(10=800\\ln\\dfrac{1000}{1000-v}\\)"
             },
             {
-              "explain": "Remove the log: \\(\\ln A=B\\Rightarrow A=e^{B}\\).",
+              "explain": "Divide both sides by the number eight hundred.",
+              "work": "\\(\\ln\\dfrac{1000}{1000-v}=0.0125\\)"
+            },
+            {
+              "explain": "Take the exponential of both sides here.",
               "work": "\\(\\dfrac{1000}{1000-v}=e^{0.0125}\\)"
             },
             {
-              "explain": "Invert both sides and rearrange: \\(\\dfrac{1000-v}{1000}=e^{-0.0125}\\), so \\(1000-v=1000e^{-0.0125}\\).",
-              "work": "\\(v=1000\\left(1-e^{-0.0125}\\right)\\)"
+              "explain": "Make the velocity the subject of equation.",
+              "work": "\\(v=1000(1-e^{-0.0125})\\)"
             },
             {
-              "explain": "Calculator: \\(e^{-0.0125}=0.987578\\ldots\\), so \\(v=1000\\times0.012422\\ldots\\).",
-              "work": "\\(v=12.422\\ldots\\approx12.4\\ \\text{m per s}\\)"
+              "explain": "Evaluate the expression as a decimal value.",
+              "work": "\\(v\\approx12.42\\)"
+            },
+            {
+              "explain": "Round to one decimal place for answer.",
+              "work": "\\(v\\approx12.4\\)"
             },
             {
               "explain": "Why not the others: B rounds wrongly (12.422 rounds DOWN to 12.4); C is 12.0 (rounding to the nearest whole before multiplying); D has a misplaced decimal.",
@@ -23951,32 +23995,32 @@
           "hint": "Take UP as positive. Forces on a UNIT mass: gravity \\(-g\\) and resistance \\(-kv\\) (both act DOWN while it rises), so \\(\\dfrac{dv}{dt}=-g-kv\\). Separate variables, then use the condition \\(v=0\\) at \\(t=T\\) (greatest height) to eliminate \\(S\\).",
           "steps": [
             {
-              "explain": "Unit mass \\(\\Rightarrow\\) force \\(=\\) acceleration. Moving up: gravity and resistance both act downward.",
-              "work": "\\(\\ddot{x}=\\dfrac{dv}{dt}=-g-kv=-(g+kv)\\)"
+              "explain": "Gravity and resistance both act downward while rising.",
+              "work": "\\(\\dfrac{dv}{dt}=-(g+kv)\\)"
             },
             {
-              "explain": "Separate variables. At \\(t=0\\), \\(v=S\\); at time \\(t\\) the velocity is \\(v\\).",
-              "work": "\\(\\int_{0}^{t}dt=-\\int_{S}^{v}\\dfrac{dv}{g+kv}\\)"
+              "explain": "Separate the variables and integrate from launch.",
+              "work": "\\(t=-\\int_{S}^{v}\\dfrac{dv}{g+kv}\\)"
             },
             {
-              "explain": "\\(\\int\\dfrac{dv}{g+kv}=\\dfrac{1}{k}\\ln(g+kv)\\).",
-              "work": "\\(t=-\\dfrac{1}{k}\\Big[\\ln(g+kv)\\Big]_{S}^{v}=\\dfrac{1}{k}\\left(\\ln(g+kS)-\\ln(g+kv)\\right)=\\dfrac{1}{k}\\ln\\dfrac{g+kS}{g+kv}\\)"
+              "explain": "Evaluate the integral to obtain a logarithm.",
+              "work": "\\(t=\\dfrac{1}{k}\\ln\\dfrac{g+kS}{g+kv}\\)"
             },
             {
-              "explain": "Rearrange: \\(kt=\\ln\\dfrac{g+kS}{g+kv}\\Rightarrow e^{kt}=\\dfrac{g+kS}{g+kv}\\Rightarrow g+kv=(g+kS)e^{-kt}\\).",
-              "work": "\\(g+kv=(g+kS)e^{-kt}\\quad(1)\\)"
+              "explain": "Rearrange to make the velocity term subject.",
+              "work": "\\(g+kv=(g+kS)e^{-kt}\\)"
             },
             {
-              "explain": "Greatest height: \\(v=0\\) when \\(t=T\\). Put into (1): \\(g=(g+kS)e^{-kT}\\), so \\(g+kS=ge^{kT}\\).",
-              "work": "\\(g+kS=ge^{kT}\\quad(2)\\)"
+              "explain": "At the greatest height velocity is zero.",
+              "work": "\\(g=(g+kS)e^{-kT}\\)"
             },
             {
-              "explain": "Substitute (2) into (1): \\(g+kv=ge^{kT}e^{-kt}=ge^{k(T-t)}\\). Then solve for \\(v\\).",
-              "work": "\\(kv=ge^{k(T-t)}-g\\ \\Rightarrow\\ v=\\dfrac{g\\left(e^{k(T-t)}-1\\right)}{k}\\ \\ \\blacksquare\\)"
+              "explain": "So the initial expression equals this value.",
+              "work": "\\(g+kS=ge^{kT}\\)"
             },
             {
-              "explain": "Check: \\(t=T\\Rightarrow v=\\dfrac{g(1-1)}{k}=0\\) ✓; \\(t=0\\Rightarrow v=S\\) by (2) ✓.",
-              "work": ""
+              "explain": "Substitute and solve for the velocity here.",
+              "work": "\\(v=\\dfrac{g(e^{k(T-t)}-1)}{k}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
