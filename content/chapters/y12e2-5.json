@@ -1004,16 +1004,24 @@
           "hint": "Replace cos x and dx.",
           "steps": [
             {
-              "explain": "Substitutions.",
-              "work": "\\(\\cos x=\\dfrac{1-t^2}{1+t^2},\\quad dx=\\dfrac{2\\,dt}{1+t^2}\\)"
+              "explain": "Write cosine and dx using the substitution.",
+              "work": "\\(\\cos x=\\dfrac{1-t^{2}}{1+t^{2}},\\ dx=\\dfrac{2\\,dt}{1+t^{2}}\\)"
             },
             {
-              "explain": "Denominator.",
-              "work": "\\(1+\\cos x=\\dfrac{2}{1+t^2}\\)"
+              "explain": "Simplify one plus cosine of x here.",
+              "work": "\\(1+\\cos x=\\dfrac{2}{1+t^{2}}\\)"
             },
             {
-              "explain": "The factors cancel.",
-              "work": "\\(\\int_0^1dt\\)"
+              "explain": "Change the limits of integration to t.",
+              "work": "\\(x:0\\to\\dfrac{\\pi}{2},\\ t:0\\to1\\)"
+            },
+            {
+              "explain": "Divide dx by the simplified denominator.",
+              "work": "\\(\\dfrac{2\\,dt}{1+t^{2}}\\times\\dfrac{1+t^{2}}{2}\\)"
+            },
+            {
+              "explain": "This reduces to the simple integral.",
+              "work": "\\(\\int_{0}^{1}dt\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -3167,20 +3175,28 @@
               "hint": "Expand both compound angles.",
               "steps": [
                 {
-                  "explain": "First term.",
+                  "explain": "Expand the first sine using compound formula.",
                   "work": "\\((\\sin a\\cos nt+\\cos a\\sin nt)\\sin b\\)"
                 },
                 {
-                  "explain": "Second term.",
+                  "explain": "Expand the second sine using compound formula.",
                   "work": "\\(\\sin a(\\sin b\\cos nt-\\cos b\\sin nt)\\)"
                 },
                 {
-                  "explain": "Subtract.",
+                  "explain": "Subtract the second expansion from the first.",
                   "work": "\\(\\sin nt(\\cos a\\sin b+\\sin a\\cos b)\\)"
                 },
                 {
-                  "explain": "So",
+                  "explain": "The cosine nt terms cancel each other.",
+                  "work": "\\(\\sin a\\sin b\\cos nt-\\sin a\\sin b\\cos nt\\)"
+                },
+                {
+                  "explain": "Recognise the bracket as a compound sine.",
                   "work": "\\(\\sin(a+b)\\sin nt\\)"
+                },
+                {
+                  "explain": "This proves the identity as required.",
+                  "work": "\\(\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -3209,20 +3225,24 @@
               "hint": "Cross multiply and use part (i).",
               "steps": [
                 {
-                  "explain": "Cross multiply.",
+                  "explain": "Cross multiply the equation to compare.",
+                  "work": "\\(\\sin(a+nt)\\sin b=\\sin a\\sin(b-nt)\\)"
+                },
+                {
+                  "explain": "This means the function f is zero.",
                   "work": "\\(f(t)=0\\)"
                 },
                 {
-                  "explain": "Use the previous part. The other factor is not zero.",
+                  "explain": "Use the factorised form from part one.",
+                  "work": "\\(\\sin(a+b)\\sin nt=0\\)"
+                },
+                {
+                  "explain": "The first factor is nonzero here.",
                   "work": "\\(\\sin nt=0\\)"
                 },
                 {
-                  "explain": "So",
+                  "explain": "Solve for all possible values of t.",
                   "work": "\\(t=\\dfrac{k\\pi}{n}\\)"
-                },
-                {
-                  "explain": "The denominator is not zero at these values.",
-                  "work": "\\(\\sin(b-k\\pi)\\ne0\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",

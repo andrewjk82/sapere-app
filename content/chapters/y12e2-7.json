@@ -6491,16 +6491,24 @@
               "hint": "Differentiate half v squared.",
               "steps": [
                 {
-                  "explain": "Half the square.",
-                  "work": "\\(\\dfrac12v^2=xe^{-2x^2}\\)"
+                  "explain": "Write half of v squared from velocity.",
+                  "work": "\\(\\dfrac12v^{2}=xe^{-2x^{2}}\\)"
                 },
                 {
-                  "explain": "Product rule.",
-                  "work": "\\(a=e^{-2x^2}-4x^2e^{-2x^2}\\)"
+                  "explain": "Acceleration is derivative with respect to x.",
+                  "work": "\\(a=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)\\)"
                 },
                 {
-                  "explain": "Factorise.",
-                  "work": "\\(e^{-2x^2}(1-4x^2)\\)"
+                  "explain": "Differentiate using the product rule here.",
+                  "work": "\\(a=e^{-2x^{2}}+x(-4x)e^{-2x^{2}}\\)"
+                },
+                {
+                  "explain": "Take out the common exponential factor.",
+                  "work": "\\(a=e^{-2x^{2}}(1-4x^{2})\\)"
+                },
+                {
+                  "explain": "This proves the required acceleration formula.",
+                  "work": "\\(\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -6529,12 +6537,24 @@
               "hint": "Zero acceleration.",
               "steps": [
                 {
-                  "explain": "Set to zero.",
+                  "explain": "Fastest speed occurs where acceleration zero.",
+                  "work": "\\(1-4x^{2}=0\\)"
+                },
+                {
+                  "explain": "Take the positive root in domain.",
                   "work": "\\(x=\\dfrac12\\)"
                 },
                 {
-                  "explain": "Acceleration changes from positive to negative, so this is the maximum.",
-                  "work": "\\(v=\\sqrt1\\,e^{-\\frac14}\\)"
+                  "explain": "Substitute this value into the velocity.",
+                  "work": "\\(v=\\sqrt{2\\times\\dfrac12}\\,e^{-\\dfrac14}\\)"
+                },
+                {
+                  "explain": "Simplify to find the greatest speed.",
+                  "work": "\\(v=e^{-\\dfrac14}\\)"
+                },
+                {
+                  "explain": "State the maximum speed of particle.",
+                  "work": "\\(e^{-\\dfrac14}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -6572,12 +6592,24 @@
               "hint": "Invert the velocity.",
               "steps": [
                 {
-                  "explain": "Invert.",
-                  "work": "\\(\\dfrac{dt}{dx}=\\dfrac{e^{x^2}}{\\sqrt{2x}}\\)"
+                  "explain": "Write velocity as the rate of displacement.",
+                  "work": "\\(\\dfrac{dx}{dt}=v\\)"
                 },
                 {
-                  "explain": "Integrate between the positions.",
-                  "work": "\\(T=\\int_1^2\\dfrac{e^{x^2}}{\\sqrt{2x}}\\,dx\\)"
+                  "explain": "Take the reciprocal to get time rate.",
+                  "work": "\\(\\dfrac{dt}{dx}=\\dfrac{1}{v}\\)"
+                },
+                {
+                  "explain": "Substitute the velocity expression here.",
+                  "work": "\\(\\dfrac{dt}{dx}=\\dfrac{e^{x^{2}}}{\\sqrt{2x}}\\)"
+                },
+                {
+                  "explain": "Integrate between the two positions.",
+                  "work": "\\(T=\\int_{1}^{2}\\dfrac{e^{x^{2}}}{\\sqrt{2x}}dx\\)"
+                },
+                {
+                  "explain": "This proves the required time integral.",
+                  "work": "\\(\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -6606,19 +6638,23 @@
               "hint": "Use width one half.",
               "steps": [
                 {
-                  "explain": "Width.",
+                  "explain": "Find the width of each strip here.",
                   "work": "\\(h=0.5\\)"
                 },
                 {
-                  "explain": "Values at 1, 1.5 and 2.",
-                  "work": "\\(1.922,\\ 5.478,\\ 27.299\\)"
+                  "explain": "Evaluate the function at the three points.",
+                  "work": "\\(f=1.922,\\ 5.478,\\ 27.299\\)"
                 },
                 {
-                  "explain": "Rule.",
+                  "explain": "Write the trapezoidal rule with values.",
                   "work": "\\(T\\approx\\dfrac{0.5}{2}(1.922+2\\times5.478+27.299)\\)"
                 },
                 {
-                  "explain": "So",
+                  "explain": "Add the terms inside the bracket.",
+                  "work": "\\(0.25\\times40.177\\)"
+                },
+                {
+                  "explain": "Multiply and round to whole number.",
                   "work": "\\(T\\approx10\\)"
                 },
                 {
@@ -11699,12 +11735,24 @@
               "hint": "Low to high is half a period.",
               "steps": [
                 {
-                  "explain": "Time from low to high.",
-                  "work": "\\(6\\ \\text{h}\\ 21\\ \\text{min}=381\\ \\text{min}\\)"
+                  "explain": "Find the time from low to high.",
+                  "work": "\\(11{:}00\\ \\text{to}\\ 5{:}21\\ \\text{pm}\\)"
                 },
                 {
-                  "explain": "Double.",
-                  "work": "\\(762\\)"
+                  "explain": "Convert this interval into minutes.",
+                  "work": "\\(6\\ \\text{h}\\ 21\\ \\text{min}=381\\)"
+                },
+                {
+                  "explain": "This interval is half of one period.",
+                  "work": "\\(\\dfrac T2=381\\)"
+                },
+                {
+                  "explain": "Double to find the whole period.",
+                  "work": "\\(T=762\\)"
+                },
+                {
+                  "explain": "State the period in minutes.",
+                  "work": "\\(762\\ \\text{min}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -11742,16 +11790,24 @@
               "hint": "Start at the lowest point.",
               "steps": [
                 {
-                  "explain": "Centre and amplitude.",
-                  "work": "\\(3,\\quad2\\)"
+                  "explain": "Find the centre of the motion.",
+                  "work": "\\(c=\\dfrac{5+1}{2}=3\\)"
                 },
                 {
-                  "explain": "Frequency.",
+                  "explain": "Find the amplitude of the motion.",
+                  "work": "\\(a=\\dfrac{5-1}{2}=2\\)"
+                },
+                {
+                  "explain": "Calculate the angular frequency from period.",
                   "work": "\\(n=\\dfrac{2\\pi}{762}=\\dfrac{\\pi}{381}\\)"
                 },
                 {
-                  "explain": "Starts low, so negative cosine, with t in minutes after 11am.",
+                  "explain": "Start at low tide with negative cosine.",
                   "work": "\\(x=3-2\\cos\\dfrac{\\pi t}{381}\\)"
+                },
+                {
+                  "explain": "Check time zero gives depth one.",
+                  "work": "\\(x(0)=1\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -11789,19 +11845,23 @@
               "hint": "Solve depth equals 2.",
               "steps": [
                 {
-                  "explain": "Set the depth.",
+                  "explain": "Set the depth equal to two metres.",
                   "work": "\\(3-2\\cos\\dfrac{\\pi t}{381}=2\\)"
                 },
                 {
-                  "explain": "So",
+                  "explain": "Solve this for the cosine value.",
                   "work": "\\(\\cos\\dfrac{\\pi t}{381}=\\dfrac12\\)"
                 },
                 {
-                  "explain": "Times in minutes.",
+                  "explain": "Find the two angles in one period.",
+                  "work": "\\(\\dfrac{\\pi t}{381}=\\dfrac{\\pi}{3},\\ \\dfrac{5\\pi}{3}\\)"
+                },
+                {
+                  "explain": "Solve for the two times in minutes.",
                   "work": "\\(t=127,\\ 635\\)"
                 },
                 {
-                  "explain": "Add to 11am.",
+                  "explain": "Convert to clock times after eleven.",
                   "work": "\\(1{:}07\\ \\text{pm},\\ 9{:}35\\ \\text{pm}\\)"
                 },
                 {
@@ -19642,20 +19702,24 @@
           "hint": "Use the velocity formula to find n.",
           "steps": [
             {
-              "explain": "Velocity formula.",
-              "work": "\\(v^2=n^2(a^2-x^2)\\)"
+              "explain": "Use the velocity formula for this motion.",
+              "work": "\\(v^{2}=n^{2}(a^{2}-x^{2})\\)"
             },
             {
-              "explain": "Substitute.",
-              "work": "\\(9=n^2(4-1)\\)"
+              "explain": "Substitute speed three and distance one.",
+              "work": "\\(9=n^{2}(4-1)\\)"
             },
             {
-              "explain": "Solve.",
+              "explain": "Solve for the angular frequency value.",
               "work": "\\(n=\\sqrt3\\)"
             },
             {
-              "explain": "Period.",
-              "work": "\\(T=\\dfrac{2\\pi}{\\sqrt3}=\\dfrac{2\\pi\\sqrt3}{3}\\)"
+              "explain": "Calculate the period from frequency.",
+              "work": "\\(T=\\dfrac{2\\pi}{\\sqrt3}\\)"
+            },
+            {
+              "explain": "Rationalise the denominator of answer.",
+              "work": "\\(T=\\dfrac{2\\pi\\sqrt3}{3}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -19699,12 +19763,24 @@
               "hint": "The particle stops at the ends.",
               "steps": [
                 {
-                  "explain": "Set the velocity to zero.",
-                  "work": "\\(x^2+2x-8=0\\)"
+                  "explain": "The endpoints are where velocity is zero.",
+                  "work": "\\(8-2x-x^{2}=0\\)"
                 },
                 {
-                  "explain": "Factorise.",
+                  "explain": "Rearrange into a standard quadratic form.",
+                  "work": "\\(x^{2}+2x-8=0\\)"
+                },
+                {
+                  "explain": "Factorise the quadratic on the left.",
                   "work": "\\((x+4)(x-2)=0\\)"
+                },
+                {
+                  "explain": "Solve each factor for x value.",
+                  "work": "\\(x=-4,\\ 2\\)"
+                },
+                {
+                  "explain": "So the particle oscillates between these.",
+                  "work": "\\(-4\\le x\\le2\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -19742,12 +19818,24 @@
               "hint": "Differentiate half v squared.",
               "steps": [
                 {
-                  "explain": "Halve.",
-                  "work": "\\(\\dfrac12v^2=4-x-\\dfrac{x^2}{2}\\)"
+                  "explain": "Halve the expression for velocity squared.",
+                  "work": "\\(\\dfrac12v^{2}=4-x-\\dfrac{x^{2}}{2}\\)"
                 },
                 {
-                  "explain": "Differentiate.",
+                  "explain": "Acceleration is derivative with respect to x.",
+                  "work": "\\(a=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)\\)"
+                },
+                {
+                  "explain": "Differentiate each term of expression.",
                   "work": "\\(a=-1-x\\)"
+                },
+                {
+                  "explain": "Factor out the negative sign here.",
+                  "work": "\\(a=-(x+1)\\)"
+                },
+                {
+                  "explain": "This shows simple harmonic motion form.",
+                  "work": "\\(a=-(x-(-1))\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -19785,12 +19873,24 @@
               "hint": "Read n from the acceleration.",
               "steps": [
                 {
-                  "explain": "Compare.",
-                  "work": "\\(n^2=1\\)"
+                  "explain": "Compare with the simple harmonic form.",
+                  "work": "\\(a=-n^{2}(x-c)\\)"
                 },
                 {
-                  "explain": "Period.",
-                  "work": "\\(2\\pi\\)"
+                  "explain": "Read the value of n squared.",
+                  "work": "\\(n^{2}=1\\)"
+                },
+                {
+                  "explain": "The angular frequency is therefore one.",
+                  "work": "\\(n=1\\)"
+                },
+                {
+                  "explain": "Apply the period formula with n.",
+                  "work": "\\(T=\\dfrac{2\\pi}{n}\\)"
+                },
+                {
+                  "explain": "State the period of the motion.",
+                  "work": "\\(T=2\\pi\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -19828,19 +19928,23 @@
               "hint": "Find the distance travelled in one period.",
               "steps": [
                 {
-                  "explain": "Amplitude.",
-                  "work": "\\(3\\)"
+                  "explain": "The amplitude is half the distance between.",
+                  "work": "\\(a=\\dfrac{2-(-4)}{2}=3\\)"
                 },
                 {
-                  "explain": "Distance in one period.",
-                  "work": "\\(12\\ \\text{m}\\)"
+                  "explain": "One full period covers four amplitudes.",
+                  "work": "\\(4a=12\\ \\text{m}\\)"
                 },
                 {
-                  "explain": "Number of periods.",
-                  "work": "\\(5\\)"
+                  "explain": "Find how many periods give sixty.",
+                  "work": "\\(\\dfrac{60}{12}=5\\)"
                 },
                 {
-                  "explain": "Time.",
+                  "explain": "Multiply number of periods by period.",
+                  "work": "\\(5\\times2\\pi\\)"
+                },
+                {
+                  "explain": "State the time taken in seconds.",
                   "work": "\\(10\\pi\\ \\text{s}\\)"
                 },
                 {

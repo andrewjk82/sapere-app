@@ -6096,23 +6096,23 @@
           "hint": "Conjugates are zeros too. Use the sum.",
           "steps": [
             {
-              "explain": "The four zeros are two conjugate pairs.",
+              "explain": "Real coefficients mean conjugates are also zeros.",
               "work": "\\(a\\pm bi,\\ a\\pm2bi\\)"
             },
             {
-              "explain": "Sum of zeros.",
-              "work": "\\(4a=4\\Rightarrow a=1\\)"
+              "explain": "The sum of all zeros equals four.",
+              "work": "\\(4a=4,\\ a=1\\)"
             },
             {
-              "explain": "Product.",
-              "work": "\\((1+b^2)(1+4b^2)=10\\)"
+              "explain": "The product of all zeros equals ten.",
+              "work": "\\((1+b^{2})(1+4b^{2})=10\\)"
             },
             {
-              "explain": "Solve.",
-              "work": "\\(b^2=1\\)"
+              "explain": "Expand and solve for b squared here.",
+              "work": "\\(4b^{4}+5b^{2}-9=0,\\ b^{2}=1\\)"
             },
             {
-              "explain": "So",
+              "explain": "Substitute b to list all four zeros.",
               "work": "\\(1\\pm i,\\ 1\\pm2i\\)"
             },
             {
@@ -15194,19 +15194,23 @@
           "hint": "The first seven terms form a geometric series.",
           "steps": [
             {
-              "explain": "Here the number is a non-real root.",
-              "work": "\\((w-1)(1+w+\\ldots+w^6)=0\\)"
+              "explain": "Seventh roots of unity satisfy this factorisation.",
+              "work": "\\((w-1)(1+w+\\cdots+w^{6})=0\\)"
             },
             {
-              "explain": "So the first seven terms add to zero.",
-              "work": "\\(1+w+\\ldots+w^6=0\\)"
+              "explain": "Since w is complex, it is not one.",
+              "work": "\\(1+w+\\cdots+w^{6}=0\\)"
             },
             {
-              "explain": "The last term is one.",
-              "work": "\\(w^7=1\\)"
+              "explain": "The last term equals one by definition.",
+              "work": "\\(w^{7}=1\\)"
             },
             {
-              "explain": "Total.",
+              "explain": "Add the last term to the sum.",
+              "work": "\\(0+1\\)"
+            },
+            {
+              "explain": "So the whole expression equals one.",
               "work": "\\(1\\)"
             },
             {
