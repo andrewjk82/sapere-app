@@ -759,12 +759,24 @@
           "hint": "Let \\(u=x^4-1\\).",
           "steps": [
             {
-              "explain": "Substitute.",
-              "work": "\\(du=4x^3dx\\)"
+              "explain": "Choose a substitution for the bracket expression.",
+              "work": "\\(u=x^{4}-1,\\quad du=4x^{3}dx\\)"
             },
             {
-              "explain": "Integrate.",
-              "work": "\\(\\dfrac{1}{4}\\int u^2du=\\dfrac{u^3}{12}+C\\)"
+              "explain": "Replace x cubed dx with a quarter of du.",
+              "work": "\\(x^{3}dx=\\dfrac14du\\)"
+            },
+            {
+              "explain": "Rewrite the whole integral in terms of u.",
+              "work": "\\(\\dfrac14\\int u^{2}du\\)"
+            },
+            {
+              "explain": "Integrate the square of u.",
+              "work": "\\(\\dfrac14\\times\\dfrac{u^{3}}{3}=\\dfrac{u^{3}}{12}\\)"
+            },
+            {
+              "explain": "Return to the variable x and add the constant.",
+              "work": "\\(\\dfrac{1}{12}(x^{4}-1)^{3}+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -802,19 +814,27 @@
           "hint": "Let \\(u=1+\\dfrac{2}{x}\\).",
           "steps": [
             {
-              "explain": "Substitute.",
-              "work": "\\(u=1+\\dfrac{2}{x},\\ du=-\\dfrac{2}{x^2}dx\\)"
+              "explain": "Choose u equal to the argument of the function.",
+              "work": "\\(u=1+\\dfrac2x,\\quad du=-\\dfrac{2}{x^{2}}dx\\)"
             },
             {
-              "explain": "Limits.",
-              "work": "\\(x=1\\to u=3,\\ x=2\\to u=2\\)"
+              "explain": "Rearrange to replace the remaining factor.",
+              "work": "\\(\\dfrac{dx}{x^{2}}=-\\dfrac12du\\)"
             },
             {
-              "explain": "Rewrite.",
-              "work": "\\(-\\dfrac{1}{2}\\int_3^2f(u)\\,du=\\dfrac{1}{2}\\int_2^3f(u)\\,du\\)"
+              "explain": "Change the limits to the new variable.",
+              "work": "\\(x=1\\to u=3,\\quad x=2\\to u=2\\)"
             },
             {
-              "explain": "So",
+              "explain": "Substitute into the integral with the new limits.",
+              "work": "\\(-\\dfrac12\\int_{3}^{2}f(u)du\\)"
+            },
+            {
+              "explain": "Swapping the limits removes the minus sign.",
+              "work": "\\(\\dfrac12\\int_{2}^{3}f(u)du\\)"
+            },
+            {
+              "explain": "Use the given value of this integral.",
               "work": "\\(\\dfrac{\\sqrt7}{2}\\)"
             },
             {
@@ -12731,19 +12751,23 @@
           "hint": "Partial fractions.",
           "steps": [
             {
-              "explain": "Set up.",
+              "explain": "Write the fraction as two simpler partial fractions.",
+              "work": "\\(\\dfrac{x+34}{(x-6)(x+2)}=\\dfrac{A}{x-6}+\\dfrac{B}{x+2}\\)"
+            },
+            {
+              "explain": "Multiply through by the denominator.",
               "work": "\\(x+34=A(x+2)+B(x-6)\\)"
             },
             {
-              "explain": "\\(x=6\\).",
-              "work": "\\(A=5\\)"
+              "explain": "Put x equal to six to find A.",
+              "work": "\\(40=8A,\\quad A=5\\)"
             },
             {
-              "explain": "\\(x=-2\\).",
-              "work": "\\(B=-4\\)"
+              "explain": "Put x equal to negative two to find B.",
+              "work": "\\(32=-8B,\\quad B=-4\\)"
             },
             {
-              "explain": "Integrate.",
+              "explain": "Integrate each of the two fractions.",
               "work": "\\(5\\ln|x-6|-4\\ln|x+2|+C\\)"
             },
             {
@@ -17034,16 +17058,24 @@
           "hint": "Complete the square.",
           "steps": [
             {
-              "explain": "Factor 2.",
-              "work": "\\(\\dfrac{1}{2}\\int\\dfrac{dx}{\\left(x+\\dfrac{3}{4}\\right)^2+\\dfrac{23}{16}}\\)"
+              "explain": "Take out the coefficient of x squared.",
+              "work": "\\(\\dfrac12\\int\\dfrac{dx}{x^{2}+\\dfrac32x+2}\\)"
             },
             {
-              "explain": "Inverse tan.",
-              "work": "\\(\\dfrac{1}{2}\\cdot\\dfrac{4}{\\sqrt{23}}\\tan^{-1}\\left(\\dfrac{4x+3}{\\sqrt{23}}\\right)+C\\)"
+              "explain": "Complete the square in the denominator.",
+              "work": "\\(\\dfrac12\\int\\dfrac{dx}{\\left(x+\\dfrac34\\right)^{2}+\\dfrac{23}{16}}\\)"
             },
             {
-              "explain": "Simplify.",
-              "work": "\\(\\dfrac{2}{\\sqrt{23}}\\tan^{-1}\\left(\\dfrac{4x+3}{\\sqrt{23}}\\right)+C\\)"
+              "explain": "Compare with the inverse tangent pattern.",
+              "work": "\\(a=\\dfrac{\\sqrt{23}}{4}\\)"
+            },
+            {
+              "explain": "Apply the standard integral.",
+              "work": "\\(\\dfrac12\\times\\dfrac{4}{\\sqrt{23}}\\tan^{-1}\\dfrac{x+\\dfrac34}{a}\\)"
+            },
+            {
+              "explain": "Simplify the fraction inside and the constant.",
+              "work": "\\(\\dfrac{2}{\\sqrt{23}}\\tan^{-1}\\dfrac{4x+3}{\\sqrt{23}}+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -31456,16 +31488,28 @@
               "hint": "Integrate by parts with \\(v'=1\\).",
               "steps": [
                 {
-                  "explain": "Parts.",
-                  "work": "\\(I_n=\\left[x(3-x^2)^n\\right]_0^{\\sqrt3}+2n\\int_0^{\\sqrt3}x^2(3-x^2)^{n-1}dx\\)"
+                  "explain": "Integrate by parts with u as the bracket power.",
+                  "work": "\\(I_{n}=\\left[x(3-x^{2})^{n}\\right]_{0}^{\\sqrt3}+2n\\int_{0}^{\\sqrt3}x^{2}(3-x^{2})^{n-1}dx\\)"
                 },
                 {
-                  "explain": "Write \\(x^2=3-(3-x^2)\\).",
-                  "work": "\\(I_n=6nI_{n-1}-2nI_n\\)"
+                  "explain": "The boundary term vanishes at both limits.",
+                  "work": "\\(I_{n}=2n\\int_{0}^{\\sqrt3}x^{2}(3-x^{2})^{n-1}dx\\)"
                 },
                 {
-                  "explain": "Solve.",
-                  "work": "\\(I_n=\\dfrac{6n}{2n+1}I_{n-1}\\ \\blacksquare\\)"
+                  "explain": "Write x squared as three minus the bracket.",
+                  "work": "\\(x^{2}=3-(3-x^{2})\\)"
+                },
+                {
+                  "explain": "Split the integral into two reduction integrals.",
+                  "work": "\\(I_{n}=6nI_{n-1}-2nI_{n}\\)"
+                },
+                {
+                  "explain": "Collect the integral of order n on one side.",
+                  "work": "\\((2n+1)I_{n}=6nI_{n-1}\\)"
+                },
+                {
+                  "explain": "Divide by the coefficient to finish.",
+                  "work": "\\(I_{n}=\\dfrac{6n}{2n+1}I_{n-1}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -31494,16 +31538,24 @@
               "hint": "Start at \\(I_0=\\sqrt3\\).",
               "steps": [
                 {
-                  "explain": "\\(I_0\\).",
-                  "work": "\\(\\sqrt3\\)"
+                  "explain": "Start with the integral of order zero.",
+                  "work": "\\(I_{0}=\\sqrt3\\)"
                 },
                 {
-                  "explain": "\\(I_1\\), \\(I_2\\).",
-                  "work": "\\(2\\sqrt3,\\ \\dfrac{24\\sqrt3}{5}\\)"
+                  "explain": "Apply the reduction formula with n equal to one.",
+                  "work": "\\(I_{1}=\\dfrac63\\sqrt3=2\\sqrt3\\)"
                 },
                 {
-                  "explain": "\\(I_3\\).",
-                  "work": "\\(\\dfrac{18}{7}\\cdot\\dfrac{24\\sqrt3}{5}=\\dfrac{432\\sqrt3}{35}\\)"
+                  "explain": "Apply it again with n equal to two.",
+                  "work": "\\(I_{2}=\\dfrac{12}{5}\\times2\\sqrt3=\\dfrac{24\\sqrt3}{5}\\)"
+                },
+                {
+                  "explain": "Apply it once more with n equal to three.",
+                  "work": "\\(I_{3}=\\dfrac{18}{7}\\times\\dfrac{24\\sqrt3}{5}\\)"
+                },
+                {
+                  "explain": "Multiply the fractions to reach the answer.",
+                  "work": "\\(I_{3}=\\dfrac{432\\sqrt3}{35}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -37149,20 +37201,28 @@
           "hint": "Use symmetry and bounds.",
           "steps": [
             {
-              "explain": "D: odd integrand.",
-              "work": "\\(0\\)"
+              "explain": "An odd integrand over a symmetric interval gives zero.",
+              "work": "\\(\\int_{-1}^{1}\\tan^{-1}x^{3}\\,dx=0\\)"
             },
             {
-              "explain": "B is at most the width.",
-              "work": "\\(<\\pi\\)"
+              "explain": "The cosine of x cubed is never greater than one.",
+              "work": "\\(\\int_{-\\dfrac{\\pi}{2}}^{\\dfrac{\\pi}{2}}\\cos(x^{3})dx<\\pi\\)"
             },
             {
-              "explain": "C is less than the whole Gaussian.",
-              "work": "\\(<\\sqrt\\pi\\)"
+              "explain": "The bell curve integral is less than over the whole line.",
+              "work": "\\(\\int_{-\\pi}^{\\pi}e^{-x^{2}}dx<\\sqrt{\\pi}\\)"
             },
             {
-              "explain": "A by parts.",
-              "work": "\\(2\\pi\\approx6.28\\)"
+              "explain": "Integrate x sine x by parts over the interval.",
+              "work": "\\(\\int_{-\\pi}^{\\pi}x\\sin x\\,dx=\\left[-x\\cos x+\\sin x\\right]_{-\\pi}^{\\pi}\\)"
+            },
+            {
+              "explain": "Substitute the limits to obtain twice pi.",
+              "work": "\\(=2\\pi\\approx6.28\\)"
+            },
+            {
+              "explain": "Two pi exceeds all of the other values.",
+              "work": "\\(2\\pi>\\pi>\\sqrt{\\pi}>0\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -37209,16 +37269,24 @@
               "hint": "Integrate by parts.",
               "steps": [
                 {
-                  "explain": "Parts with \\(u=x-q\\).",
-                  "work": "\\(\\left[(x-q)\\dfrac{(x-p)^3}{3}\\right]_q^p-\\int_q^p\\dfrac{(x-p)^3}{3}dx\\)"
+                  "explain": "Factorise is given, so the roots are at q and p.",
+                  "work": "\\(y=(x-q)(x-p)^{2}\\)"
                 },
                 {
-                  "explain": "First term is zero.",
-                  "work": "\\(-\\left[\\dfrac{(x-p)^4}{12}\\right]_q^p\\)"
+                  "explain": "Integrate by parts, taking the squared factor to integrate.",
+                  "work": "\\(\\left[(x-q)\\dfrac{(x-p)^{3}}{3}\\right]_{q}^{p}-\\int_{q}^{p}\\dfrac{(x-p)^{3}}{3}dx\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(\\dfrac{(p-q)^4}{12}\\ \\blacksquare\\)"
+                  "explain": "The first term is zero at both of the limits.",
+                  "work": "\\(-\\int_{q}^{p}\\dfrac{(x-p)^{3}}{3}dx\\)"
+                },
+                {
+                  "explain": "Integrate the cubic power.",
+                  "work": "\\(-\\left[\\dfrac{(x-p)^{4}}{12}\\right]_{q}^{p}\\)"
+                },
+                {
+                  "explain": "Substitute the limits to get the area.",
+                  "work": "\\(\\dfrac{(q-p)^{4}}{12}=\\dfrac{(p-q)^{4}}{12}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -37247,27 +37315,31 @@
               "hint": "Find the maximum height.",
               "steps": [
                 {
-                  "explain": "Derivative.",
+                  "explain": "Differentiate with the product rule and factorise.",
                   "work": "\\(y'=(x-p)(3x-p-2q)\\)"
                 },
                 {
-                  "explain": "Maximum at",
-                  "work": "\\(x=\\dfrac{p+2q}{3}\\)",
+                  "explain": "The maximum is where the second factor vanishes.",
+                  "work": "\\(x=\\dfrac{p+2q}{3}\\)"
+                },
+                {
+                  "explain": "Substitute this to find the height of the maximum.",
+                  "work": "\\(y=\\dfrac{4}{27}(p-q)^{3}\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 450 260\" width=\"100%\" height=\"auto\" style=\"max-width:450px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"210.0\" x2=\"373.6\" y2=\"210.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"380.0,210.0 372.0,213.2 372.0,206.8\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"250.0\" x2=\"60.0\" y2=\"21.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"60.0,15.0 63.2,23.0 56.8,23.0\" fill=\"#1e293b\"/><text x=\"386.0\" y=\"224.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"48.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polygon points=\"130.0,210.0 132.3,193.7 134.7,178.5 137.0,164.3 139.3,151.2 141.7,139.1 144.0,128.0 146.3,117.8 148.7,108.6 151.0,100.3 153.3,92.8 155.7,86.2 158.0,80.4 160.3,75.4 162.7,71.1 165.0,67.6 167.3,64.8 169.7,62.7 172.0,61.2 174.3,60.3 176.7,60.0 179.0,60.3 181.3,61.1 183.7,62.4 186.0,64.2 188.3,66.4 190.7,69.1 193.0,72.2 195.3,75.6 197.7,79.4 200.0,83.4 202.3,87.8 204.7,92.4 207.0,97.2 209.3,102.3 211.7,107.5 214.0,112.8 216.3,118.3 218.7,123.8 221.0,129.4 223.3,135.0 225.7,140.6 228.0,146.2 230.3,151.7 232.7,157.2 235.0,162.5 237.3,167.7 239.7,172.8 242.0,177.6 244.3,182.2 246.7,186.6 249.0,190.6 251.3,194.4 253.7,197.8 256.0,200.9 258.3,203.6 260.7,205.8 263.0,207.6 265.3,208.9 267.7,209.7 270.0,210.0\" fill=\"#fee2e2\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polyline points=\"127.1,231.5 129.3,215.2 131.4,199.8 133.6,185.4 135.7,171.9 137.9,159.3 140.0,147.6 142.2,136.7 144.3,126.6 146.4,117.4 148.6,108.9 150.7,101.2 152.9,94.2 155.0,87.9 157.2,82.4 159.3,77.5 161.5,73.3 163.6,69.6 165.7,66.6 167.9,64.2 170.0,62.4 172.2,61.1 174.3,60.3 176.5,60.0 178.6,60.2 180.8,60.8 182.9,61.9 185.0,63.4 187.2,65.3 189.3,67.5 191.5,70.1 193.6,73.1 195.8,76.3 197.9,79.8 200.1,83.5 202.2,87.5 204.3,91.7 206.5,96.2 208.6,100.7 210.8,105.5 212.9,110.3 215.1,115.3 217.2,120.3 219.4,125.4 221.5,130.6 223.6,135.7 225.8,140.9 227.9,146.1 230.1,151.1 232.2,156.2 234.4,161.1 236.5,165.9 238.7,170.6 240.8,175.1 242.9,179.5 245.1,183.6 247.2,187.6 249.4,191.3 251.5,194.7 253.7,197.8 255.8,200.7 258.0,203.2 260.1,205.3 262.2,207.1 264.4,208.4 266.5,209.4 268.7,209.9 270.8,210.0 273.0,209.5 275.1,208.6 277.3,207.1 279.4,205.1 281.5,202.5 283.7,199.4 285.8,195.6 288.0,191.2 290.1,186.1 292.3,180.3 294.4,173.8 296.6,166.7 298.7,158.7 300.8,150.0 303.0,140.5 305.1,130.2 307.3,119.1 309.4,107.1 311.6,94.2 313.7,80.5 315.9,65.8 318.0,50.2\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"210.0\" x2=\"130.0\" y2=\"60.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"60.0\" x2=\"270.0\" y2=\"60.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"270.0\" y1=\"60.0\" x2=\"270.0\" y2=\"210.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"118.0\" y=\"226.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"270.0\" y=\"226.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"126.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><text x=\"176.7\" y=\"50.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"270.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"195.0\" y=\"150.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><text x=\"385.0\" y=\"75.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = (x − q)(x − p)²</text><text x=\"345.0\" y=\"150.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO SCALE</text><circle cx=\"176.7\" cy=\"60.0\" r=\"4\" fill=\"#dc2626\"/><line x1=\"176.7\" y1=\"60.0\" x2=\"176.7\" y2=\"210.0\" stroke=\"#dc2626\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"180.7\" y=\"238.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = (p + 2q)∕3</text></svg>"
                   }
                 },
                 {
-                  "explain": "Height.",
-                  "work": "\\(\\dfrac{4}{27}(p-q)^3\\)"
+                  "explain": "The rectangle width is the distance between the intercepts.",
+                  "work": "\\(\\text{width}=p-q\\)"
                 },
                 {
-                  "explain": "Rectangle.",
-                  "work": "\\(\\dfrac{4}{27}(p-q)^4\\)"
+                  "explain": "Multiply width by height for the rectangle area.",
+                  "work": "\\(\\dfrac{4}{27}(p-q)^{4}\\)"
                 },
                 {
-                  "explain": "Ratio.",
-                  "work": "\\(\\dfrac{4}{27}\\times12=\\dfrac{16}{9}\\ \\blacksquare\\)"
+                  "explain": "Divide by the area of G, so the letters cancel.",
+                  "work": "\\(\\dfrac{4}{27}\\times12=\\dfrac{16}{9}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [

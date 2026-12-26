@@ -3503,12 +3503,24 @@
           "hint": "Test with \\(z=x+iy\\).",
           "steps": [
             {
-              "explain": "Statement 1.",
-              "work": "\\((x+iy)(x-iy)=x^2+y^2=|z|^2\\)"
+              "explain": "Write z in cartesian form and its conjugate.",
+              "work": "\\(z=x+iy,\\quad\\bar z=x-iy\\)"
             },
             {
-              "explain": "Statement 2: divide \\(z\\bar z=|z|^2\\) by \\(\\bar z|z|^2\\).",
-              "work": "\\(\\dfrac{1}{\\bar z}=\\dfrac{z}{|z|^2}\\)"
+              "explain": "Multiply the two, using i squared equals negative one.",
+              "work": "\\(z\\bar z=(x+iy)(x-iy)=x^{2}+y^{2}\\)"
+            },
+            {
+              "explain": "This sum of squares is the square of the modulus.",
+              "work": "\\(z\\bar z=|z|^{2}\\)"
+            },
+            {
+              "explain": "Divide both sides by the modulus squared and by the conjugate.",
+              "work": "\\(\\dfrac{1}{\\bar z}=\\dfrac{z}{|z|^{2}}\\)"
+            },
+            {
+              "explain": "Both statements therefore hold for every non zero number.",
+              "work": "\\(\\text{statements 1 and 2 are true}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -3546,12 +3558,24 @@
           "hint": "Divide the moduli.",
           "steps": [
             {
-              "explain": "Moduli.",
-              "work": "\\(|4+2i|=\\sqrt{20},\\ |1-2i|=\\sqrt5\\)"
+              "explain": "The modulus of a quotient is the quotient of the moduli.",
+              "work": "\\(\\left|\\dfrac{4+2i}{1-2i}\\right|=\\dfrac{|4+2i|}{|1-2i|}\\)"
             },
             {
-              "explain": "Divide.",
-              "work": "\\(\\sqrt4=2\\)"
+              "explain": "Find the modulus of the numerator with Pythagoras.",
+              "work": "\\(|4+2i|=\\sqrt{16+4}=\\sqrt{20}\\)"
+            },
+            {
+              "explain": "Find the modulus of the denominator in the same way.",
+              "work": "\\(|1-2i|=\\sqrt{1+4}=\\sqrt5\\)"
+            },
+            {
+              "explain": "Divide the two square roots under one radical sign.",
+              "work": "\\(\\sqrt{\\dfrac{20}{5}}=\\sqrt4\\)"
+            },
+            {
+              "explain": "Take the positive square root of four.",
+              "work": "\\(=2\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -3595,12 +3619,24 @@
               "hint": "Conjugate \\(w\\) first.",
               "steps": [
                 {
-                  "explain": "Conjugate.",
+                  "explain": "Find the conjugate of w by changing the imaginary sign.",
                   "work": "\\(\\bar w=2+i\\)"
                 },
                 {
-                  "explain": "Expand.",
-                  "work": "\\((3+2i)(2+i)=4+7i\\)"
+                  "explain": "Multiply z by the conjugate, term by term.",
+                  "work": "\\((3+2i)(2+i)=6+3i+4i+2i^{2}\\)"
+                },
+                {
+                  "explain": "Replace i squared by negative one throughout.",
+                  "work": "\\(=6+7i-2\\)"
+                },
+                {
+                  "explain": "Combine the real parts to write the answer.",
+                  "work": "\\(z\\bar w=4+7i\\)"
+                },
+                {
+                  "explain": "Check by moduli that the size is consistent.",
+                  "work": "\\(|4+7i|^{2}=65=13\\times5\\ \\checkmark\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -3638,12 +3674,24 @@
               "hint": "Simplify \\(iw\\).",
               "steps": [
                 {
-                  "explain": "Denominator.",
-                  "work": "\\(iw=1+2i\\)"
+                  "explain": "Multiply w by i to find the denominator.",
+                  "work": "\\(iw=i(2-i)=2i-i^{2}=1+2i\\)"
                 },
                 {
-                  "explain": "Realise.",
-                  "work": "\\(\\dfrac{(3+2i)(1-2i)}{5}=\\dfrac{7-4i}{5}\\)"
+                  "explain": "Multiply top and bottom by the conjugate of this.",
+                  "work": "\\(\\dfrac{3+2i}{1+2i}\\times\\dfrac{1-2i}{1-2i}\\)"
+                },
+                {
+                  "explain": "Expand the numerator and replace i squared.",
+                  "work": "\\((3+2i)(1-2i)=3-6i+2i+4=7-4i\\)"
+                },
+                {
+                  "explain": "The denominator is the sum of two squares.",
+                  "work": "\\((1+2i)(1-2i)=1+4=5\\)"
+                },
+                {
+                  "explain": "Separate real and imaginary parts of the fraction.",
+                  "work": "\\(\\dfrac{z}{iw}=\\dfrac75-\\dfrac45i\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -15684,16 +15732,24 @@
               "hint": "Combine term by term.",
               "steps": [
                 {
-                  "explain": "Add.",
-                  "work": "\\(C+iS=e^{i\\theta}+\\dfrac{1}{2}e^{5i\\theta}+\\dfrac{1}{4}e^{9i\\theta}+\\cdots\\)"
+                  "explain": "Write C plus iS as one series using Euler's formula.",
+                  "work": "\\(C+iS=e^{i\\theta}+\\dfrac12e^{5i\\theta}+\\dfrac14e^{9i\\theta}+\\dots\\)"
                 },
                 {
-                  "explain": "Geometric, ratio \\(\\dfrac12e^{4i\\theta}\\).",
-                  "work": "\\(\\dfrac{e^{i\\theta}}{1-\\dfrac{1}{2}e^{4i\\theta}}\\)"
+                  "explain": "Each term is the one before multiplied by the same factor.",
+                  "work": "\\(a=e^{i\\theta},\\quad r=\\dfrac12e^{4i\\theta}\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(\\dfrac{2e^{i\\theta}}{2-e^{4i\\theta}}\\ \\blacksquare\\)"
+                  "explain": "The ratio has modulus a half, so the series converges.",
+                  "work": "\\(|r|=\\dfrac12<1\\)"
+                },
+                {
+                  "explain": "Use the sum of an infinite geometric series.",
+                  "work": "\\(C+iS=\\dfrac{a}{1-r}=\\dfrac{e^{i\\theta}}{1-\\dfrac12e^{4i\\theta}}\\)"
+                },
+                {
+                  "explain": "Multiply top and bottom by two to tidy it.",
+                  "work": "\\(C+iS=\\dfrac{2e^{i\\theta}}{2-e^{4i\\theta}}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -15722,12 +15778,24 @@
               "hint": "Realise the denominator.",
               "steps": [
                 {
-                  "explain": "Multiply top and bottom by \\(2-e^{-4i\\theta}\\).",
-                  "work": "\\(\\dfrac{4e^{i\\theta}-2e^{-3i\\theta}}{5-4\\cos4\\theta}\\)"
+                  "explain": "Multiply top and bottom by the conjugate of the denominator.",
+                  "work": "\\(\\dfrac{2e^{i\\theta}(2-e^{-4i\\theta})}{(2-e^{4i\\theta})(2-e^{-4i\\theta})}\\)"
                 },
                 {
-                  "explain": "Imaginary part.",
-                  "work": "\\(S=\\dfrac{4\\sin\\theta+2\\sin3\\theta}{5-4\\cos4\\theta}\\ \\blacksquare\\)"
+                  "explain": "Expand the numerator by adding the indices.",
+                  "work": "\\(2e^{i\\theta}(2-e^{-4i\\theta})=4e^{i\\theta}-2e^{-3i\\theta}\\)"
+                },
+                {
+                  "explain": "Expand the denominator, using the sum of the two exponentials.",
+                  "work": "\\(4-2(e^{4i\\theta}+e^{-4i\\theta})+1=5-4\\cos4\\theta\\)"
+                },
+                {
+                  "explain": "The imaginary part of the numerator uses the odd property of sine.",
+                  "work": "\\(\\operatorname{Im}=4\\sin\\theta+2\\sin3\\theta\\)"
+                },
+                {
+                  "explain": "S is the imaginary part of C plus iS.",
+                  "work": "\\(S=\\dfrac{4\\sin\\theta+2\\sin3\\theta}{5-4\\cos4\\theta}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -31485,11 +31553,27 @@
               "hint": "\\(z\\bar z=|z|^2\\).",
               "steps": [
                 {
-                  "explain": "So",
-                  "work": "\\(|z|=2\\)",
+                  "explain": "Write z as x plus iy to translate the condition.",
+                  "work": "\\(z\\bar z=x^{2}+y^{2}\\)"
+                },
+                {
+                  "explain": "Set this equal to the given value of four.",
+                  "work": "\\(x^{2}+y^{2}=4\\)"
+                },
+                {
+                  "explain": "This is a circle with centre at the origin.",
+                  "work": "\\(|z|=\\sqrt4=2\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 345\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"170\" cy=\"170\" r=\"24\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"170\" cy=\"170\" r=\"48\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"170\" cy=\"170\" r=\"72\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"170\" cy=\"170\" r=\"96\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"170\" cy=\"170\" r=\"120\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"170\" cy=\"170\" r=\"144\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"314.0\" y2=\"170.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"309.1\" y2=\"132.7\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"294.7\" y2=\"98.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"271.8\" y2=\"68.2\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"242.0\" y2=\"45.3\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"207.3\" y2=\"30.9\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"170.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"132.7\" y2=\"30.9\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"98.0\" y2=\"45.3\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"68.2\" y2=\"68.2\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"45.3\" y2=\"98.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"30.9\" y2=\"132.7\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"26.0\" y2=\"170.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"30.9\" y2=\"207.3\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"45.3\" y2=\"242.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"68.2\" y2=\"271.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"98.0\" y2=\"294.7\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"132.7\" y2=\"309.1\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"170.0\" y2=\"314.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"207.3\" y2=\"309.1\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"242.0\" y2=\"294.7\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"271.8\" y2=\"271.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"294.7\" y2=\"242.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"309.1\" y2=\"207.3\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"9.2\" y1=\"170.0\" x2=\"324.4\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"330.8,170.0 322.8,173.2 322.8,166.8\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"330.8\" x2=\"170.0\" y2=\"15.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"170.0,9.2 173.2,17.2 166.8,17.2\" fill=\"#1e293b\"/><text x=\"354.8\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re(z)</text><text x=\"170.0\" y=\"1.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im(z)</text><text x=\"26.0\" y=\"184.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3</text><text x=\"158.0\" y=\"318.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3</text><text x=\"74.0\" y=\"184.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><text x=\"158.0\" y=\"270.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><text x=\"122.0\" y=\"184.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><text x=\"158.0\" y=\"222.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><text x=\"218.0\" y=\"184.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"158.0\" y=\"126.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"266.0\" y=\"184.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"158.0\" y=\"78.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"314.0\" y=\"184.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"158.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><circle cx=\"170\" cy=\"170\" r=\"96\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><text x=\"86.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text></svg>"
                   }
+                },
+                {
+                  "explain": "Mark the crossings with the two axes.",
+                  "work": "\\((\\pm2,0),\\ (0,\\pm2)\\)"
+                },
+                {
+                  "explain": "Draw the circle through these four points and label it A.",
+                  "work": "\\(\\text{circle radius 2}\\)"
                 }
               ],
               "keyPoints": [
@@ -31518,15 +31602,31 @@
               "hint": "Perpendicular bisector.",
               "steps": [
                 {
-                  "explain": "Equidistant from \\(0\\) and \\((\\sqrt2,\\sqrt2)\\).",
-                  "work": "\\(x^2+y^2=(x-\\sqrt2)^2+(y-\\sqrt2)^2\\)"
+                  "explain": "The condition says z is equally far from two points.",
+                  "work": "\\(|z|=|z-2\\,\\mathrm{cis}\\dfrac{\\pi}{4}|\\)"
                 },
                 {
-                  "explain": "So",
+                  "explain": "Evaluate the second point in cartesian form.",
+                  "work": "\\(2\\,\\mathrm{cis}\\dfrac{\\pi}{4}=\\sqrt2+\\sqrt2i\\)"
+                },
+                {
+                  "explain": "Equate the squares of both distances.",
+                  "work": "\\(x^{2}+y^{2}=(x-\\sqrt2)^{2}+(y-\\sqrt2)^{2}\\)"
+                },
+                {
+                  "explain": "Expand and cancel the squared terms on both sides.",
+                  "work": "\\(0=-2\\sqrt2x-2\\sqrt2y+4\\)"
+                },
+                {
+                  "explain": "Divide through to obtain the line equation.",
                   "work": "\\(x+y=\\sqrt2\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 345\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"170\" cy=\"170\" r=\"24\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"170\" cy=\"170\" r=\"48\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"170\" cy=\"170\" r=\"72\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"170\" cy=\"170\" r=\"96\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"170\" cy=\"170\" r=\"120\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"170\" cy=\"170\" r=\"144\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"314.0\" y2=\"170.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"309.1\" y2=\"132.7\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"294.7\" y2=\"98.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"271.8\" y2=\"68.2\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"242.0\" y2=\"45.3\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"207.3\" y2=\"30.9\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"170.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"132.7\" y2=\"30.9\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"98.0\" y2=\"45.3\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"68.2\" y2=\"68.2\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"45.3\" y2=\"98.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"30.9\" y2=\"132.7\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"26.0\" y2=\"170.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"30.9\" y2=\"207.3\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"45.3\" y2=\"242.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"68.2\" y2=\"271.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"98.0\" y2=\"294.7\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"132.7\" y2=\"309.1\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"170.0\" y2=\"314.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"207.3\" y2=\"309.1\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"242.0\" y2=\"294.7\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"271.8\" y2=\"271.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"294.7\" y2=\"242.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"309.1\" y2=\"207.3\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"9.2\" y1=\"170.0\" x2=\"324.4\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"330.8,170.0 322.8,173.2 322.8,166.8\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"330.8\" x2=\"170.0\" y2=\"15.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"170.0,9.2 173.2,17.2 166.8,17.2\" fill=\"#1e293b\"/><text x=\"354.8\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re(z)</text><text x=\"170.0\" y=\"1.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im(z)</text><text x=\"26.0\" y=\"184.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3</text><text x=\"158.0\" y=\"318.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3</text><text x=\"74.0\" y=\"184.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><text x=\"158.0\" y=\"270.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><text x=\"122.0\" y=\"184.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><text x=\"158.0\" y=\"222.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><text x=\"218.0\" y=\"184.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"158.0\" y=\"126.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"266.0\" y=\"184.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"158.0\" y=\"78.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"314.0\" y=\"184.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"158.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><circle cx=\"170\" cy=\"170\" r=\"96\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><text x=\"86.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><line x1=\"102.8\" y1=\"34.9\" x2=\"305.1\" y2=\"237.2\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"237.9\" cy=\"170.0\" r=\"4\" fill=\"#16a34a\"/><circle cx=\"170.0\" cy=\"102.1\" r=\"4\" fill=\"#16a34a\"/><text x=\"241.9\" y=\"162.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√2</text><text x=\"186.0\" y=\"98.1\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√2</text><text x=\"294.8\" y=\"232.4\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text></svg>"
                   }
+                },
+                {
+                  "explain": "Put each coordinate zero to get the axis intercepts.",
+                  "work": "\\((\\sqrt2,0),\\quad(0,\\sqrt2)\\)"
                 }
               ],
               "keyPoints": [
@@ -31555,8 +31655,24 @@
               "hint": "Inside the circle and above the line.",
               "steps": [
                 {
-                  "explain": "Inside or on the circle, on or above the line.",
-                  "work": "\\(\\text{minor segment}\\)",
+                  "explain": "The first set is the disc inside the circle.",
+                  "work": "\\(x^{2}+y^{2}\\le4\\)"
+                },
+                {
+                  "explain": "The second set is the half plane above the line.",
+                  "work": "\\(x+y\\ge\\sqrt2\\)"
+                },
+                {
+                  "explain": "Test the origin, which fails the second inequality.",
+                  "work": "\\(0+0\\ge\\sqrt2\\ \\text{false}\\)"
+                },
+                {
+                  "explain": "So shade the side of the line away from the origin.",
+                  "work": "\\(\\text{inside circle and above line}\\)"
+                },
+                {
+                  "explain": "The region shared by both is a minor segment.",
+                  "work": "\\(\\text{segment between chord and arc}\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 345\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"170\" cy=\"170\" r=\"24\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"170\" cy=\"170\" r=\"48\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"170\" cy=\"170\" r=\"72\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"170\" cy=\"170\" r=\"96\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"170\" cy=\"170\" r=\"120\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"170\" cy=\"170\" r=\"144\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"314.0\" y2=\"170.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"309.1\" y2=\"132.7\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"294.7\" y2=\"98.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"271.8\" y2=\"68.2\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"242.0\" y2=\"45.3\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"207.3\" y2=\"30.9\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"170.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"132.7\" y2=\"30.9\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"98.0\" y2=\"45.3\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"68.2\" y2=\"68.2\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"45.3\" y2=\"98.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"30.9\" y2=\"132.7\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"26.0\" y2=\"170.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"30.9\" y2=\"207.3\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"45.3\" y2=\"242.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"68.2\" y2=\"271.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"98.0\" y2=\"294.7\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"132.7\" y2=\"309.1\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"170.0\" y2=\"314.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"207.3\" y2=\"309.1\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"242.0\" y2=\"294.7\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"271.8\" y2=\"271.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"294.7\" y2=\"242.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"309.1\" y2=\"207.3\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"9.2\" y1=\"170.0\" x2=\"324.4\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"330.8,170.0 322.8,173.2 322.8,166.8\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"330.8\" x2=\"170.0\" y2=\"15.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"170.0,9.2 173.2,17.2 166.8,17.2\" fill=\"#1e293b\"/><text x=\"354.8\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re(z)</text><text x=\"170.0\" y=\"1.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im(z)</text><text x=\"26.0\" y=\"184.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3</text><text x=\"158.0\" y=\"318.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3</text><text x=\"74.0\" y=\"184.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><text x=\"158.0\" y=\"270.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><text x=\"122.0\" y=\"184.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><text x=\"158.0\" y=\"222.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><text x=\"218.0\" y=\"184.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"158.0\" y=\"126.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"266.0\" y=\"184.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"158.0\" y=\"78.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"314.0\" y=\"184.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"158.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><polygon points=\"262.7,194.8 263.9,190.0 264.8,185.0 265.5,180.0 265.9,175.0 266.0,170.0 265.9,165.0 265.5,160.0 264.8,155.0 263.9,150.0 262.7,145.2 261.3,140.3 259.6,135.6 257.7,131.0 255.5,126.4 253.1,122.0 250.5,117.7 247.7,113.6 244.6,109.6 241.3,105.8 237.9,102.1 234.2,98.7 230.4,95.4 226.4,92.3 222.3,89.5 218.0,86.9 213.6,84.5 209.0,82.3 204.4,80.4 199.7,78.7 194.8,77.3 190.0,76.1 185.0,75.2 180.0,74.5 175.0,74.1 170.0,74.0 165.0,74.1 160.0,74.5 155.0,75.2 150.0,76.1 145.2,77.3\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linejoin=\"round\"/><circle cx=\"170\" cy=\"170\" r=\"96\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><text x=\"86.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><line x1=\"102.8\" y1=\"34.9\" x2=\"305.1\" y2=\"237.2\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"237.9\" cy=\"170.0\" r=\"4\" fill=\"#16a34a\"/><circle cx=\"170.0\" cy=\"102.1\" r=\"4\" fill=\"#16a34a\"/><text x=\"241.9\" y=\"162.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√2</text><text x=\"186.0\" y=\"98.1\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√2</text><text x=\"294.8\" y=\"232.4\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text></svg>"
                   }
@@ -31588,19 +31704,31 @@
               "hint": "Sector minus triangle.",
               "steps": [
                 {
-                  "explain": "Distance from \\(O\\) to the line is 1.",
-                  "work": "\\(\\cos\\theta=\\dfrac{1}{2},\\ \\theta=\\dfrac{\\pi}{3}\\)",
+                  "explain": "Find the distance from the centre to the chord line.",
+                  "work": "\\(d=\\dfrac{|0+0-\\sqrt2|}{\\sqrt2}=1\\)"
+                },
+                {
+                  "explain": "Use the right triangle to find the half angle.",
+                  "work": "\\(\\cos\\theta=\\dfrac{d}{r}=\\dfrac12,\\quad\\theta=\\dfrac{\\pi}{3}\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 345\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><circle cx=\"170\" cy=\"170\" r=\"24\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"170\" cy=\"170\" r=\"48\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"170\" cy=\"170\" r=\"72\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"170\" cy=\"170\" r=\"96\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"170\" cy=\"170\" r=\"120\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"170\" cy=\"170\" r=\"144\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"314.0\" y2=\"170.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"309.1\" y2=\"132.7\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"294.7\" y2=\"98.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"271.8\" y2=\"68.2\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"242.0\" y2=\"45.3\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"207.3\" y2=\"30.9\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"170.0\" y2=\"26.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"132.7\" y2=\"30.9\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"98.0\" y2=\"45.3\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"68.2\" y2=\"68.2\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"45.3\" y2=\"98.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"30.9\" y2=\"132.7\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"26.0\" y2=\"170.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"30.9\" y2=\"207.3\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"45.3\" y2=\"242.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"68.2\" y2=\"271.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"98.0\" y2=\"294.7\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"132.7\" y2=\"309.1\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"170.0\" y2=\"314.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"207.3\" y2=\"309.1\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"242.0\" y2=\"294.7\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"271.8\" y2=\"271.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"294.7\" y2=\"242.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"309.1\" y2=\"207.3\" stroke=\"#cbd5e1\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><line x1=\"9.2\" y1=\"170.0\" x2=\"324.4\" y2=\"170.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"330.8,170.0 322.8,173.2 322.8,166.8\" fill=\"#1e293b\"/><line x1=\"170.0\" y1=\"330.8\" x2=\"170.0\" y2=\"15.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"170.0,9.2 173.2,17.2 166.8,17.2\" fill=\"#1e293b\"/><text x=\"354.8\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re(z)</text><text x=\"170.0\" y=\"1.2\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im(z)</text><text x=\"26.0\" y=\"184.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3</text><text x=\"158.0\" y=\"318.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3</text><text x=\"74.0\" y=\"184.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><text x=\"158.0\" y=\"270.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><text x=\"122.0\" y=\"184.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><text x=\"158.0\" y=\"222.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><text x=\"218.0\" y=\"184.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"158.0\" y=\"126.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"266.0\" y=\"184.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"158.0\" y=\"78.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"314.0\" y=\"184.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"158.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><polygon points=\"262.7,194.8 263.9,190.0 264.8,185.0 265.5,180.0 265.9,175.0 266.0,170.0 265.9,165.0 265.5,160.0 264.8,155.0 263.9,150.0 262.7,145.2 261.3,140.3 259.6,135.6 257.7,131.0 255.5,126.4 253.1,122.0 250.5,117.7 247.7,113.6 244.6,109.6 241.3,105.8 237.9,102.1 234.2,98.7 230.4,95.4 226.4,92.3 222.3,89.5 218.0,86.9 213.6,84.5 209.0,82.3 204.4,80.4 199.7,78.7 194.8,77.3 190.0,76.1 185.0,75.2 180.0,74.5 175.0,74.1 170.0,74.0 165.0,74.1 160.0,74.5 155.0,75.2 150.0,76.1 145.2,77.3\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linejoin=\"round\"/><circle cx=\"170\" cy=\"170\" r=\"96\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><text x=\"86.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><line x1=\"102.8\" y1=\"34.9\" x2=\"305.1\" y2=\"237.2\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"237.9\" cy=\"170.0\" r=\"4\" fill=\"#16a34a\"/><circle cx=\"170.0\" cy=\"102.1\" r=\"4\" fill=\"#16a34a\"/><text x=\"241.9\" y=\"162.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√2</text><text x=\"186.0\" y=\"98.1\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√2</text><text x=\"294.8\" y=\"232.4\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text></svg>"
                   }
                 },
                 {
-                  "explain": "Segment with angle \\(\\dfrac{2\\pi}{3}\\).",
-                  "work": "\\(\\dfrac{1}{2}\\cdot4\\left(\\dfrac{2\\pi}{3}-\\sin\\dfrac{2\\pi}{3}\\right)\\)"
+                  "explain": "Double it to get the angle at the centre.",
+                  "work": "\\(2\\theta=\\dfrac{2\\pi}{3}\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(\\dfrac{4\\pi}{3}-\\sqrt3\\)"
+                  "explain": "Apply the segment area formula with radius two.",
+                  "work": "\\(A=\\dfrac12r^{2}(2\\theta-\\sin2\\theta)=2\\left(\\dfrac{2\\pi}{3}-\\sin\\dfrac{2\\pi}{3}\\right)\\)"
+                },
+                {
+                  "explain": "Evaluate the sine of two thirds pi.",
+                  "work": "\\(\\sin\\dfrac{2\\pi}{3}=\\dfrac{\\sqrt3}{2}\\)"
+                },
+                {
+                  "explain": "Multiply the bracket out to finish.",
+                  "work": "\\(A=\\dfrac{4\\pi}{3}-\\sqrt3\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",

@@ -1974,15 +1974,31 @@
           "hint": "Find the common acceleration first.",
           "steps": [
             {
-              "explain": "Net force over total mass.",
-              "work": "\\(5ma=3mg\\Rightarrow a=\\dfrac{3g}{5}\\)",
+              "explain": "The heavier mass falls and the lighter mass rises.",
+              "work": "\\(4mg-T=4ma\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 250\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"80.0\" y1=\"30.0\" x2=\"230.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"80.0\" y1=\"30.0\" x2=\"90.0\" y2=\"18.0\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"30.0\" x2=\"100.0\" y2=\"18.0\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"100.0\" y1=\"30.0\" x2=\"110.0\" y2=\"18.0\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"110.0\" y1=\"30.0\" x2=\"120.0\" y2=\"18.0\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"30.0\" x2=\"130.0\" y2=\"18.0\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"30.0\" x2=\"140.0\" y2=\"18.0\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"140.0\" y1=\"30.0\" x2=\"150.0\" y2=\"18.0\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"30.0\" x2=\"160.0\" y2=\"18.0\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"30.0\" x2=\"170.0\" y2=\"18.0\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"30.0\" x2=\"180.0\" y2=\"18.0\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"180.0\" y1=\"30.0\" x2=\"190.0\" y2=\"18.0\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"30.0\" x2=\"200.0\" y2=\"18.0\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"30.0\" x2=\"210.0\" y2=\"18.0\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"30.0\" x2=\"220.0\" y2=\"18.0\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"220.0\" y1=\"30.0\" x2=\"230.0\" y2=\"18.0\" stroke=\"#2563eb\" stroke-width=\"1\" stroke-linecap=\"round\"/><circle cx=\"155\" cy=\"90\" r=\"34\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><polygon points=\"125.0,30.0 185.0,30.0 170.0,75.0 140.0,75.0\" fill=\"#1d4ed8\" fill-opacity=\"1\" stroke=\"#1d4ed8\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><line x1=\"121.0\" y1=\"90.0\" x2=\"121.0\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"189.0\" y1=\"90.0\" x2=\"189.0\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><rect x=\"107\" y=\"180\" width=\"28\" height=\"19\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"121.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">m</text><rect x=\"175\" y=\"180\" width=\"28\" height=\"19\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"189.0\" y=\"194.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4m</text><text x=\"268.0\" y=\"110.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">NOT TO</text><text x=\"268.0\" y=\"126.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">SCALE</text><line x1=\"189.0\" y1=\"199.0\" x2=\"189.0\" y2=\"233.6\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"189.0,240.0 185.8,232.0 192.2,232.0\" fill=\"#dc2626\"/><text x=\"212.0\" y=\"232.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4mg</text><line x1=\"121.0\" y1=\"199.0\" x2=\"121.0\" y2=\"218.6\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"121.0,225.0 117.8,217.0 124.2,217.0\" fill=\"#dc2626\"/><text x=\"104.0\" y=\"222.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mg</text><line x1=\"189.0\" y1=\"180.0\" x2=\"189.0\" y2=\"146.4\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"189.0,140.0 192.2,148.0 185.8,148.0\" fill=\"#2563eb\"/><text x=\"200.0\" y=\"150.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"121.0\" y1=\"180.0\" x2=\"121.0\" y2=\"146.4\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"121.0,140.0 124.2,148.0 117.8,148.0\" fill=\"#2563eb\"/><text x=\"108.0\" y=\"150.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text></svg>"
               }
             },
             {
-              "explain": "Distance from rest.",
-              "work": "\\(s=\\dfrac{1}{2}\\cdot\\dfrac{3g}{5}\\cdot16=\\dfrac{24g}{5}\\)"
+              "explain": "Write the equation of motion of the lighter mass.",
+              "work": "\\(T-mg=ma\\)"
+            },
+            {
+              "explain": "Add the equations to remove the tension.",
+              "work": "\\(3mg=5ma\\)"
+            },
+            {
+              "explain": "Solve this for the common acceleration.",
+              "work": "\\(a=\\dfrac{3g}{5}\\)"
+            },
+            {
+              "explain": "Use the distance formula from rest for four seconds.",
+              "work": "\\(s=\\dfrac12\\times\\dfrac{3g}{5}\\times16\\)"
+            },
+            {
+              "explain": "Simplify the product to find the distance.",
+              "work": "\\(s=\\dfrac{24g}{5}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -4156,15 +4172,23 @@
           "hint": "Separate the variables.",
           "steps": [
             {
-              "explain": "Separate.",
+              "explain": "Write the velocity as the rate of change of x.",
+              "work": "\\(\\dfrac{dx}{dt}=k(a-x)\\)"
+            },
+            {
+              "explain": "Separate the variables to each side.",
               "work": "\\(\\dfrac{dx}{a-x}=k\\,dt\\)"
             },
             {
-              "explain": "Integrate from \\(x=0\\).",
-              "work": "\\(\\ln\\dfrac{a}{a-x}=kt\\)"
+              "explain": "Integrate from the origin at time zero.",
+              "work": "\\(-\\ln\\dfrac{a-x}{a}=kt\\)"
             },
             {
-              "explain": "Solve.",
+              "explain": "Exponentiate both sides to remove the logarithm.",
+              "work": "\\(\\dfrac{a-x}{a}=e^{-kt}\\)"
+            },
+            {
+              "explain": "Rearrange to make x the subject.",
               "work": "\\(x=a(1-e^{-kt})\\)"
             },
             {
@@ -4209,16 +4233,24 @@
               "hint": "Use \\(\\dfrac{d}{dx}\\left(\\dfrac12v^2\\right)\\).",
               "steps": [
                 {
-                  "explain": "Integrate.",
-                  "work": "\\(\\dfrac{1}{2}v^2=x^2-x^3+C\\)"
+                  "explain": "Write acceleration as the derivative of half v squared.",
+                  "work": "\\(\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)=2x-3x^{2}\\)"
                 },
                 {
-                  "explain": "\\(x=0\\), \\(v^2=8\\).",
-                  "work": "\\(C=4\\)"
+                  "explain": "Integrate both sides with respect to x.",
+                  "work": "\\(\\dfrac12v^{2}=x^{2}-x^{3}+C\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(v^2=8+2x^2-2x^3\\)"
+                  "explain": "At the start x is zero and speed is two root two.",
+                  "work": "\\(\\dfrac12\\times8=C=4\\)"
+                },
+                {
+                  "explain": "Substitute the constant into the equation.",
+                  "work": "\\(\\dfrac12v^{2}=x^{2}-x^{3}+4\\)"
+                },
+                {
+                  "explain": "Double both sides to get the expression.",
+                  "work": "\\(v^{2}=8+2x^{2}-2x^{3}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -4256,19 +4288,23 @@
               "hint": "\\(v^2\\ge0\\).",
               "steps": [
                 {
-                  "explain": "Need",
-                  "work": "\\(8+2x^2-2x^3\\ge0\\)"
+                  "explain": "The square of a speed can never be negative.",
+                  "work": "\\(8+2x^{2}-2x^{3}\\ge0\\)"
                 },
                 {
-                  "explain": "Factorise.",
-                  "work": "\\((x-2)(x^2+x+2)\\le0\\)"
+                  "explain": "Divide by negative two, which reverses the sign.",
+                  "work": "\\(x^{3}-x^{2}-4\\le0\\)"
                 },
                 {
-                  "explain": "The quadratic is always positive.",
-                  "work": "\\(x\\le2\\)"
+                  "explain": "Factorise using the root at x equals two.",
+                  "work": "\\((x-2)(x^{2}+x+2)\\le0\\)"
                 },
                 {
-                  "explain": "It turns at \\(x=2\\) and then moves left without limit.",
+                  "explain": "The quadratic factor is always positive.",
+                  "work": "\\(x^{2}+x+2>0\\)"
+                },
+                {
+                  "explain": "So the sign depends on the linear factor only.",
                   "work": "\\(x\\le2\\)"
                 },
                 {
@@ -17015,28 +17051,32 @@
           "hint": "Find the amplitude first.",
           "steps": [
             {
-              "explain": "\\(n\\).",
+              "explain": "Find the angular frequency from the period.",
               "work": "\\(n=2\\pi\\div\\dfrac{\\pi}{3}=6\\)"
             },
             {
-              "explain": "Amplitude from \\(v^2=n^2(a^2-x^2)\\).",
-              "work": "\\(4.6656=36(a^2-0.2304)\\Rightarrow a=0.6\\)"
+              "explain": "Use the speed formula with the first data point.",
+              "work": "\\(2.16^{2}=36(a^{2}-0.48^{2}),\\quad a=0.6\\)"
             },
             {
-              "explain": "Speed 2.88 occurs at",
-              "work": "\\(8.2944=36(0.36-x^2)\\Rightarrow|x|=0.36\\)"
+              "explain": "Find where the speed equals two point eight eight.",
+              "work": "\\(2.88^{2}=36(0.36-x^{2}),\\quad|x|=0.36\\)"
             },
             {
-              "explain": "Slower means \\(|x|>0.36\\), that is \\(|\\sin6t|>0.6\\).",
-              "work": "\\(\\sin^{-1}0.6\\approx0.6435\\)"
+              "explain": "Speed is below this when the particle is further out.",
+              "work": "\\(|x|>0.36\\)"
             },
             {
-              "explain": "Angle range in one cycle.",
+              "explain": "Find the angle where the displacement reaches this value.",
+              "work": "\\(\\sin^{-1}\\dfrac{0.36}{0.6}\\approx0.6435\\)"
+            },
+            {
+              "explain": "The phase with small speed in one cycle is this.",
               "work": "\\(2(\\pi-2\\times0.6435)\\approx3.709\\)"
             },
             {
-              "explain": "Time.",
-              "work": "\\(3.709\\div6\\approx0.618\\)"
+              "explain": "Divide by the angular frequency to get time.",
+              "work": "\\(\\dfrac{3.709}{6}\\approx0.618\\ \\text{s}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -25929,16 +25969,24 @@
               "hint": "Separate the variables.",
               "steps": [
                 {
-                  "explain": "Mass 1.",
+                  "explain": "Newton's law with mass one gives the acceleration.",
                   "work": "\\(\\dfrac{dv}{dt}=g-kv\\)"
                 },
                 {
-                  "explain": "Integrate from 0.",
-                  "work": "\\(-\\dfrac{1}{k}\\ln\\dfrac{g-kv}{g}=t\\)"
+                  "explain": "Separate the variables and integrate from rest.",
+                  "work": "\\(\\int_{0}^{v}\\dfrac{dv}{g-kv}=\\int_{0}^{t}dt\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(v=\\dfrac{g}{k}(1-e^{-kt})\\ \\blacksquare\\)"
+                  "explain": "Integrate the left side using a logarithm.",
+                  "work": "\\(-\\dfrac1k\\ln\\dfrac{g-kv}{g}=t\\)"
+                },
+                {
+                  "explain": "Exponentiate to remove the logarithm.",
+                  "work": "\\(g-kv=ge^{-kt}\\)"
+                },
+                {
+                  "explain": "Solve this for the velocity.",
+                  "work": "\\(v=\\dfrac gk(1-e^{-kt})\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -25967,16 +26015,24 @@
               "hint": "The clock starts at the first release.",
               "steps": [
                 {
-                  "explain": "Equation.",
+                  "explain": "The same equation of motion applies to this object.",
                   "work": "\\(\\dfrac{dV}{dt}=g-kV\\)"
                 },
                 {
-                  "explain": "\\(V=u\\) at \\(t=2\\).",
+                  "explain": "It starts with speed u at time two seconds.",
+                  "work": "\\(V=u\\ \\text{at}\\ t=2\\)"
+                },
+                {
+                  "explain": "Integrate between these limits.",
                   "work": "\\(\\ln\\dfrac{g-kV}{g-ku}=-k(t-2)\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(V=\\dfrac{g}{k}-e^{-k(t-2)}\\left(\\dfrac{g-ku}{k}\\right)\\ \\blacksquare\\)"
+                  "explain": "Exponentiate both sides of the equation.",
+                  "work": "\\(g-kV=(g-ku)e^{-k(t-2)}\\)"
+                },
+                {
+                  "explain": "Make V the subject to finish.",
+                  "work": "\\(V=\\dfrac gk-e^{-k(t-2)}\\dfrac{g-ku}{k}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -26005,12 +26061,24 @@
               "hint": "Its speed is constant.",
               "steps": [
                 {
-                  "explain": "\\(g-ku=0\\).",
-                  "work": "\\(V=\\dfrac{g}{k}\\)"
+                  "explain": "Set the initial speed to the terminal velocity.",
+                  "work": "\\(u=\\dfrac gk\\)"
                 },
                 {
-                  "explain": "Integrate from \\(t=2\\).",
-                  "work": "\\(y_2=\\dfrac{g}{k}(t-2)\\)"
+                  "explain": "Then the bracket in the velocity formula vanishes.",
+                  "work": "\\(g-ku=0\\)"
+                },
+                {
+                  "explain": "So the speed stays constant for all later time.",
+                  "work": "\\(V=\\dfrac gk\\)"
+                },
+                {
+                  "explain": "The object starts falling two seconds late.",
+                  "work": "\\(y_{2}=0\\ \\text{at}\\ t=2\\)"
+                },
+                {
+                  "explain": "Multiply the speed by the elapsed time.",
+                  "work": "\\(y_{2}=\\dfrac gk(t-2)\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -26048,16 +26116,24 @@
               "hint": "Equate the distances.",
               "steps": [
                 {
-                  "explain": "Equal distances.",
-                  "work": "\\(t+\\dfrac{1}{k}(e^{-kt}-1)=t-2\\)"
+                  "explain": "The objects collide when their distances are equal.",
+                  "work": "\\(y_{1}=y_{2}\\)"
                 },
                 {
-                  "explain": "So",
+                  "explain": "Substitute both expressions for distance.",
+                  "work": "\\(\\dfrac gk\\left(t+\\dfrac1k(e^{-kt}-1)\\right)=\\dfrac gk(t-2)\\)"
+                },
+                {
+                  "explain": "Cancel the common factor and the time terms.",
+                  "work": "\\(\\dfrac1k(e^{-kt}-1)=-2\\)"
+                },
+                {
+                  "explain": "Rearrange to isolate the exponential.",
                   "work": "\\(e^{-kt}=1-2k\\)"
                 },
                 {
-                  "explain": "Solve.",
-                  "work": "\\(t=-\\dfrac{1}{k}\\ln(1-2k)\\ \\blacksquare\\)"
+                  "explain": "Take logarithms and divide by negative k.",
+                  "work": "\\(t=-\\dfrac1k\\ln(1-2k)\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [

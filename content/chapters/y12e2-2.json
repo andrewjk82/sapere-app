@@ -3710,15 +3710,27 @@
           "hint": "\\(\\neg A\\Rightarrow\\neg B\\) is the contrapositive.",
           "steps": [
             {
-              "explain": "Contrapositive.",
-              "work": "\\(\\neg A\\Rightarrow\\neg B\\equiv B\\Rightarrow A\\)"
-            },
-            {
-              "explain": "So the same picture: \\(B\\) inside \\(A\\).",
-              "work": "\\(\\text{B}\\)",
+              "explain": "The diagram given says B implies A, so B lies inside A.",
+              "work": "\\(B\\Rightarrow A\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 370\" width=\"100%\" height=\"auto\" style=\"max-width:390px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><text x=\"70.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Given:</text><rect x=\"130\" y=\"8\" width=\"140\" height=\"100\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"196\" cy=\"60\" r=\"38\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"196\" cy=\"44\" r=\"15\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"170.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"196.0\" y=\"48.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"16.0\" y=\"149.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A.</text><rect x=\"30\" y=\"135\" width=\"140\" height=\"100\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"96\" cy=\"187\" r=\"38\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"96\" cy=\"171\" r=\"15\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"203.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"96.0\" y=\"175.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"216.0\" y=\"149.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B.</text><rect x=\"230\" y=\"135\" width=\"140\" height=\"100\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"296\" cy=\"187\" r=\"38\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"296\" cy=\"171\" r=\"15\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"270.0\" y=\"203.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"296.0\" y=\"175.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"16.0\" y=\"274.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C.</text><rect x=\"30\" y=\"260\" width=\"140\" height=\"100\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"86\" cy=\"312\" r=\"36\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"146\" cy=\"336\" r=\"15\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"60.0\" y=\"328.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"146.0\" y=\"340.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"216.0\" y=\"274.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D.</text><rect x=\"230\" y=\"260\" width=\"140\" height=\"100\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"286\" cy=\"312\" r=\"36\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"346\" cy=\"336\" r=\"15\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"260.0\" y=\"328.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"346.0\" y=\"340.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><rect x=\"212\" y=\"118\" width=\"172\" height=\"120\" rx=\"8\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.5\"/></svg>"
               }
+            },
+            {
+              "explain": "The contrapositive of a statement is logically equivalent.",
+              "work": "\\(\\neg A\\Rightarrow\\neg B\\equiv B\\Rightarrow A\\)"
+            },
+            {
+              "explain": "Being outside A must force being outside B.",
+              "work": "\\(\\neg A\\Rightarrow\\neg B\\)"
+            },
+            {
+              "explain": "That happens exactly when the set B sits inside A.",
+              "work": "\\(B\\subset A\\)"
+            },
+            {
+              "explain": "So the same picture is the answer, labelled B.",
+              "work": "\\(\\text{Answer: B}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -7728,24 +7740,28 @@
           "hint": "Use proof by contradiction.",
           "steps": [
             {
-              "explain": "Assume",
-              "work": "\\(\\sqrt3=\\dfrac{p}{q},\\ \\gcd(p,q)=1\\)"
+              "explain": "Suppose the root were rational, written in lowest terms.",
+              "work": "\\(\\sqrt3=\\dfrac pq,\\quad\\gcd(p,q)=1\\)"
             },
             {
-              "explain": "Square.",
-              "work": "\\(p^2=3q^2\\)"
+              "explain": "Square both sides and clear the denominator.",
+              "work": "\\(p^{2}=3q^{2}\\)"
             },
             {
-              "explain": "3 divides \\(p^2\\), so 3 divides \\(p\\).",
+              "explain": "Three divides p squared, and three is prime, so it divides p.",
               "work": "\\(p=3m\\)"
             },
             {
-              "explain": "Then",
-              "work": "\\(q^2=3m^2\\)"
+              "explain": "Substitute and simplify to find q squared.",
+              "work": "\\(9m^{2}=3q^{2},\\quad q^{2}=3m^{2}\\)"
             },
             {
-              "explain": "So 3 divides \\(q\\), contradicting the assumption.",
-              "work": "\\(\\sqrt3\\notin\\mathbb{Q}\\ \\blacksquare\\)"
+              "explain": "So three also divides q, against the lowest terms assumption.",
+              "work": "\\(3\\mid p,\\ 3\\mid q\\)"
+            },
+            {
+              "explain": "The assumption fails, so the root is irrational.",
+              "work": "\\(\\sqrt3\\notin\\mathbb{Q}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -11464,12 +11480,24 @@
           "hint": "Negate both parts and swap them.",
           "steps": [
             {
-              "explain": "Rule.",
-              "work": "\\(P\\Rightarrow Q\\ \\text{gives}\\ \\neg Q\\Rightarrow\\neg P\\)"
+              "explain": "Name the two parts of the teacher's statement.",
+              "work": "\\(P:\\ \\text{use overbridge},\\quad Q:\\ \\text{not hurt}\\)"
             },
             {
-              "explain": "\\(\\neg Q\\) is “you get hurt”.",
-              "work": "\\(\\text{B}\\)"
+              "explain": "The statement has the form if P then Q.",
+              "work": "\\(P\\Rightarrow Q\\)"
+            },
+            {
+              "explain": "The contrapositive swaps and negates both statements.",
+              "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
+            },
+            {
+              "explain": "Negate Q and P in ordinary words.",
+              "work": "\\(\\neg Q:\\ \\text{hurt},\\quad\\neg P:\\ \\text{not overbridge}\\)"
+            },
+            {
+              "explain": "Combine them in the new order.",
+              "work": "\\(\\text{hurt}\\Rightarrow\\text{did not use overbridge}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -18458,12 +18486,24 @@
               "hint": "Start from a square.",
               "steps": [
                 {
-                  "explain": "Square.",
-                  "work": "\\((a-b)^2\\ge0\\)"
+                  "explain": "A real square can never be negative, so start there.",
+                  "work": "\\((a-b)^{2}\\ge0\\)"
                 },
                 {
-                  "explain": "Expand.",
-                  "work": "\\(a^2+b^2\\ge2ab\\ \\blacksquare\\)"
+                  "explain": "Expand the square of the difference.",
+                  "work": "\\(a^{2}-2ab+b^{2}\\ge0\\)"
+                },
+                {
+                  "explain": "Add twice the product to both sides.",
+                  "work": "\\(a^{2}+b^{2}\\ge2ab\\)"
+                },
+                {
+                  "explain": "Equality only happens when the two numbers agree.",
+                  "work": "\\(a=b\\)"
+                },
+                {
+                  "explain": "This completes the proof for all real values.",
+                  "work": "\\(a^{2}+b^{2}\\ge2ab\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -18492,12 +18532,24 @@
               "hint": "Use (i) three times.",
               "steps": [
                 {
-                  "explain": "Three pairs.",
-                  "work": "\\(a^2+b^2\\ge2ab,\\ b^2+c^2\\ge2bc,\\ c^2+a^2\\ge2ca\\)"
+                  "explain": "Write the first inequality for each of the three pairs.",
+                  "work": "\\(a^{2}+b^{2}\\ge2ab\\)"
                 },
                 {
-                  "explain": "Add and halve.",
-                  "work": "\\(a^2+b^2+c^2\\ge ab+bc+ca\\ \\blacksquare\\)"
+                  "explain": "Repeat for the pair b and c.",
+                  "work": "\\(b^{2}+c^{2}\\ge2bc\\)"
+                },
+                {
+                  "explain": "Repeat once more for the pair c and a.",
+                  "work": "\\(c^{2}+a^{2}\\ge2ca\\)"
+                },
+                {
+                  "explain": "Add the three inequalities together.",
+                  "work": "\\(2(a^{2}+b^{2}+c^{2})\\ge2(ab+bc+ca)\\)"
+                },
+                {
+                  "explain": "Halve both sides to finish the proof.",
+                  "work": "\\(a^{2}+b^{2}+c^{2}\\ge ab+bc+ca\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -18526,16 +18578,24 @@
               "hint": "Expand the square.",
               "steps": [
                 {
-                  "explain": "Expand.",
-                  "work": "\\((a+b+c)^2=a^2+b^2+c^2+2(ab+bc+ca)\\)"
+                  "explain": "Expand the square of the three number sum.",
+                  "work": "\\((a+b+c)^{2}=a^{2}+b^{2}+c^{2}+2(ab+bc+ca)\\)"
                 },
                 {
-                  "explain": "Lower bound: use (ii).",
-                  "work": "\\(\\ge3(ab+bc+ca)\\)"
+                  "explain": "For the lower bound, apply part two to the squares.",
+                  "work": "\\((a+b+c)^{2}\\ge(ab+bc+ca)+2(ab+bc+ca)\\)"
                 },
                 {
-                  "explain": "Upper bound: use (ii).",
-                  "work": "\\(\\le3(a^2+b^2+c^2)\\ \\blacksquare\\)"
+                  "explain": "This adds to three times the sum of the products.",
+                  "work": "\\((a+b+c)^{2}\\ge3(ab+bc+ca)\\)"
+                },
+                {
+                  "explain": "For the upper bound, replace the products by the squares.",
+                  "work": "\\(2(ab+bc+ca)\\le2(a^{2}+b^{2}+c^{2})\\)"
+                },
+                {
+                  "explain": "Add the squares to both sides of this bound.",
+                  "work": "\\((a+b+c)^{2}\\le3(a^{2}+b^{2}+c^{2})\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -18581,12 +18641,24 @@
               "hint": "Start from a square.",
               "steps": [
                 {
-                  "explain": "Square.",
-                  "work": "\\(a^2+b^2\\ge2ab\\)"
+                  "explain": "Begin with the square of the difference of the two numbers.",
+                  "work": "\\((a-b)^{2}\\ge0\\)"
                 },
                 {
-                  "explain": "Divide by \\(ab>0\\).",
-                  "work": "\\(\\dfrac{a}{b}+\\dfrac{b}{a}\\ge2\\ \\blacksquare\\)"
+                  "explain": "Expand and rearrange the expression.",
+                  "work": "\\(a^{2}+b^{2}\\ge2ab\\)"
+                },
+                {
+                  "explain": "Both numbers are positive, so dividing keeps the sign.",
+                  "work": "\\(ab>0\\)"
+                },
+                {
+                  "explain": "Divide every term by the product a b.",
+                  "work": "\\(\\dfrac{a^{2}}{ab}+\\dfrac{b^{2}}{ab}\\ge2\\)"
+                },
+                {
+                  "explain": "Simplify each fraction to get the result.",
+                  "work": "\\(\\dfrac ab+\\dfrac ba\\ge2\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -18615,16 +18687,28 @@
               "hint": "Let \\(X=b+c\\), \\(Y=c+a\\), \\(Z=a+b\\).",
               "steps": [
                 {
-                  "explain": "Then",
+                  "explain": "Name the three denominators with new letters.",
+                  "work": "\\(X=b+c,\\quad Y=c+a,\\quad Z=a+b\\)"
+                },
+                {
+                  "explain": "Solve for a in terms of the new letters.",
                   "work": "\\(a=\\dfrac{Y+Z-X}{2}\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(\\text{LHS}=\\dfrac{1}{2}\\left(\\dfrac{Y}{X}+\\dfrac{X}{Y}+\\dfrac{Z}{X}+\\dfrac{X}{Z}+\\dfrac{Z}{Y}+\\dfrac{Y}{Z}-3\\right)\\)"
+                  "explain": "Substitute into the left side and split the fractions.",
+                  "work": "\\(\\text{LHS}=\\dfrac12\\left(\\dfrac YX+\\dfrac XY+\\dfrac ZX+\\dfrac XZ+\\dfrac ZY+\\dfrac YZ-3\\right)\\)"
                 },
                 {
-                  "explain": "Each pair is at least 2 by (i).",
-                  "work": "\\(\\text{LHS}\\ge\\dfrac{1}{2}(6-3)=\\dfrac{3}{2}\\ \\blacksquare\\)"
+                  "explain": "Each pair of reciprocal fractions is at least two.",
+                  "work": "\\(\\dfrac YX+\\dfrac XY\\ge2\\)"
+                },
+                {
+                  "explain": "There are three such pairs, so their total is at least six.",
+                  "work": "\\(\\text{LHS}\\ge\\dfrac12(6-3)\\)"
+                },
+                {
+                  "explain": "Simplify the arithmetic to reach the bound.",
+                  "work": "\\(\\text{LHS}\\ge\\dfrac32\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -25218,32 +25302,35 @@
           "hint": "Think about when the largest disk can move.",
           "steps": [
             {
-              "explain": "\\(n=1\\): one move.",
-              "work": "\\(2^1-1=1\\)"
+              "explain": "Check the smallest tower, with one disk only.",
+              "work": "\\(2^{1}-1=1\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 175\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20\" y=\"130\" width=\"300\" height=\"14\" fill=\"#2563eb\" stroke=\"#1e293b\"/><rect x=\"74\" y=\"20\" width=\"12\" height=\"110\" fill=\"#2563eb\" stroke=\"#1e293b\"/><text x=\"80.0\" y=\"166.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><rect x=\"164\" y=\"20\" width=\"12\" height=\"110\" fill=\"#2563eb\" stroke=\"#1e293b\"/><text x=\"170.0\" y=\"166.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><rect x=\"254\" y=\"20\" width=\"12\" height=\"110\" fill=\"#2563eb\" stroke=\"#1e293b\"/><text x=\"260.0\" y=\"166.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><rect x=\"36.0\" y=\"117\" width=\"88\" height=\"13\" fill=\"#fde68a\" stroke=\"#1e293b\"/><rect x=\"47.0\" y=\"104\" width=\"66\" height=\"13\" fill=\"#fde68a\" stroke=\"#1e293b\"/><rect x=\"60.0\" y=\"91\" width=\"40\" height=\"13\" fill=\"#fde68a\" stroke=\"#1e293b\"/></svg>"
+              }
             },
             {
-              "explain": "Assume \\(k\\) disks need \\(2^k-1\\) moves.",
-              "work": "\\(2^k-1\\)"
+              "explain": "Assume moving k disks takes two to the k minus one moves.",
+              "work": "\\(M_{k}=2^{k}-1\\)"
             },
             {
-              "explain": "For \\(k+1\\): move the top \\(k\\) to \\(B\\).",
-              "work": "\\(2^k-1\\)"
+              "explain": "To move k plus one disks, first move the top k to the helper.",
+              "work": "\\(2^{k}-1\\ \\text{moves}\\)"
             },
             {
-              "explain": "Move the largest to \\(C\\).",
-              "work": "\\(1\\)"
+              "explain": "Then move the largest disk across once.",
+              "work": "\\(1\\ \\text{move}\\)"
             },
             {
-              "explain": "Move the \\(k\\) disks onto it.",
-              "work": "\\(2^k-1\\)"
+              "explain": "Move the k smaller disks back on top of it.",
+              "work": "\\(2^{k}-1\\ \\text{moves}\\)"
             },
             {
-              "explain": "Total.",
-              "work": "\\(2(2^k-1)+1=2^{k+1}-1\\)"
+              "explain": "Add the three stages of moves.",
+              "work": "\\(M_{k+1}=2(2^{k}-1)+1=2^{k+1}-1\\)"
             },
             {
-              "explain": "So true for all \\(n\\ge1\\).",
-              "work": "\\(\\blacksquare\\)"
+              "explain": "This is the formula for k plus one, so induction holds.",
+              "work": "\\(M_{n}=2^{n}-1\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -25272,28 +25359,32 @@
           "hint": "Step from \\(k\\) to \\(k+2\\).",
           "steps": [
             {
-              "explain": "\\(a=1\\).",
-              "work": "\\(1-1=0\\)"
+              "explain": "Check the first odd number, which is one.",
+              "work": "\\(1^{4}-1=0=16\\times0\\)"
             },
             {
-              "explain": "Assume",
-              "work": "\\(k^4-1=16M,\\ k\\ \\text{odd}\\)"
+              "explain": "Assume the result for an odd number k.",
+              "work": "\\(k^{4}-1=16M\\)"
             },
             {
-              "explain": "\\(a=k+2\\).",
-              "work": "\\((k+2)^4-1=k^4-1+8k^3+24k^2+32k+16\\)"
+              "explain": "The next odd number is k plus two, so expand it.",
+              "work": "\\((k+2)^{4}-1=k^{4}-1+8k^{3}+24k^{2}+32k+16\\)"
             },
             {
-              "explain": "Group.",
-              "work": "\\(=16M+8k^2(k+3)+32k+16\\)"
+              "explain": "Replace the first part using the assumption.",
+              "work": "\\(=16M+8k^{3}+24k^{2}+32k+16\\)"
             },
             {
-              "explain": "\\(k\\) odd so \\(k+3\\) is even.",
-              "work": "\\(8k^2(k+3)\\ \\text{is a multiple of }16\\)"
+              "explain": "Factorise the middle terms to show a factor of sixteen.",
+              "work": "\\(8k^{3}+24k^{2}=8k^{2}(k+3)\\)"
             },
             {
-              "explain": "So it is true for \\(k+2\\). For negative odd \\(a\\), \\(a^4=(-a)^4\\).",
-              "work": "\\(\\blacksquare\\)"
+              "explain": "Since k is odd, k plus three is even.",
+              "work": "\\(8k^{2}(k+3)=16t\\)"
+            },
+            {
+              "explain": "Every term is a multiple of sixteen, completing the induction.",
+              "work": "\\(16\\mid(k+2)^{4}-1\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -29461,24 +29552,28 @@
           "hint": "Study the difference.",
           "steps": [
             {
-              "explain": "Let",
+              "explain": "Define a function from the difference of both sides.",
               "work": "\\(f(x)=x-1-\\ln x\\)"
             },
             {
-              "explain": "Derivative.",
-              "work": "\\(f'(x)=1-\\dfrac{1}{x}=0\\Rightarrow x=1\\)"
+              "explain": "Differentiate the function with respect to x.",
+              "work": "\\(f'(x)=1-\\dfrac1x\\)"
             },
             {
-              "explain": "Second derivative.",
-              "work": "\\(f''(x)=\\dfrac{1}{x^2}>0\\)"
+              "explain": "Set the derivative to zero to find the stationary point.",
+              "work": "\\(x=1\\)"
             },
             {
-              "explain": "So the minimum is",
-              "work": "\\(f(1)=0\\)"
+              "explain": "The second derivative is positive, so it is a minimum.",
+              "work": "\\(f''(x)=\\dfrac{1}{x^{2}}>0\\)"
             },
             {
-              "explain": "Hence",
-              "work": "\\(\\ln x\\le x-1\\ \\blacksquare\\)"
+              "explain": "Evaluate the function at that minimum point.",
+              "work": "\\(f(1)=1-1-0=0\\)"
+            },
+            {
+              "explain": "So the function is never negative for positive x.",
+              "work": "\\(\\ln x\\le x-1\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
