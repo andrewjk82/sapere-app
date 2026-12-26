@@ -5855,19 +5855,27 @@
           "hint": "'No largest integer' means: whatever integer \\(x\\) you pick, there is a BIGGER one \\(y\\). The order of quantifiers matters: \\(\\forall x\\) first, then \\(\\exists y\\) that may depend on \\(x\\).",
           "steps": [
             {
-              "explain": "Say it as a sentence: for EVERY integer \\(x\\), there EXISTS an integer \\(y\\) with \\(y>x\\).",
-              "work": ""
+              "explain": "The statement says no integer is bigger than all others.",
+              "work": "\\(\\neg\\big(\\exists x\\,\\forall y:\\ y\\le x\\big)\\)"
             },
             {
-              "explain": "Write in symbols (\\(\\forall x\\) first, then \\(\\exists y\\)).",
-              "work": "\\(\\forall x,\\ (\\exists y:\\ y>x)\\)"
+              "explain": "Negating there exists gives for all.",
+              "work": "\\(\\forall x,\\ \\neg(\\forall y:\\ y\\le x)\\)"
+            },
+            {
+              "explain": "Negating for all gives there exists.",
+              "work": "\\(\\forall x,\\ \\exists y:\\ \\neg(y\\le x)\\)"
+            },
+            {
+              "explain": "Not less than or equal means strictly greater.",
+              "work": "\\(\\forall x,\\ \\exists y:\\ y>x\\)"
+            },
+            {
+              "explain": "In words, every integer has a bigger one.",
+              "work": "\\(\\forall x,(\\exists y:\\ y>x)\\)"
             },
             {
               "explain": "Why not the others: A says there is ONE integer \\(y\\) larger than every \\(x\\), i.e. there IS a largest integer (the opposite). C says there is a smallest integer (some \\(x\\) is below every \\(y\\)). D says every \\(y\\) has some \\(x<y\\), i.e. there is no smallest integer, a different statement.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
               "work": ""
             }
           ],
@@ -16439,20 +16447,24 @@
           "hint": "Move everything to one side and compare with \\(0\\): look at \\(1+xy-x-y\\). Can it be FACTORISED (try grouping)?",
           "steps": [
             {
-              "explain": "Consider the difference \\(1+xy-(x+y)\\) and show it is positive.",
+              "explain": "Move everything to one side for this question.",
               "work": "\\(1+xy-x-y\\)"
             },
             {
-              "explain": "Factorise by grouping: \\((1-x)-y(1-x)=(1-x)(1-y)\\).",
-              "work": "\\(\\begin{aligned}1+xy-x-y&=(1-x)-y(1-x)\\\\ &=(1-x)(1-y)\\end{aligned}\\)"
+              "explain": "Group the terms in pairs for this question.",
+              "work": "\\((1-x)-y(1-x)\\)"
             },
             {
-              "explain": "\\(0<x<1\\Rightarrow 1-x>0\\) and \\(0<y<1\\Rightarrow1-y>0\\), so the product of two positive numbers is positive.",
-              "work": "\\((1-x)(1-y)>0\\)"
+              "explain": "Take out the common factor for this question.",
+              "work": "\\((1-x)(1-y)\\)"
             },
             {
-              "explain": "Therefore \\(1+xy-x-y>0\\), so \\(x+y<1+xy\\). \\(\\blacksquare\\)",
-              "work": ""
+              "explain": "Both factors are positive for numbers between zero and one.",
+              "work": "\\(1-x>0,\\ 1-y>0\\)"
+            },
+            {
+              "explain": "So the difference is positive, giving the inequality.",
+              "work": "\\(x+y<1+xy\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -22998,28 +23010,28 @@
               "hint": "Start the induction at \\(n=6\\) (not \\(1\\)). In the step, split \\((k+1)!=(k+1)\\cdot k!\\), apply the assumption, then compare \\(\\dfrac{1}{k+1}\\) with \\(\\dfrac1e\\) (note \\(e\\approx2.718\\) and \\(k+1\\ge7\\)).",
               "steps": [
                 {
-                  "explain": "BASE CASE \\(n=6\\).",
-                  "work": "\\(\\begin{aligned}\\text{LHS}&=\\dfrac{1}{6!}=\\dfrac{1}{720}\\approx0.0014\\\\ \\text{RHS}&=\\dfrac{1}{e^{6}}\\approx0.0025\\\\ \\text{LHS}&<\\text{RHS}\\ \\checkmark\\end{aligned}\\)"
+                  "explain": "Check the first value in the range.",
+                  "work": "\\(\\dfrac1{720}<\\dfrac1{e^6}\\)"
                 },
                 {
-                  "explain": "ASSUME true for \\(n=k\\), \\(k\\ge6\\).",
-                  "work": "\\(\\dfrac{1}{k!}<\\dfrac{1}{e^{k}}\\)"
+                  "explain": "Assume the statement is true for some \\(k\\ge6\\).",
+                  "work": "\\(\\dfrac1{k!}<\\dfrac1{e^k}\\)"
                 },
                 {
-                  "explain": "PROVE for \\(n=k+1\\): show \\(\\dfrac{1}{(k+1)!}<\\dfrac{1}{e^{k+1}}\\). Use \\((k+1)!=(k+1)\\,k!\\).",
-                  "work": "\\(\\begin{aligned}\\dfrac{1}{(k+1)!}&=\\dfrac{1}{(k+1)}\\cdot\\dfrac{1}{k!}\\end{aligned}\\)"
+                  "explain": "Write the next factorial using this one.",
+                  "work": "\\(\\dfrac1{(k+1)!}=\\dfrac1{k+1}\\cdot\\dfrac1{k!}\\)"
                 },
                 {
-                  "explain": "Use the assumption \\(\\dfrac{1}{k!}<\\dfrac1{e^{k}}\\) (multiplying by the positive \\(\\dfrac1{k+1}\\) keeps the inequality).",
-                  "work": "\\(\\begin{aligned}&<\\dfrac{1}{k+1}\\cdot\\dfrac{1}{e^{k}}\\end{aligned}\\)"
+                  "explain": "Apply the assumption for this question.",
+                  "work": "\\(\\dfrac1{(k+1)!}<\\dfrac1{k+1}\\cdot\\dfrac1{e^k}\\)"
                 },
                 {
-                  "explain": "Since \\(k\\ge6\\), \\(k+1\\ge7>e\\), so \\(\\dfrac{1}{k+1}<\\dfrac{1}{e}\\).",
-                  "work": "\\(\\begin{aligned}&<\\dfrac1e\\cdot\\dfrac1{e^{k}}=\\dfrac{1}{e^{k+1}}\\end{aligned}\\)"
+                  "explain": "Since \\(k+1\\) is bigger than \\(e\\), replace it.",
+                  "work": "\\(\\dfrac1{(k+1)!}<\\dfrac1{e^{k+1}}\\)"
                 },
                 {
-                  "explain": "CONCLUSION: true for \\(n=6\\); true for \\(n=k\\Rightarrow\\) true for \\(n=k+1\\). By induction, \\(\\dfrac1{n!}<\\dfrac1{e^{n}}\\) for all integers \\(n\\ge6\\). \\(\\blacksquare\\)",
-                  "work": ""
+                  "explain": "So the result follows by induction.",
+                  "work": "\\(\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -23046,24 +23058,24 @@
               "hint": "Write out the inequality from (i) for \\(n=6,7,8,\\ldots\\) and ADD them. The right-hand side is a GEOMETRIC series: find \\(a\\) and \\(r\\), check \\(|r|<1\\), then use \\(S_\\infty=\\dfrac{a}{1-r}\\).",
               "steps": [
                 {
-                  "explain": "Apply (i) for each \\(n\\ge6\\).",
-                  "work": "\\(\\begin{aligned}\\dfrac1{6!}&<\\dfrac1{e^{6}}\\\\ \\dfrac1{7!}&<\\dfrac1{e^{7}}\\\\ \\dfrac1{8!}&<\\dfrac1{e^{8}}\\ \\ \\ldots\\end{aligned}\\)"
+                  "explain": "Apply the previous result to every term.",
+                  "work": "\\(\\dfrac1{n!}<\\dfrac1{e^n}\\ (n\\ge6)\\)"
                 },
                 {
-                  "explain": "Add all of them.",
-                  "work": "\\(\\dfrac1{6!}+\\dfrac1{7!}+\\dfrac1{8!}+\\cdots<\\dfrac1{e^{6}}+\\dfrac1{e^{7}}+\\dfrac1{e^{8}}+\\cdots\\)"
+                  "explain": "Add all the inequalities for this question.",
+                  "work": "\\(\\dfrac1{6!}+\\dfrac1{7!}+\\cdots<\\dfrac1{e^6}+\\dfrac1{e^7}+\\cdots\\)"
                 },
                 {
-                  "explain": "The right side is geometric: first term \\(a=\\dfrac1{e^{6}}\\), ratio \\(r=\\dfrac{1}{e}\\). Since \\(0<\\dfrac1e<1\\), the sum to infinity exists.",
-                  "work": "\\(S_{\\infty}=\\dfrac{a}{1-r}=\\dfrac{\\dfrac{1}{e^{6}}}{1-\\dfrac1e}\\)"
+                  "explain": "The right side is a geometric series.",
+                  "work": "\\(a=\\dfrac1{e^6},\\ r=\\dfrac1e\\)"
                 },
                 {
-                  "explain": "Simplify: \\(1-\\dfrac1e=\\dfrac{e-1}{e}\\), and dividing by it means multiplying by \\(\\dfrac{e}{e-1}\\).",
-                  "work": "\\(\\begin{aligned}S_{\\infty}&=\\dfrac{1}{e^{6}}\\cdot\\dfrac{e}{e-1}=\\dfrac{1}{e^{5}(e-1)}=\\dfrac{1}{e^{6}-e^{5}}\\end{aligned}\\)"
+                  "explain": "Use the limiting sum formula for this question.",
+                  "work": "\\(S=\\dfrac{e^{-6}}{1-e^{-1}}\\)"
                 },
                 {
-                  "explain": "Therefore \\(\\dfrac1{6!}+\\dfrac1{7!}+\\cdots<\\dfrac{1}{e^{6}-e^{5}}\\). \\(\\blacksquare\\)",
-                  "work": ""
+                  "explain": "Simplify to reach the result for this question.",
+                  "work": "\\(S=\\dfrac1{e^6-e^5}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -23100,16 +23112,24 @@
           "hint": "Split \\(\\dfrac{1}{k(k+1)}\\) with PARTIAL FRACTIONS into \\(\\dfrac{A}{k}+\\dfrac{B}{k+1}\\). Write out the first few terms: most of them CANCEL (a telescoping sum).",
           "steps": [
             {
-              "explain": "Partial fractions: \\(\\dfrac{1}{k(k+1)}=\\dfrac{A}{k}+\\dfrac{B}{k+1}\\). Then \\(1=A(k+1)+Bk\\): \\(k=0\\Rightarrow A=1\\), \\(k=-1\\Rightarrow B=-1\\).",
-              "work": "\\(\\dfrac{1}{k(k+1)}=\\dfrac{1}{k}-\\dfrac{1}{k+1}\\)"
+              "explain": "Split the fraction into two simpler ones.",
+              "work": "\\(\\dfrac1{k(k+1)}=\\dfrac1k-\\dfrac1{k+1}\\)"
             },
             {
-              "explain": "Write out the sum term by term.",
-              "work": "\\(\\begin{aligned}\\sum_{k=1}^{n}\\dfrac{1}{k(k+1)}&=\\left(\\dfrac11-\\dfrac12\\right)+\\left(\\dfrac12-\\dfrac13\\right)+\\left(\\dfrac13-\\dfrac14\\right)+\\cdots+\\left(\\dfrac1n-\\dfrac1{n+1}\\right)\\end{aligned}\\)"
+              "explain": "Write the sum term by term.",
+              "work": "\\(\\left(1-\\dfrac12\\right)+\\left(\\dfrac12-\\dfrac13\\right)+\\cdots+\\left(\\dfrac1n-\\dfrac1{n+1}\\right)\\)"
             },
             {
-              "explain": "Every middle term cancels with its neighbour (\\(-\\dfrac12+\\dfrac12\\), \\(-\\dfrac13+\\dfrac13\\), …). Only the first and last remain.",
-              "work": "\\(\\begin{aligned}&=1-\\dfrac{1}{n+1}=\\dfrac{n+1-1}{n+1}=\\dfrac{n}{n+1}\\ \\blacksquare\\end{aligned}\\)"
+              "explain": "The middle terms cancel in pairs.",
+              "work": "\\(1-\\dfrac1{n+1}\\)"
+            },
+            {
+              "explain": "Combine into one fraction for this question.",
+              "work": "\\(\\dfrac{n+1-1}{n+1}\\)"
+            },
+            {
+              "explain": "This gives the result for this question.",
+              "work": "\\(\\dfrac n{n+1}\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -23136,16 +23156,24 @@
           "hint": "Keep the FIRST term \\(1\\). Compare each other term \\(\\dfrac{1}{k^{2}}\\) with the larger \\(\\dfrac{1}{(k-1)k}\\) (smaller denominator \\(\\Rightarrow\\) bigger fraction) so you can use part (i) with \\(n-1\\).",
           "steps": [
             {
-              "explain": "Keep the first term and bound the rest: for \\(k\\ge2\\), \\(k^{2}=k\\cdot k>(k-1)k\\), so \\(\\dfrac{1}{k^{2}}<\\dfrac{1}{(k-1)k}\\).",
-              "work": "\\(\\begin{aligned}\\dfrac{1}{1^{2}}+\\dfrac{1}{2\\cdot2}+\\dfrac{1}{3\\cdot3}+\\cdots+\\dfrac{1}{n\\cdot n}&<1+\\dfrac{1}{1\\cdot2}+\\dfrac{1}{2\\cdot3}+\\cdots+\\dfrac{1}{(n-1)n}\\end{aligned}\\)"
+              "explain": "For \\(k\\ge2\\) the square is bigger than this product.",
+              "work": "\\(k^2>k(k-1)\\)"
             },
             {
-              "explain": "The terms \\(\\dfrac{1}{1\\cdot2}+\\dfrac1{2\\cdot3}+\\cdots+\\dfrac{1}{(n-1)n}\\) are the sum in (i) with \\(n-1\\) in place of \\(n\\): \\(\\dfrac{n-1}{n}\\).",
-              "work": "\\(<1+\\dfrac{n-1}{n}\\)"
+              "explain": "Taking reciprocals reverses the inequality for this question.",
+              "work": "\\(\\dfrac1{k^2}<\\dfrac1{k(k-1)}\\)"
             },
             {
-              "explain": "Since \\(\\dfrac{n-1}{n}<1\\) for every positive integer \\(n\\), the total is less than \\(1+1=2\\).",
-              "work": "\\(\\begin{aligned}\\dfrac{1}{1^{2}}+\\dfrac{1}{2^{2}}+\\cdots+\\dfrac{1}{n^{2}}&<1+1=2\\ \\blacksquare\\end{aligned}\\)"
+              "explain": "Add these from two to \\(n\\) and keep the first term.",
+              "work": "\\(1+\\dfrac1{1\\cdot2}+\\cdots+\\dfrac1{(n-1)n}\\)"
+            },
+            {
+              "explain": "Use the previous result for the sum.",
+              "work": "\\(1+\\dfrac{n-1}n\\)"
+            },
+            {
+              "explain": "This is less than two for this question.",
+              "work": "\\(\\dfrac1{1^2}+\\dfrac1{2^2}+\\cdots+\\dfrac1{n^2}<2\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
