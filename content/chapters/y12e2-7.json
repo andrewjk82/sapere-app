@@ -4410,16 +4410,24 @@
           "hint": "Write \\(dt\\) in terms of \\(dv\\) and let \\(v=\\tan\\theta\\).",
           "steps": [
             {
-              "explain": "Separate.",
-              "work": "\\(t=\\int_0^v\\dfrac{dv}{(1+v^2)^{\\frac{3}{2}}}\\)"
+              "explain": "Write acceleration as a derivative of velocity.",
+              "work": "\\(\\dfrac{dv}{dt}=(1+v^{2})^{\\dfrac32}\\)"
             },
             {
-              "explain": "Let \\(v=\\tan\\theta\\).",
+              "explain": "Separate the variables.",
+              "work": "\\(t=\\int_{0}^{v}\\dfrac{dv}{(1+v^{2})^{\\dfrac32}}\\)"
+            },
+            {
+              "explain": "Substitute v equals tangent theta.",
+              "work": "\\(dv=\\sec^{2}\\theta\\,d\\theta\\)"
+            },
+            {
+              "explain": "Simplify the integral.",
               "work": "\\(t=\\int\\cos\\theta\\,d\\theta=\\sin\\theta\\)"
             },
             {
-              "explain": "So",
-              "work": "\\(\\theta=\\sin^{-1}t,\\ v=\\tan(\\sin^{-1}t)\\)"
+              "explain": "Solve for theta and then v.",
+              "work": "\\(v=\\tan(\\sin^{-1}t)\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -4457,20 +4465,24 @@
           "hint": "Use \\(a=v\\dfrac{dv}{dx}\\).",
           "steps": [
             {
-              "explain": "Equation.",
-              "work": "\\(v\\dfrac{dv}{dx}=v^2(e^4+\\ln v)\\)"
+              "explain": "Write acceleration with velocity and distance.",
+              "work": "\\(v\\dfrac{dv}{dx}=v^{2}(e^{4}+\\ln v)\\)"
             },
             {
-              "explain": "Separate.",
-              "work": "\\(dx=\\dfrac{dv}{v(e^4+\\ln v)}\\)"
+              "explain": "Separate the variables.",
+              "work": "\\(dx=\\dfrac{dv}{v(e^{4}+\\ln v)}\\)"
             },
             {
-              "explain": "Integrate.",
-              "work": "\\(x=\\ln(e^4+\\ln v)+C\\)"
+              "explain": "Integrate using a logarithm.",
+              "work": "\\(x=\\ln(e^{4}+\\ln v)+C\\)"
             },
             {
-              "explain": "\\(v=e\\) at the start.",
-              "work": "\\(\\ln(e^4+1)=\\ln(e^4+1)+C\\Rightarrow C=0\\)"
+              "explain": "Use velocity e at the start.",
+              "work": "\\(\\ln(e^{4}+1)=\\ln(e^{4}+1)+C\\)"
+            },
+            {
+              "explain": "The constant is zero.",
+              "work": "\\(x=\\ln(e^{4}+\\ln v)\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -9865,15 +9877,23 @@
           "hint": "Differentiate, then find where the cosine is \\(-1\\).",
           "steps": [
             {
-              "explain": "Velocity.",
+              "explain": "Differentiate the displacement to get velocity.",
               "work": "\\(v=8\\cos\\left(2t-\\dfrac{\\pi}{5}\\right)\\)"
             },
             {
-              "explain": "Minimum when the angle is \\(\\pi\\).",
+              "explain": "The minimum velocity is when cosine is negative one.",
+              "work": "\\(\\cos\\left(2t-\\dfrac{\\pi}{5}\\right)=-1\\)"
+            },
+            {
+              "explain": "Take the first such angle.",
               "work": "\\(2t-\\dfrac{\\pi}{5}=\\pi\\)"
             },
             {
-              "explain": "Solve.",
+              "explain": "Solve for twice the time.",
+              "work": "\\(2t=\\dfrac{6\\pi}{5}\\)"
+            },
+            {
+              "explain": "Halve both sides.",
               "work": "\\(t=\\dfrac{3\\pi}{5}\\)"
             },
             {
@@ -17543,19 +17563,27 @@
           "hint": "Compare with \\(v^2=n^2(a^2-(x-c)^2)\\).",
           "steps": [
             {
-              "explain": "Match the \\(x^2\\) term.",
-              "work": "\\(n^2=6\\)"
+              "explain": "Compare with the standard velocity formula.",
+              "work": "\\(v^{2}=n^{2}(a^{2}-(x-c)^{2})\\)"
             },
             {
-              "explain": "Write the SHM form.",
-              "work": "\\(v^2=6\\left(9-(x-2)^2\\right)\\)"
+              "explain": "The coefficient of x squared gives n squared.",
+              "work": "\\(n^{2}=6\\)"
             },
             {
-              "explain": "Expand.",
-              "work": "\\(v^2=30+24x-6x^2\\)"
+              "explain": "Use centre two and amplitude three.",
+              "work": "\\(v^{2}=6(9-(x-2)^{2})\\)"
             },
             {
-              "explain": "Period.",
+              "explain": "Expand the expression.",
+              "work": "\\(v^{2}=30+24x-6x^{2}\\)"
+            },
+            {
+              "explain": "Compare to find the constants.",
+              "work": "\\(p=30,\\ q=24\\)"
+            },
+            {
+              "explain": "Find the period from n.",
               "work": "\\(T=\\dfrac{2\\pi}{\\sqrt6}\\)"
             },
             {

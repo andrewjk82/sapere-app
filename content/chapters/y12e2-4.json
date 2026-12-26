@@ -4112,20 +4112,24 @@
           "hint": "Find \\(\\lambda\\) from one component and check the others.",
           "steps": [
             {
-              "explain": "\\(x\\): ",
-              "work": "\\(3+2\\lambda=2\\Rightarrow\\lambda=-\\dfrac{1}{2}\\)"
+              "explain": "A point lies on a line if one parameter fits.",
+              "work": "\\((2,-5,3)=(3,-2,5)+\\lambda(2,6,4)\\)"
             },
             {
-              "explain": "\\(y\\): ",
-              "work": "\\(-2+6\\left(-\\dfrac{1}{2}\\right)=-5\\)"
+              "explain": "Solve the first component.",
+              "work": "\\(3+2\\lambda=2,\\quad\\lambda=-\\dfrac12\\)"
             },
             {
-              "explain": "\\(z\\): ",
-              "work": "\\(5+4\\left(-\\dfrac{1}{2}\\right)=3\\)"
+              "explain": "Check the second component.",
+              "work": "\\(-2+6\\left(-\\dfrac12\\right)=-5\\ \\checkmark\\)"
             },
             {
-              "explain": "All agree.",
-              "work": "\\(A\\ \\text{lies on}\\ \\ell\\ \\blacksquare\\)"
+              "explain": "Check the third component.",
+              "work": "\\(5+4\\left(-\\dfrac12\\right)=3\\ \\checkmark\\)"
+            },
+            {
+              "explain": "All three agree, so A lies on the line.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -4154,15 +4158,23 @@
           "hint": "The diagonals of a parallelogram bisect each other.",
           "steps": [
             {
-              "explain": "Midpoints agree.",
-              "work": "\\(S=P+R-Q=(1,3,7)\\)"
+              "explain": "In a parallelogram the diagonals bisect each other.",
+              "work": "\\(S=P+R-Q\\)"
             },
             {
-              "explain": "Diagonal.",
+              "explain": "Substitute the coordinates.",
+              "work": "\\((2+3-4,\\ 4+2-3,\\ 3+5-1)\\)"
+            },
+            {
+              "explain": "Simplify each coordinate.",
+              "work": "\\(S(1,3,7)\\)"
+            },
+            {
+              "explain": "Find the vector from Q to S.",
               "work": "\\(\\overrightarrow{QS}=(-3,0,6)\\)"
             },
             {
-              "explain": "Length.",
+              "explain": "Find its length.",
               "work": "\\(\\sqrt{9+36}=3\\sqrt5\\)"
             },
             {
@@ -9962,12 +9974,24 @@
           "hint": "The direction vectors must be multiples.",
           "steps": [
             {
-              "explain": "Try \\(\\lambda=2\\).",
-              "work": "\\(d_1=(4,2,3),\\ d_2=(12,6,9)\\)"
+              "explain": "Parallel lines have proportional direction vectors.",
+              "work": "\\(d_{1}=(2^{\\lambda},\\ 6-2^{\\lambda},\\ 7-2^{\\lambda})\\)"
             },
             {
-              "explain": "So",
-              "work": "\\(d_2=3d_1\\)"
+              "explain": "Try the value lambda equals two.",
+              "work": "\\(d_{1}=(4,2,3)\\)"
+            },
+            {
+              "explain": "Find the second direction at this value.",
+              "work": "\\(d_{2}=(12,6,9)\\)"
+            },
+            {
+              "explain": "The second is three times the first.",
+              "work": "\\(d_{2}=3d_{1}\\)"
+            },
+            {
+              "explain": "So the lines are parallel for this value.",
+              "work": "\\(\\lambda=2\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -10005,24 +10029,28 @@
           "hint": "Check directions, then solve two components and test the third.",
           "steps": [
             {
-              "explain": "Parallel? \\((-1,2,1)=k(1,-1,1)\\) needs",
-              "work": "\\(k=-1\\ \\text{and}\\ k=-2,\\ \\text{impossible}\\)"
+              "explain": "Compare the direction vectors.",
+              "work": "\\((-1,2,1)\\ne k(1,-1,1)\\)"
             },
             {
-              "explain": "\\(x\\) components.",
-              "work": "\\(-1-\\lambda=-1+\\mu\\Rightarrow\\mu=-\\lambda\\)"
+              "explain": "So the lines are not parallel.",
+              "work": "\\(\\text{not parallel}\\)"
             },
             {
-              "explain": "\\(y\\) components.",
-              "work": "\\(-1+2\\lambda=1+\\lambda\\Rightarrow\\lambda=2,\\ \\mu=-2\\)"
+              "explain": "Equate the x components.",
+              "work": "\\(-1-\\lambda=-1+\\mu,\\quad\\mu=-\\lambda\\)"
             },
             {
-              "explain": "\\(z\\) components.",
-              "work": "\\(1+2=3,\\ \\ -1-2=-3\\)"
+              "explain": "Equate the y components.",
+              "work": "\\(-1+2\\lambda=1-\\mu,\\quad\\lambda=2,\\ \\mu=-2\\)"
             },
             {
-              "explain": "They differ, so there is no common point.",
-              "work": "\\(\\text{skew}\\ \\blacksquare\\)"
+              "explain": "Test these in the z components.",
+              "work": "\\(1+2=3,\\quad-1-2=-3\\)"
+            },
+            {
+              "explain": "The values differ, so there is no intersection.",
+              "work": "\\(\\text{skew}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -14203,19 +14231,27 @@
           "hint": "Use the dot product.",
           "steps": [
             {
-              "explain": "Dot product.",
-              "work": "\\(\\underset{\\sim}{b}\\cdot\\underset{\\sim}{c}=(4)(1)+(-2)(8)+(4)(3)\\)",
+              "explain": "Write the two position vectors.",
+              "work": "\\(\\underset{\\sim}{b}=(4,-2,4),\\quad\\underset{\\sim}{c}=(1,8,3)\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 250\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"10.0\" y1=\"120.0\" x2=\"390.0\" y2=\"162.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"30.0\" y1=\"210.0\" x2=\"350.0\" y2=\"86.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"200.0\" y1=\"140.0\" x2=\"200.0\" y2=\"14.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"200.0\" y1=\"30.0\" x2=\"200.0\" y2=\"18.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"200.0,12.0 203.2,20.0 196.8,20.0\" fill=\"#1e293b\"/><text x=\"212.0\" y=\"18.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">z</text><text x=\"384.0\" y=\"178.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"30.0\" y=\"197.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"60.0\" y1=\"75.0\" x2=\"60.0\" y2=\"232.0\" stroke=\"#1e293b\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"320.0\" y1=\"62.0\" x2=\"320.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"140.0\" x2=\"66.5\" y2=\"78.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"60.0,75.0 69.7,75.5 66.6,82.1\" fill=\"#dc2626\"/><line x1=\"200.0\" y1=\"140.0\" x2=\"314.0\" y2=\"65.9\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><polygon points=\"320.0,62.0 314.4,69.9 310.5,63.9\" fill=\"#2563eb\"/><text x=\"202.0\" y=\"156.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"331.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"49.0\" y=\"71.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"331.0\" y=\"142.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"49.0\" y=\"232.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"130.0\" y=\"66.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">c = (1, 8, 3)</text><text x=\"262.0\" y=\"58.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b = (4, −2, 4)</text></svg>"
               }
             },
             {
-              "explain": "Evaluate.",
+              "explain": "Perpendicular vectors have zero scalar product.",
+              "work": "\\(\\underset{\\sim}{b}\\cdot\\underset{\\sim}{c}\\)"
+            },
+            {
+              "explain": "Multiply the matching components.",
+              "work": "\\((4)(1)+(-2)(8)+(4)(3)\\)"
+            },
+            {
+              "explain": "Add the products.",
               "work": "\\(4-16+12=0\\)"
             },
             {
-              "explain": "So \\(AB\\perp AC\\).",
-              "work": "\\(\\angle BAC=90^\\circ\\ \\blacksquare\\)"
+              "explain": "So the angle at A is a right angle.",
+              "work": "\\(\\angle BAC=90^{\\circ}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -17020,12 +17056,24 @@
           "hint": "Complete the square in \\(x\\), \\(y\\) and \\(z\\).",
           "steps": [
             {
-              "explain": "Complete each square.",
-              "work": "\\((x-1)^2+(y+3)^2+(z+2)^2=2+1+9+4\\)"
+              "explain": "Group the terms of each variable.",
+              "work": "\\((x^{2}-2x)+(y^{2}+6y)+(z^{2}+4z)=2\\)"
             },
             {
-              "explain": "Read off.",
-              "work": "\\(\\text{centre }(1,-3,-2),\\ r=\\sqrt{16}=4\\)"
+              "explain": "Complete the square in each group.",
+              "work": "\\((x-1)^{2}+(y+3)^{2}+(z+2)^{2}=2+1+9+4\\)"
+            },
+            {
+              "explain": "Add the constants on the right.",
+              "work": "\\(=16\\)"
+            },
+            {
+              "explain": "Read off the centre.",
+              "work": "\\((1,-3,-2)\\)"
+            },
+            {
+              "explain": "Take the square root for radius.",
+              "work": "\\(r=4\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -17063,16 +17111,24 @@
           "hint": "Substitute the line into the sphere.",
           "steps": [
             {
-              "explain": "Substitute.",
-              "work": "\\((2t)^2+(-t)^2+(-2t)^2=36\\)"
+              "explain": "Write a general point of the line.",
+              "work": "\\((3+2t,\\ 2-t,\\ -1-2t)\\)"
             },
             {
-              "explain": "Solve.",
-              "work": "\\(9t^2=36,\\ t=\\pm2\\)"
+              "explain": "Substitute into the sphere equation.",
+              "work": "\\((2t)^{2}+(-t)^{2}+(-2t)^{2}=36\\)"
             },
             {
-              "explain": "Points.",
-              "work": "\\((7,0,-5),\\ (-1,4,3)\\)"
+              "explain": "Simplify the left side.",
+              "work": "\\(9t^{2}=36\\)"
+            },
+            {
+              "explain": "Solve for t.",
+              "work": "\\(t=\\pm2\\)"
+            },
+            {
+              "explain": "Substitute both values back.",
+              "work": "\\((7,0,-5),\\quad(-1,4,3)\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -25058,12 +25114,24 @@
           "hint": "Square the magnitude.",
           "steps": [
             {
-              "explain": "Magnitude squared.",
-              "work": "\\(4+b^2+36=48\\)"
+              "explain": "Square the magnitude formula.",
+              "work": "\\(|\\underset{\\sim}{a}|^{2}=2^{2}+b^{2}+6^{2}\\)"
             },
             {
-              "explain": "Solve.",
-              "work": "\\(b^2=8,\\ b=2\\sqrt2\\)"
+              "explain": "Square the given magnitude.",
+              "work": "\\((4\\sqrt3)^{2}=48\\)"
+            },
+            {
+              "explain": "Set the two equal.",
+              "work": "\\(4+b^{2}+36=48\\)"
+            },
+            {
+              "explain": "Solve for the square of b.",
+              "work": "\\(b^{2}=8\\)"
+            },
+            {
+              "explain": "Take the positive root.",
+              "work": "\\(b=2\\sqrt2\\)"
             },
             {
               "explain": "Why are the other options wrong?",
