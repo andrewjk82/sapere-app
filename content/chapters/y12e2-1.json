@@ -1087,20 +1087,24 @@
           "hint": "Find the conjugate of z first. Remember the conjugate changes the sign of the imaginary part only.",
           "steps": [
             {
-              "explain": "Find the conjugate of z. For \\(z = a + bi\\), \\(\\bar z = a - bi\\). Here \\(z = 3 - i\\) has \\(a = 3\\), \\(b = -1\\), so \\(\\bar z = 3 + i\\).",
+              "explain": "Take the conjugate by changing the sign.",
               "work": "\\(\\bar z=3+i\\)"
             },
             {
-              "explain": "Substitute into the expression \\(3i - \\bar z\\).",
-              "work": "\\(3i-(3+i)\\)"
+              "explain": "Substitute into the expression.",
+              "work": "\\(3i-\\bar z=3i-(3+i)\\)"
             },
             {
-              "explain": "Remove the brackets, then collect real and imaginary parts.",
-              "work": "\\(3i-3-i=-3+(3-1)i=-3+2i\\)"
+              "explain": "Remove the bracket with its signs.",
+              "work": "\\(3i-3-i\\)"
             },
             {
-              "explain": "Check the options: A and C have the wrong real part, D has the wrong sign on 3 and i. Only B matches \\(-3+2i\\).",
-              "work": "Answer: B"
+              "explain": "Collect the real and imaginary parts.",
+              "work": "\\(-3+(3-1)i\\)"
+            },
+            {
+              "explain": "Simplify the result.",
+              "work": "\\(-3+2i\\)"
             }
           ],
           "keyPoints": [
@@ -1137,20 +1141,24 @@
           "hint": "For a quadratic \\(x^2 - Sx + P = 0\\), the roots add to \\(S\\) and multiply to \\(P\\). Test each pair.",
           "steps": [
             {
-              "explain": "Read off the sum and product of the roots. Here \\(S = 4(1+i) = 4+4i\\) and \\(P = 10i\\).",
-              "work": "\\(\\alpha+\\beta=4+4i,\\quad \\alpha\\beta=10i\\)"
+              "explain": "Use the sum of the roots.",
+              "work": "\\(\\alpha+\\beta=4(1+i)=4+4i\\)"
             },
             {
-              "explain": "Test option A: \\(\\alpha = 3+i\\) and \\(\\beta = 1+3i\\). Add them.",
-              "work": "\\((3+i)+(1+3i)=4+4i\\;\\checkmark\\)"
+              "explain": "Use the product of the roots.",
+              "work": "\\(\\alpha\\beta=10i\\)"
             },
             {
-              "explain": "Multiply them. \\((3+i)(1+3i) = 3 + 9i + i + 3i^2 = 3 + 10i - 3\\).",
-              "work": "\\((3+i)(1+3i)=10i\\;\\checkmark\\)"
+              "explain": "Check the sum for the first option.",
+              "work": "\\((3+i)+(1+3i)=4+4i\\ \\checkmark\\)"
             },
             {
-              "explain": "Both the sum and the product match, so A is correct. The other options fail: B gives sum \\(4-4i\\), C gives sum \\(4i\\), D gives sum \\(0\\).",
-              "work": "Answer: A"
+              "explain": "Expand their product.",
+              "work": "\\((3+i)(1+3i)=3+9i+i-3\\)"
+            },
+            {
+              "explain": "Simplify the product.",
+              "work": "\\(=10i\\ \\checkmark\\)"
             }
           ],
           "keyPoints": [
@@ -10575,20 +10583,24 @@
           "hint": "Use \\(\\cos\\dfrac{\\pi}{3}=\\dfrac12\\) and \\(\\sin\\dfrac{\\pi}{3}=\\dfrac{\\sqrt3}{2}\\). Multiply carefully by \\(\\sqrt2\\).",
           "steps": [
             {
-              "explain": "Write the known exact values: \\(\\cos\\dfrac{\\pi}{3}=\\dfrac12\\) and \\(\\sin\\dfrac{\\pi}{3}=\\dfrac{\\sqrt3}{2}\\).",
-              "work": "\\(\\cos\\dfrac{\\pi}{3}=\\dfrac12,\\quad \\sin\\dfrac{\\pi}{3}=\\dfrac{\\sqrt3}{2}\\)"
+              "explain": "Use the exact values of the angle.",
+              "work": "\\(\\cos\\dfrac{\\pi}{3}=\\dfrac12,\\quad\\sin\\dfrac{\\pi}{3}=\\dfrac{\\sqrt3}{2}\\)"
             },
             {
-              "explain": "Substitute into z. The real part is \\(\\sqrt2\\times\\dfrac12\\) and the imaginary part is \\(-\\sqrt2\\times\\dfrac{\\sqrt3}{2}\\).",
-              "work": "\\(z=\\sqrt2\\cdot\\dfrac12-\\sqrt2\\cdot\\dfrac{\\sqrt3}{2}i\\)"
+              "explain": "Substitute the cosine term.",
+              "work": "\\(\\sqrt2\\times\\dfrac12=\\dfrac{\\sqrt2}{2}\\)"
             },
             {
-              "explain": "Simplify each part. \\(\\sqrt2\\cdot\\dfrac12=\\dfrac{\\sqrt2}{2}\\) and \\(\\sqrt2\\cdot\\dfrac{\\sqrt3}{2}=\\dfrac{\\sqrt6}{2}\\).",
+              "explain": "Substitute the sine term.",
+              "work": "\\(\\sqrt2\\times\\dfrac{\\sqrt3}{2}=\\dfrac{\\sqrt6}{2}\\)"
+            },
+            {
+              "explain": "Keep the minus sign with the imaginary part.",
               "work": "\\(z=\\dfrac{\\sqrt2}{2}-\\dfrac{\\sqrt6}{2}i\\)"
             },
             {
-              "explain": "Check the signs: the real part is positive (cos is positive) and the imaginary part is negative because of the minus sign in front of i.",
-              "work": "Answer: \\(\\dfrac{\\sqrt2}{2}-\\dfrac{\\sqrt6}{2}i\\)"
+              "explain": "State the real and imaginary parts.",
+              "work": "\\(x=\\dfrac{\\sqrt2}{2},\\quad y=-\\dfrac{\\sqrt6}{2}\\)"
             }
           ],
           "keyPoints": [
@@ -10625,20 +10637,24 @@
           "hint": "Write z in modulus-argument form first: modulus \\(\\sqrt2\\), argument \\(-\\dfrac{\\pi}{3}\\). Then use de Moivre's theorem.",
           "steps": [
             {
-              "explain": "Find the modulus of z: \\(|z| = \\sqrt{\\left(\\sqrt2\\cos\\dfrac{\\pi}{3}\\right)^2+\\left(\\sqrt2\\sin\\dfrac{\\pi}{3}\\right)^2}=\\sqrt2\\).",
-              "work": "\\(|z|=\\sqrt2\\)"
-            },
-            {
-              "explain": "The argument is \\(-\\dfrac{\\pi}{3}\\) (the z in the question is \\(\\sqrt2\\cos\\theta - i\\sqrt2\\sin\\theta = \\sqrt2\\,\\mathrm{cis}(-\\theta)\\)).",
+              "explain": "The sine term is negative, so the angle is negative.",
               "work": "\\(z=\\sqrt2\\left(\\cos\\left(-\\dfrac{\\pi}{3}\\right)+i\\sin\\left(-\\dfrac{\\pi}{3}\\right)\\right)\\)"
             },
             {
-              "explain": "Apply de Moivre's theorem: \\(z^{10} = (\\sqrt2)^{10}\\,\\left(\\cos\\left(-\\dfrac{10\\pi}{3}\\right)+i\\sin\\left(-\\dfrac{10\\pi}{3}\\right)\\right)\\). Here \\((\\sqrt2)^{10}=2^5=32\\).",
-              "work": "\\(z^{10}=32\\left(\\cos\\left(-\\dfrac{10\\pi}{3}\\right)+i\\sin\\left(-\\dfrac{10\\pi}{3}\\right)\\right)\\)"
+              "explain": "Apply De Moivre's theorem to the power.",
+              "work": "\\(z^{10}=(\\sqrt2)^{10}\\mathrm{cis}\\left(-\\dfrac{10\\pi}{3}\\right)\\)"
             },
             {
-              "explain": "Reduce the angle by adding \\(4\\pi\\) (a full turn is \\(2\\pi\\)): \\(-\\dfrac{10\\pi}{3}+4\\pi=\\dfrac{2\\pi}{3}\\).",
-              "work": "\\(z^{10}=32\\left(\\cos\\dfrac{2\\pi}{3}+i\\sin\\dfrac{2\\pi}{3}\\right)\\)"
+              "explain": "Evaluate the modulus.",
+              "work": "\\((\\sqrt2)^{10}=2^{5}=32\\)"
+            },
+            {
+              "explain": "Add two full turns to the argument.",
+              "work": "\\(-\\dfrac{10\\pi}{3}+4\\pi=\\dfrac{2\\pi}{3}\\)"
+            },
+            {
+              "explain": "State the answer.",
+              "work": "\\(32\\left(\\cos\\dfrac{2\\pi}{3}+i\\sin\\dfrac{2\\pi}{3}\\right)\\)"
             }
           ],
           "keyPoints": [
@@ -10675,20 +10691,24 @@
           "hint": "Find the modulus and the argument of \\(z\\). Then write \\(z=|z|e^{i\\theta}\\).",
           "steps": [
             {
-              "explain": "Modulus: \\(|z|=\\sqrt{\\dfrac14+\\dfrac34}=1\\).",
-              "work": "\\(|z|=1\\)"
+              "explain": "Find the modulus of the number.",
+              "work": "\\(|z|=\\sqrt{\\dfrac14+\\dfrac34}=1\\)"
             },
             {
-              "explain": "Argument: \\(\\tan\\theta=\\dfrac{\\sqrt3}{2}\\div\\dfrac{1}{2}=\\sqrt3\\). Both parts are positive, so \\(z\\) is in the first quadrant and \\(\\theta=\\dfrac{\\pi}{3}\\).",
+              "explain": "Find the tangent of the argument.",
+              "work": "\\(\\tan\\theta=\\sqrt3\\)"
+            },
+            {
+              "explain": "The point is in the first quadrant.",
               "work": "\\(\\theta=\\dfrac{\\pi}{3}\\)"
             },
             {
-              "explain": "Write \\(z=1\\cdot e^{\\frac{\\pi}{3}i}\\).",
-              "work": "\\(z=e^{\\frac{\\pi}{3}i}\\)"
+              "explain": "Write in exponential form.",
+              "work": "\\(z=re^{i\\theta}\\)"
             },
             {
-              "explain": "Check: \\(\\cos\\dfrac{\\pi}{3}=\\dfrac12\\) and \\(\\sin\\dfrac{\\pi}{3}=\\dfrac{\\sqrt3}{2}\\), matching \\(z\\). Common mistake: \\(\\dfrac{\\pi}{6}\\) (using the wrong angle).",
-              "work": "Answer: \\(e^{\\frac{\\pi}{3}i}\\)"
+              "explain": "Substitute the modulus one.",
+              "work": "\\(z=e^{\\dfrac{\\pi}{3}i}\\)"
             }
           ],
           "timeLimit": 60,
@@ -10719,20 +10739,24 @@
           "hint": "Substitute \\(z=e^{\\frac{\\pi}{3}i}\\) and use \\(e^{\\frac{\\pi}{3}i}\\)... remember \\(i\\cdot i=-1\\).",
           "steps": [
             {
-              "explain": "Use \\(z=e^{\\frac{\\pi}{3}i}\\) from part (i): \\(z^i=\\left(e^{\\frac{\\pi}{3}i}\\right)^i\\).",
-              "work": "\\(z^i=(e^{\\frac{\\pi}{3}i})^i\\)"
+              "explain": "Replace z with its exponential form.",
+              "work": "\\(z^{i}=\\left(e^{\\dfrac{\\pi}{3}i}\\right)^{i}\\)"
             },
             {
-              "explain": "Apply the index law \\((e^a)^b=e^{ab}\\): \\(z^i=e^{i\\cdot\\frac{\\pi}{3}i}\\).",
-              "work": "\\(z^i=e^{\\frac{i^2\\pi}{3}}\\)"
+              "explain": "Multiply the exponents.",
+              "work": "\\(e^{\\dfrac{\\pi}{3}i\\times i}\\)"
             },
             {
-              "explain": "Use \\(i^2=-1\\): \\(z^i=e^{-\\frac{\\pi}{3}}\\).",
-              "work": "\\(z^i=e^{-\\frac{\\pi}{3}}\\)"
+              "explain": "Use i squared equals negative one.",
+              "work": "\\(i^{2}=-1\\)"
             },
             {
-              "explain": "Check: the result is real and positive, as expected for a real exponential. Common mistake: \\(e^{\\frac{\\pi}{3}}\\) (forgetting \\(i^2=-1\\)).",
-              "work": "Answer: \\(e^{-\\frac{\\pi}{3}}\\)"
+              "explain": "Simplify the exponent.",
+              "work": "\\(e^{-\\dfrac{\\pi}{3}}\\)"
+            },
+            {
+              "explain": "The result is a real number.",
+              "work": "\\(z^{i}=e^{-\\dfrac{\\pi}{3}}\\)"
             }
           ],
           "timeLimit": 60,
@@ -10772,16 +10796,24 @@
               "hint": "A rhombus has four equal sides. Use the equal radii and the parallelogram sides from \\(\\vec{OC}=\\vec{OA}+\\vec{OB}\\).",
               "steps": [
                 {
-                  "explain": "Points A and B lie on the unit circle, so \\(OA = OB = 1\\) (both are radii).",
+                  "explain": "Both z and w have modulus one.",
+                  "work": "\\(|z|=\\sqrt{\\dfrac12+\\dfrac12}=1,\\quad|w|=1\\)"
+                },
+                {
+                  "explain": "So two sides from O are equal.",
                   "work": "\\(OA=OB=1\\)"
                 },
                 {
-                  "explain": "Since \\(\\vec{OC}=\\vec{OA}+\\vec{OB}\\), the figure is a parallelogram: \\(BC=OA\\) and \\(AC=OB\\).",
+                  "explain": "C represents the sum, so OACB is a parallelogram.",
+                  "work": "\\(\\overrightarrow{OC}=\\overrightarrow{OA}+\\overrightarrow{OB}\\)"
+                },
+                {
+                  "explain": "Opposite sides of a parallelogram are equal.",
                   "work": "\\(BC=OA=1,\\quad AC=OB=1\\)"
                 },
                 {
-                  "explain": "Four sides, all equal in length, make a rhombus.",
-                  "work": "Answer: all four sides equal (radii of the unit circle)."
+                  "explain": "All four sides are equal, so it is a rhombus.",
+                  "work": "\\(OA=AC=CB=BO\\)"
                 }
               ],
               "timeLimit": 60,
@@ -10806,16 +10838,24 @@
               "hint": "Find the argument of z and the angle between OA and OB, then use the fact that the diagonal bisects the angle.",
               "steps": [
                 {
-                  "explain": "\\(\\arg z=\\dfrac\\pi4\\) (since \\(z=\\dfrac{1}{\\sqrt2}+\\dfrac{1}{\\sqrt2}i\\)) and \\(\\arg w=\\dfrac\\pi2\\). So \\(\\angle AOB=\\dfrac\\pi2-\\dfrac\\pi4=\\dfrac\\pi4\\).",
-                  "work": "\\(\\angle AOB=\\dfrac{\\pi}{4}\\)"
+                  "explain": "Find the arguments of the two numbers.",
+                  "work": "\\(\\arg z=\\dfrac{\\pi}{4},\\quad\\arg w=\\dfrac{\\pi}{2}\\)"
                 },
                 {
-                  "explain": "In a rhombus the diagonal bisects the angle. So \\(\\arg(z+w)=\\arg z+\\dfrac12\\angle AOB=\\dfrac\\pi4+\\dfrac\\pi8\\).",
-                  "work": "\\(\\arg(z+w)=\\dfrac\\pi4+\\dfrac\\pi8\\)"
+                  "explain": "Find the angle between them.",
+                  "work": "\\(\\angle AOB=\\dfrac{\\pi}{2}-\\dfrac{\\pi}{4}=\\dfrac{\\pi}{4}\\)"
                 },
                 {
-                  "explain": "Add: \\(\\dfrac{\\pi}{4}+\\dfrac{\\pi}{8}=\\dfrac{3\\pi}{8}\\). Shown.",
-                  "work": "<b>Shown.</b>"
+                  "explain": "The diagonal of a rhombus bisects this angle.",
+                  "work": "\\(\\angle AOC=\\dfrac12\\times\\dfrac{\\pi}{4}=\\dfrac{\\pi}{8}\\)"
+                },
+                {
+                  "explain": "Add this to the argument of z.",
+                  "work": "\\(\\arg(z+w)=\\dfrac{\\pi}{4}+\\dfrac{\\pi}{8}\\)"
+                },
+                {
+                  "explain": "Simplify the sum.",
+                  "work": "\\(=\\dfrac{3\\pi}{8}\\quad\\blacksquare\\)"
                 }
               ],
               "timeLimit": 60,
@@ -10840,20 +10880,24 @@
               "hint": "Write \\(z+w\\) in the form \\(x+iy\\), then use \\(\\tan(\\arg(z+w))=\\dfrac{y}{x}\\).",
               "steps": [
                 {
-                  "explain": "Write \\(z+w\\) in the form \\(x+iy\\).",
-                  "work": "\\(z+w=\\dfrac{1}{\\sqrt2}+\\dfrac{1}{\\sqrt2}i+i=\\dfrac{1}{\\sqrt2}+\\left(1+\\dfrac{1}{\\sqrt2}\\right)i\\)"
+                  "explain": "Add the two complex numbers.",
+                  "work": "\\(z+w=\\dfrac{1}{\\sqrt2}+\\left(1+\\dfrac{1}{\\sqrt2}\\right)i\\)"
                 },
                 {
-                  "explain": "For \\(x>0\\), \\(\\tan(\\arg(x+iy))=\\dfrac{y}{x}\\).",
-                  "work": "\\(\\tan\\left(\\arg(z+w)\\right)=\\dfrac{1+\\dfrac{1}{\\sqrt2}}{\\dfrac{1}{\\sqrt2}}\\)"
+                  "explain": "The tangent is imaginary over real part.",
+                  "work": "\\(\\tan\\dfrac{3\\pi}{8}=\\dfrac{1+\\dfrac{1}{\\sqrt2}}{\\dfrac{1}{\\sqrt2}}\\)"
                 },
                 {
-                  "explain": "Multiply the top and bottom by \\(\\sqrt2\\) to clear the fractions.",
-                  "work": "\\(\\dfrac{\\sqrt2+1}{1}=\\sqrt2+1\\)"
+                  "explain": "Multiply top and bottom by root two.",
+                  "work": "\\(\\dfrac{\\sqrt2+1}{1}\\)"
                 },
                 {
-                  "explain": "By part (ii), \\(\\arg(z+w)=\\dfrac{3\\pi}{8}\\), so \\(\\tan\\dfrac{3\\pi}{8}=\\sqrt2+1\\). Shown.",
-                  "work": ""
+                  "explain": "Simplify the fraction.",
+                  "work": "\\(=\\sqrt2+1\\)"
+                },
+                {
+                  "explain": "This proves the result.",
+                  "work": "\\(\\tan\\dfrac{3\\pi}{8}=\\sqrt2+1\\quad\\blacksquare\\)"
                 }
               ],
               "timeLimit": 60,
@@ -27182,20 +27226,28 @@
           "hint": "Write \\(z=x+iy\\), rationalise the denominator, and set the real part of \\(w\\) to zero.",
           "steps": [
             {
-              "explain": "Let \\(z=x+iy\\). Then \\(w=\\dfrac{(x-2)+iy}{x+i(y-1)}\\). Multiply top and bottom by the conjugate \\(x-i(y-1)\\).",
-              "work": "\\(w=\\dfrac{((x-2)+iy)(x-i(y-1))}{x^2+(y-1)^2}\\)"
+              "explain": "Write z as x plus iy and substitute.",
+              "work": "\\(w=\\dfrac{(x-2)+iy}{x+i(y-1)}\\)"
             },
             {
-              "explain": "Real part of \\(w\\) is \\(\\dfrac{x(x-2)+y(y-1)}{x^2+(y-1)^2}\\). Since \\(w\\) is purely imaginary, this must be 0, so \\(x(x-2)+y(y-1)=0\\).",
-              "work": "\\(x^2-2x+y^2-y=0\\)"
+              "explain": "Multiply by the conjugate of the denominator.",
+              "work": "\\(w=\\dfrac{((x-2)+iy)(x-i(y-1))}{x^{2}+(y-1)^{2}}\\)"
             },
             {
-              "explain": "Complete the square: \\((x-1)^2+\\left(y-\\dfrac12\\right)^2=1+\\dfrac14=\\dfrac54\\). So the centre is \\(\\left(1,\\dfrac12\\right)\\) and radius \\(\\dfrac{\\sqrt5}{2}\\).",
-              "work": "\\((x-1)^2+\\left(y-\\dfrac12\\right)^2=\\dfrac54\\)"
+              "explain": "Purely imaginary means the real part is zero.",
+              "work": "\\(x(x-2)+y(y-1)=0\\)"
             },
             {
-              "explain": "Exclude points where \\(w\\) is undefined or zero: \\(w=0\\) when \\(z=2\\), and \\(z=i\\) makes the denominator zero. Both lie on the circle, so they are excluded.",
-              "work": "<b>Circle with centre \\(\\left(1,\\dfrac{1}{2}\\right)\\) and radius \\(\\dfrac{\\sqrt5}{2}\\), excluding \\(z=2\\) and \\(z=i\\).</b>"
+              "explain": "Expand this equation.",
+              "work": "\\(x^{2}-2x+y^{2}-y=0\\)"
+            },
+            {
+              "explain": "Complete the square in both variables.",
+              "work": "\\((x-1)^{2}+\\left(y-\\dfrac12\\right)^{2}=\\dfrac54\\)"
+            },
+            {
+              "explain": "The points two and i are excluded.",
+              "work": "\\(\\text{centre}\\left(1,\\dfrac12\\right),\\ r=\\dfrac{\\sqrt5}{2}\\)"
             }
           ],
           "timeLimit": 60,

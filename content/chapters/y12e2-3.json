@@ -463,20 +463,28 @@
           "hint": "Use the conjugate pairs of roots. The product of \\((z-\\alpha)(z-\\bar\\alpha)\\) is \\(z^2 - 2\\mathrm{Re}(\\alpha)z + |\\alpha|^2\\).",
           "steps": [
             {
-              "explain": "Write the roots using de Moivre: \\(\\omega = e^{\\frac{\\pi}{5}i}\\). Then \\(\\omega^3 = e^{\\frac{3\\pi}{5}i}\\), \\(\\omega^7 = e^{\\frac{7\\pi}{5}i}\\), \\(\\omega^9 = e^{\\frac{9\\pi}{5}i}\\). Note \\(\\omega^7 = \\bar{\\omega}^3\\) and \\(\\omega^9 = \\bar\\omega\\).",
-              "work": "\\(\\omega^7=\\overline{\\omega^3},\\quad \\omega^9=\\bar\\omega\\)"
+              "explain": "The four roots come in conjugate pairs.",
+              "work": "\\(\\omega^{9}=\\bar\\omega,\\quad\\omega^{7}=\\overline{\\omega^{3}}\\)"
             },
             {
-              "explain": "Pair the roots into conjugates. \\((z-\\omega)(z-\\bar\\omega)=z^2-2\\cos\\dfrac{\\pi}{5}z+1\\) and \\((z-\\omega^3)(z-\\bar\\omega^3)=z^2-2\\cos\\dfrac{3\\pi}{5}z+1\\).",
-              "work": "\\(\\left(z^2-2\\cos\\dfrac{\\pi}{5}z+1\\right)\\left(z^2-2\\cos\\dfrac{3\\pi}{5}z+1\\right)\\)"
+              "explain": "Each pair gives a real quadratic.",
+              "work": "\\(z^{2}-2\\cos\\dfrac{\\pi}{5}z+1\\)"
             },
             {
-              "explain": "Expand. The \\(z^3\\) coefficient is \\(-2\\cos\\dfrac{\\pi}{5}-2\\cos\\dfrac{3\\pi}{5}=-1\\), since \\(\\cos\\dfrac{\\pi}{5}+\\cos\\dfrac{3\\pi}{5}=\\dfrac12\\). The \\(z^2\\) coefficient is \\(2+4\\cos\\dfrac{\\pi}{5}\\cos\\dfrac{3\\pi}{5}=1\\).",
-              "work": "\\(z^4-z^3+z^2-z+1\\)"
+              "explain": "The other pair uses three fifths pi.",
+              "work": "\\(z^{2}-2\\cos\\dfrac{3\\pi}{5}z+1\\)"
             },
             {
-              "explain": "Check the constant term: \\(1\\times1=1\\). Options A, B and C have the wrong signs on the z terms.",
-              "work": "Answer: D"
+              "explain": "The cosine sum is one half.",
+              "work": "\\(\\cos\\dfrac{\\pi}{5}+\\cos\\dfrac{3\\pi}{5}=\\dfrac12\\)"
+            },
+            {
+              "explain": "The product of cosines is negative one quarter.",
+              "work": "\\(\\cos\\dfrac{\\pi}{5}\\cos\\dfrac{3\\pi}{5}=-\\dfrac14\\)"
+            },
+            {
+              "explain": "Multiply the quadratics together.",
+              "work": "\\(z^{4}-z^{3}+z^{2}-z+1\\)"
             }
           ],
           "keyPoints": [
@@ -507,24 +515,24 @@
           "hint": "Use the identity from part (i) to rewrite \\(16x^4-16x^2+1\\) as \\(2\\cos4\\theta-1\\).",
           "steps": [
             {
-              "explain": "Use part (i): \\(8\\cos^4\\theta-8\\cos^2\\theta+1=\\cos4\\theta\\). So \\(16x^4-16x^2+1=2(8x^4-8x^2+1)-1=2\\cos4\\theta-1\\).",
-              "work": "\\(16x^4-16x^2+1=2\\cos4\\theta-1\\)"
+              "explain": "Use part one to rewrite the quartic.",
+              "work": "\\(16x^{4}-16x^{2}+1=2\\cos4\\theta-1\\)"
             },
             {
-              "explain": "Set this to zero: \\(2\\cos4\\theta-1=0\\), so \\(\\cos4\\theta=\\dfrac12\\). Then \\(4\\theta=\\dfrac{\\pi}{3},\\dfrac{5\\pi}{3},\\dfrac{7\\pi}{3},\\dfrac{11\\pi}{3}\\) in the first period.",
-              "work": "\\(4\\theta\\in\\left\\{\\dfrac{\\pi}{3},\\dfrac{5\\pi}{3},\\dfrac{7\\pi}{3},\\dfrac{11\\pi}{3}\\right\\}\\)"
+              "explain": "Set it equal to zero.",
+              "work": "\\(\\cos4\\theta=\\dfrac12\\)"
             },
             {
-              "explain": "Divide by 4 to get \\(\\theta=\\dfrac{\\pi}{12},\\dfrac{5\\pi}{12},\\dfrac{7\\pi}{12},\\dfrac{11\\pi}{12}\\). These are the four roots \\(x_1,\\dots,x_4\\).",
-              "work": "\\(x_k=\\cos\\dfrac{\\pi}{12},\\cos\\dfrac{5\\pi}{12},\\cos\\dfrac{7\\pi}{12},\\cos\\dfrac{11\\pi}{12}\\)"
+              "explain": "Solve for the four angles.",
+              "work": "\\(4\\theta=\\dfrac{\\pi}{3},\\dfrac{5\\pi}{3},\\dfrac{7\\pi}{3},\\dfrac{11\\pi}{3}\\)"
             },
             {
-              "explain": "The polynomial \\(16x^4-16x^2+1\\) has product of roots \\(\\dfrac{e}{a}=\\dfrac{1}{16}\\) (for degree 4, the product is the constant term divided by the leading coefficient).",
-              "work": "\\(x_1x_2x_3x_4=\\dfrac{1}{16}\\)"
+              "explain": "Divide to find the roots.",
+              "work": "\\(x=\\cos\\dfrac{\\pi}{12},\\cos\\dfrac{5\\pi}{12},\\cos\\dfrac{7\\pi}{12},\\cos\\dfrac{11\\pi}{12}\\)"
             },
             {
-              "explain": "So \\(\\cos\\dfrac{\\pi}{12}\\cos\\dfrac{5\\pi}{12}\\cos\\dfrac{7\\pi}{12}\\cos\\dfrac{11\\pi}{12}=\\dfrac{1}{16}\\). Proof complete.",
-              "work": "<b>Product \\(=\\dfrac{1}{16}\\)</b>"
+              "explain": "The product of roots uses the constant.",
+              "work": "\\(x_{1}x_{2}x_{3}x_{4}=\\dfrac{1}{16}\\quad\\blacksquare\\)"
             }
           ],
           "timeLimit": 60,
@@ -555,20 +563,24 @@
           "hint": "Multiply by \\(i\\) to remove the complex coefficients. Then test simple values with the remainder theorem.",
           "steps": [
             {
-              "explain": "Multiply every term by \\(i\\): \\(4iz^3+z^2-4iz-1=0\\). Real coefficients are now easier to test.",
-              "work": "\\(4iz^3+z^2-4iz-1=0\\)"
+              "explain": "Rearrange by dividing through by i.",
+              "work": "\\(4z^{3}-iz^{2}-4z+i=0\\)"
             },
             {
-              "explain": "Test \\(z=1\\): \\(4i+1-4i-1=0\\), so \\(z=1\\) is a root. Test \\(z=-1\\): \\(-4i+1+4i-1=0\\), so \\(z=-1\\) is also a root.",
-              "work": "\\(z=1,\\;z=-1\\text{ are roots}\\)"
+              "explain": "Factorise by grouping the terms.",
+              "work": "\\(z^{2}(4z-i)-(4z-i)=0\\)"
             },
             {
-              "explain": "Test \\(z=-\\dfrac{1}{4i}=\\dfrac{i}{4}\\): \\(4i\\left(\\dfrac{i}{4}\\right)^3+\\left(\\dfrac{i}{4}\\right)^2-4i\\left(\\dfrac{i}{4}\\right)-1=0\\). So \\(z=\\dfrac{i}{4}\\) is the third root.",
-              "work": "\\(z=\\dfrac{i}{4}\\)"
+              "explain": "Take out the common bracket.",
+              "work": "\\((4z-i)(z^{2}-1)=0\\)"
             },
             {
-              "explain": "A cubic has three roots, so these are all of them. Check the product: \\(1\\times(-1)\\times\\dfrac{i}{4}=-\\dfrac{i}{4}\\), which matches \\(-\\dfrac{d}{a}\\) for the cubic.",
-              "work": "Answer: \\(z=1,\\;-1,\\;\\dfrac{i}{4}\\)"
+              "explain": "Factorise the difference of squares.",
+              "work": "\\((4z-i)(z-1)(z+1)=0\\)"
+            },
+            {
+              "explain": "Solve each factor.",
+              "work": "\\(z=1,\\ -1,\\ \\dfrac{i}{4}\\)"
             }
           ],
           "timeLimit": 60,
@@ -8743,20 +8755,28 @@
           "hint": "Compare the real parts of the two expansions of \\(z^4\\).",
           "steps": [
             {
-              "explain": "De Moivre: \\(z^4 = \\cos4\\theta + i\\sin4\\theta\\).",
-              "work": "\\(z^4=\\cos4\\theta+i\\sin4\\theta\\)"
+              "explain": "Write z to the fourth by De Moivre.",
+              "work": "\\(z^{4}=\\cos4\\theta+i\\sin4\\theta\\)"
             },
             {
-              "explain": "Binomial expansion: \\(z^4 = \\cos^4\\theta + 4\\cos^3\\theta(i\\sin\\theta)+6\\cos^2\\theta(i\\sin\\theta)^2+\\dots\\). The real part is \\(\\cos^4\\theta-6\\cos^2\\theta\\sin^2\\theta+\\sin^4\\theta\\).",
-              "work": "\\(\\cos^4\\theta-6\\cos^2\\theta\\sin^2\\theta+\\sin^4\\theta\\)"
+              "explain": "Expand with the binomial theorem.",
+              "work": "\\(c^{4}+4ic^{3}s-6c^{2}s^{2}-4ics^{3}+s^{4}\\)"
             },
             {
-              "explain": "Replace \\(\\sin^2\\theta = 1-\\cos^2\\theta\\) and expand. You get \\(8\\cos^4\\theta-8\\cos^2\\theta+1\\).",
-              "work": "\\(8\\cos^4\\theta-8\\cos^2\\theta+1\\)"
+              "explain": "Take the real part.",
+              "work": "\\(\\cos4\\theta=c^{4}-6c^{2}s^{2}+s^{4}\\)"
             },
             {
-              "explain": "Equate with the real part of \\(z^4\\), which is \\(\\cos4\\theta\\). Proof complete.",
-              "work": "<b>\\(\\cos4\\theta=8\\cos^4\\theta-8\\cos^2\\theta+1\\)</b>"
+              "explain": "Replace s squared.",
+              "work": "\\(c^{4}-6c^{2}(1-c^{2})+(1-c^{2})^{2}\\)"
+            },
+            {
+              "explain": "Expand and collect like terms.",
+              "work": "\\(8c^{4}-8c^{2}+1\\)"
+            },
+            {
+              "explain": "State the identity.",
+              "work": "\\(\\cos4\\theta=8\\cos^{4}\\theta-8\\cos^{2}\\theta+1\\quad\\blacksquare\\)"
             }
           ],
           "timeLimit": 60,
@@ -8781,16 +8801,24 @@
           "hint": "Expand the right-hand side using \\(\\sin(A+B)\\), then recombine.",
           "steps": [
             {
-              "explain": "Expand: \\(\\sqrt2\\sin\\left(x+\\dfrac{n\\pi}{4}+\\dfrac\\pi4\\right)=\\sqrt2\\left[\\sin\\left(x+\\dfrac{n\\pi}4\\right)\\cos\\dfrac\\pi4+\\cos\\left(x+\\dfrac{n\\pi}4\\right)\\sin\\dfrac\\pi4\\right]\\).",
-              "work": "\\(\\sqrt2\\sin\\left(\\cdot+\\dfrac\\pi4\\right)=\\sqrt2[\\sin(\\cdot)\\cos\\dfrac\\pi4+\\cos(\\cdot)\\sin\\dfrac\\pi4]\\)"
+              "explain": "Start with the right side.",
+              "work": "\\(\\sqrt2\\sin\\left(\\alpha+\\dfrac{\\pi}{4}\\right),\\quad\\alpha=x+\\dfrac{n\\pi}{4}\\)"
             },
             {
-              "explain": "Use \\(\\cos\\dfrac\\pi4=\\sin\\dfrac\\pi4=\\dfrac{1}{\\sqrt2}\\): the bracket gives \\(\\dfrac{1}{\\sqrt2}\\left[\\sin(\\cdot)+\\cos(\\cdot)\\right]\\).",
-              "work": "\\(=\\sin(\\cdot)+\\cos(\\cdot)\\)"
+              "explain": "Expand using the compound angle formula.",
+              "work": "\\(\\sqrt2\\left(\\sin\\alpha\\cos\\dfrac{\\pi}{4}+\\cos\\alpha\\sin\\dfrac{\\pi}{4}\\right)\\)"
             },
             {
-              "explain": "So the right-hand side equals the left-hand side. Shown.",
-              "work": "<b>Shown.</b>"
+              "explain": "Substitute the exact values.",
+              "work": "\\(\\cos\\dfrac{\\pi}{4}=\\sin\\dfrac{\\pi}{4}=\\dfrac{1}{\\sqrt2}\\)"
+            },
+            {
+              "explain": "Cancel the root two.",
+              "work": "\\(\\sin\\alpha+\\cos\\alpha\\)"
+            },
+            {
+              "explain": "This equals the left side.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "timeLimit": 60,
@@ -15923,28 +15951,28 @@
           "hint": "Find the modulus and argument of \\(z_1\\), then add \\(\\dfrac{2\\pi}{5}\\) to the argument for each vertex going anticlockwise.",
           "steps": [
             {
-              "explain": "Find the modulus of \\(z_1\\).",
-              "work": "\\(|z_1|=\\sqrt{1^2+\\left(\\sqrt{3}\\right)^2}=\\sqrt{4}=2\\)"
+              "explain": "Find the modulus of the given vertex.",
+              "work": "\\(|z_{1}|=\\sqrt{1+3}=2\\)"
             },
             {
-              "explain": "Find the argument of \\(z_1\\) (first quadrant).",
-              "work": "\\(\\tan\\theta=\\dfrac{\\sqrt{3}}{1}\\Rightarrow\\theta=\\dfrac{\\pi}{3},\\quad z_1=2e^{\\frac{\\pi}{3}i}\\)"
+              "explain": "Find its argument.",
+              "work": "\\(\\arg z_{1}=\\dfrac{\\pi}{3}\\)"
             },
             {
-              "explain": "The five vertices are equally spaced on the circle, so neighbouring arguments differ by \\(\\dfrac{2\\pi}{5}\\). Write both angles over 15.",
-              "work": "\\(\\dfrac{2\\pi}{5}=\\dfrac{6\\pi}{15},\\quad \\dfrac{\\pi}{3}=\\dfrac{5\\pi}{15}\\)"
+              "explain": "Each vertex is a turn of two fifths pi.",
+              "work": "\\(\\dfrac{2\\pi}{5}=\\dfrac{6\\pi}{15},\\quad\\dfrac{\\pi}{3}=\\dfrac{5\\pi}{15}\\)"
             },
             {
-              "explain": "Add \\(\\dfrac{6\\pi}{15}\\) each time, going anticlockwise.",
-              "work": "\\(z_2:\\ \\dfrac{5\\pi}{15}+\\dfrac{6\\pi}{15}=\\dfrac{11\\pi}{15}\\)<br/>\\(z_3:\\ \\dfrac{17\\pi}{15},\\quad z_4:\\ \\dfrac{23\\pi}{15},\\quad z_5:\\ \\dfrac{29\\pi}{15}\\)"
+              "explain": "Add one turn at a time.",
+              "work": "\\(\\dfrac{11\\pi}{15},\\ \\dfrac{17\\pi}{15},\\ \\dfrac{23\\pi}{15},\\ \\dfrac{29\\pi}{15}\\)"
             },
             {
-              "explain": "Arguments greater than \\(\\pi\\) are written as principal arguments by subtracting \\(2\\pi=\\dfrac{30\\pi}{15}\\).",
-              "work": "\\(\\dfrac{17\\pi}{15}-\\dfrac{30\\pi}{15}=-\\dfrac{13\\pi}{15}\\)<br/>\\(\\dfrac{23\\pi}{15}-\\dfrac{30\\pi}{15}=-\\dfrac{7\\pi}{15}\\)<br/>\\(\\dfrac{29\\pi}{15}-\\dfrac{30\\pi}{15}=-\\dfrac{\\pi}{15}\\)"
+              "explain": "Subtract a full turn from the large ones.",
+              "work": "\\(-\\dfrac{13\\pi}{15},\\ -\\dfrac{7\\pi}{15},\\ -\\dfrac{\\pi}{15}\\)"
             },
             {
-              "explain": "All vertices have modulus 2.",
-              "work": "\\(z_2=2e^{\\frac{11\\pi}{15}i},\\quad z_3=2e^{-\\frac{13\\pi}{15}i}\\)<br/>\\(z_4=2e^{-\\frac{7\\pi}{15}i},\\quad z_5=2e^{-\\frac{\\pi}{15}i}\\)"
+              "explain": "List the four vertices with modulus two.",
+              "work": "\\(z_{k}=2e^{i\\theta_{k}}\\)"
             }
           ],
           "timeLimit": 60,
@@ -15975,20 +16003,24 @@
           "hint": "Each root satisfies \\(z^5=x+iy\\). Write \\(z_1\\) in exponential form and raise it to the fifth power.",
           "steps": [
             {
-              "explain": "Write \\(z_1\\) in exponential form.",
-              "work": "\\(|z_1|=\\sqrt{1+3}=2,\\quad \\arg z_1=\\dfrac{\\pi}{3},\\quad z_1=2e^{\\frac{\\pi}{3}i}\\)"
+              "explain": "Each vertex satisfies the same equation.",
+              "work": "\\(z^{5}=z_{1}^{5}\\)"
             },
             {
-              "explain": "Every vertex is a root, so \\(x+iy=z_1^5\\). Raise \\(z_1\\) to the fifth power.",
-              "work": "\\(z_1^5=\\left(2e^{\\frac{\\pi}{3}i}\\right)^5=2^5e^{\\frac{5\\pi}{3}i}=32e^{\\frac{5\\pi}{3}i}\\)"
+              "explain": "Raise the first vertex to the fifth power.",
+              "work": "\\(\\left(2e^{\\dfrac{\\pi}{3}i}\\right)^{5}=32e^{\\dfrac{5\\pi}{3}i}\\)"
             },
             {
-              "explain": "Convert to Cartesian form.",
-              "work": "\\(32\\left(\\cos\\dfrac{5\\pi}{3}+i\\sin\\dfrac{5\\pi}{3}\\right)=32\\left(\\dfrac{1}{2}-\\dfrac{\\sqrt{3}}{2}i\\right)\\)"
+              "explain": "Write this in trigonometric form.",
+              "work": "\\(32\\left(\\cos\\dfrac{5\\pi}{3}+i\\sin\\dfrac{5\\pi}{3}\\right)\\)"
             },
             {
-              "explain": "Expand.",
-              "work": "\\(z^5=16-16\\sqrt{3}\\,i\\)"
+              "explain": "Evaluate the cosine and sine.",
+              "work": "\\(32\\left(\\dfrac12-\\dfrac{\\sqrt3}{2}i\\right)\\)"
+            },
+            {
+              "explain": "State the equation.",
+              "work": "\\(z^{5}=16-16\\sqrt3i\\)"
             }
           ],
           "timeLimit": 60,

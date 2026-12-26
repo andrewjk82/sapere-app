@@ -740,20 +740,24 @@
           "hint": "The converse swaps the hypothesis and the conclusion: \\(P \\Rightarrow Q\\) becomes \\(Q \\Rightarrow P\\).",
           "steps": [
             {
-              "explain": "Name the parts. P: “\\(x\\) is odd”. Q: “\\(y\\) is even”. The statement is \\(P \\Rightarrow Q\\).",
+              "explain": "Name the two parts of the statement.",
+              "work": "\\(P:\\ x\\ \\text{is odd},\\quad Q:\\ y\\ \\text{is even}\\)"
+            },
+            {
+              "explain": "The statement is an implication.",
               "work": "\\(P\\Rightarrow Q\\)"
             },
             {
-              "explain": "The converse is \\(Q \\Rightarrow P\\): swap the two parts.",
+              "explain": "The converse swaps the two parts.",
               "work": "\\(Q\\Rightarrow P\\)"
             },
             {
-              "explain": "Write it in words: “If \\(y\\) is even, then \\(x\\) is odd.”",
-              "work": "Answer: B"
+              "explain": "Write this in words.",
+              "work": "\\(y\\ \\text{even}\\Rightarrow x\\ \\text{odd}\\)"
             },
             {
-              "explain": "Do not confuse the converse with the contrapositive (\\(\\neg Q \\Rightarrow \\neg P\\)), which would be “If \\(y\\) is odd, then \\(x\\) is even”.",
-              "work": "Option A negates both parts, so it is not the converse."
+              "explain": "Negating both parts would be the inverse.",
+              "work": "\\(\\neg P\\Rightarrow\\neg Q\\ \\text{is not the converse}\\)"
             }
           ],
           "keyPoints": [
@@ -790,16 +794,24 @@
           "hint": "An equivalence needs both \\(P\\Rightarrow Q\\) and \\(Q\\Rightarrow P\\) to be true.",
           "steps": [
             {
-              "explain": "\\(P\\Rightarrow Q\\): if one vector is a scalar multiple of the other, they point in the same or opposite direction, so they are parallel. True.",
-              "work": "\\(P\\Rightarrow Q\\text{ is true}\\)"
+              "explain": "Start from the scalar multiple statement.",
+              "work": "\\(\\underset{\\sim}{a}=\\lambda\\underset{\\sim}{b}\\)"
             },
             {
-              "explain": "\\(Q\\Rightarrow P\\): if the vectors are parallel, one is a scalar multiple of the other (provided the second is non-zero). True.",
-              "work": "\\(Q\\Rightarrow P\\text{ is true}\\)"
+              "explain": "A scalar multiple has the same line of direction.",
+              "work": "\\(P\\Rightarrow Q\\)"
             },
             {
-              "explain": "Both directions hold, so \\(P\\Leftrightarrow Q\\).",
-              "work": "Answer: A"
+              "explain": "Parallel vectors point along the same direction.",
+              "work": "\\(Q\\Rightarrow\\underset{\\sim}{a}=\\lambda\\underset{\\sim}{b}\\)"
+            },
+            {
+              "explain": "Both implications therefore hold.",
+              "work": "\\(P\\Rightarrow Q,\\quad Q\\Rightarrow P\\)"
+            },
+            {
+              "explain": "So the statements are equivalent.",
+              "work": "\\(P\\Leftrightarrow Q\\)"
             }
           ],
           "timeLimit": 60,
@@ -830,16 +842,24 @@
           "hint": "The contrapositive of \\(P\\Rightarrow Q\\) is \\(\\neg Q\\Rightarrow\\neg P\\): negate both parts and swap them.",
           "steps": [
             {
-              "explain": "Negate \\(Q\\): “the vectors are not parallel”. Negate \\(P\\): “\\(\\underset{\\sim}{a}\\) is not a scalar multiple of \\(\\underset{\\sim}{b}\\)”.",
-              "work": "\\(\\neg Q:\\text{ not parallel},\\quad \\neg P:\\ a\\ne\\lambda b\\)"
-            },
-            {
-              "explain": "Swap them: \\(\\neg Q\\Rightarrow\\neg P\\) reads “If the vectors are not parallel, then \\(\\underset{\\sim}{a}\\) is not a scalar multiple of \\(\\underset{\\sim}{b}\\)”.",
+              "explain": "The contrapositive negates and swaps.",
               "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
             },
             {
-              "explain": "A contrapositive is logically equivalent to the original statement, so it is true whenever \\(P\\Rightarrow Q\\) is true.",
-              "work": "Answer: A"
+              "explain": "Negate the conclusion.",
+              "work": "\\(\\neg Q:\\ \\text{not parallel}\\)"
+            },
+            {
+              "explain": "Negate the hypothesis.",
+              "work": "\\(\\neg P:\\ \\underset{\\sim}{a}\\ne\\lambda\\underset{\\sim}{b}\\)"
+            },
+            {
+              "explain": "The contrapositive is equivalent to the statement.",
+              "work": "\\((\\neg Q\\Rightarrow\\neg P)\\equiv(P\\Rightarrow Q)\\)"
+            },
+            {
+              "explain": "Since the statement is true, so is it.",
+              "work": "\\(\\text{true}\\)"
             }
           ],
           "timeLimit": 60,
@@ -6627,28 +6647,32 @@
           "hint": "Assume the number is rational and write it as \\(\\dfrac{p}{q}\\) in lowest terms. Compare the factors of 2 on both sides.",
           "steps": [
             {
-              "explain": "Assume the opposite: the number is rational. Write it as a fraction in lowest terms, where \\(p\\) and \\(q\\) are positive integers with no common factor.",
-              "work": "\\(\\sqrt{4n-2}=\\dfrac{p}{q}\\)"
+              "explain": "Assume the root is rational in lowest terms.",
+              "work": "\\(\\sqrt{4n-2}=\\dfrac{p}{q},\\quad\\gcd(p,q)=1\\)"
             },
             {
-              "explain": "Square both sides and multiply by \\(q^2\\).",
-              "work": "\\(4n-2=\\dfrac{p^2}{q^2}\\)<br/>\\(p^2=(4n-2)q^2=2(2n-1)q^2\\)"
+              "explain": "Square both sides to remove the root, then rearrange.",
+              "work": "\\(p^{2}=(4n-2)q^{2}=2(2n-1)q^{2}\\)"
             },
             {
-              "explain": "The right side has a factor of 2, so \\(p^2\\) is even, and therefore \\(p\\) is even. Write \\(p=2k\\) for some integer \\(k\\).",
-              "work": "\\(p=2k\\Rightarrow p^2=4k^2\\)"
+              "explain": "The right side is even, so p is even.",
+              "work": "\\(p=2k\\)"
             },
             {
-              "explain": "Substitute and divide both sides by 2.",
-              "work": "\\(4k^2=2(2n-1)q^2\\)<br/>\\(2k^2=(2n-1)q^2\\)"
+              "explain": "Substitute this into the equation and divide by two.",
+              "work": "\\(2k^{2}=(2n-1)q^{2}\\)"
             },
             {
-              "explain": "Since \\(p\\) is even and \\(p\\), \\(q\\) have no common factor, \\(q\\) is odd. Also \\(2n-1\\) is odd, so the right side is odd (odd times odd), but the left side \\(2k^2\\) is even.",
-              "work": "\\(\\text{even}=\\text{odd}\\), which is impossible"
+              "explain": "Since p is even, q must be odd.",
+              "work": "\\((2n-1)q^{2}\\ \\text{is odd}\\)"
             },
             {
-              "explain": "The assumption leads to a contradiction, so it is false.",
-              "work": "\\(\\sqrt{4n-2}\\text{ is irrational for all positive integers } n\\)"
+              "explain": "The left side is even, which is impossible.",
+              "work": "\\(\\text{even}\\ne\\text{odd}\\)"
+            },
+            {
+              "explain": "The assumption fails, so the root is irrational.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "timeLimit": 60,
@@ -14758,16 +14782,24 @@
           "hint": "Write AM-GM for the pairs (x,y), (y,z) and (z,x), then multiply.",
           "steps": [
             {
-              "explain": "AM-GM gives \\(x+y\\ge2\\sqrt{xy}\\), \\(y+z\\ge2\\sqrt{yz}\\) and \\(z+x\\ge2\\sqrt{zx}\\).",
+              "explain": "Apply the inequality to each pair.",
               "work": "\\(x+y\\ge2\\sqrt{xy}\\)"
             },
             {
-              "explain": "All terms are positive, so multiply the three inequalities: \\((x+y)(y+z)(z+x)\\ge8\\sqrt{xy}\\sqrt{yz}\\sqrt{zx}\\).",
-              "work": "\\((x+y)(y+z)(z+x)\\ge8\\sqrt{x^2y^2z^2}\\)"
+              "explain": "Apply it to the second pair.",
+              "work": "\\(y+z\\ge2\\sqrt{yz}\\)"
             },
             {
-              "explain": "Simplify: \\(\\sqrt{x^2y^2z^2}=xyz\\) (all positive), so \\((x+y)(y+z)(z+x)\\ge8xyz\\). Shown.",
-              "work": "<b>Shown.</b>"
+              "explain": "Apply it to the third pair.",
+              "work": "\\(z+x\\ge2\\sqrt{zx}\\)"
+            },
+            {
+              "explain": "Multiply the three, as all sides are positive.",
+              "work": "\\((x+y)(y+z)(z+x)\\ge8\\sqrt{x^{2}y^{2}z^{2}}\\)"
+            },
+            {
+              "explain": "Take the square root.",
+              "work": "\\(=8xyz\\quad\\blacksquare\\)"
             }
           ],
           "timeLimit": 60,
@@ -22464,24 +22496,28 @@
           "hint": "Check that each line follows from the one before it. Look for a factor that was taken out incorrectly.",
           "steps": [
             {
-              "explain": "Check Step 1 by substituting \\(n=1\\).",
-              "work": "\\(5+2\\times11=27=3\\times9\\) (correct)"
+              "explain": "First test whether step one is correct.",
+              "work": "\\(5+2\\times11=27=3\\times9\\)"
             },
             {
-              "explain": "Check Step 2. Writing a multiple of 3 as \\(3M\\) with \\(M\\) an integer is a valid assumption.",
-              "work": "\\(5^k+2\\times11^k=3M\\) (correct)"
+              "explain": "Step two states the assumption correctly, so keep going.",
+              "work": "\\(5^{k}+2\\times11^{k}=3M\\)"
             },
             {
-              "explain": "Check Step 3 by expanding the right-hand side.",
-              "work": "\\(5\\left(5^k+2\\times11^k\\right)+12\\times11^k=5^{k+1}+10\\times11^k+12\\times11^k\\)<br/>\\(=5^{k+1}+22\\times11^k=5^{k+1}+2\\times11^{k+1}\\) (correct)"
+              "explain": "Step three splits the next term correctly.",
+              "work": "\\(5(3M)+12\\times11^{k}\\)"
             },
             {
-              "explain": "Check Step 4. Substituting the assumption gives \\(5(3M)+3\\left(4\\times11^k\\right)\\), which is correct. Now take out the common factor 3.",
-              "work": "\\(5(3M)+3\\left(4\\times11^k\\right)=15M+12\\times11^k=3\\left(5M+4\\times11^k\\right)\\)"
+              "explain": "Now take the common factor three out correctly.",
+              "work": "\\(15M+12\\times11^{k}=3(5M+4\\times11^{k})\\)"
             },
             {
-              "explain": "The proof wrote \\(3\\left(5+4\\times11^k\\right)\\), dropping the \\(M\\). The error is in Step 4.",
-              "work": "\\(3\\left(5+4\\times11^k\\right)\\ne 3\\left(5M+4\\times11^k\\right)\\)"
+              "explain": "Step four wrote the bracket wrongly.",
+              "work": "\\(3(5+4\\times11^{k})\\ne3(5M+4\\times11^{k})\\)"
+            },
+            {
+              "explain": "So the error is in step four.",
+              "work": "\\(\\text{Step 4}\\)"
             }
           ],
           "keyPoints": [
@@ -22512,20 +22548,28 @@
           "hint": "Prove the base case first, then assume the result for n = k and differentiate once.",
           "steps": [
             {
-              "explain": "Base case \\(n=1\\): \\(\\dfrac{dy}{dx}=e^x\\sin x+e^x\\cos x=e^x(\\sin x+\\cos x)=\\sqrt2e^x\\sin\\left(x+\\dfrac{\\pi}{4}\\right)\\), which matches the formula with \\(n=1\\).",
-              "work": "\\(y\\'=\\sqrt2e^x\\sin\\left(x+\\dfrac{\\pi}{4}\\right)\\)"
+              "explain": "Check the case n equals one with part one.",
+              "work": "\\(y'=\\sqrt2e^{x}\\sin\\left(x+\\dfrac{\\pi}{4}\\right)\\)"
             },
             {
-              "explain": "Inductive hypothesis: assume \\(\\dfrac{d^ky}{dx^k}=2^{\\frac{k}{2}}e^x\\sin\\left(x+\\dfrac{k\\pi}{4}\\right)\\).",
-              "work": "\\(y^{(k)}=2^{\\frac{k}{2}}e^x\\sin\\left(x+\\dfrac{k\\pi}{4}\\right)\\)"
+              "explain": "Assume the formula for n equals k.",
+              "work": "\\(y^{(k)}=2^{\\dfrac{k}{2}}e^{x}\\sin\\left(x+\\dfrac{k\\pi}{4}\\right)\\)"
             },
             {
-              "explain": "Differentiate once: product rule gives \\(2^{\\frac{k}{2}}e^x\\left[\\sin\\left(x+\\dfrac{k\\pi}{4}\\right)+\\cos\\left(x+\\dfrac{k\\pi}{4}\\right)\\right]\\).",
-              "work": "\\(2^{\\frac{k}{2}}e^x\\left[\\sin\\left(x+\\dfrac{k\\pi}{4}\\right)+\\cos\\left(x+\\dfrac{k\\pi}{4}\\right)\\right]\\)"
+              "explain": "Differentiate using the product rule.",
+              "work": "\\(2^{\\dfrac{k}{2}}e^{x}\\left[\\sin\\left(x+\\dfrac{k\\pi}{4}\\right)+\\cos\\left(x+\\dfrac{k\\pi}{4}\\right)\\right]\\)"
             },
             {
-              "explain": "Use the identity from part (i): \\(\\sin\\theta+\\cos\\theta=\\sqrt2\\sin\\left(\\theta+\\dfrac\\pi4\\right)\\). So the derivative is \\(2^{\\frac{k}{2}}\\sqrt2\\,e^x\\sin\\left(x+\\dfrac{(k+1)\\pi}{4}\\right)=2^{\\frac{k+1}{2}}e^x\\sin\\left(x+\\dfrac{(k+1)\\pi}{4}\\right)\\). Proof complete by induction.",
-              "work": "<b>True for all positive integers n.</b>"
+              "explain": "Combine the sine and cosine.",
+              "work": "\\(=\\sqrt2\\sin\\left(x+\\dfrac{(k+1)\\pi}{4}\\right)\\)"
+            },
+            {
+              "explain": "Collect the powers of two.",
+              "work": "\\(y^{(k+1)}=2^{\\dfrac{k+1}{2}}e^{x}\\sin\\left(x+\\dfrac{(k+1)\\pi}{4}\\right)\\)"
+            },
+            {
+              "explain": "So it holds for all positive integers.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "timeLimit": 60,
@@ -22550,16 +22594,24 @@
           "hint": "Write both derivatives using the formula, then compare the powers of 2 and the angles.",
           "steps": [
             {
-              "explain": "From part (ii): \\(\\dfrac{d^ky}{dx^k}=2^{\\frac{k}{2}}e^x\\sin\\left(x+\\dfrac{k\\pi}{4}\\right)\\) and \\(\\dfrac{d^{k+8}y}{dx^{k+8}}=2^{\\frac{k+8}{2}}e^x\\sin\\left(x+(k+8)\\cdot\\dfrac{\\pi}{4}\\right)\\).",
-              "work": "\\(y^{(k+8)}=2^{\\frac{k+8}{2}}e^x\\sin\\left(x+\\dfrac{(k+8)\\pi}{4}\\right)\\)"
+              "explain": "Replace n by k plus eight in the formula.",
+              "work": "\\(y^{(k+8)}=2^{\\dfrac{k+8}{2}}e^{x}\\sin\\left(x+\\dfrac{(k+8)\\pi}{4}\\right)\\)"
             },
             {
-              "explain": "Angle: \\((k+8)\\cdot\\dfrac{\\pi}{4}=\\dfrac{k\\pi}{4}+2\\pi\\), and \\(\\sin\\) has period \\(2\\pi\\), so the sine terms are equal.",
+              "explain": "The extra angle is a full turn.",
+              "work": "\\(\\dfrac{8\\pi}{4}=2\\pi\\)"
+            },
+            {
+              "explain": "So the sine is unchanged.",
               "work": "\\(\\sin\\left(x+\\dfrac{(k+8)\\pi}{4}\\right)=\\sin\\left(x+\\dfrac{k\\pi}{4}\\right)\\)"
             },
             {
-              "explain": "Power of 2: \\(2^{\\frac{k+8}{2}}=2^4\\cdot2^{\\frac{k}{2}}\\). So \\(\\dfrac{d^{k+8}y}{dx^{k+8}}=2^4\\dfrac{d^ky}{dx^k}\\). Shown.",
-              "work": "<b>Shown.</b>"
+              "explain": "Split the power of two.",
+              "work": "\\(2^{\\dfrac{k+8}{2}}=2^{4}\\times2^{\\dfrac{k}{2}}\\)"
+            },
+            {
+              "explain": "Recognise the formula for k.",
+              "work": "\\(y^{(k+8)}=2^{4}y^{(k)}\\quad\\blacksquare\\)"
             }
           ],
           "timeLimit": 60,
@@ -28811,20 +28863,28 @@
           "hint": "Use the trapezoidal rule with the points \\(x=1,2,\\dots,n\\), and remember the curve is concave down.",
           "steps": [
             {
-              "explain": "Trapezoidal rule with \\(n-1\\) strips of width 1 and points \\(x=1,\\dots,n\\): area \\(\\approx\\dfrac12\\left[f(1)+2f(2)+\\dots+2f(n-1)+f(n)\\right]\\), where \\(f=\\ln x\\).",
+              "explain": "Apply the rule with unit intervals.",
               "work": "\\(\\dfrac12[\\ln1+2\\ln2+\\dots+2\\ln(n-1)+\\ln n]\\)"
             },
             {
-              "explain": "Use \\(\\ln1=0\\) and \\(\\sum\\ln k=\\ln\\prod k\\): the sum becomes \\(\\dfrac12\\left[\\ln n+2\\ln((n-1)!)\\right]=\\dfrac12\\ln n+\\ln((n-1)!)\\).",
-              "work": "\\(\\dfrac12\\ln n+\\ln((n-1)!)\\)"
+              "explain": "The first term is zero.",
+              "work": "\\(\\ln1=0\\)"
             },
             {
-              "explain": "\\(\\ln x\\) is concave down, so each trapezium lies below the curve. The trapezoidal estimate is an underestimate, so the integral is larger.",
-              "work": "\\(\\int_1^n\\ln x\\,dx>\\dfrac12\\ln n+\\ln((n-1)!)\\)"
+              "explain": "Combine the doubled logarithms.",
+              "work": "\\(\\ln2+\\dots+\\ln(n-1)=\\ln((n-1)!)\\)"
             },
             {
-              "explain": "This is the bound stated in the question, so the proof is complete.",
-              "work": "<b>Shown.</b>"
+              "explain": "State the estimate.",
+              "work": "\\(\\ln((n-1)!)+\\dfrac12\\ln n\\)"
+            },
+            {
+              "explain": "The curve is concave down, so this underestimates.",
+              "work": "\\((\\ln x)''=-\\dfrac{1}{x^{2}}<0\\)"
+            },
+            {
+              "explain": "Compare with the integral.",
+              "work": "\\(\\int_{1}^{n}\\ln x\\,dx>\\dfrac12\\ln n+\\ln((n-1)!)\\)"
             }
           ],
           "timeLimit": 60,
@@ -28855,20 +28915,28 @@
           "hint": "Put the integral result into the inequality from part (i), then take exponentials to remove the logs.",
           "steps": [
             {
-              "explain": "Substitute \\(\\int_1^n\\ln x\\,dx=n\\ln n-n+1\\) into the part (i) inequality: \\(n\\ln n-n+1>\\ln n+\\dfrac12\\ln((n-1)!)\\).",
-              "work": "\\(n\\ln n-n+1>\\ln n+\\dfrac12\\ln((n-1)!)\\)"
+              "explain": "Substitute the given value of the integral.",
+              "work": "\\(n\\ln n-n+1>\\dfrac12\\ln n+\\ln((n-1)!)\\)"
             },
             {
-              "explain": "Exponentiate both sides. The left becomes \\(e^{n\\ln n}e^{1-n}=n^ne^{1-n}\\). The right becomes \\(e^{\\ln n}\\cdot e^{\\frac12\\ln((n-1)!)}=n\\sqrt{(n-1)!}\\).",
-              "work": "\\(n^ne^{1-n}>n\\sqrt{(n-1)!}\\)"
+              "explain": "Exponentiate both sides.",
+              "work": "\\(n^{n}e^{1-n}>\\sqrt n\\,(n-1)!\\)"
             },
             {
-              "explain": "The inequality keeps its direction because \\(e^x\\) is increasing. Check the options: A uses \\(e^{n-1}\\) instead of \\(e^{1-n}\\). B drops the factor n. C reverses the inequality.",
-              "work": "Answer: \\(n^ne^{1-n}>n\\sqrt{(n-1)!}\\)"
+              "explain": "Write the factorial using n.",
+              "work": "\\((n-1)!=\\dfrac{n!}{n}\\)"
             },
             {
-              "explain": "Then divide by \\(n\\) and square to reach \\(n!<n^{\\,n+\\frac12}e^{1-n}\\), as required.",
-              "work": "<b>Shown.</b>"
+              "explain": "Simplify the right side.",
+              "work": "\\(n^{n}e^{1-n}>\\dfrac{n!}{\\sqrt n}\\)"
+            },
+            {
+              "explain": "Multiply by root n.",
+              "work": "\\(n!<n^{n+\\dfrac12}e^{1-n}\\)"
+            },
+            {
+              "explain": "This gives the matching option.",
+              "work": "\\(n^{n}e^{1-n}>n\\sqrt{(n-1)!}\\)"
             }
           ],
           "timeLimit": 60,

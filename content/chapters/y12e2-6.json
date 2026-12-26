@@ -2256,20 +2256,24 @@
           "hint": "Use the substitution \\(u = \\tan x\\), so \\(du = \\sec^2x\\,dx\\). Change the limits too.",
           "steps": [
             {
-              "explain": "Let \\(u=\\tan x\\). Differentiate to find \\(du\\).",
-              "work": "\\(u=\\tan x,\\quad du=\\sec^2x\\,dx\\)"
+              "explain": "Substitute u equals tangent.",
+              "work": "\\(u=\\tan x,\\quad du=\\sec^{2}x\\,dx\\)"
             },
             {
-              "explain": "Change the limits to values of \\(u\\).",
-              "work": "\\(x=0\\Rightarrow u=\\tan0=0\\)<br/>\\(x=\\dfrac{\\pi}{4}\\Rightarrow u=\\tan\\dfrac{\\pi}{4}=1\\)"
+              "explain": "Change the limits of integration.",
+              "work": "\\(x=0\\to u=0,\\quad x=\\dfrac{\\pi}{4}\\to u=1\\)"
             },
             {
-              "explain": "Rewrite the integral in terms of \\(u\\).",
-              "work": "\\(\\displaystyle\\int_0^{\\frac{\\pi}{4}}\\tan^3x\\,\\sec^2x\\,dx=\\int_0^1u^3\\,du\\)"
+              "explain": "Rewrite the integral in u.",
+              "work": "\\(\\int_{0}^{1}u^{3}du\\)"
             },
             {
-              "explain": "Integrate and substitute the limits.",
-              "work": "\\(\\displaystyle\\int_0^1u^3\\,du=\\left[\\dfrac{u^4}{4}\\right]_0^1=\\dfrac{1^4}{4}-\\dfrac{0^4}{4}=\\dfrac{1}{4}\\)"
+              "explain": "Integrate with the power rule.",
+              "work": "\\(\\left[\\dfrac{u^{4}}{4}\\right]_{0}^{1}\\)"
+            },
+            {
+              "explain": "Evaluate the limits.",
+              "work": "\\(\\dfrac14\\)"
             }
           ],
           "timeLimit": 60,
@@ -2300,20 +2304,24 @@
           "hint": "Split \\(\\dfrac{x^2}{x^2+1}\\) as \\(1-\\dfrac{1}{x^2+1}\\) before integrating.",
           "steps": [
             {
-              "explain": "Rewrite the curve: \\(\\dfrac{x^2}{x^2+1}=1-\\dfrac{1}{x^2+1}\\) (since \\(\\dfrac{x^2+1-1}{x^2+1}\\)). This is easy to integrate.",
-              "work": "\\(\\dfrac{x^2}{x^2+1}=1-\\dfrac{1}{x^2+1}\\)"
+              "explain": "Add and subtract one in the numerator.",
+              "work": "\\(\\dfrac{x^{2}}{x^{2}+1}=1-\\dfrac{1}{x^{2}+1}\\)"
             },
             {
-              "explain": "Integrate: \\(\\int\\left(1-\\dfrac{1}{x^2+1}\\right)dx = x-\\tan^{-1}x\\).",
+              "explain": "Integrate both terms.",
               "work": "\\(\\left[x-\\tan^{-1}x\\right]_{-1}^{\\sqrt3}\\)"
             },
             {
-              "explain": "Substitute the limits: at \\(\\sqrt3\\): \\(\\sqrt3-\\dfrac{\\pi}{3}\\). At \\(-1\\): \\(-1+\\dfrac{\\pi}{4}\\). Subtract.",
-              "work": "\\(\\left(\\sqrt3-\\dfrac{\\pi}{3}\\right)-\\left(-1+\\dfrac{\\pi}{4}\\right)\\)"
+              "explain": "Evaluate at the upper limit.",
+              "work": "\\(\\sqrt3-\\dfrac{\\pi}{3}\\)"
             },
             {
-              "explain": "Simplify: \\(\\sqrt3+1-\\dfrac{\\pi}{3}-\\dfrac{\\pi}{4}=\\sqrt3+1-\\dfrac{7\\pi}{12}\\).",
-              "work": "\\(\\sqrt3+1-\\dfrac{7\\pi}{12}\\text{ units}^2\\)"
+              "explain": "Evaluate at the lower limit.",
+              "work": "\\(-1+\\dfrac{\\pi}{4}\\)"
+            },
+            {
+              "explain": "Subtract the two values.",
+              "work": "\\(\\sqrt3+1-\\dfrac{7\\pi}{12}\\)"
             }
           ],
           "timeLimit": 60,
@@ -2338,16 +2346,24 @@
           "hint": "Use the binomial expansion of \\((1-x)^4\\), then multiply each term by \\(x^4\\).",
           "steps": [
             {
-              "explain": "Binomial theorem: \\((1-x)^4=1-4x+6x^2-4x^3+x^4\\).",
-              "work": "\\((1-x)^4=1-4x+6x^2-4x^3+x^4\\)"
+              "explain": "Expand the bracket with the binomial theorem.",
+              "work": "\\((1-x)^{4}=1-4x+6x^{2}-4x^{3}+x^{4}\\)"
             },
             {
-              "explain": "Multiply every term by \\(x^4\\): \\(x^4-4x^5+6x^6-4x^7+x^8\\).",
-              "work": "\\(x^4(1-4x+6x^2-4x^3+x^4)\\)"
+              "explain": "Multiply each term by x to the fourth.",
+              "work": "\\(x^{4}(1-x)^{4}\\)"
             },
             {
-              "explain": "Reorder by power: \\(x^8-4x^7+6x^6-4x^5+x^4\\). Proof complete.",
-              "work": "<b>Shown.</b>"
+              "explain": "Write the first terms.",
+              "work": "\\(x^{4}-4x^{5}+6x^{6}\\)"
+            },
+            {
+              "explain": "Write the remaining terms.",
+              "work": "\\(-4x^{7}+x^{8}\\)"
+            },
+            {
+              "explain": "Arrange in decreasing powers.",
+              "work": "\\(x^{8}-4x^{7}+6x^{6}-4x^{5}+x^{4}\\quad\\blacksquare\\)"
             }
           ],
           "timeLimit": 60,
@@ -2372,20 +2388,24 @@
           "hint": "Divide the polynomial by \\(1+x^2\\), integrate, and use the fact that the integrand is positive.",
           "steps": [
             {
-              "explain": "Long division of \\(x^8-4x^7+6x^6-4x^5+x^4\\) by \\(1+x^2\\) gives quotient \\(x^6-4x^5+5x^4-4x^2+4\\) and remainder \\(-4\\).",
-              "work": "\\(\\dfrac{x^4(1-x)^4}{1+x^2}=x^6-4x^5+5x^4-4x^2+4-\\dfrac{4}{1+x^2}\\)"
+              "explain": "Divide the polynomial by one plus x squared.",
+              "work": "\\(\\dfrac{x^{4}(1-x)^{4}}{1+x^{2}}=x^{6}-4x^{5}+5x^{4}-4x^{2}+4-\\dfrac{4}{1+x^{2}}\\)"
             },
             {
-              "explain": "Integrate from 0 to 1 term by term: \\(\\dfrac17-\\dfrac23+1-\\dfrac43+4=\\dfrac{22}{7}\\). The last term gives \\(\\int_0^1\\dfrac{4}{1+x^2}dx=4\\cdot\\dfrac{\\pi}{4}=\\pi\\), so the integral is \\(\\dfrac{22}{7}-\\pi\\).",
-              "work": "\\(\\int_0^1=\\dfrac{22}{7}-\\pi\\)"
+              "explain": "Integrate each term from zero to one.",
+              "work": "\\(\\dfrac17-\\dfrac23+1-\\dfrac43+4-4\\tan^{-1}1\\)"
             },
             {
-              "explain": "The integrand \\(\\dfrac{x^4(1-x)^4}{1+x^2}\\) is positive for \\(0<x<1\\), so the integral is positive: \\(\\dfrac{22}{7}-\\pi>0\\).",
+              "explain": "Simplify the sum.",
+              "work": "\\(\\dfrac{22}{7}-\\pi\\)"
+            },
+            {
+              "explain": "The integrand is positive on the interval.",
               "work": "\\(\\dfrac{22}{7}-\\pi>0\\)"
             },
             {
-              "explain": "Therefore \\(\\dfrac{22}{7}>\\pi\\): the fraction is an overestimate. Proof complete.",
-              "work": "<b>\\(\\dfrac{22}{7}\\) is an overestimate of \\(\\pi\\).</b>"
+              "explain": "So the fraction is larger than pi.",
+              "work": "\\(\\dfrac{22}{7}>\\pi\\quad\\blacksquare\\)"
             }
           ],
           "timeLimit": 60,
@@ -10059,24 +10079,28 @@
           "hint": "Factorise the denominator, then write the integrand as partial fractions \\(\\dfrac{A}{x-3}+\\dfrac{B}{(x-3)^2}+\\dfrac{C}{x+2}\\).",
           "steps": [
             {
-              "explain": "Factorise: \\(x^3-4x^2-3x+18=(x-3)^2(x+2)\\). Check: \\((x-3)^2(x+2)=(x^2-6x+9)(x+2)=x^3-4x^2-3x+18\\). \\(\\checkmark\\)",
-              "work": "\\((x-3)^2(x+2)\\)"
+              "explain": "Factorise the denominator.",
+              "work": "\\(x^{3}-4x^{2}-3x+18=(x-3)^{2}(x+2)\\)"
             },
             {
-              "explain": "Partial fractions: \\(\\dfrac{16x-43}{(x-3)^2(x+2)}=\\dfrac{A}{x-3}+\\dfrac{B}{(x-3)^2}+\\dfrac{C}{x+2}\\). Set \\(x=3\\): \\(5=5B\\), so \\(B=1\\). Set \\(x=-2\\): \\(-75=25C\\), so \\(C=-3\\).",
-              "work": "\\(B=1,\\quad C=-3\\)"
+              "explain": "Set up partial fractions.",
+              "work": "\\(\\dfrac{A}{x-3}+\\dfrac{B}{(x-3)^{2}}+\\dfrac{C}{x+2}\\)"
             },
             {
-              "explain": "Find \\(A\\) by setting \\(x=0\\): \\(-43=A(-3)(2)+1(2)-3(9)=-6A-25\\), so \\(A=3\\).",
-              "work": "\\(\\dfrac{16x-43}{(x-3)^2(x+2)}=\\dfrac{3}{x-3}+\\dfrac{1}{(x-3)^2}-\\dfrac{3}{x+2}\\)"
+              "explain": "Put x equal to three.",
+              "work": "\\(5=5B,\\quad B=1\\)"
             },
             {
-              "explain": "Integrate term by term: \\(\\int\\dfrac{3}{x-3}=3\\ln|x-3|\\), \\(\\int\\dfrac{1}{(x-3)^2}=-\\dfrac{1}{x-3}\\), \\(\\int\\dfrac{-3}{x+2}=-3\\ln|x+2|\\).",
+              "explain": "Put x equal to negative two.",
+              "work": "\\(-75=25C,\\quad C=-3\\)"
+            },
+            {
+              "explain": "Compare the x squared coefficient.",
+              "work": "\\(A+C=0,\\quad A=3\\)"
+            },
+            {
+              "explain": "Integrate each term.",
               "work": "\\(3\\ln|x-3|-\\dfrac{1}{x-3}-3\\ln|x+2|+C\\)"
-            },
-            {
-              "explain": "Common mistakes: \\(+\\dfrac{1}{x-3}\\) (wrong sign on the integral of \\((x-3)^{-2}\\)), and writing \\(\\dfrac{1}{(x-3)^2}\\) as the integral.",
-              "work": "Answer: \\(3\\ln|x-3|-\\dfrac{1}{x-3}-3\\ln|x+2|+C\\)"
             }
           ],
           "timeLimit": 60,
@@ -18997,20 +19021,24 @@
           "hint": "Use integration by parts with \\(u = x^n\\) and \\(v' = e^{2x}\\). Remember \\(\\int e^{2x}dx = \\dfrac12 e^{2x}\\).",
           "steps": [
             {
-              "explain": "Choose \\(u = x^n\\), so \\(u' = nx^{n-1}\\). Choose \\(v' = e^{2x}\\), so \\(v = \\dfrac12 e^{2x}\\).",
-              "work": "\\(u=x^n,\\; v'=e^{2x},\\; v=\\dfrac12e^{2x}\\)"
+              "explain": "Choose u and dv for parts.",
+              "work": "\\(u=x^{n},\\quad dv=e^{2x}dx\\)"
             },
             {
-              "explain": "Apply \\(\\int uv' = uv - \\int u'v\\).",
-              "work": "\\(I_n=\\dfrac12x^ne^{2x}-\\int nx^{n-1}\\dfrac12e^{2x}\\,dx\\)"
+              "explain": "Find du and v.",
+              "work": "\\(du=nx^{n-1}dx,\\quad v=\\dfrac12e^{2x}\\)"
             },
             {
-              "explain": "Pull the constants out of the new integral: \\(\\dfrac{n}{2}\\int x^{n-1}e^{2x}dx = \\dfrac n2 I_{n-1}\\).",
-              "work": "\\(I_n=\\dfrac12x^ne^{2x}-\\dfrac n2I_{n-1}\\)"
+              "explain": "Apply the parts formula.",
+              "work": "\\(I_{n}=\\dfrac12x^{n}e^{2x}-\\int\\dfrac{n}{2}x^{n-1}e^{2x}dx\\)"
             },
             {
-              "explain": "Check the options: A and B have the wrong coefficient of \\(x^ne^{2x}\\) (it must be \\(\\dfrac12\\)). D has the right first term but the wrong factor \\(n\\) instead of \\(\\dfrac n2\\).",
-              "work": "Answer: C"
+              "explain": "Take the constant outside.",
+              "work": "\\(\\dfrac{n}{2}\\int x^{n-1}e^{2x}dx\\)"
+            },
+            {
+              "explain": "Recognise the previous integral.",
+              "work": "\\(I_{n}=\\dfrac12x^{n}e^{2x}-\\dfrac{n}{2}I_{n-1}\\)"
             }
           ],
           "keyPoints": [
@@ -19050,20 +19078,24 @@
           "hint": "The circle has centre \\(i\\) and radius 1 with its boundary included (solid). The wedge has its vertex at \\(-1+i\\) and its boundary excluded (open circles).",
           "steps": [
             {
-              "explain": "The curved part is a circle. Its centre is \\(i = (0,1)\\) and the radius is 1. The boundary is solid in the picture, so the inequality includes equality: \\(|z-i|\\le 1\\).",
+              "explain": "One region is a disc about i.",
               "work": "\\(|z-i|\\le1\\)"
             },
             {
-              "explain": "The straight edges meet at the point \\(-1+i\\), so the wedge uses \\(\\arg(z-(-1+i)) = \\arg(z+1-i)\\). The edges are at \\(\\pm\\dfrac{\\pi}{6}\\) and the boundary rays are dashed (excluded).",
+              "explain": "The other is a wedge from a point.",
+              "work": "\\(\\text{vertex }-1+i\\)"
+            },
+            {
+              "explain": "The rays make a sixth of pi with horizontal.",
               "work": "\\(-\\dfrac{\\pi}{6}<\\arg(z+1-i)<\\dfrac{\\pi}{6}\\)"
             },
             {
-              "explain": "The shaded region is the intersection of the two regions, so combine them with “and”.",
-              "work": "\\(|z-i|\\le1\\text{ and }-\\dfrac{\\pi}{6}<\\arg(z+1-i)<\\dfrac{\\pi}{6}\\)"
+              "explain": "The vertex lies on the circle edge.",
+              "work": "\\(|-1+i-i|=1\\)"
             },
             {
-              "explain": "Check the other options: A and B use the wrong centre or vertex, and A and C use strict/non-strict combinations that do not match the open and closed boundaries.",
-              "work": "Answer: D"
+              "explain": "The shaded part is their intersection.",
+              "work": "\\(\\text{disc and wedge}\\)"
             }
           ],
           "keyPoints": [
@@ -19100,20 +19132,24 @@
           "hint": "Look at the limit of v as t grows. Since v is positive for every t > 0, the displacement can only increase.",
           "steps": [
             {
-              "explain": "As \\(t\\to\\infty\\), \\(\\tan^{-1}t\\to\\dfrac{\\pi}{2}\\). So the velocity tends to the constant \\(\\dfrac{\\pi}{2}\\) m/s.",
-              "work": "\\(v\\to\\dfrac{\\pi}{2}\\text{ as }t\\to\\infty\\)"
+              "explain": "The velocity is an inverse tangent.",
+              "work": "\\(v=\\tan^{-1}t\\)"
             },
             {
-              "explain": "Velocity is always positive for \\(t>0\\) (since \\(\\tan^{-1}t>0\\)), so the displacement is strictly increasing.",
-              "work": "\\(v>0\\text{ for }t>0\\)"
+              "explain": "It tends to a half pi for large time.",
+              "work": "\\(v\\to\\dfrac{\\pi}{2}\\)"
             },
             {
-              "explain": "A velocity that stays positive means the particle keeps moving in the same direction. The displacement tends to infinity, so the particle moves further away.",
-              "work": "Displacement \\(x\\to\\infty\\)"
+              "explain": "The velocity is positive after the start.",
+              "work": "\\(v>0\\ \\text{for}\\ t>0\\)"
             },
             {
-              "explain": "Because displacement is strictly increasing from the origin, it can never come back to 0. Answer: it moves away at a near-constant speed and never returns.",
-              "work": "Answer: never returns to the origin."
+              "explain": "So the particle keeps moving forwards.",
+              "work": "\\(x\\to\\infty\\)"
+            },
+            {
+              "explain": "It never returns to the origin.",
+              "work": "\\(\\text{no return}\\)"
             }
           ],
           "timeLimit": 60,
@@ -19138,16 +19174,24 @@
           "hint": "Choose \\(u=\\tan^{-1}t\\) (its derivative is simpler) and \\(v'=1\\).",
           "steps": [
             {
-              "explain": "Set \\(u=\\tan^{-1}t\\), \\(v'=1\\). Then \\(u'=\\dfrac{1}{1+t^2}\\), \\(v=t\\).",
-              "work": "\\(u=\\tan^{-1}t,\\; v=t\\)"
+              "explain": "Choose u and dv for parts.",
+              "work": "\\(u=\\tan^{-1}t,\\quad dv=dt\\)"
             },
             {
-              "explain": "Integration by parts: \\(\\int\\tan^{-1}t\\,dt = t\\tan^{-1}t-\\int\\dfrac{t}{1+t^2}dt\\).",
-              "work": "\\(=t\\tan^{-1}t-\\int\\dfrac{t}{1+t^2}dt\\)"
+              "explain": "Find du and v.",
+              "work": "\\(du=\\dfrac{dt}{1+t^{2}},\\quad v=t\\)"
             },
             {
-              "explain": "Substitute \\(w=1+t^2\\), \\(dw=2t\\,dt\\): \\(\\int\\dfrac{t}{1+t^2}dt=\\dfrac12\\ln(1+t^2)\\). So the result is \\(t\\tan^{-1}t-\\dfrac12\\log_e(1+t^2)+C\\). Shown.",
-              "work": "<b>Shown.</b>"
+              "explain": "Apply the parts formula.",
+              "work": "\\(t\\tan^{-1}t-\\int\\dfrac{t}{1+t^{2}}dt\\)"
+            },
+            {
+              "explain": "Integrate with a logarithm.",
+              "work": "\\(\\int\\dfrac{t}{1+t^{2}}dt=\\dfrac12\\ln(1+t^{2})\\)"
+            },
+            {
+              "explain": "Combine the results.",
+              "work": "\\(t\\tan^{-1}t-\\dfrac12\\ln(1+t^{2})+C\\quad\\blacksquare\\)"
             }
           ],
           "timeLimit": 60,
@@ -19172,20 +19216,24 @@
           "hint": "Define \\(F(t)\\) as the difference, check \\(F(0)=0\\), and show \\(F\\) is increasing.",
           "steps": [
             {
-              "explain": "Let \\(F(t)=t\\tan^{-1}t-\\dfrac12\\log_e(1+t^2)\\). The inequality is \\(F(t)>0\\) for \\(t>0\\).",
-              "work": "\\(F(t)=t\\tan^{-1}t-\\dfrac12\\log_e(1+t^2)\\)"
+              "explain": "Define a difference function.",
+              "work": "\\(F(t)=t\\tan^{-1}t-\\dfrac12\\ln(1+t^{2})\\)"
             },
             {
-              "explain": "At \\(t=0\\): \\(F(0)=0-0=0\\).",
+              "explain": "Evaluate it at zero.",
               "work": "\\(F(0)=0\\)"
             },
             {
-              "explain": "Differentiate using part (i): \\(F'(t)=\\tan^{-1}t\\).",
-              "work": "\\(F\\'(t)=\\tan^{-1}t>0\\text{ for }t>0\\)"
+              "explain": "Differentiate using the product rule.",
+              "work": "\\(F'(t)=\\tan^{-1}t+\\dfrac{t}{1+t^{2}}-\\dfrac{t}{1+t^{2}}\\)"
             },
             {
-              "explain": "Since \\(F\\) is increasing from 0, \\(F(t)>0\\) for \\(t>0\\). So \\(t\\tan^{-1}t>\\dfrac12\\log_e(1+t^2)\\). Proof complete.",
-              "work": "<b>Shown.</b>"
+              "explain": "Simplify the derivative.",
+              "work": "\\(F'(t)=\\tan^{-1}t>0\\)"
+            },
+            {
+              "explain": "The function increases from zero, so it is positive.",
+              "work": "\\(F(t)>0\\quad\\blacksquare\\)"
             }
           ],
           "timeLimit": 60,
@@ -26830,20 +26878,24 @@
           "hint": "Use the reduction formula \\(I_n=\\dfrac{1}{n-1}-I_{n-2}\\) starting from \\(I_0=\\dfrac{\\pi}{4}\\).",
           "steps": [
             {
-              "explain": "Start with \\(I_0=\\int_0^1\\dfrac{1}{1+x^2}dx=\\left[\\tan^{-1}x\\right]_0^1=\\dfrac{\\pi}{4}\\).",
-              "work": "\\(I_0=\\dfrac{\\pi}{4}\\)"
+              "explain": "Start with the first integral.",
+              "work": "\\(I_{0}=\\dfrac{\\pi}{4}\\)"
             },
             {
-              "explain": "Use \\(I_n=\\dfrac{1}{n-1}-I_{n-2}\\) to get \\(I_2=1-\\dfrac{\\pi}{4}\\), \\(I_4=\\dfrac13-I_2=-\\dfrac23+\\dfrac{\\pi}{4}\\), \\(I_6=\\dfrac15-I_4=\\dfrac{13}{15}-\\dfrac{\\pi}{4}\\).",
-              "work": "\\(I_6=\\dfrac{13}{15}-\\dfrac{\\pi}{4}\\)"
+              "explain": "Apply the recurrence at two and four.",
+              "work": "\\(I_{2}=1-\\dfrac{\\pi}{4},\\quad I_{4}=\\dfrac13-1+\\dfrac{\\pi}{4}\\)"
             },
             {
-              "explain": "Continue: \\(I_8=\\dfrac17-I_6=-\\dfrac{76}{105}+\\dfrac{\\pi}{4}\\), then \\(I_{10}=\\dfrac19-I_8\\).",
-              "work": "\\(I_8=-\\dfrac{76}{105}+\\dfrac{\\pi}{4}\\)"
+              "explain": "Apply it at six.",
+              "work": "\\(I_{6}=\\dfrac15-I_{4}=\\dfrac{13}{15}-\\dfrac{\\pi}{4}\\)"
             },
             {
-              "explain": "Simplify: \\(I_{10}=\\dfrac19+\\dfrac{76}{105}-\\dfrac{\\pi}{4}=\\dfrac{263}{315}-\\dfrac{\\pi}{4}\\).",
-              "work": "\\(I_{10}=\\dfrac{263}{315}-\\dfrac{\\pi}{4}\\)"
+              "explain": "Apply it at eight.",
+              "work": "\\(I_{8}=\\dfrac17-I_{6}=-\\dfrac{76}{105}+\\dfrac{\\pi}{4}\\)"
+            },
+            {
+              "explain": "Apply it at ten.",
+              "work": "\\(I_{10}=\\dfrac19-I_{8}=\\dfrac{263}{315}-\\dfrac{\\pi}{4}\\)"
             }
           ],
           "timeLimit": 60,
@@ -26868,16 +26920,24 @@
           "hint": "Expand the brackets on the right-hand side.",
           "steps": [
             {
-              "explain": "Expand: \\(x^{n-2}(1+x^2)=x^{n-2}+x^{n}\\).",
-              "work": "\\(x^{n-2}(1+x^2)=x^{n-2}+x^n\\)"
+              "explain": "Expand the right side of the identity.",
+              "work": "\\(x^{n-2}(1+x^{2})-x^{n-2}\\)"
             },
             {
-              "explain": "Subtract \\(x^{n-2}\\): \\(x^{n-2}+x^n-x^{n-2}=x^n\\).",
-              "work": "\\(=x^n\\)"
+              "explain": "Multiply out the bracket.",
+              "work": "\\(x^{n-2}+x^{n}-x^{n-2}\\)"
             },
             {
-              "explain": "This equals the left-hand side, so the identity holds. Shown.",
-              "work": "<b>Shown.</b>"
+              "explain": "Cancel the matching terms.",
+              "work": "\\(x^{n}\\)"
+            },
+            {
+              "explain": "This equals the left side.",
+              "work": "\\(x^{n}=x^{n-2}(1+x^{2})-x^{n-2}\\)"
+            },
+            {
+              "explain": "The identity is proved.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "timeLimit": 60,
@@ -26902,16 +26962,24 @@
           "hint": "Substitute part (i) into the integral, then split it into two integrals.",
           "steps": [
             {
-              "explain": "Substitute: \\(I_n=\\int_0^1\\dfrac{x^{n-2}(1+x^2)-x^{n-2}}{1+x^2}dx\\).",
-              "work": "\\(I_n=\\int_0^1\\dfrac{x^{n-2}(1+x^2)-x^{n-2}}{1+x^2}dx\\)"
+              "explain": "Substitute the identity into the integral.",
+              "work": "\\(I_{n}=\\int_{0}^{1}\\dfrac{x^{n-2}(1+x^{2})-x^{n-2}}{1+x^{2}}dx\\)"
             },
             {
-              "explain": "Cancel the \\((1+x^2)\\) in the first term: \\(I_n=\\int_0^1x^{n-2}dx-\\int_0^1\\dfrac{x^{n-2}}{1+x^2}dx\\).",
-              "work": "\\(=\\int_0^1x^{n-2}dx-I_{n-2}\\)"
+              "explain": "Split the fraction into two parts.",
+              "work": "\\(\\int_{0}^{1}x^{n-2}dx-\\int_{0}^{1}\\dfrac{x^{n-2}}{1+x^{2}}dx\\)"
             },
             {
-              "explain": "Evaluate: \\(\\int_0^1x^{n-2}dx=\\left[\\dfrac{x^{n-1}}{n-1}\\right]_0^1=\\dfrac{1}{n-1}\\). So \\(I_n=\\dfrac{1}{n-1}-I_{n-2}\\). Shown.",
-              "work": "<b>Shown.</b>"
+              "explain": "Integrate the first part.",
+              "work": "\\(\\dfrac{1}{n-1}\\)"
+            },
+            {
+              "explain": "Recognise the second part.",
+              "work": "\\(I_{n-2}\\)"
+            },
+            {
+              "explain": "Combine the two results.",
+              "work": "\\(I_{n}=\\dfrac{1}{n-1}-I_{n-2}\\quad\\blacksquare\\)"
             }
           ],
           "timeLimit": 60,

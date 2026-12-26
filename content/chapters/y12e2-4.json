@@ -531,20 +531,24 @@
           "hint": "The midpoint is the point halfway along the segment: \\(\\lambda = 0.5\\) in \\(\\underset{\\sim}{r}=\\underset{\\sim}{a}+\\lambda\\underset{\\sim}{b}\\).",
           "steps": [
             {
-              "explain": "Use the vector equation from part (i): \\(\\underset{\\sim}{r}=\\begin{pmatrix}1\\\\-1\\\\ 3\\end{pmatrix}+\\lambda\\begin{pmatrix}-1\\\\ 6\\\\ 5\\end{pmatrix}\\).",
-              "work": "\\(r=(1,-1,3)+\\lambda(-1,6,5)\\)"
+              "explain": "The midpoint averages the two points.",
+              "work": "\\(M=\\dfrac{A+B}{2}\\)"
             },
             {
-              "explain": "The midpoint is halfway along AB, so \\(\\lambda = 0.5\\).",
-              "work": "\\(\\lambda=0.5\\)"
+              "explain": "Add the coordinates.",
+              "work": "\\(A+B=(1,4,11)\\)"
             },
             {
-              "explain": "Substitute \\(\\lambda = 0.5\\): \\(\\underset{\\sim}{r}=\\begin{pmatrix}1\\\\-1\\\\ 3\\end{pmatrix}+0.5\\begin{pmatrix}-1\\\\ 6\\\\ 5\\end{pmatrix}=\\begin{pmatrix}0.5\\\\ 2\\\\ 5.5\\end{pmatrix}\\).",
-              "work": "\\(M=(0.5,\\;2,\\;5.5)\\)"
+              "explain": "Halve each coordinate.",
+              "work": "\\(M=(0.5,\\ 2,\\ 5.5)\\)"
             },
             {
-              "explain": "Check: the midpoint is the average of A and B: \\(\\dfrac{1+0}{2}=0.5\\), \\(\\dfrac{-1+5}{2}=2\\), \\(\\dfrac{3+8}{2}=5.5\\). Answer: \\(M(0.5,2,5.5)\\).",
-              "work": "Answer: \\(M(0.5,\\,2,\\,5.5)\\)"
+              "explain": "Check with parameter one half.",
+              "work": "\\((1,-1,3)+\\dfrac12(-1,6,5)\\)"
+            },
+            {
+              "explain": "This gives the same point.",
+              "work": "\\((0.5,\\ 2,\\ 5.5)\\ \\checkmark\\)"
             }
           ],
           "keyPoints": [
@@ -581,20 +585,24 @@
           "hint": "For internal division in the ratio \\(m:n\\), \\(\\lambda = \\dfrac{m}{m+n}\\). Here \\(m=3\\) and \\(n=2\\).",
           "steps": [
             {
-              "explain": "Identify the ratio. P divides AB internally in the ratio 3:2, so the part from A to P is 3 parts and the whole segment is 5 parts.",
-              "work": "\\(\\lambda=\\dfrac{m}{m+n}=\\dfrac{3}{5}\\)"
+              "explain": "The ratio three to two gives the parameter.",
+              "work": "\\(\\lambda=\\dfrac{3}{3+2}=\\dfrac35\\)"
             },
             {
-              "explain": "Substitute \\(\\lambda = \\dfrac35\\) into the line equation.",
-              "work": "\\(r=(1,-1,3)+\\dfrac35(-1,6,5)\\)"
+              "explain": "Substitute into the line equation.",
+              "work": "\\(P=(1,-1,3)+\\dfrac35(-1,6,5)\\)"
             },
             {
-              "explain": "Multiply: \\(\\dfrac35(-1,6,5)=(-0.6,\\,3.6,\\,3)\\). Add to A.",
-              "work": "\\(r=(1-0.6,\\;-1+3.6,\\;3+3)=(0.4,\\;2.6,\\;6)\\)"
+              "explain": "Multiply the direction by the parameter.",
+              "work": "\\(\\dfrac35(-1,6,5)=(-0.6,3.6,3)\\)"
             },
             {
-              "explain": "Check: \\(\\lambda = 0.5\\) gave the midpoint, and \\(\\lambda=0.6\\) should be closer to B (which is at \\(\\lambda = 1\\)). The point \\((0.4, 2.6, 6)\\) is 60% of the way from A to B.",
-              "work": "Answer: \\(P(0.4,\\,2.6,\\,6)\\)"
+              "explain": "Add to the point A.",
+              "work": "\\((1-0.6,\\ -1+3.6,\\ 3+3)\\)"
+            },
+            {
+              "explain": "State the point.",
+              "work": "\\(P(0.4,\\ 2.6,\\ 6)\\)"
             }
           ],
           "keyPoints": [
@@ -625,16 +633,24 @@
           "hint": "Find the direction vector \\(\\vec{AB}\\) first, then use A as the point on the line.",
           "steps": [
             {
-              "explain": "Direction vector: \\(\\vec{AB}=\\underset{\\sim}{b}-\\underset{\\sim}{a}=(0,5,8)-(1,-1,3)=(-1,6,5)\\).",
-              "work": "\\(\\vec{AB}=(-1,6,5)\\)"
+              "explain": "Find the direction from A to B.",
+              "work": "\\(\\overrightarrow{AB}=B-A\\)"
             },
             {
-              "explain": "A point on the line is A itself, with position vector \\((1,-1,3)\\).",
+              "explain": "Subtract the coordinates.",
+              "work": "\\((0-1,\\ 5-(-1),\\ 8-3)=(-1,6,5)\\)"
+            },
+            {
+              "explain": "Use point A as the position vector.",
               "work": "\\(\\underset{\\sim}{a}=(1,-1,3)\\)"
             },
             {
-              "explain": "Combine: \\(\\underset{\\sim}{r}=\\underset{\\sim}{a}+\\lambda\\vec{AB}=\\begin{pmatrix}1\\\\-1\\\\ 3\\end{pmatrix}+\\lambda\\begin{pmatrix}-1\\\\ 6\\\\ 5\\end{pmatrix}\\). Shown.",
-              "work": "<b>Shown.</b>"
+              "explain": "Write the general line form.",
+              "work": "\\(\\underset{\\sim}{r}=\\underset{\\sim}{a}+\\lambda\\overrightarrow{AB}\\)"
+            },
+            {
+              "explain": "Substitute both vectors.",
+              "work": "\\(\\underset{\\sim}{r}=(1,-1,3)+\\lambda(-1,6,5)\\quad\\blacksquare\\)"
             }
           ],
           "timeLimit": 60,
@@ -18800,20 +18816,24 @@
           "hint": "The xz projection drops the y-coordinate. So keep \\(x = \\cos t\\) and \\(z = t\\), and eliminate t.",
           "steps": [
             {
-              "explain": "The three components are \\(x = \\cos t\\), \\(y = \\sin t\\), \\(z = t\\). The projection onto the xz plane keeps x and z and drops y.",
-              "work": "\\(x=\\cos t,\\qquad z=t\\)"
+              "explain": "Read off each coordinate of the curve.",
+              "work": "\\(x=\\cos t,\\quad y=\\sin t,\\quad z=t\\)"
             },
             {
-              "explain": "Substitute \\(t = z\\) into the x equation to get a relation between x and z.",
-              "work": "\\(x=\\cos z,\\qquad 0\\le z\\le2\\pi\\)"
+              "explain": "The xz projection drops the y value.",
+              "work": "\\((x,z)=(\\cos t,\\ t)\\)"
             },
             {
-              "explain": "Describe the curve: at \\(z=0\\) it is at \\(x=1\\). As z increases the curve moves left to \\(x=-1\\) at \\(z=\\pi\\) and back to \\(x=1\\) at \\(z=2\\pi\\). The z-axis is vertical in the picture.",
-              "work": "Starts at (1, 0), a wave in x against z."
+              "explain": "Replace t by z.",
+              "work": "\\(x=\\cos z\\)"
             },
             {
-              "explain": "Check the options: A is a circle (not a projection of this curve). B and D are graphs of z against x, which is the wrong way round. Only C matches \\(x = \\cos z\\).",
-              "work": "Answer: C"
+              "explain": "State the range of z.",
+              "work": "\\(0\\le z\\le2\\pi\\)"
+            },
+            {
+              "explain": "The starting point is at z zero.",
+              "work": "\\((x,z)=(1,0)\\)"
             }
           ],
           "keyPoints": [
@@ -20451,20 +20471,24 @@
           "hint": "Two vectors are perpendicular when their dot product is zero.",
           "steps": [
             {
-              "explain": "Perpendicular vectors have dot product zero: \\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=0\\).",
-              "work": "\\(a\\cdot b=0\\)"
+              "explain": "Perpendicular vectors have zero scalar product.",
+              "work": "\\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=0\\)"
             },
             {
-              "explain": "Multiply matching components and add.",
-              "work": "\\(1.2\\times6+0\\times0+k\\times(-10)=0\\)"
+              "explain": "Multiply the matching components.",
+              "work": "\\(1.2\\times6+0\\times0+k(-10)=0\\)"
             },
             {
-              "explain": "Simplify: \\(7.2 - 10k = 0\\), so \\(k = \\dfrac{7.2}{10} = \\dfrac{18}{25}\\).",
+              "explain": "Simplify the first product.",
+              "work": "\\(7.2-10k=0\\)"
+            },
+            {
+              "explain": "Solve for k.",
+              "work": "\\(k=0.72\\)"
+            },
+            {
+              "explain": "Write as a fraction.",
               "work": "\\(k=\\dfrac{18}{25}\\)"
-            },
-            {
-              "explain": "Check the signs: \\(-10k\\) must cancel \\(+7.2\\), so \\(k\\) is positive. Options A and B have the wrong size, C has the wrong sign.",
-              "work": "Answer: D"
             }
           ],
           "keyPoints": [
@@ -20501,20 +20525,24 @@
           "hint": "Projection onto the xy plane sets the z-component to 0. Then divide by the length to get a unit vector.",
           "steps": [
             {
-              "explain": "Projecting onto the xy plane keeps x and y and sets z to 0. So the projection of \\((2,3,1)\\) is \\(\\underset{\\sim}{u}=(2,3,0)\\).",
-              "work": "\\(\\underset{\\sim}{u}=\\begin{pmatrix}2\\\\ 3\\\\ 0\\end{pmatrix}\\)"
+              "explain": "Projecting onto the xy plane removes z.",
+              "work": "\\(\\underset{\\sim}{u}=(2,3,0)\\)"
             },
             {
-              "explain": "Find the length: \\(|\\underset{\\sim}{u}|=\\sqrt{2^2+3^2+0^2}=\\sqrt{13}\\).",
-              "work": "\\(|u|=\\sqrt{13}\\)"
+              "explain": "Find the length of this vector.",
+              "work": "\\(|\\underset{\\sim}{u}|=\\sqrt{4+9}\\)"
             },
             {
-              "explain": "Divide by the length to make a unit vector: \\(\\hat u=\\dfrac{1}{\\sqrt{13}}(2,3,0)\\).",
-              "work": "\\(\\hat u=\\dfrac{1}{\\sqrt{13}}\\begin{pmatrix}2\\\\ 3\\\\ 0\\end{pmatrix}\\)"
+              "explain": "Simplify the root.",
+              "work": "\\(\\sqrt{13}\\)"
             },
             {
-              "explain": "Check: the length is \\(\\sqrt{\\dfrac{4}{13}+\\dfrac{9}{13}}=1\\) \\(\\checkmark\\). Common mistakes: keeping the z-component, or swapping x and y.",
-              "work": "Answer: \\(\\dfrac{1}{\\sqrt{13}}\\begin{pmatrix}2\\\\ 3\\\\ 0\\end{pmatrix}\\)"
+              "explain": "Divide by the length.",
+              "work": "\\(\\hat u=\\dfrac{\\underset{\\sim}{u}}{|\\underset{\\sim}{u}|}\\)"
+            },
+            {
+              "explain": "State the unit vector.",
+              "work": "\\(\\dfrac{1}{\\sqrt{13}}(2,3,0)\\)"
             }
           ],
           "timeLimit": 60,
@@ -28886,20 +28914,24 @@
           "hint": "Write each vector as (end point) − (start point). Compare the components.",
           "steps": [
             {
-              "explain": "Find \\(\\vec{AB}=\\underset{\\sim}{b}-\\underset{\\sim}{a}=(-1,-3,-5)-(-3,2,6)=(2,-5,-11)\\).",
-              "work": "\\(\\vec{AB}=(2,-5,-11)\\)"
+              "explain": "Find the vector from A to B.",
+              "work": "\\(\\overrightarrow{AB}=(-1+3,\\,-3-2,\\,-5-6)=(2,-5,-11)\\)"
             },
             {
-              "explain": "Find \\(\\vec{DC}=C-D=(7,-1,-4)-(5,4,7)=(2,-5,-11)\\). So \\(\\vec{AB}=\\vec{DC}\\).",
-              "work": "\\(\\vec{DC}=(2,-5,-11)=\\vec{AB}\\)"
+              "explain": "Find the vector from D to C.",
+              "work": "\\(\\overrightarrow{DC}=(7-5,\\,-1-4,\\,-4-7)=(2,-5,-11)\\)"
             },
             {
-              "explain": "Find \\(\\vec{AD}=D-A=(8,2,1)\\) and \\(\\vec{BC}=C-B=(8,2,1)\\). So \\(\\vec{AD}=\\vec{BC}\\).",
-              "work": "\\(\\vec{AD}=(8,2,1)=\\vec{BC}\\)"
+              "explain": "Find the vector from A to D.",
+              "work": "\\(\\overrightarrow{AD}=(8,2,1)\\)"
             },
             {
-              "explain": "Equal vectors mean equal length and parallel direction. Opposite sides are parallel and equal, so ABCD is a parallelogram.",
-              "work": "<b>ABCD is a parallelogram.</b>"
+              "explain": "Find the vector from B to C.",
+              "work": "\\(\\overrightarrow{BC}=(8,2,1)\\)"
+            },
+            {
+              "explain": "Both pairs of opposite sides are equal.",
+              "work": "\\(ABCD\\ \\text{is a parallelogram}\\quad\\blacksquare\\)"
             }
           ],
           "timeLimit": 60,
@@ -28930,20 +28962,24 @@
           "hint": "The diagonals of a parallelogram bisect each other, so \\(X\\) is the midpoint of AC (or BD).",
           "steps": [
             {
-              "explain": "Diagonals of a parallelogram bisect each other, so \\(X\\) is the midpoint of \\(AC\\).",
+              "explain": "The diagonals bisect each other.",
               "work": "\\(X=\\dfrac12(A+C)\\)"
             },
             {
-              "explain": "Add the coordinates of A and C: \\(A+C=(-3+7,\\;2-1,\\;6-4)=(4,\\;1,\\;2)\\).",
+              "explain": "Add the coordinates of A and C.",
               "work": "\\(A+C=(4,1,2)\\)"
             },
             {
-              "explain": "Halve: \\(X=(2,\\;0.5,\\;1)\\).",
-              "work": "\\(X=(2,\\,0.5,\\,1)\\)"
+              "explain": "Halve each coordinate.",
+              "work": "\\(X=(2,0.5,1)\\)"
             },
             {
-              "explain": "Check with BD: \\(\\dfrac12(B+D)=\\dfrac12(4,1,2)=(2,0.5,1)\\), the same point.",
-              "work": "Answer: \\(X(2,\\,0.5,\\,1)\\)"
+              "explain": "Check with B and D.",
+              "work": "\\(\\dfrac12(B+D)=(2,0.5,1)\\)"
+            },
+            {
+              "explain": "Both midpoints agree.",
+              "work": "\\(X(2,0.5,1)\\)"
             }
           ],
           "timeLimit": 60,
@@ -34051,20 +34087,24 @@
           "hint": "A sphere with centre \\((a,b,c)\\) and radius r is \\((x-a)^2+(y-b)^2+(z-c)^2=r^2\\). Expand it and compare.",
           "steps": [
             {
-              "explain": "Write the standard sphere equation with centre \\((1,2,-2)\\) and radius 3.",
-              "work": "\\((x-1)^2+(y-2)^2+(z+2)^2=3^2\\)"
+              "explain": "Use the standard sphere equation.",
+              "work": "\\((x-1)^{2}+(y-2)^{2}+(z+2)^{2}=3^{2}\\)"
             },
             {
-              "explain": "Expand each bracket. \\((x-1)^2 = x^2 - 2x + 1\\), \\((y-2)^2 = y^2 - 4y + 4\\), \\((z+2)^2 = z^2 + 4z + 4\\).",
-              "work": "\\(x^2-2x+1+y^2-4y+4+z^2+4z+4=9\\)"
+              "explain": "Expand the first square.",
+              "work": "\\(x^{2}-2x+1\\)"
             },
             {
-              "explain": "Collect the constants: \\(1 + 4 + 4 = 9\\). Subtract 9 from both sides.",
-              "work": "\\(x^2-2x+y^2-4y+z^2+4z=0\\)"
+              "explain": "Expand the other squares.",
+              "work": "\\(y^{2}-4y+4+z^{2}+4z+4\\)"
             },
             {
-              "explain": "This matches option A. Options C and D use vector moduli with the wrong centre or radius (D has radius 9). Option B has the wrong signs on the linear terms.",
-              "work": "Answer: A"
+              "explain": "Combine the constants.",
+              "work": "\\(1+4+4=9\\)"
+            },
+            {
+              "explain": "Cancel nine on both sides.",
+              "work": "\\(x^{2}-2x+y^{2}-4y+z^{2}+4z=0\\)"
             }
           ],
           "keyPoints": [
@@ -34105,16 +34145,24 @@
               "hint": "Take two opposite corners of the cube and find the distance between them.",
               "steps": [
                 {
-                  "explain": "Place the cube with one corner at the origin. The opposite corner is then \\((a,a,a)\\), and the segment joining them is the longest diagonal.",
-                  "work": "\\((0,0,0)\\text{ to }(a,a,a)\\)"
+                  "explain": "Place one corner at the origin.",
+                  "work": "\\((0,0,0)\\)"
                 },
                 {
-                  "explain": "Use the distance formula in three dimensions.",
-                  "work": "\\(\\sqrt{(a-0)^2+(a-0)^2+(a-0)^2}=\\sqrt{3a^2}\\)"
+                  "explain": "The opposite corner is at distance a on each axis.",
+                  "work": "\\((a,a,a)\\)"
                 },
                 {
-                  "explain": "Simplify, using \\(a>0\\).",
-                  "work": "\\(\\sqrt{3a^2}=\\sqrt{3}\\,a\\)"
+                  "explain": "Use the distance formula.",
+                  "work": "\\(d=\\sqrt{a^{2}+a^{2}+a^{2}}\\)"
+                },
+                {
+                  "explain": "Add the squares.",
+                  "work": "\\(\\sqrt{3a^{2}}\\)"
+                },
+                {
+                  "explain": "Take out a.",
+                  "work": "\\(d=\\sqrt3a\\quad\\blacksquare\\)"
                 }
               ],
               "timeLimit": 60,
@@ -34145,16 +34193,24 @@
               "hint": "The longest diagonal of the cube is a diameter of the sphere, which has length 2.",
               "steps": [
                 {
-                  "explain": "The longest diagonal of the cube passes through the centre \\(O\\) and joins two points on the sphere, so it is a diameter of the unit sphere.",
-                  "work": "\\(\\text{diagonal}=2\\times1=2\\)"
+                  "explain": "All vertices lie on the unit sphere.",
+                  "work": "\\(\\text{diameter}=2\\)"
                 },
                 {
-                  "explain": "From part (i), the longest diagonal is \\(\\sqrt{3}\\,a\\).",
-                  "work": "\\(\\sqrt{3}\\,a=2\\)"
+                  "explain": "The longest diagonal is a diameter.",
+                  "work": "\\(d=2\\)"
                 },
                 {
-                  "explain": "Divide both sides by \\(\\sqrt{3}\\).",
-                  "work": "\\(a=\\dfrac{2}{\\sqrt{3}}\\)"
+                  "explain": "Use the result of part one.",
+                  "work": "\\(\\sqrt3a=2\\)"
+                },
+                {
+                  "explain": "Solve for a.",
+                  "work": "\\(a=\\dfrac{2}{\\sqrt3}\\)"
+                },
+                {
+                  "explain": "State the side length.",
+                  "work": "\\(\\dfrac{2}{\\sqrt3}\\)"
                 }
               ],
               "timeLimit": 60,
@@ -34185,24 +34241,24 @@
               "hint": "Each pyramid has a square base of side \\(a\\) and height \\(\\dfrac{a}{2}\\).",
               "steps": [
                 {
-                  "explain": "Each pyramid has the square face of the cube as its base and its apex at the centre \\(O\\), so its height is half the side length.",
-                  "work": "\\(\\text{base area}=a^2,\\quad h=\\dfrac{a}{2}\\)"
+                  "explain": "Each pyramid has a square base and apex O.",
+                  "work": "\\(\\text{base}=a^{2},\\quad h=\\dfrac{a}{2}\\)"
                 },
                 {
                   "explain": "Find the volume of one pyramid.",
-                  "work": "\\(V=\\dfrac{1}{3}\\times a^2\\times\\dfrac{a}{2}=\\dfrac{a^3}{6}\\)"
+                  "work": "\\(V=\\dfrac13a^{2}\\times\\dfrac{a}{2}=\\dfrac{a^{3}}{6}\\)"
                 },
                 {
-                  "explain": "Double it for the two pyramids.",
-                  "work": "\\(2\\times\\dfrac{a^3}{6}=\\dfrac{a^3}{3}\\)"
+                  "explain": "Double it for two pyramids.",
+                  "work": "\\(\\dfrac{a^{3}}{3}\\)"
                 },
                 {
-                  "explain": "Substitute \\(a=\\dfrac{2}{\\sqrt{3}}\\).",
-                  "work": "\\(a^3=\\dfrac{8}{3\\sqrt{3}}=\\dfrac{8\\sqrt{3}}{9}\\)"
+                  "explain": "Cube the side length.",
+                  "work": "\\(a^{3}=\\dfrac{8}{3\\sqrt3}\\)"
                 },
                 {
-                  "explain": "Divide by 3.",
-                  "work": "\\(\\dfrac{a^3}{3}=\\dfrac{8\\sqrt{3}}{27}\\)"
+                  "explain": "Divide by three and rationalise.",
+                  "work": "\\(\\dfrac{a^{3}}{3}=\\dfrac{8\\sqrt3}{27}\\)"
                 }
               ],
               "timeLimit": 60,
@@ -34233,20 +34289,24 @@
               "hint": "Write the coordinates of \\(A\\) and \\(C\\) in terms of \\(a\\), then take the dot product.",
               "steps": [
                 {
-                  "explain": "The centre of the cube is the origin, so each vertex is \\(\\dfrac{a}{2}\\) from each coordinate plane. Read the signs from the diagram.",
+                  "explain": "Use coordinates with the centre at O.",
                   "work": "\\(A\\left(-\\dfrac{a}{2},\\dfrac{a}{2},\\dfrac{a}{2}\\right),\\quad C\\left(\\dfrac{a}{2},-\\dfrac{a}{2},\\dfrac{a}{2}\\right)\\)"
                 },
                 {
-                  "explain": "Take the dot product.",
-                  "work": "\\(\\overrightarrow{OA}\\cdot\\overrightarrow{OC}=\\left(-\\dfrac{a}{2}\\right)\\left(\\dfrac{a}{2}\\right)+\\left(\\dfrac{a}{2}\\right)\\left(-\\dfrac{a}{2}\\right)+\\left(\\dfrac{a}{2}\\right)\\left(\\dfrac{a}{2}\\right)\\)"
+                  "explain": "Multiply matching components.",
+                  "work": "\\(-\\dfrac{a^{2}}{4}-\\dfrac{a^{2}}{4}+\\dfrac{a^{2}}{4}\\)"
                 },
                 {
-                  "explain": "Simplify.",
-                  "work": "\\(=-\\dfrac{a^2}{4}-\\dfrac{a^2}{4}+\\dfrac{a^2}{4}=-\\dfrac{a^2}{4}\\)"
+                  "explain": "Add the three terms.",
+                  "work": "\\(\\overrightarrow{OA}\\cdot\\overrightarrow{OC}=-\\dfrac{a^{2}}{4}\\)"
                 },
                 {
-                  "explain": "Substitute \\(a^2=\\dfrac{4}{3}\\).",
-                  "work": "\\(-\\dfrac{1}{4}\\times\\dfrac{4}{3}=-\\dfrac{1}{3}\\)"
+                  "explain": "Substitute the square of a.",
+                  "work": "\\(a^{2}=\\dfrac43\\)"
+                },
+                {
+                  "explain": "Simplify the value.",
+                  "work": "\\(-\\dfrac14\\times\\dfrac43=-\\dfrac13\\)"
                 }
               ],
               "timeLimit": 60,
