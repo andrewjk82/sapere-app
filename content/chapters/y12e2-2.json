@@ -2319,20 +2319,24 @@
           "hint": "Negating \\(\\forall n,\\ (P\\Rightarrow Q)\\): swap \\(\\forall\\) to \\(\\exists\\), and negate the implication using \\(\\neg(P\\Rightarrow Q)\\equiv P\\wedge\\neg Q\\) (\\(P\\) is TRUE while \\(Q\\) is FALSE).",
           "steps": [
             {
-              "explain": "Write the statement in symbols: \\(P\\) is \\(n=4m+3\\), \\(Q\\) is \\(n\\) can be written as a sum of two squares.",
-              "work": "\\(\\forall n\\in\\mathbb{Z}:\\ (P\\Rightarrow Q)\\)"
+              "explain": "Split the statement into its quantifier and its two parts.",
+              "work": "\\(\\begin{aligned}\\forall n\\in\\mathbb{Z}:\\ P\\Rightarrow Q\\\\ P:\\ n=4m+3\\\\ Q:\\ n\\ \\text{is a sum of two squares}\\end{aligned}\\)"
             },
             {
-              "explain": "Negate the quantifier: \\(\\neg(\\forall n)\\) becomes \\(\\exists n\\) (there is at least one counterexample).",
-              "work": ""
+              "explain": "Negating for all gives there exists, because one bad case is enough.",
+              "work": "\\(\\neg(\\forall n)\\ \\equiv\\ \\exists n\\)"
             },
             {
-              "explain": "Negate the implication. \\(P\\Rightarrow Q\\) is only false when \\(P\\) is true and \\(Q\\) is false, so \\(\\neg(P\\Rightarrow Q)\\equiv P\\wedge\\neg Q\\).",
-              "work": "\\(\\neg\\bigl(\\forall n,\\ P\\Rightarrow Q\\bigr)\\equiv\\exists n,\\ P\\wedge\\neg Q\\)"
+              "explain": "An if then statement is false only when the first part is true and the second false.",
+              "work": "\\(\\neg(P\\Rightarrow Q)\\ \\equiv\\ P\\wedge\\neg Q\\)"
             },
             {
-              "explain": "Put it back into words: there exists an integer \\(n=4m+3\\) that CANNOT be written as a sum of two square integers.",
-              "work": ""
+              "explain": "Combine the two negation rules into one statement in symbols.",
+              "work": "\\(\\exists n\\in\\mathbb{Z}:\\ P\\wedge\\neg Q\\)"
+            },
+            {
+              "explain": "Write the symbols back into words to get the answer.",
+              "work": "\\(\\exists n,\\ n=4m+3\\ \\text{and}\\ n\\ \\text{is not a sum of two squares}\\)"
             },
             {
               "explain": "Why not the others: A and C keep \\(\\forall\\), so they do not negate the quantifier (C also says every such \\(n\\) fails, which is stronger than needed). D chooses \\(n\\neq4m+3\\), i.e. it negates the hypothesis \\(P\\) instead of keeping it true, and keeps \\(Q\\) positive.",
@@ -7260,20 +7264,28 @@
           "hint": "To disprove ‘ANY multiple’ you need ONE multiple that fails. Take the smallest perfect number \\(6\\) and test its multiples \\(12,18,\\dots\\)",
           "steps": [
             {
-              "explain": "Check \\(6\\) is a perfect number: \\(1+2+3=6\\) ✓.",
-              "work": ""
+              "explain": "Choose a known perfect number to test the conjecture.",
+              "work": "\\(p=6\\)"
             },
             {
-              "explain": "Take the multiple \\(12=2\\times6\\). Its positive factors excluding \\(12\\) itself are \\(1,2,3,4,6\\).",
-              "work": "\\(\\begin{aligned}1+2+3+4+6&=16\\end{aligned}\\)"
+              "explain": "Confirm that it is perfect by adding its proper factors.",
+              "work": "\\(1+2+3=6\\ \\checkmark\\)"
             },
             {
-              "explain": "Compare: \\(16\\neq12\\) (in fact \\(16>12\\)), so \\(12\\) is NOT a perfect number.",
-              "work": ""
+              "explain": "Take a multiple of this number.",
+              "work": "\\(2\\times 6=12\\)"
             },
             {
-              "explain": "So \\(12\\) is a multiple of the perfect number \\(6\\) but is not perfect. One counterexample is enough to disprove the conjecture. ✓",
-              "work": ""
+              "explain": "List the proper factors of the multiple and add them.",
+              "work": "\\(1+2+3+4+6=16\\)"
+            },
+            {
+              "explain": "The sum is not equal to the number, so it is not perfect.",
+              "work": "\\(16\\ne 12\\)"
+            },
+            {
+              "explain": "One counterexample is enough to disprove the statement.",
+              "work": "\\(\\text{the conjecture is false}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -7300,28 +7312,32 @@
           "hint": "Use PROOF BY CONTRADICTION. Assume a multiple \\(kp\\) (\\(k\\ge2\\)) is perfect. Every factor of \\(p\\) times \\(k\\) is a factor of \\(kp\\), and so is \\(1\\). Add them up and compare with \\(kp\\).",
           "steps": [
             {
-              "explain": "Let \\(p\\) be perfect with proper factors \\(f_{1}=1,f_{2},\\dots,f_{n}\\). Perfect means \\(p=f_{1}+f_{2}+\\dots+f_{n}\\).",
-              "work": ""
+              "explain": "Let the number be perfect and list its proper factors.",
+              "work": "\\(p=f_{1}+f_{2}+\\cdots+f_{n},\\qquad f_{1}=1\\)"
             },
             {
-              "explain": "Let \\(k\\ge2\\) be an integer and ASSUME \\(kp\\) is perfect (for contradiction). Multiply the sum by \\(k\\).",
-              "work": "\\(\\begin{aligned}kp&=kf_{1}+kf_{2}+\\dots+kf_{n}\\end{aligned}\\)"
+              "explain": "Assume for contradiction that some larger multiple is also perfect.",
+              "work": "\\(kp\\ \\text{perfect},\\quad k\\ge 2\\)"
             },
             {
-              "explain": "Each \\(kf_{i}\\) is a factor of \\(kp\\) (smaller than \\(kp\\)). Also \\(1\\) is a factor of \\(kp\\), and \\(1\\) is NOT one of the \\(kf_{i}\\) because \\(kf_{i}\\ge k\\ge2\\).",
-              "work": ""
+              "explain": "Multiply the sum for the first number by the multiplier.",
+              "work": "\\(kp=kf_{1}+kf_{2}+\\cdots+kf_{n}\\)"
             },
             {
-              "explain": "So the sum of the factors of \\(kp\\) excluding \\(kp\\) is at least the \\(kf_{i}\\) PLUS the extra factor \\(1\\).",
-              "work": "\\(\\begin{aligned}1+kf_{1}+kf_{2}+\\dots+kf_{n}&=1+kp>kp\\end{aligned}\\)"
+              "explain": "Each of these terms is a proper factor of the multiple.",
+              "work": "\\(kf_{i}\\mid kp,\\qquad kf_{i}<kp\\)"
             },
             {
-              "explain": "But a perfect number equals the sum of its proper factors, so \\(kp\\) would equal a sum that is greater than \\(kp\\). This is a contradiction.",
-              "work": ""
+              "explain": "The number one is also a factor, and it is not among those terms.",
+              "work": "\\(kf_{i}\\ge k\\ge 2\\)"
             },
             {
-              "explain": "Hence no multiple \\(kp\\) (\\(k\\ge2\\)) of a perfect number is perfect. ✓",
-              "work": ""
+              "explain": "So the sum of all proper factors is larger than the multiple itself.",
+              "work": "\\(\\text{sum}\\ge 1+kf_{1}+\\cdots+kf_{n}=1+kp>kp\\)"
+            },
+            {
+              "explain": "This contradicts the definition, so no such multiple is perfect.",
+              "work": "\\(\\text{no multiple of }p\\text{ is perfect}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -10314,20 +10330,30 @@
           "hint": "The contrapositive of \\(P\\Rightarrow Q\\) is \\(\\neg Q\\Rightarrow\\neg P\\): swap the two parts AND negate both. Here \\(P\\) is \\(x^{2}=16\\) and \\(Q\\) is \\(x=\\pm4\\).",
           "steps": [
             {
-              "explain": "Identify \\(P\\) and \\(Q\\) in \\(P\\Rightarrow Q\\).",
-              "work": "\\(\\begin{aligned}P&:\\ x^{2}=16\\\\ Q&:\\ x=\\pm4\\end{aligned}\\)"
+              "explain": "Name the two parts of the statement, one before and one after the arrow.",
+              "work": "\\(\\begin{aligned}P:\\ x^{2}=16\\\\ Q:\\ x=\\pm 4\\end{aligned}\\)"
             },
             {
-              "explain": "Negate each statement.",
-              "work": "\\(\\begin{aligned}\\neg P&:\\ x^{2}\\neq16\\\\ \\neg Q&:\\ x\\neq\\pm4\\end{aligned}\\)"
+              "explain": "Negate each part by changing equals into not equals.",
+              "work": "\\(\\begin{aligned}\\neg P:\\ x^{2}\\ne 16\\\\ \\neg Q:\\ x\\ne\\pm 4\\end{aligned}\\)"
             },
             {
-              "explain": "The contrapositive is \\(\\neg Q\\Rightarrow\\neg P\\): the negation of the conclusion comes FIRST.",
-              "work": "\\(x\\neq\\pm4\\ \\Rightarrow\\ x^{2}\\neq16\\)"
+              "explain": "The contrapositive swaps the order, so the negated conclusion comes first.",
+              "work": "\\(P\\Rightarrow Q\\ \\ \\text{becomes}\\ \\ \\neg Q\\Rightarrow\\neg P\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 120\" width=\"100%\" height=\"auto\" style=\"max-width:380px;display:block;margin:0 auto\"><text x=\"60.0\" y=\"40.0\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x² = 16</text><line x1=\"110.0\" y1=\"36.0\" x2=\"260.0\" y2=\"36.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"260.0,36.0 250.9,31.9 250.9,40.1\" fill=\"#2563eb\"/><text x=\"318.0\" y=\"40.0\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x = ±4</text><text x=\"60.0\" y=\"98.0\" fill=\"#dc2626\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x² ≠ 16</text><line x1=\"260.0\" y1=\"94.0\" x2=\"110.0\" y2=\"94.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"110.0,94.0 119.1,98.1 119.1,89.9\" fill=\"#dc2626\"/><text x=\"318.0\" y=\"98.0\" fill=\"#dc2626\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x ≠ ±4</text><text x=\"185.0\" y=\"68.0\" fill=\"#047857\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">contrapositive</text></svg>"
+              }
             },
             {
-              "explain": "A statement and its contrapositive are logically equivalent: both are true (if \\(x\\) is not \\(4\\) or \\(-4\\), then \\(x^{2}\\) cannot be \\(16\\)).",
-              "work": ""
+              "explain": "Put the two negated statements into this new order.",
+              "work": "\\(x\\ne\\pm 4\\ \\Rightarrow\\ x^{2}\\ne 16\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 120\" width=\"100%\" height=\"auto\" style=\"max-width:380px;display:block;margin:0 auto\"><text x=\"60.0\" y=\"40.0\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x² = 16</text><line x1=\"110.0\" y1=\"36.0\" x2=\"260.0\" y2=\"36.0\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"260.0,36.0 250.9,31.9 250.9,40.1\" fill=\"#2563eb\"/><text x=\"318.0\" y=\"40.0\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x = ±4</text><text x=\"60.0\" y=\"98.0\" fill=\"#dc2626\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x² ≠ 16</text><line x1=\"260.0\" y1=\"94.0\" x2=\"110.0\" y2=\"94.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"110.0,94.0 119.1,98.1 119.1,89.9\" fill=\"#dc2626\"/><text x=\"318.0\" y=\"98.0\" fill=\"#dc2626\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x ≠ ±4</text><text x=\"185.0\" y=\"68.0\" fill=\"#047857\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">contrapositive</text></svg>"
+              }
+            },
+            {
+              "explain": "Test it with one number to see that the new statement is sensible.",
+              "work": "\\(\\begin{aligned}x=3:\\ \\ x\\ne\\pm 4\\\\ x^{2}=3^{2}=9\\ne 16\\ \\checkmark\\end{aligned}\\)"
             },
             {
               "explain": "Why not the others: A is the CONVERSE (\\(Q\\Rightarrow P\\)). B negates the parts but does not swap them (the INVERSE, \\(\\neg P\\Rightarrow\\neg Q\\)). D is a two-way statement \\(\\Leftrightarrow\\), which is a different claim from an implication.",
@@ -16727,20 +16753,28 @@
           "hint": "Start from a square that is never negative: \\(\\left(a^{2}-b^{2}\\right)^{2}\\ge0\\). Do the same for each pair of letters, then ADD the three inequalities.",
           "steps": [
             {
-              "explain": "Squares are never negative, so for the pair \\(a,b\\):",
-              "work": "\\(\\begin{aligned}\\left(\\mathit{a}^{2}-b^{2}\\right)^{2}&\\ge0\\\\ \\mathit{a}^{4}-2\\mathit{a}^{2}b^{2}+b^{4}&\\ge0\\\\ \\mathit{a}^{4}+b^{4}&\\ge2\\mathit{a}^{2}b^{2}\\end{aligned}\\)"
+              "explain": "A square of a real number is never negative, so use two of the squared terms.",
+              "work": "\\((a^{2}-b^{2})^{2}\\ge 0\\)"
             },
             {
-              "explain": "The same argument for the other two pairs.",
-              "work": "\\(\\begin{aligned}b^{4}+c^{4}&\\ge2b^{2}c^{2}\\\\ \\mathit{a}^{4}+c^{4}&\\ge2\\mathit{a}^{2}c^{2}\\end{aligned}\\)"
+              "explain": "Expand the square and move the middle term to the right.",
+              "work": "\\(\\begin{aligned}a^{4}-2a^{2}b^{2}+b^{4}\\ge 0\\\\ a^{4}+b^{4}\\ge 2a^{2}b^{2}\\end{aligned}\\)"
             },
             {
-              "explain": "Add the three inequalities: each fourth power appears twice on the left.",
-              "work": "\\(\\begin{aligned}2\\mathit{a}^{4}+2b^{4}+2c^{4}&\\ge2\\mathit{a}^{2}b^{2}+2b^{2}c^{2}+2\\mathit{a}^{2}c^{2}\\end{aligned}\\)"
+              "explain": "Write the same result for the second pair of letters.",
+              "work": "\\(b^{4}+c^{4}\\ge 2b^{2}c^{2}\\)"
             },
             {
-              "explain": "Divide by \\(2\\).",
-              "work": "\\(\\begin{aligned}\\mathit{a}^{4}+b^{4}+c^{4}&\\ge \\mathit{a}^{2}b^{2}+\\mathit{a}^{2}c^{2}+b^{2}c^{2}\\ \\ \\checkmark\\end{aligned}\\)"
+              "explain": "Write the same result for the third pair of letters.",
+              "work": "\\(a^{4}+c^{4}\\ge 2a^{2}c^{2}\\)"
+            },
+            {
+              "explain": "Add the three inequalities; every fourth power appears twice.",
+              "work": "\\(2(a^{4}+b^{4}+c^{4})\\ge 2(a^{2}b^{2}+b^{2}c^{2}+a^{2}c^{2})\\)"
+            },
+            {
+              "explain": "Divide both sides by two to complete the proof.",
+              "work": "\\(a^{4}+b^{4}+c^{4}\\ge a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -16767,20 +16801,28 @@
           "hint": "Use \\(x^{2}+y^{2}\\ge2xy\\) again, but now with \\(x,y\\) equal to products such as \\(ab\\) and \\(ac\\), so that \\(xy=a^{2}bc\\).",
           "steps": [
             {
-              "explain": "Take \\(x=ab\\) and \\(y=ac\\) in \\(x^{2}+y^{2}\\ge2xy\\). Note \\(xy=ab\\cdot ac=a^{2}bc\\).",
-              "work": "\\(\\begin{aligned}(ab)^{2}+(ac)^{2}&\\ge2\\,(ab)(ac)\\\\ \\mathit{a}^{2}b^{2}+\\mathit{a}^{2}c^{2}&\\ge2\\mathit{a}^{2}bc\\end{aligned}\\)"
+              "explain": "Use the basic inequality for two squares of real numbers.",
+              "work": "\\(x^{2}+y^{2}\\ge 2xy\\)"
             },
             {
-              "explain": "Take \\(x=ab\\) and \\(y=bc\\) (\\(xy=ab^{2}c\\)), then \\(x=ac\\) and \\(y=bc\\) (\\(xy=abc^{2}\\)).",
-              "work": "\\(\\begin{aligned}\\mathit{a}^{2}b^{2}+b^{2}c^{2}&\\ge2ab^{2}c\\\\ \\mathit{a}^{2}c^{2}+b^{2}c^{2}&\\ge2abc^{2}\\end{aligned}\\)"
+              "explain": "Choose the two numbers as products that share the first letter.",
+              "work": "\\(\\begin{aligned}x=ab,\\ y=ac\\\\ a^{2}b^{2}+a^{2}c^{2}\\ge 2a^{2}bc\\end{aligned}\\)"
             },
             {
-              "explain": "Add the three inequalities: each of \\(a^{2}b^{2},a^{2}c^{2},b^{2}c^{2}\\) appears twice on the left.",
-              "work": "\\(\\begin{aligned}2\\left(\\mathit{a}^{2}b^{2}+\\mathit{a}^{2}c^{2}+b^{2}c^{2}\\right)&\\ge2\\left(\\mathit{a}^{2}bc+ab^{2}c+abc^{2}\\right)\\end{aligned}\\)"
+              "explain": "Choose the pair that shares the second letter.",
+              "work": "\\(\\begin{aligned}x=ab,\\ y=bc\\\\ a^{2}b^{2}+b^{2}c^{2}\\ge 2ab^{2}c\\end{aligned}\\)"
             },
             {
-              "explain": "Divide by \\(2\\). (Note \\(b^{2}ac=ab^{2}c\\) and \\(c^{2}ab=abc^{2}\\).)",
-              "work": "\\(\\begin{aligned}\\mathit{a}^{2}b^{2}+\\mathit{a}^{2}c^{2}+b^{2}c^{2}&\\ge \\mathit{a}^{2}bc+b^{2}ac+c^{2}ab\\ \\ \\checkmark\\end{aligned}\\)"
+              "explain": "Choose the pair that shares the third letter.",
+              "work": "\\(\\begin{aligned}x=ac,\\ y=bc\\\\ a^{2}c^{2}+b^{2}c^{2}\\ge 2abc^{2}\\end{aligned}\\)"
+            },
+            {
+              "explain": "Add the three results; each term on the left appears twice.",
+              "work": "\\(2(a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2})\\ge 2(a^{2}bc+ab^{2}c+abc^{2})\\)"
+            },
+            {
+              "explain": "Divide both sides by two to finish.",
+              "work": "\\(a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\ge a^{2}bc+b^{2}ac+c^{2}ab\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -16807,20 +16849,28 @@
           "hint": "Chain the two earlier inequalities together (transitivity). Then FACTORISE the final expression to find \\(a+b+c\\) inside it.",
           "steps": [
             {
-              "explain": "Combine part (i) and part (ii): the middle expression is common to both.",
-              "work": "\\(\\begin{aligned}\\mathit{a}^{4}+b^{4}+c^{4}&\\ge \\mathit{a}^{2}b^{2}+\\mathit{a}^{2}c^{2}+b^{2}c^{2}\\ \\ \\text{(i)}\\\\ \\mathit{a}^{2}b^{2}+\\mathit{a}^{2}c^{2}+b^{2}c^{2}&\\ge \\mathit{a}^{2}bc+b^{2}ac+c^{2}ab\\ \\ \\text{(ii)}\\\\ \\Rightarrow\\ \\mathit{a}^{4}+b^{4}+c^{4}&\\ge \\mathit{a}^{2}bc+b^{2}ac+c^{2}ab\\end{aligned}\\)"
+              "explain": "Write down the result that was proved in part (i).",
+              "work": "\\(a^{4}+b^{4}+c^{4}\\ge a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\)"
             },
             {
-              "explain": "Factor \\(abc\\) out of the right side.",
-              "work": "\\(\\begin{aligned}\\mathit{a}^{2}bc+b^{2}ac+c^{2}ab&=abc\\,(\\mathit{a}+b+c)\\end{aligned}\\)"
+              "explain": "Write down the result that was proved in part (ii).",
+              "work": "\\(a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\ge a^{2}bc+b^{2}ac+c^{2}ab\\)"
             },
             {
-              "explain": "Use \\(a+b+c=d\\).",
-              "work": "\\(\\begin{aligned}abc\\,(\\mathit{a}+b+c)&=abc\\cdot d=abcd\\end{aligned}\\)"
+              "explain": "The middle expression is shared, so the two inequalities can be chained.",
+              "work": "\\(a^{4}+b^{4}+c^{4}\\ge a^{2}bc+b^{2}ac+c^{2}ab\\)"
             },
             {
-              "explain": "Therefore \\(a^{4}+b^{4}+c^{4}\\ge abcd\\). ✓",
-              "work": ""
+              "explain": "Take out the common factor from the right side.",
+              "work": "\\(a^{2}bc+b^{2}ac+c^{2}ab=abc(a+b+c)\\)"
+            },
+            {
+              "explain": "Replace the bracket using the given sum of the three numbers.",
+              "work": "\\(abc(a+b+c)=abcd\\)"
+            },
+            {
+              "explain": "This gives exactly the statement that was to be deduced.",
+              "work": "\\(a^{4}+b^{4}+c^{4}\\ge abcd\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -23515,36 +23565,32 @@
           "hint": "Three parts: BASIS (\\(n=1\\)), ASSUMPTION (\\(n=k\\)), INDUCTION STEP (show \\(n=k+1\\) using the assumption). In the step you will need the product-to-sum formula \\(2\\sin A\\sin B=\\cos(A-B)-\\cos(A+B)\\).",
           "steps": [
             {
-              "explain": "BASIS: \\(n=1\\). The sum has one term, \\(\\sin\\theta\\).",
-              "work": "\\(\\begin{aligned}\\text{RHS}&=\\dfrac{1-\\cos2\\theta}{2\\sin\\theta}=\\dfrac{1-\\left(1-2\\sin^{2}\\theta\\right)}{2\\sin\\theta}=\\dfrac{2\\sin^{2}\\theta}{2\\sin\\theta}=\\sin\\theta=\\text{LHS}\\end{aligned}\\)"
+              "explain": "Test the smallest case, where the left side has one term.",
+              "work": "\\(\\dfrac{1-\\cos 2\\theta}{2\\sin\\theta}=\\dfrac{2\\sin^{2}\\theta}{2\\sin\\theta}=\\sin\\theta\\ \\checkmark\\)"
             },
             {
-              "explain": "So the statement is true for \\(n=1\\).",
-              "work": ""
+              "explain": "Assume the statement is true for some positive integer.",
+              "work": "\\(\\sin\\theta+\\cdots+\\sin(2k-1)\\theta=\\dfrac{1-\\cos 2k\\theta}{2\\sin\\theta}\\)"
             },
             {
-              "explain": "ASSUMPTION: suppose it is true for \\(n=k\\) (\\(k\\ge1\\)).",
-              "work": "\\(\\begin{aligned}\\sin\\theta+\\sin3\\theta+\\dots+\\sin(2k-1)\\theta&=\\dfrac{1-\\cos2k\\theta}{2\\sin\\theta}\\end{aligned}\\)"
+              "explain": "For the next integer add one more term to both sides.",
+              "work": "\\(\\text{LHS}=\\dfrac{1-\\cos 2k\\theta}{2\\sin\\theta}+\\sin(2k+1)\\theta\\)"
             },
             {
-              "explain": "INDUCTION STEP: we must prove it is true for \\(n=k+1\\); the new last term is \\(\\sin(2(k+1)-1)\\theta=\\sin(2k+1)\\theta\\).",
-              "work": "\\(\\begin{aligned}\\text{Aim: }\\ \\text{LHS}_{k+1}&=\\dfrac{1-\\cos2(k+1)\\theta}{2\\sin\\theta}\\end{aligned}\\)"
+              "explain": "Write everything over the same denominator.",
+              "work": "\\(\\dfrac{1-\\cos 2k\\theta+2\\sin\\theta\\sin(2k+1)\\theta}{2\\sin\\theta}\\)"
             },
             {
-              "explain": "Use the assumption for the first \\(k\\) terms and put everything over the common denominator \\(2\\sin\\theta\\).",
-              "work": "\\(\\begin{aligned}\\text{LHS}_{k+1}&=\\dfrac{1-\\cos2k\\theta}{2\\sin\\theta}+\\sin(2k+1)\\theta\\\\ &=\\dfrac{1-\\cos2k\\theta+2\\sin\\theta\\sin(2k+1)\\theta}{2\\sin\\theta}\\end{aligned}\\)"
+              "explain": "Use the product to sum identity on the last term of the top.",
+              "work": "\\(\\begin{aligned}2\\sin A\\sin B=\\cos(A-B)-\\cos(A+B)\\\\ 2\\sin\\theta\\sin(2k+1)\\theta=\\cos 2k\\theta-\\cos(2k+2)\\theta\\end{aligned}\\)"
             },
             {
-              "explain": "Product-to-sum: \\(2\\sin A\\sin B=\\cos(A-B)-\\cos(A+B)\\) with \\(A=\\theta\\) and \\(B=(2k+1)\\theta\\). Here \\(A-B=-2k\\theta\\) and \\(A+B=(2k+2)\\theta\\), and \\(\\cos(-2k\\theta)=\\cos2k\\theta\\) (cosine is even).",
-              "work": "\\(\\begin{aligned}2\\sin\\theta\\sin(2k+1)\\theta&=\\cos2k\\theta-\\cos(2k+2)\\theta\\end{aligned}\\)"
+              "explain": "Substitute it, and two of the terms cancel.",
+              "work": "\\(\\begin{aligned}\\dfrac{1-\\cos 2k\\theta+\\cos 2k\\theta-\\cos(2k+2)\\theta}{2\\sin\\theta}\\\\ =\\dfrac{1-\\cos 2(k+1)\\theta}{2\\sin\\theta}\\end{aligned}\\)"
             },
             {
-              "explain": "Substitute: the \\(\\cos2k\\theta\\) terms cancel.",
-              "work": "\\(\\begin{aligned}\\text{LHS}_{k+1}&=\\dfrac{1-\\cos2k\\theta+\\cos2k\\theta-\\cos(2k+2)\\theta}{2\\sin\\theta}\\\\ &=\\dfrac{1-\\cos(2k+2)\\theta}{2\\sin\\theta}=\\dfrac{1-\\cos2(k+1)\\theta}{2\\sin\\theta}=\\text{RHS}_{k+1}\\end{aligned}\\)"
-            },
-            {
-              "explain": "CONCLUSION: the statement is true for \\(n=1\\), and if it is true for \\(n=k\\) then it is true for \\(n=k+1\\). By the principle of mathematical induction it is true for all \\(n\\in\\mathbb{Z}^{+}\\). ✓",
-              "work": ""
+              "explain": "This is the statement for the next integer, so induction completes the proof.",
+              "work": "\\(\\text{true for all }n\\in\\mathbb{Z}^{+}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
