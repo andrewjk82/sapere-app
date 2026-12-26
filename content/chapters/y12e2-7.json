@@ -3924,28 +3924,28 @@
           "hint": "Write \\(v\\) as \\(\\dfrac{dx}{dt}\\) and separate the variables.",
           "steps": [
             {
-              "explain": "Velocity is the rate of change of displacement.",
+              "explain": "Velocity is the derivative of position.",
               "work": "\\(\\dfrac{dx}{dt}=x\\)"
             },
             {
-              "explain": "Separate the variables.",
-              "work": "\\(\\int\\dfrac{dx}{x}=\\int dt\\)"
-            },
-            {
-              "explain": "Integrate.",
+              "explain": "Separate the variables and integrate.",
               "work": "\\(\\ln|x|=t+C\\)"
             },
             {
-              "explain": "Write in exponential form.",
-              "work": "\\(x=Ae^t\\)"
+              "explain": "Write x in exponential form.",
+              "work": "\\(x=Ae^{t}\\)"
             },
             {
-              "explain": "Use \\(x=-1\\) when \\(t=5\\).",
-              "work": "\\(-1=Ae^5\\Rightarrow A=-e^{-5}\\)"
+              "explain": "Use the condition at time five.",
+              "work": "\\(A=-e^{-5}\\)"
             },
             {
-              "explain": "Substitute back.",
-              "work": "\\(x=-e^{-5}e^t=-e^{t-5}\\)"
+              "explain": "Substitute the constant.",
+              "work": "\\(x=-e^{t-5}\\)"
+            },
+            {
+              "explain": "Check that x equals negative one.",
+              "work": "\\(x(5)=-1\\ \\checkmark\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -3983,32 +3983,28 @@
           "hint": "Use \\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^2\\right)\\) because the force depends on \\(x\\).",
           "steps": [
             {
-              "explain": "Newton’s second law, then cancel \\(m\\).",
-              "work": "\\(m\\ddot x=\\dfrac{m}{x^3}(4-7x)\\Rightarrow\\ddot x=\\dfrac{4}{x^3}-\\dfrac{7}{x^2}\\)"
+              "explain": "Divide the force by the mass.",
+              "work": "\\(\\ddot x=\\dfrac{4}{x^{3}}-\\dfrac{7}{x^{2}}\\)"
             },
             {
-              "explain": "Write acceleration in terms of \\(x\\).",
-              "work": "\\(\\dfrac{d}{dx}\\left(\\dfrac{1}{2}v^2\\right)=4x^{-3}-7x^{-2}\\)"
+              "explain": "Write acceleration as a derivative in x.",
+              "work": "\\(\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)=4x^{-3}-7x^{-2}\\)"
             },
             {
-              "explain": "Integrate.",
-              "work": "\\(\\dfrac{1}{2}v^2=-\\dfrac{2}{x^2}+\\dfrac{7}{x}+C_1\\)"
+              "explain": "Integrate with respect to x.",
+              "work": "\\(\\dfrac12v^{2}=-\\dfrac{2}{x^{2}}+\\dfrac{7}{x}+C_{1}\\)"
             },
             {
-              "explain": "Double.",
-              "work": "\\(v^2=-\\dfrac{4}{x^2}+\\dfrac{14}{x}+C\\)"
+              "explain": "Double and use the starting speed.",
+              "work": "\\(1=-4+14+C,\\quad C=-9\\)"
             },
             {
-              "explain": "Use \\(v=-1\\) at \\(x=1\\).",
-              "work": "\\(1=-4+14+C\\Rightarrow C=-9\\)"
+              "explain": "Combine over a common denominator.",
+              "work": "\\(v^{2}=\\dfrac{-9x^{2}+14x-4}{x^{2}}\\)"
             },
             {
-              "explain": "Put over \\(x^2\\).",
-              "work": "\\(v^2=\\dfrac{-9x^2+14x-4}{x^2}\\)"
-            },
-            {
-              "explain": "The particle starts with negative velocity, and here \\(x>0\\), so take the negative root.",
-              "work": "\\(v=-\\dfrac{1}{x}\\sqrt{-9x^2+14x-4}\\)"
+              "explain": "Take the negative root for the velocity.",
+              "work": "\\(v=-\\dfrac{1}{x}\\sqrt{-9x^{2}+14x-4}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -16499,23 +16495,27 @@
               "hint": "The particle stops at the ends.",
               "steps": [
                 {
-                  "explain": "At the ends \\(v=0\\).",
-                  "work": "\\(72+18x-9x^2=0\\)"
-                },
-                {
-                  "explain": "Divide by \\(-9\\).",
-                  "work": "\\(x^2-2x-8=0\\)"
-                },
-                {
-                  "explain": "Factorise.",
-                  "work": "\\((x-4)(x+2)=0\\)"
-                },
-                {
-                  "explain": "The ends.",
-                  "work": "\\(x=-2,\\ x=4\\)",
+                  "explain": "The particle stops at the ends of the motion.",
+                  "work": "\\(72+18x-9x^{2}=0\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 95\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"-1.0\" y1=\"60.0\" x2=\"352.6\" y2=\"60.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"359.0,60.0 351.0,63.2 351.0,56.8\" fill=\"#1e293b\"/><text x=\"371.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"15.0\" y1=\"55.0\" x2=\"15.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"15.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3</text><line x1=\"55.0\" y1=\"55.0\" x2=\"55.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"55.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"95.0\" y1=\"55.0\" x2=\"95.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"95.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"135.0\" y1=\"55.0\" x2=\"135.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"135.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><line x1=\"175.0\" y1=\"55.0\" x2=\"175.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"175.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"215.0\" y1=\"55.0\" x2=\"215.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"215.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"255.0\" y1=\"55.0\" x2=\"255.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"255.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"295.0\" y1=\"55.0\" x2=\"295.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"295.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"335.0\" y1=\"55.0\" x2=\"335.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"335.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"55.0\" y1=\"60.0\" x2=\"295.0\" y2=\"60.0\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"55.0\" cy=\"60.0\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"295.0\" cy=\"60.0\" r=\"6\" fill=\"#2563eb\"/></svg>"
                   }
+                },
+                {
+                  "explain": "Divide by negative nine.",
+                  "work": "\\(x^{2}-2x-8=0\\)"
+                },
+                {
+                  "explain": "Factorise the quadratic.",
+                  "work": "\\((x-4)(x+2)=0\\)"
+                },
+                {
+                  "explain": "Solve for x.",
+                  "work": "\\(x=-2\\ \\text{or}\\ 4\\)"
+                },
+                {
+                  "explain": "So it oscillates between these points.",
+                  "work": "\\(-2\\le x\\le4\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -16553,18 +16553,30 @@
               "hint": "Amplitude is half the distance between the ends.",
               "steps": [
                 {
-                  "explain": "Distance between the ends.",
-                  "work": "\\(4-(-2)=6\\)",
+                  "explain": "The motion runs between the two turning points.",
+                  "work": "\\(x=-2,\\ x=4\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 95\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"-1.0\" y1=\"60.0\" x2=\"352.6\" y2=\"60.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"359.0,60.0 351.0,63.2 351.0,56.8\" fill=\"#1e293b\"/><text x=\"371.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"15.0\" y1=\"55.0\" x2=\"15.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"15.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3</text><line x1=\"55.0\" y1=\"55.0\" x2=\"55.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"55.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"95.0\" y1=\"55.0\" x2=\"95.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"95.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"135.0\" y1=\"55.0\" x2=\"135.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"135.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><line x1=\"175.0\" y1=\"55.0\" x2=\"175.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"175.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"215.0\" y1=\"55.0\" x2=\"215.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"215.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"255.0\" y1=\"55.0\" x2=\"255.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"255.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"295.0\" y1=\"55.0\" x2=\"295.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"295.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"335.0\" y1=\"55.0\" x2=\"335.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"335.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"55.0\" y1=\"60.0\" x2=\"295.0\" y2=\"60.0\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"55.0\" cy=\"60.0\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"295.0\" cy=\"60.0\" r=\"6\" fill=\"#2563eb\"/></svg>"
                   }
                 },
                 {
-                  "explain": "Half of it.",
+                  "explain": "The distance between them is the diameter.",
+                  "work": "\\(4-(-2)=6\\)"
+                },
+                {
+                  "explain": "The amplitude is half this distance.",
                   "work": "\\(a=3\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 95\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"-1.0\" y1=\"60.0\" x2=\"352.6\" y2=\"60.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"359.0,60.0 351.0,63.2 351.0,56.8\" fill=\"#1e293b\"/><text x=\"371.0\" y=\"64.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"15.0\" y1=\"55.0\" x2=\"15.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"15.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−3</text><line x1=\"55.0\" y1=\"55.0\" x2=\"55.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"55.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−2</text><line x1=\"95.0\" y1=\"55.0\" x2=\"95.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"95.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><line x1=\"135.0\" y1=\"55.0\" x2=\"135.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"135.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><line x1=\"175.0\" y1=\"55.0\" x2=\"175.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"175.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"215.0\" y1=\"55.0\" x2=\"215.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"215.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"255.0\" y1=\"55.0\" x2=\"255.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"255.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"295.0\" y1=\"55.0\" x2=\"295.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"295.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"335.0\" y1=\"55.0\" x2=\"335.0\" y2=\"65.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"335.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"55.0\" y1=\"60.0\" x2=\"295.0\" y2=\"60.0\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"55.0\" cy=\"60.0\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"295.0\" cy=\"60.0\" r=\"6\" fill=\"#2563eb\"/><circle cx=\"175.0\" cy=\"60.0\" r=\"6\" fill=\"#dc2626\"/><text x=\"175.0\" y=\"38.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">centre</text><line x1=\"175.0\" y1=\"24.0\" x2=\"288.6\" y2=\"24.0\" stroke=\"#16a34a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"295.0,24.0 287.0,27.2 287.0,20.8\" fill=\"#16a34a\"/><line x1=\"295.0\" y1=\"24.0\" x2=\"181.4\" y2=\"24.0\" stroke=\"#16a34a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"175.0,24.0 183.0,20.8 183.0,27.2\" fill=\"#16a34a\"/><text x=\"235.0\" y=\"16.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">amplitude 3</text></svg>"
                   }
+                },
+                {
+                  "explain": "The centre is the midpoint.",
+                  "work": "\\(c=1\\)"
+                },
+                {
+                  "explain": "Check the endpoints are three from centre.",
+                  "work": "\\(1\\pm3=4,\\ -2\\ \\checkmark\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -16602,11 +16614,23 @@
               "hint": "Differentiate \\(\\dfrac12v^2\\) with respect to \\(x\\).",
               "steps": [
                 {
-                  "explain": "Halve.",
-                  "work": "\\(\\dfrac{1}{2}v^2=36+9x-\\dfrac{9}{2}x^2\\)"
+                  "explain": "Divide the velocity squared by two.",
+                  "work": "\\(\\dfrac12v^{2}=36+9x-\\dfrac92x^{2}\\)"
                 },
                 {
-                  "explain": "Differentiate.",
+                  "explain": "Acceleration is the derivative with x.",
+                  "work": "\\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)\\)"
+                },
+                {
+                  "explain": "Differentiate term by term.",
+                  "work": "\\(\\ddot x=9-9x\\)"
+                },
+                {
+                  "explain": "Factorise to see the form.",
+                  "work": "\\(\\ddot x=-9(x-1)\\)"
+                },
+                {
+                  "explain": "This is simple harmonic about one.",
                   "work": "\\(\\ddot x=9-9x\\)"
                 },
                 {
@@ -16645,16 +16669,24 @@
               "hint": "Write the acceleration as \\(-n^2(x-c)\\).",
               "steps": [
                 {
-                  "explain": "Factorise.",
-                  "work": "\\(\\ddot x=-3^2(x-1)\\)"
+                  "explain": "Write the acceleration in standard form.",
+                  "work": "\\(\\ddot x=-3^{2}(x-1)\\)"
                 },
                 {
-                  "explain": "So",
+                  "explain": "Read the angular frequency.",
                   "work": "\\(n=3\\)"
                 },
                 {
-                  "explain": "Period.",
-                  "work": "\\(T=\\dfrac{2\\pi}{n}=\\dfrac{2\\pi}{3}\\)"
+                  "explain": "Use the period formula.",
+                  "work": "\\(T=\\dfrac{2\\pi}{n}\\)"
+                },
+                {
+                  "explain": "Substitute the frequency.",
+                  "work": "\\(T=\\dfrac{2\\pi}{3}\\)"
+                },
+                {
+                  "explain": "State the period of oscillation.",
+                  "work": "\\(\\dfrac{2\\pi}{3}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -21368,31 +21400,31 @@
               "hint": "Use \\(\\dfrac{dv}{dt}\\) and separate the variables.",
               "steps": [
                 {
-                  "explain": "Acceleration as \\(\\dfrac{dv}{dt}\\).",
-                  "work": "\\(\\dfrac{dv}{dt}=\\dfrac{16-v^2}{v}\\)"
+                  "explain": "Write acceleration as change of velocity.",
+                  "work": "\\(\\dfrac{dv}{dt}=\\dfrac{16-v^{2}}{v}\\)"
                 },
                 {
-                  "explain": "Separate.",
-                  "work": "\\(dt=\\dfrac{v\\,dv}{16-v^2}\\)"
+                  "explain": "Separate the variables.",
+                  "work": "\\(dt=\\dfrac{v\\,dv}{16-v^{2}}\\)"
                 },
                 {
-                  "explain": "Integrate.",
-                  "work": "\\(t=-\\dfrac{1}{2}\\ln|16-v^2|+C\\)"
+                  "explain": "Integrate with a logarithm.",
+                  "work": "\\(t=-\\dfrac12\\ln|16-v^{2}|+C\\)"
                 },
                 {
-                  "explain": "At \\(t=0\\), \\(v=2\\).",
-                  "work": "\\(C=\\dfrac{1}{2}\\ln12\\)"
+                  "explain": "Use the initial velocity of two.",
+                  "work": "\\(C=\\dfrac12\\ln12\\)"
                 },
                 {
-                  "explain": "Rearrange.",
-                  "work": "\\(-2t=\\ln\\dfrac{16-v^2}{12}\\)"
+                  "explain": "Combine the logarithms.",
+                  "work": "\\(-2t=\\ln\\dfrac{16-v^{2}}{12}\\)"
                 },
                 {
-                  "explain": "Exponentiate.",
-                  "work": "\\(v^2=16-12e^{-2t}\\)"
+                  "explain": "Make v squared the subject.",
+                  "work": "\\(v^{2}=16-12e^{-2t}\\)"
                 },
                 {
-                  "explain": "\\(v>0\\).",
+                  "explain": "Take the positive root.",
                   "work": "\\(v=\\sqrt{16-12e^{-2t}}\\)"
                 },
                 {
@@ -21431,12 +21463,24 @@
               "hint": "Let \\(t\\) become very large.",
               "steps": [
                 {
-                  "explain": "The exponential dies away.",
+                  "explain": "Let time become very large.",
+                  "work": "\\(t\\to\\infty\\)"
+                },
+                {
+                  "explain": "The exponential term goes to zero.",
                   "work": "\\(e^{-2t}\\to0\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(v\\to\\sqrt{16}=4\\)"
+                  "explain": "The velocity approaches the root of sixteen.",
+                  "work": "\\(v\\to\\sqrt{16}\\)"
+                },
+                {
+                  "explain": "Evaluate this square root.",
+                  "work": "\\(v\\to4\\)"
+                },
+                {
+                  "explain": "Check against zero acceleration.",
+                  "work": "\\(\\dfrac{16}{v}-v=0\\ \\text{at}\\ v=4\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -21474,36 +21518,32 @@
               "hint": "Use \\(v\\dfrac{dv}{dx}\\).",
               "steps": [
                 {
-                  "explain": "Acceleration as \\(v\\dfrac{dv}{dx}\\).",
-                  "work": "\\(v\\dfrac{dv}{dx}=\\dfrac{16-v^2}{v}\\)"
+                  "explain": "Write acceleration in terms of distance.",
+                  "work": "\\(v\\dfrac{dv}{dx}=\\dfrac{16-v^{2}}{v}\\)"
                 },
                 {
-                  "explain": "Make \\(dx\\) the subject.",
-                  "work": "\\(\\dfrac{dx}{dv}=\\dfrac{v^2}{16-v^2}\\)"
+                  "explain": "Invert to separate the variables.",
+                  "work": "\\(\\dfrac{dx}{dv}=\\dfrac{v^{2}}{16-v^{2}}\\)"
                 },
                 {
-                  "explain": "Divide.",
-                  "work": "\\(=-1+\\dfrac{16}{16-v^2}\\)"
+                  "explain": "Rewrite by dividing the polynomial.",
+                  "work": "\\(-1+\\dfrac{16}{16-v^{2}}\\)"
                 },
                 {
-                  "explain": "Partial fractions.",
-                  "work": "\\(\\dfrac{16}{16-v^2}=\\dfrac{2}{4-v}+\\dfrac{2}{4+v}\\)"
+                  "explain": "Split into partial fractions.",
+                  "work": "\\(\\dfrac{16}{16-v^{2}}=\\dfrac{2}{4-v}+\\dfrac{2}{4+v}\\)"
                 },
                 {
-                  "explain": "Integrate.",
+                  "explain": "Integrate term by term.",
                   "work": "\\(x=-v+2\\ln\\left|\\dfrac{4+v}{4-v}\\right|+C\\)"
                 },
                 {
-                  "explain": "At \\(x=0\\), \\(v=2\\).",
-                  "work": "\\(0=-2+2\\ln3+C\\Rightarrow C=2-2\\ln3\\)"
+                  "explain": "Use the initial position and speed.",
+                  "work": "\\(C=2-2\\ln3\\)"
                 },
                 {
-                  "explain": "Put \\(v=3\\).",
-                  "work": "\\(x=-3+2\\ln7+2-2\\ln3\\)"
-                },
-                {
-                  "explain": "Simplify.",
-                  "work": "\\(x=2\\ln\\dfrac{7}{3}-1\\)"
+                  "explain": "Substitute a speed of three.",
+                  "work": "\\(x=2\\ln\\dfrac73-1\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",

@@ -3505,28 +3505,28 @@
           "hint": "The coefficients are real, so the conjugate is also a root. Use the product of the roots first.",
           "steps": [
             {
-              "explain": "Real coefficients mean complex roots come in conjugate pairs.",
-              "work": "\\(\\alpha=-3+2i,\\qquad\\beta=-3-2i\\)"
+              "explain": "Real coefficients give the conjugate root too.",
+              "work": "\\(\\alpha=-3+2i,\\quad\\beta=-3-2i\\)"
             },
             {
-              "explain": "Product of the pair.",
-              "work": "\\(\\alpha\\beta=(-3)^2+2^2=13\\)"
+              "explain": "Multiply the conjugate pair together.",
+              "work": "\\(\\alpha\\beta=9+4=13\\)"
             },
             {
-              "explain": "Product of all three roots is \\(-\\dfrac{d}{a}\\).",
+              "explain": "The product of all roots uses the constant.",
               "work": "\\(\\alpha\\beta\\gamma=\\dfrac{13}{5}\\)"
             },
             {
-              "explain": "Find the third root.",
-              "work": "\\(13\\gamma=\\dfrac{13}{5}\\Rightarrow\\gamma=\\dfrac{1}{5}\\)"
+              "explain": "Solve for the third root.",
+              "work": "\\(\\gamma=\\dfrac15\\)"
             },
             {
-              "explain": "Sum of the roots is \\(-\\dfrac{m}{5}\\).",
-              "work": "\\(\\alpha+\\beta+\\gamma=-6+\\dfrac{1}{5}=-\\dfrac{29}{5}\\)"
+              "explain": "Sum the roots.",
+              "work": "\\(-6+\\dfrac15=-\\dfrac{29}{5}\\)"
             },
             {
-              "explain": "Solve for \\(m\\).",
-              "work": "\\(-\\dfrac{m}{5}=-\\dfrac{29}{5}\\Rightarrow m=29\\)"
+              "explain": "The sum equals negative m over five.",
+              "work": "\\(m=29\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -3570,24 +3570,24 @@
               "hint": "Think about the conjugate.",
               "steps": [
                 {
-                  "explain": "The coefficients of \\(P(x)\\) are real.",
-                  "work": "So complex zeros occur in conjugate pairs."
-                },
-                {
-                  "explain": "The second zero.",
+                  "explain": "Real coefficients force complex roots into pairs.",
                   "work": "\\(x=\\dfrac{1+i\\sqrt3}{2}\\)"
                 },
                 {
-                  "explain": "Sum of the pair.",
+                  "explain": "Add the two complex roots.",
                   "work": "\\(\\dfrac{1-i\\sqrt3}{2}+\\dfrac{1+i\\sqrt3}{2}=1\\)"
                 },
                 {
-                  "explain": "Product of the pair.",
+                  "explain": "Multiply the two complex roots.",
                   "work": "\\(\\dfrac{1+3}{4}=1\\)"
                 },
                 {
-                  "explain": "The quadratic with these zeros divides \\(P(x)\\).",
-                  "work": "\\(x^2-(1)x+1=x^2-x+1\\ \\blacksquare\\)"
+                  "explain": "Form the quadratic with these sum and product.",
+                  "work": "\\(x^{2}-(1)x+1\\)"
+                },
+                {
+                  "explain": "So this quadratic is a factor of P.",
+                  "work": "\\(x^{2}-x+1\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -3616,28 +3616,28 @@
               "hint": "Write \\(P(x)\\) as \\((x^2-x+1)(x-7)(x-\\alpha)\\) and compare coefficients.",
               "steps": [
                 {
-                  "explain": "Factorised form.",
-                  "work": "\\(P(x)=(x^2-x+1)(x^2-(7+\\alpha)x+7\\alpha)\\)"
+                  "explain": "The other factor has roots seven and alpha.",
+                  "work": "\\((x^{2}-x+1)(x^{2}-(7+\\alpha)x+7\\alpha)\\)"
                 },
                 {
-                  "explain": "Coefficient of \\(x\\).",
-                  "work": "\\(-(7+\\alpha)-7\\alpha=41\\Rightarrow-8\\alpha=48\\)"
+                  "explain": "Compare the coefficient of x with forty one.",
+                  "work": "\\(-(7+\\alpha)-7\\alpha=41\\)"
                 },
                 {
-                  "explain": "So the fourth zero is",
+                  "explain": "Solve for the unknown root.",
                   "work": "\\(\\alpha=-6\\)"
                 },
                 {
-                  "explain": "Coefficient of \\(x^3\\).",
-                  "work": "\\(a=-(7+\\alpha)-1=-1-1=-2\\)"
+                  "explain": "Find the cubic coefficient a.",
+                  "work": "\\(a=-(7+\\alpha)-1=-2\\)"
                 },
                 {
-                  "explain": "Constant term.",
+                  "explain": "Find the constant b.",
                   "work": "\\(b=7\\alpha=-42\\)"
                 },
                 {
-                  "explain": "Check the \\(x^2\\) coefficient.",
-                  "work": "\\(1+(7+\\alpha)+7\\alpha=1+1-42=-40\\)"
+                  "explain": "Check the squared coefficient matches.",
+                  "work": "\\(1+(7+\\alpha)+7\\alpha=-40\\ \\checkmark\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -12427,24 +12427,24 @@
               "hint": "Expand \\((\\cos\\theta+i\\sin\\theta)^4\\).",
               "steps": [
                 {
-                  "explain": "De Moivre.",
-                  "work": "\\((c+is)^4=\\cos4\\theta+i\\sin4\\theta\\)"
+                  "explain": "Apply De Moivre's theorem to the fourth power.",
+                  "work": "\\((c+is)^{4}=\\cos4\\theta+i\\sin4\\theta\\)"
                 },
                 {
-                  "explain": "Binomial expansion.",
-                  "work": "\\(c^4+4c^3(is)+6c^2(is)^2+4c(is)^3+(is)^4\\)"
+                  "explain": "Expand with the binomial coefficients.",
+                  "work": "\\(c^{4}+4c^{3}(is)+6c^{2}(is)^{2}+4c(is)^{3}+(is)^{4}\\)"
                 },
                 {
-                  "explain": "Simplify the powers of \\(i\\).",
-                  "work": "\\(c^4+4ic^3s-6c^2s^2-4ics^3+s^4\\)"
+                  "explain": "Simplify powers of i in each term.",
+                  "work": "\\(c^{4}+4ic^{3}s-6c^{2}s^{2}-4ics^{3}+s^{4}\\)"
                 },
                 {
-                  "explain": "Real part.",
-                  "work": "\\(\\cos4\\theta=c^4-6c^2s^2+s^4\\)"
+                  "explain": "Take the real part for the cosine.",
+                  "work": "\\(\\cos4\\theta=c^{4}-6c^{2}s^{2}+s^{4}\\)"
                 },
                 {
-                  "explain": "Imaginary part.",
-                  "work": "\\(\\sin4\\theta=4c^3s-4cs^3\\)"
+                  "explain": "Take the imaginary part for the sine.",
+                  "work": "\\(\\sin4\\theta=4c^{3}s-4cs^{3}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -12482,16 +12482,24 @@
               "hint": "Divide by \\(\\cos^4\\theta\\).",
               "steps": [
                 {
-                  "explain": "Use part (i).",
-                  "work": "\\(\\tan4\\theta=\\dfrac{4c^3s-4cs^3}{c^4-6c^2s^2+s^4}\\)"
+                  "explain": "Divide the sine expression by the cosine expression.",
+                  "work": "\\(\\tan4\\theta=\\dfrac{4c^{3}s-4cs^{3}}{c^{4}-6c^{2}s^{2}+s^{4}}\\)"
                 },
                 {
-                  "explain": "Divide top and bottom by \\(c^4\\).",
-                  "work": "\\(=\\dfrac{4\\left(\\dfrac{s}{c}\\right)-4\\left(\\dfrac{s}{c}\\right)^3}{1-6\\left(\\dfrac{s}{c}\\right)^2+\\left(\\dfrac{s}{c}\\right)^4}\\)"
+                  "explain": "Divide top and bottom by c to the fourth.",
+                  "work": "\\(\\dfrac{4\\dfrac sc-4\\left(\\dfrac sc\\right)^{3}}{1-6\\left(\\dfrac sc\\right)^{2}+\\left(\\dfrac sc\\right)^{4}}\\)"
                 },
                 {
-                  "explain": "Use \\(\\tan\\theta=\\dfrac{s}{c}\\).",
-                  "work": "\\(=\\dfrac{4\\tan\\theta-4\\tan^3\\theta}{1-6\\tan^2\\theta+\\tan^4\\theta}\\ \\blacksquare\\)"
+                  "explain": "Recognise each ratio as the tangent.",
+                  "work": "\\(\\dfrac sc=\\tan\\theta\\)"
+                },
+                {
+                  "explain": "Substitute to give the identity.",
+                  "work": "\\(\\tan4\\theta=\\dfrac{4\\tan\\theta-4\\tan^{3}\\theta}{1-6\\tan^{2}\\theta+\\tan^{4}\\theta}\\)"
+                },
+                {
+                  "explain": "This is the required formula.",
+                  "work": "\\(\\text{shown}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -12520,16 +12528,24 @@
               "hint": "Substitute into the formula, then check the size of \\(4\\alpha\\).",
               "steps": [
                 {
-                  "explain": "Substitute \\(\\tan\\alpha=\\dfrac14\\).",
-                  "work": "\\(\\tan4\\alpha=\\dfrac{1-\\dfrac{1}{16}}{1-\\dfrac{6}{16}+\\dfrac{1}{256}}\\)"
+                  "explain": "Let the tangent of alpha equal one quarter.",
+                  "work": "\\(\\tan\\alpha=\\dfrac14\\)"
                 },
                 {
-                  "explain": "Numerator and denominator.",
-                  "work": "\\(=\\dfrac{\\dfrac{15}{16}}{\\dfrac{161}{256}}=\\dfrac{240}{161}\\)"
+                  "explain": "Substitute this into the tangent formula.",
+                  "work": "\\(\\tan4\\alpha=\\dfrac{1-\\dfrac1{16}}{1-\\dfrac6{16}+\\dfrac1{256}}\\)"
                 },
                 {
-                  "explain": "Since \\(\\alpha<\\dfrac{\\pi}{8}\\), the angle \\(4\\alpha\\) is acute.",
-                  "work": "\\(4\\alpha=\\tan^{-1}\\dfrac{240}{161}\\ \\blacksquare\\)"
+                  "explain": "Simplify the numerator and denominator.",
+                  "work": "\\(=\\dfrac{\\dfrac{15}{16}}{\\dfrac{161}{256}}\\)"
+                },
+                {
+                  "explain": "Divide the two fractions.",
+                  "work": "\\(=\\dfrac{240}{161}\\)"
+                },
+                {
+                  "explain": "Since four alpha is acute, we can invert.",
+                  "work": "\\(4\\alpha=\\tan^{-1}\\dfrac{240}{161}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -12558,16 +12574,24 @@
               "hint": "Find the modulus and use part (iii).",
               "steps": [
                 {
-                  "explain": "Modulus.",
-                  "work": "\\(r=\\sqrt{161^2+240^2}=\\sqrt{83521}=289\\)"
+                  "explain": "Find the modulus from the two parts.",
+                  "work": "\\(r=\\sqrt{161^{2}+240^{2}}\\)"
                 },
                 {
-                  "explain": "The argument from (iii).",
+                  "explain": "Evaluate the sum under the root.",
+                  "work": "\\(\\sqrt{83521}=289\\)"
+                },
+                {
+                  "explain": "The argument matches the previous result.",
                   "work": "\\(\\theta=\\tan^{-1}\\dfrac{240}{161}=4\\alpha\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(161+240i=289(\\cos4\\alpha+i\\sin4\\alpha)\\)"
+                  "explain": "Write the number in polar form.",
+                  "work": "\\(289(\\cos4\\alpha+i\\sin4\\alpha)\\)"
+                },
+                {
+                  "explain": "Both parts are positive, so first quadrant.",
+                  "work": "\\(\\theta\\ \\text{acute}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -12605,30 +12629,34 @@
               "hint": "One root has modulus \\(\\sqrt{17}\\) and argument \\(\\alpha\\); the others are quarter turns.",
               "steps": [
                 {
-                  "explain": "Fourth roots have modulus \\(289^{\\frac14}\\).",
-                  "work": "\\(289^{\\frac{1}{4}}=\\sqrt{17}\\)"
+                  "explain": "Take the fourth root of the modulus.",
+                  "work": "\\(289^{\\dfrac14}=\\sqrt{17}\\)"
                 },
                 {
-                  "explain": "Arguments.",
-                  "work": "\\(\\alpha+\\dfrac{k\\pi}{2},\\quad k=0,1,2,3\\)"
-                },
-                {
-                  "explain": "From \\(\\tan\\alpha=\\dfrac14\\).",
-                  "work": "\\(\\cos\\alpha=\\dfrac{4}{\\sqrt{17}},\\ \\sin\\alpha=\\dfrac{1}{\\sqrt{17}}\\)",
+                  "explain": "Divide the argument and add quarter turns.",
+                  "work": "\\(\\alpha+\\dfrac{k\\pi}{2},\\quad k=0,1,2,3\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,120.0 240.0,120.0 240.0,70.0\" fill=\"#dbeafe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polyline points=\"227.0,120.0 227.0,107.0 240.0,107.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"85.0,120.0 85.0,118.9 84.9,117.8 84.9,116.7 84.8,115.6 84.7,114.5 84.5,113.4 84.3,112.3 84.1,111.2 83.9,110.2 83.7,109.1\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"103.0\" y=\"113.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α</text><text x=\"140.0\" y=\"139.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><text x=\"254.0\" y=\"99.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"130.0\" y=\"80.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√17</text></svg>"
                   }
                 },
                 {
-                  "explain": "The first root.",
-                  "work": "\\(z_0=4+i\\)"
+                  "explain": "Find the cosine and sine of alpha.",
+                  "work": "\\(\\cos\\alpha=\\dfrac{4}{\\sqrt{17}},\\quad\\sin\\alpha=\\dfrac{1}{\\sqrt{17}}\\)"
                 },
                 {
-                  "explain": "Multiply by \\(i\\) repeatedly.",
-                  "work": "\\(-1+4i,\\quad-4-i,\\quad1-4i\\)",
+                  "explain": "The first root multiplies these out.",
+                  "work": "\\(z_{0}=4+i\\)"
+                },
+                {
+                  "explain": "Multiply by i repeatedly for the other roots.",
+                  "work": "\\(-1+4i,\\ -4-i,\\ 1-4i\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 280\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"19.6\" y1=\"140.0\" x2=\"294.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"300.4,140.0 292.4,143.2 292.4,136.8\" fill=\"#1e293b\"/><line x1=\"160.0\" y1=\"267.4\" x2=\"160.0\" y2=\"19.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"160.0,12.6 163.2,20.6 156.8,20.6\" fill=\"#1e293b\"/><text x=\"314.4\" y=\"144.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"160.0\" y=\"4.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><circle cx=\"160\" cy=\"140\" r=\"107.20074626605917\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><polygon points=\"264.0,114.0 134.0,36.0 56.0,166.0 186.0,244.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><circle cx=\"264.0\" cy=\"114.0\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"294.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 + i</text><circle cx=\"134.0\" cy=\"36.0\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"104.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1 + 4i</text><circle cx=\"56.0\" cy=\"166.0\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"26.0\" y=\"156.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−4 − i</text><circle cx=\"186.0\" cy=\"244.0\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"216.0\" y=\"234.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 − 4i</text></svg>"
                   }
+                },
+                {
+                  "explain": "All four lie on a circle of radius root seventeen.",
+                  "work": "\\(|z|=\\sqrt{17}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
