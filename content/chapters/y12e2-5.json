@@ -3203,23 +3203,32 @@
           "type": "mc",
           "difficulty": "medium",
           "timeLimit": 60,
-          "stem": "Solve \\(\\tan^{-1}4x-\\tan^{-1}3x=\\tan^{-1}\\frac{1}{7}\\).",
+          "stem": "Solve \\(\\tan^{-1}4x-\\tan^{-1}3x=\\tan^{-1}\\dfrac{1}{7}\\).",
           "hint": "Take tan of both sides and use tan(A − B) = (tan A − tan B)/(1 + tan A tan B).",
           "steps": [
             {
-              "explain": "Let \\(A=\\tan^{-1}4x\\), \\(B=\\tan^{-1}3x\\), so \\(\\tan A=4x\\), \\(\\tan B=3x\\). Take \\(\\tan\\) of both sides using \\(\\tan(A-B)\\).",
-              "work": "\\(\\tan(A-B)=\\frac{\\tan A-\\tan B}{1+\\tan A\\tan B}=\\frac{4x-3x}{1+12x^2}=\\frac{1}{7}\\)"
+              "explain": "Take the tangent of both sides of the equation.",
+              "work": "\\(\\tan(\\tan^{-1}4x-\\tan^{-1}3x)=\\dfrac17\\)"
             },
             {
-              "explain": "Cross-multiply.",
-              "work": "\\(7x=1+12x^2\\ \\Rightarrow\\ 12x^2-7x+1=0\\)"
+              "explain": "Apply the difference formula for tangents.",
+              "work": "\\(\\dfrac{4x-3x}{1+12x^{2}}=\\dfrac17\\)"
             },
             {
-              "explain": "Factorise.",
-              "work": "\\((4x-1)(3x-1)=0\\ \\Rightarrow\\ x=\\frac14\\) or \\(x=\\frac13\\)"
+              "explain": "Cross multiply to remove the fractions.",
+              "work": "\\(7x=1+12x^{2}\\)"
             },
             {
-              "explain": "Check both in the original (taking \\(\\tan\\) can add false solutions): \\(x=\\frac14\\): \\(\\tan^{-1}1-\\tan^{-1}\\frac34\\approx0.142\\); \\(x=\\frac13\\): \\(\\tan^{-1}\\frac43-\\tan^{-1}1\\approx0.142\\); and \\(\\tan^{-1}\\frac17\\approx0.142\\). Both work."
+              "explain": "Write as a quadratic equation in x.",
+              "work": "\\(12x^{2}-7x+1=0\\)"
+            },
+            {
+              "explain": "Factorise the quadratic.",
+              "work": "\\((4x-1)(3x-1)=0\\)"
+            },
+            {
+              "explain": "Solve each factor, both values satisfy the original.",
+              "work": "\\(x=\\dfrac14\\ \\text{or}\\ \\dfrac13\\)"
             }
           ],
           "xp": 1,
@@ -3230,10 +3239,10 @@
             "number": "16(b)"
           },
           "options": [
-            "\\(x=\\frac17\\)",
-            "\\(x=\\frac14\\) or \\(x=\\frac13\\)",
-            "\\(x=\\frac14\\) only",
-            "\\(x=-\\frac14\\) or \\(x=-\\frac13\\)"
+            "\\(x=\\dfrac17\\)",
+            "\\(x=\\dfrac14\\) or \\(x=\\dfrac13\\)",
+            "\\(x=\\dfrac14\\) only",
+            "\\(x=-\\dfrac14\\) or \\(x=-\\dfrac13\\)"
           ],
           "answer": 1,
           "keyPoints": [
