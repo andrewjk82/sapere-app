@@ -822,20 +822,28 @@
           "hint": "If \\(P(a)=0\\) AND \\(P'(a)=0\\) then \\(a\\) is a REPEATED root (multiplicity at least 2). Differentiate carefully, then substitute \\(z=-1+2i\\), working out \\(z^{2}\\) and \\(z^{3}\\) first with \\(i^{2}=-1\\).",
           "steps": [
             {
-              "explain": "Differentiate.",
+              "explain": "Differentiate the polynomial term by term.",
               "work": "\\(P'(z)=4z^{3}+12z^{2}+28z+20\\)"
             },
             {
-              "explain": "Powers of \\(z=-1+2i\\): \\(z^{2}=1-4i+4i^{2}=-3-4i\\); \\(z^{3}=z\\cdot z^{2}=(-1+2i)(-3-4i)=3+4i-6i-8i^{2}=11-2i\\).",
-              "work": "\\(z^{2}=-3-4i,\\qquad z^{3}=11-2i\\)"
+              "explain": "Find the square of the given root.",
+              "work": "\\(z^{2}=(-1+2i)^{2}=-3-4i\\)"
             },
             {
-              "explain": "Substitute: \\(4(11-2i)+12(-3-4i)+28(-1+2i)+20\\).",
-              "work": "\\(=44-8i-36-48i-28+56i+20=0+0i=0\\)"
+              "explain": "Multiply once more to get the cube.",
+              "work": "\\(z^{3}=(-1+2i)(-3-4i)=11-2i\\)"
             },
             {
-              "explain": "Significance: \\(P(a)=0\\) and \\(P'(a)=0\\) means \\(a=-1+2i\\) is a repeated (DOUBLE) root of \\(P(z)\\).",
-              "work": "\\(P(-1+2i)=P'(-1+2i)=0\\ \\Rightarrow\\ \\text{double root}\\)"
+              "explain": "Substitute these powers into the derivative.",
+              "work": "\\(4(11-2i)+12(-3-4i)+28(-1+2i)+20\\)"
+            },
+            {
+              "explain": "Expand and collect real and imaginary parts.",
+              "work": "\\(44-8i-36-48i-28+56i+20=0\\)"
+            },
+            {
+              "explain": "A root of both the polynomial and its derivative is repeated.",
+              "work": "\\(-1+2i\\ \\text{is a double root}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -868,12 +876,30 @@
           "hint": "The CONJUGATE ROOT THEOREM: if a polynomial has REAL coefficients and \\(a+ib\\) is a root, then \\(a-ib\\) is also a root. (Reason: \\(P(\\bar z)=\\overline{P(z)}\\) when the coefficients are real.)",
           "steps": [
             {
-              "explain": "If \\(P(z)=0\\) and the coefficients are real, take the conjugate of both sides.",
-              "work": "\\(\\overline{P(z)}=P(\\bar z)=\\bar0=0\\)"
+              "explain": "All the coefficients of this polynomial are real numbers.",
+              "work": "\\(1,\\ 4,\\ 14,\\ 20,\\ 25\\)"
             },
             {
-              "explain": "So the conjugate \\(\\overline{-1+2i}=-1-2i\\) is also a root.",
-              "work": "\\(P(-1-2i)=0\\)"
+              "explain": "Taking the conjugate of a polynomial with real coefficients only affects the variable.",
+              "work": "\\(\\overline{P(z)}=P(\\bar{z})\\)"
+            },
+            {
+              "explain": "If the polynomial is zero at a point, the conjugate of zero is still zero.",
+              "work": "\\(P(-1+2i)=0\\ \\Rightarrow\\ P(\\overline{-1+2i})=0\\)"
+            },
+            {
+              "explain": "So the conjugate is also a root; the two are reflections in the real axis.",
+              "work": "\\(P(-1-2i)=0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 240\" width=\"100%\" height=\"auto\" style=\"max-width:320px;display:block;margin:0 auto\"><line x1=\"12.0\" y1=\"120.0\" x2=\"288.0\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"288.0,120.0 278.9,115.9 278.9,124.1\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"230.0\" x2=\"150.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"150.0,12.0 145.9,21.1 154.1,21.1\" fill=\"#1e293b\"/><text x=\"286.0\" y=\"137.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">Re</text><text x=\"166.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">Im</text><line x1=\"110.0\" y1=\"40.0\" x2=\"110.0\" y2=\"200.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"110.0\" cy=\"40.0\" r=\"7\" fill=\"#2563eb\"/><circle cx=\"110.0\" cy=\"200.0\" r=\"7\" fill=\"#dc2626\"/><text x=\"62.0\" y=\"44.0\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">−1 + 2i</text><text x=\"62.0\" y=\"204.0\" fill=\"#dc2626\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">−1 − 2i</text><text x=\"232.0\" y=\"70.0\" fill=\"#047857\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">mirror images</text></svg>"
+              }
+            },
+            {
+              "explain": "This is the reason why the roots that are not real always come in conjugate pairs.",
+              "work": "\\(-1\\pm 2i\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 240\" width=\"100%\" height=\"auto\" style=\"max-width:320px;display:block;margin:0 auto\"><line x1=\"12.0\" y1=\"120.0\" x2=\"288.0\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"288.0,120.0 278.9,115.9 278.9,124.1\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"230.0\" x2=\"150.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"150.0,12.0 145.9,21.1 154.1,21.1\" fill=\"#1e293b\"/><text x=\"286.0\" y=\"137.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">Re</text><text x=\"166.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">Im</text><line x1=\"110.0\" y1=\"40.0\" x2=\"110.0\" y2=\"200.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"110.0\" cy=\"40.0\" r=\"7\" fill=\"#2563eb\"/><circle cx=\"110.0\" cy=\"200.0\" r=\"7\" fill=\"#dc2626\"/><text x=\"62.0\" y=\"44.0\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">−1 + 2i</text><text x=\"62.0\" y=\"204.0\" fill=\"#dc2626\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">−1 − 2i</text><text x=\"232.0\" y=\"70.0\" fill=\"#047857\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">mirror images</text></svg>"
+              }
             },
             {
               "explain": "Why not the others: B (the negative) is not the conjugate; C is about repeated roots; D is not a reason.",
@@ -914,19 +940,34 @@
           "hint": "From (i) and (ii): \\(-1+2i\\) and \\(-1-2i\\) are BOTH DOUBLE roots (degree 4 means 4 roots altogether). Roots \\(r\\) give factors \\((z-r)\\). Multiply the conjugate pair \\((z-(-1+2i))(z-(-1-2i))\\) to get a REAL quadratic: \\(z^{2}-(\\text{sum})z+\\text{product}\\).",
           "steps": [
             {
-              "explain": "Roots \\(-1+2i\\) (double) and \\(-1-2i\\) (double): factors \\((z+1-2i)^{2}\\) and \\((z+1+2i)^{2}\\). The leading coefficient is 1.",
+              "explain": "Part (i) showed one root is double, so its conjugate is double too.",
+              "work": "\\(-1+2i\\ (\\text{twice}),\\quad -1-2i\\ (\\text{twice})\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 240\" width=\"100%\" height=\"auto\" style=\"max-width:320px;display:block;margin:0 auto\"><line x1=\"12.0\" y1=\"120.0\" x2=\"288.0\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"288.0,120.0 278.9,115.9 278.9,124.1\" fill=\"#1e293b\"/><line x1=\"150.0\" y1=\"230.0\" x2=\"150.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"150.0,12.0 145.9,21.1 154.1,21.1\" fill=\"#1e293b\"/><text x=\"286.0\" y=\"137.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">Re</text><text x=\"166.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">Im</text><line x1=\"110.0\" y1=\"40.0\" x2=\"110.0\" y2=\"200.0\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"110.0\" cy=\"40.0\" r=\"7\" fill=\"#2563eb\"/><circle cx=\"110.0\" cy=\"200.0\" r=\"7\" fill=\"#dc2626\"/><text x=\"62.0\" y=\"44.0\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">−1 + 2i</text><text x=\"62.0\" y=\"204.0\" fill=\"#dc2626\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">−1 − 2i</text><text x=\"232.0\" y=\"70.0\" fill=\"#047857\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">mirror images</text></svg>"
+              }
+            },
+            {
+              "explain": "Each root gives a factor, and the leading coefficient is one.",
               "work": "\\(P(z)=(z+1-2i)^{2}(z+1+2i)^{2}\\)"
             },
             {
-              "explain": "Real factorisation: multiply the conjugate pair. Sum of roots \\(=-2\\); product \\(=(-1)^{2}-(2i)^{2}=1+4=5\\).",
-              "work": "\\((z+1-2i)(z+1+2i)=(z+1)^{2}+4=z^{2}+2z+5\\)"
+              "explain": "For real factors, multiply a conjugate pair of brackets.",
+              "work": "\\((z+1-2i)(z+1+2i)=(z+1)^{2}+4\\)"
             },
             {
-              "explain": "So over the reals the factor appears squared.",
-              "work": "\\(P(z)=\\left(z^{2}+2z+5\\right)^{2}\\)"
+              "explain": "Expand the result into a real quadratic.",
+              "work": "\\(=z^{2}+2z+5\\)"
             },
             {
-              "explain": "Check: \\(\\left(z^{2}+2z+5\\right)^{2}=z^{4}+4z^{3}+(4+10)z^{2}+20z+25\\) ✓. Why not the others: B has each factor only ONCE (degree 2, not 4); C has the wrong signs (roots \\(1\\mp2i\\)); D has the wrong product (4 instead of 5).",
+              "explain": "Both brackets are repeated, so the quadratic appears squared.",
+              "work": "\\(P(z)=(z^{2}+2z+5)^{2}\\)"
+            },
+            {
+              "explain": "Check by expanding the square and matching every coefficient.",
+              "work": "\\(z^{4}+4z^{3}+14z^{2}+20z+25\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the others: B has each factor only ONCE (degree 2, not 4); C has the wrong signs (roots \\(1\\mp2i\\)); D has the wrong product (4 instead of 5).",
               "work": ""
             },
             {
@@ -16078,20 +16119,34 @@
           "hint": "Cube roots of unity satisfy \\(\\omega^{3}=1\\) and \\(1+\\omega+\\omega^{2}=0\\). Use the second fact to simplify the bracket first, then reduce the huge power of \\(\\omega\\) using \\(\\omega^{3}=1\\) (divide the power by 3 and keep the REMAINDER).",
           "steps": [
             {
-              "explain": "From \\(1+\\omega+\\omega^{2}=0\\): \\(1+\\omega=-\\omega^{2}\\). Substitute into the bracket.",
+              "explain": "The cube roots of \\(1\\) are equally spaced on the unit circle and give two useful facts.",
+              "work": "\\(\\omega^{3}=1,\\qquad 1+\\omega+\\omega^{2}=0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 240\" width=\"100%\" height=\"auto\" style=\"max-width:320px;display:block;margin:0 auto\"><line x1=\"12.0\" y1=\"120.0\" x2=\"258.0\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"258.0,120.0 248.9,115.9 248.9,124.1\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"230.0\" x2=\"130.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"130.0,12.0 125.9,21.1 134.1,21.1\" fill=\"#1e293b\"/><text x=\"256.0\" y=\"137.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">Re</text><text x=\"146.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">Im</text><circle cx=\"130\" cy=\"120\" r=\"85\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><line x1=\"130.0\" y1=\"120.0\" x2=\"215.0\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"215.0,120.0 205.9,115.9 205.9,124.1\" fill=\"#1e293b\"/><text x=\"231.7\" y=\"103.9\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text><line x1=\"130.0\" y1=\"120.0\" x2=\"87.5\" y2=\"46.4\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"87.5,46.4 88.5,56.3 95.6,52.3\" fill=\"#2563eb\"/><text x=\"65.2\" y=\"40.0\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">ω</text><line x1=\"130.0\" y1=\"120.0\" x2=\"87.5\" y2=\"193.6\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"87.5,193.6 95.6,187.7 88.5,183.7\" fill=\"#047857\"/><text x=\"93.1\" y=\"216.2\" fill=\"#047857\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">ω²</text></svg>"
+              }
+            },
+            {
+              "explain": "Use the second fact to replace the first two terms inside the bracket.",
+              "work": "\\(1+\\omega=-\\omega^{2}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 240\" width=\"100%\" height=\"auto\" style=\"max-width:320px;display:block;margin:0 auto\"><line x1=\"12.0\" y1=\"120.0\" x2=\"258.0\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"258.0,120.0 248.9,115.9 248.9,124.1\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"230.0\" x2=\"130.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"130.0,12.0 125.9,21.1 134.1,21.1\" fill=\"#1e293b\"/><text x=\"256.0\" y=\"137.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">Re</text><text x=\"146.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">Im</text><circle cx=\"130\" cy=\"120\" r=\"85\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><line x1=\"130.0\" y1=\"120.0\" x2=\"215.0\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"215.0,120.0 205.9,115.9 205.9,124.1\" fill=\"#1e293b\"/><text x=\"231.7\" y=\"103.9\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text><line x1=\"130.0\" y1=\"120.0\" x2=\"87.5\" y2=\"46.4\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"87.5,46.4 88.5,56.3 95.6,52.3\" fill=\"#2563eb\"/><text x=\"65.2\" y=\"40.0\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">ω</text><line x1=\"130.0\" y1=\"120.0\" x2=\"87.5\" y2=\"193.6\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"87.5,193.6 95.6,187.7 88.5,183.7\" fill=\"#047857\"/><text x=\"93.1\" y=\"216.2\" fill=\"#047857\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">ω²</text><line x1=\"130.0\" y1=\"120.0\" x2=\"172.5\" y2=\"46.4\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><polygon points=\"172.5,46.4 164.4,52.3 171.5,56.3\" fill=\"#dc2626\"/><text x=\"183.5\" y=\"27.3\" fill=\"#dc2626\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">−ω²</text></svg>"
+              }
+            },
+            {
+              "explain": "Substitute this into the bracket and collect the two equal terms.",
               "work": "\\(1+\\omega-\\omega^{2}=-\\omega^{2}-\\omega^{2}=-2\\omega^{2}\\)"
             },
             {
-              "explain": "Raise to the power 2020: \\((-2)^{2020}=2^{2020}\\) (even power) and \\(\\left(\\omega^{2}\\right)^{2020}=\\omega^{4040}\\).",
-              "work": "\\(\\left(-2\\omega^{2}\\right)^{2020}=2^{2020}\\,\\omega^{4040}\\)"
+              "explain": "Raise both factors to the power. An even power removes the minus sign.",
+              "work": "\\((-2\\omega^{2})^{2020}=2^{2020}\\,\\omega^{4040}\\)"
             },
             {
-              "explain": "Reduce \\(\\omega^{4040}\\): \\(\\omega^{3}=1\\), so divide the power by 3: \\(4040=3\\times1346+2\\). Then \\(\\omega^{4040}=(\\omega^{3})^{1346}\\,\\omega^{2}=\\omega^{2}\\).",
-              "work": "\\(\\omega^{4040}=\\omega^{2}\\)"
+              "explain": "Reduce the large power of \\(\\omega\\) by dividing the index by \\(3\\).",
+              "work": "\\(\\begin{aligned}4040=3\\times 1346+2\\\\ \\omega^{4040}=\\omega^{2}\\end{aligned}\\)"
             },
             {
-              "explain": "Combine.",
-              "work": "\\(2^{2020}\\omega^{2}\\)"
+              "explain": "Put the two results together to get the answer.",
+              "work": "\\(2^{2020}\\,\\omega^{2}\\)"
             },
             {
               "explain": "Why not the others: A, B have \\(\\omega\\) (a remainder of 1); A, C have the wrong sign (an even power of \\(-2\\) is positive).",
@@ -16132,19 +16187,31 @@
           "hint": "Let \\((a+ib)^{2}=-24-10i\\) with \\(a,b\\) REAL. Expand and EQUATE real and imaginary parts: \\(a^{2}-b^{2}=-24\\) and \\(2ab=-10\\). Also use the MODULUS: \\(a^{2}+b^{2}=|-24-10i|=\\sqrt{576+100}=26\\).",
           "steps": [
             {
-              "explain": "Expand \\((a+ib)^{2}=a^{2}-b^{2}+2abi\\) and equate parts.",
-              "work": "\\(a^{2}-b^{2}=-24,\\qquad2ab=-10\\)"
+              "explain": "Let the square root be \\(a+bi\\) and compare its square with the number.",
+              "work": "\\((a+bi)^{2}=-24-10i\\)"
             },
             {
-              "explain": "Modulus trick: \\(a^{2}+b^{2}=\\sqrt{(-24)^{2}+(-10)^{2}}=26\\). Add and subtract the two equations.",
-              "work": "\\(2a^{2}=2\\Rightarrow a^{2}=1,\\qquad2b^{2}=50\\Rightarrow b^{2}=25\\)"
+              "explain": "Match the real parts and the imaginary parts.",
+              "work": "\\(a^{2}-b^{2}=-24,\\qquad 2ab=-10\\)"
             },
             {
-              "explain": "\\(a=\\pm1\\), \\(b=\\pm5\\) with \\(ab=-5\\) (opposite signs): \\((a,b)=(1,-5)\\) or \\((-1,5)\\).",
-              "work": "\\(\\pm(1-5i)\\)"
+              "explain": "The modulus of the square gives one more equation.",
+              "work": "\\(a^{2}+b^{2}=\\sqrt{576+100}=26\\)"
             },
             {
-              "explain": "Check: \\((1-5i)^{2}=1-10i+25i^{2}=-24-10i\\) ✓. Why not the others: B has the wrong sign (\\(ab=+5\\)); C, D don’t square to \\(-24-10i\\).",
+              "explain": "Add and subtract the two equations for the squares.",
+              "work": "\\(\\begin{aligned}2a^{2}=2,\\ a^{2}=1\\\\ 2b^{2}=50,\\ b^{2}=25\\end{aligned}\\)"
+            },
+            {
+              "explain": "The product is negative, so the two numbers have opposite signs.",
+              "work": "\\((a,b)=(1,-5)\\ \\text{or}\\ (-1,5)\\)"
+            },
+            {
+              "explain": "Check by squaring one of the roots.",
+              "work": "\\((1-5i)^{2}=1-10i-25=-24-10i\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the others: B has the wrong sign (\\(ab=+5\\)); C, D don’t square to \\(-24-10i\\).",
               "work": ""
             },
             {

@@ -1247,15 +1247,23 @@
           "hint": "The CONTRAPOSITIVE of \\(P\\Rightarrow Q\\) is \\(\\neg Q\\Rightarrow\\neg P\\): swap the two statements AND negate both. A double negation cancels: \\(\\neg(\\neg A)=A\\).",
           "steps": [
             {
-              "explain": "Here \\(P=\\neg A\\) and \\(Q=B\\).",
-              "work": "\\(P\\Rightarrow Q:\\ \\ \\neg A\\Rightarrow B\\)"
+              "explain": "Name the two parts of the implication that is given.",
+              "work": "\\(P=\\neg A,\\qquad Q=B\\)"
             },
             {
-              "explain": "Contrapositive: \\(\\neg Q\\Rightarrow\\neg P\\), i.e. \\(\\neg B\\Rightarrow\\neg(\\neg A)\\).",
+              "explain": "The contrapositive negates both parts and swaps their order.",
+              "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
+            },
+            {
+              "explain": "Substitute the two parts into this pattern.",
               "work": "\\(\\neg B\\Rightarrow\\neg(\\neg A)\\)"
             },
             {
-              "explain": "Double negative: \\(\\neg(\\neg A)=A\\).",
+              "explain": "Two negations cancel each other out.",
+              "work": "\\(\\neg(\\neg A)=A\\)"
+            },
+            {
+              "explain": "So the contrapositive is the statement below, which has the same truth value.",
               "work": "\\(\\neg B\\Rightarrow A\\)"
             },
             {
@@ -6568,16 +6576,24 @@
           "hint": "A PROOF must work for ALL cases (an example is not a proof). Represent an EVEN number as \\(2n\\); the NEXT even number is \\(2n+2\\) (not \\(2n+1\\)). Multiply and FACTORISE to show a factor of 4.",
           "steps": [
             {
-              "explain": "Two consecutive even counting numbers: \\(2n\\) and \\(2n+2\\), where \\(n\\) is a counting number.",
-              "work": "\\(2n,\\ \\ 2n+2\\)"
+              "explain": "An even counting number is twice a counting number, so write two in a row.",
+              "work": "\\(2n,\\qquad 2n+2\\)"
             },
             {
-              "explain": "Multiply, then factor out 2 from the second bracket.",
-              "work": "\\(2n(2n+2)=2n\\cdot2(n+1)=4n(n+1)\\)"
+              "explain": "Form the product of these two numbers.",
+              "work": "\\(2n(2n+2)\\)"
             },
             {
-              "explain": "\\(n(n+1)\\) is an INTEGER, so the product is 4 times an integer: a multiple of 4. ∎",
-              "work": "\\(4\\times n(n+1)\\)"
+              "explain": "The second bracket also has a factor of two, so take it out.",
+              "work": "\\(=2n\\times 2(n+1)\\)"
+            },
+            {
+              "explain": "Put the two factors of two together.",
+              "work": "\\(=4n(n+1)\\)"
+            },
+            {
+              "explain": "Since \\(n(n+1)\\) is a whole number, the product is four times a whole number.",
+              "work": "\\(4\\mid 2n(2n+2)\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -9398,19 +9414,31 @@
           "hint": "PROOF BY CONTRADICTION: ASSUME the OPPOSITE (that \\(\\log_{3}4\\) IS rational, \\(=\\dfrac{p}{q}\\)), then DERIVE something impossible. Convert the log to an exponential equation and compare PARITY (odd/even).",
           "steps": [
             {
-              "explain": "Assume \\(\\log_{3}4=\\dfrac{p}{q}\\) where \\(p,q\\) are positive integers (\\(\\log_{3}4>0\\)).",
-              "work": "\\(\\log_{3}4=\\dfrac{p}{q}\\)"
+              "explain": "For a proof by contradiction, start by assuming the opposite.",
+              "work": "\\(\\log_{3}4=\\dfrac{p}{q},\\qquad p,q>0\\)"
             },
             {
-              "explain": "Convert to exponential form, then raise both sides to the power \\(q\\).",
-              "work": "\\(3^{\\frac pq}=4\\ \\Rightarrow\\ 3^{p}=4^{q}\\)"
+              "explain": "Rewrite the logarithm as a power.",
+              "work": "\\(3^{\\frac{p}{q}}=4\\)"
             },
             {
-              "explain": "\\(3^{p}\\) is a power of 3 (ODD, with no factor 2). \\(4^{q}=2^{2q}\\) is EVEN (\\(q\\ge1\\)). An odd number cannot equal an even number: CONTRADICTION.",
-              "work": "\\(\\text{odd}=\\text{even}\\ \\ \\text{impossible}\\)"
+              "explain": "Raise both sides to the power \\(q\\) to remove the fraction.",
+              "work": "\\(3^{p}=4^{q}\\)"
             },
             {
-              "explain": "So the assumption is false: \\(\\log_{3}4\\) is irrational. ∎ Why not the others: B assumes the wrong thing; C is not a proof (decimals do not show irrationality); D only locates the number.",
+              "explain": "The left side is a power of three, so it is always odd.",
+              "work": "\\(3^{p}\\ \\text{is odd}\\)"
+            },
+            {
+              "explain": "The right side is a power of four, so it is always even.",
+              "work": "\\(4^{q}\\ \\text{is even}\\)"
+            },
+            {
+              "explain": "An odd number cannot equal an even number, so the assumption was false.",
+              "work": "\\(\\log_{3}4\\ \\text{is irrational}\\quad\\blacksquare\\)"
+            },
+            {
+              "explain": "Why not the others: B assumes the wrong thing; C is not a proof (decimals do not show irrationality); D only locates the number.",
               "work": ""
             }
           ],
@@ -14653,19 +14681,31 @@
           "hint": "Test each statement with a COUNTER-EXAMPLE if you suspect it fails. An inequality keeps its direction when you add/subtract a number, or multiply/divide by a POSITIVE number; it can FAIL when squaring negatives.",
           "steps": [
             {
-              "explain": "I: take \\(a=1\\), \\(b=-2\\) (\\(a>b\\) ✓): \\(a^{2}=1\\) and \\(b^{2}=4\\), so \\(a^{2}>b^{2}\\) is FALSE. Statement I does NOT always hold.",
-              "work": "\\(1>-2\\ \\text{but}\\ 1^{2}<(-2)^{2}\\)"
+              "explain": "For each statement, either find one counter example or give a reason that always works.",
+              "work": "\\(a>b,\\qquad c>0\\)"
             },
             {
-              "explain": "II: subtract the same number \\(c\\) from both sides of \\(a>b\\): the inequality is unchanged. ALWAYS true.",
-              "work": "\\(a-c>b-c\\)"
+              "explain": "Test statement I with a negative value for the smaller number.",
+              "work": "\\(a=1,\\ b=-2:\\quad 1<4\\)"
             },
             {
-              "explain": "III: \\(c>0\\) so \\(c^{2}>0\\) (positive): dividing both sides of \\(a>b\\) by \\(c^{2}\\) keeps the direction. ALWAYS true.",
-              "work": "\\(\\dfrac{a}{c^{2}}>\\dfrac{b}{c^{2}}\\)"
+              "explain": "So the first statement can fail and does not always hold.",
+              "work": "\\(a^{2}>b^{2}\\ \\text{is not always true}\\)"
             },
             {
-              "explain": "So only II and III must be true. Why not the others: A, C, D include I (false when \\(b\\) is negative).",
+              "explain": "Statement II subtracts the same number from both sides, which keeps the order.",
+              "work": "\\(a-c>b-c\\ \\text{always}\\)"
+            },
+            {
+              "explain": "Statement III divides both sides by a square, which is positive here.",
+              "work": "\\(c^{2}>0,\\qquad\\dfrac{a}{c^{2}}>\\dfrac{b}{c^{2}}\\)"
+            },
+            {
+              "explain": "Therefore only the second and third statements must be true.",
+              "work": "\\(\\text{II and III only}\\)"
+            },
+            {
+              "explain": "Why not the others: A, C, D include I (false when \\(b\\) is negative).",
               "work": ""
             },
             {
@@ -14697,16 +14737,24 @@
           "hint": "Start from something that is ALWAYS true: a SQUARE of a real number is never negative. Choose the square \\((a-b)^{2}\\) so that expanding gives \\(-2ab\\); then move \\(-2ab\\) to the other side.",
           "steps": [
             {
-              "explain": "For all real \\(a,b\\): \\((a-b)^{2}\\ge0\\).",
-              "work": "\\((a-b)^{2}\\ge0\\)"
+              "explain": "Start with a fact that is always true: a real square is never negative.",
+              "work": "\\((a-b)^{2}\\ge 0\\)"
             },
             {
-              "explain": "Expand.",
-              "work": "\\(a^{2}-2ab+b^{2}\\ge0\\)"
+              "explain": "Expand the bracket on the left side.",
+              "work": "\\(a^{2}-2ab+b^{2}\\ge 0\\)"
             },
             {
-              "explain": "Add \\(2ab\\) to both sides.",
-              "work": "\\(a^{2}+b^{2}\\ge2ab\\ \\ \\blacksquare\\)"
+              "explain": "Add \\(2ab\\) to both sides of the inequality.",
+              "work": "\\(a^{2}+b^{2}\\ge 2ab\\)"
+            },
+            {
+              "explain": "Equality happens only when the two numbers are the same.",
+              "work": "\\(a=b\\)"
+            },
+            {
+              "explain": "This proves the result for all real numbers.",
+              "work": "\\(a^{2}+b^{2}\\ge 2ab\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -14739,16 +14787,24 @@
           "hint": "“Hence” means USE part (i). The result is symmetric in \\(x,y,z\\): apply \\(a^{2}+b^{2}\\ge2ab\\) to EACH pair of variables, ADD the three inequalities (inequalities of the same direction can be added), then divide by 2.",
           "steps": [
             {
-              "explain": "Apply part (i) to the pairs \\((x,y)\\), \\((y,z)\\), \\((z,x)\\).",
-              "work": "\\(x^{2}+y^{2}\\ge2xy,\\quad y^{2}+z^{2}\\ge2yz,\\quad z^{2}+x^{2}\\ge2zx\\)"
+              "explain": "Apply part (i) to the first pair of letters.",
+              "work": "\\(x^{2}+y^{2}\\ge 2xy\\)"
             },
             {
-              "explain": "Add the three. Each square appears TWICE on the left.",
-              "work": "\\(2x^{2}+2y^{2}+2z^{2}\\ge2xy+2yz+2zx\\)"
+              "explain": "Apply it again to the other two pairs.",
+              "work": "\\(\\begin{aligned}y^{2}+z^{2}\\ge 2yz\\\\ z^{2}+x^{2}\\ge 2zx\\end{aligned}\\)"
             },
             {
-              "explain": "Divide by 2.",
-              "work": "\\(x^{2}+y^{2}+z^{2}\\ge xy+yz+zx\\ \\ \\blacksquare\\)"
+              "explain": "Add the three inequalities, since they all point the same way.",
+              "work": "\\(2x^{2}+2y^{2}+2z^{2}\\ge 2xy+2yz+2zx\\)"
+            },
+            {
+              "explain": "Each square appears twice and each product has a two, so divide by two.",
+              "work": "\\(x^{2}+y^{2}+z^{2}\\ge xy+yz+zx\\)"
+            },
+            {
+              "explain": "This is exactly the inequality we had to prove.",
+              "work": "\\(\\text{proved}\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B skips two pairs; C: multiplying inequalities is not valid here; D is one special case (not a proof).",
@@ -14789,16 +14845,24 @@
           "hint": "Let \\(S=xy+yz+zx\\). SQUARE the condition \\(x+y+z=1\\) to bring in \\(x^{2}+y^{2}+z^{2}\\) and \\(S\\); then replace \\(x^{2}+y^{2}+z^{2}\\) using the inequality from (ii).",
           "steps": [
             {
-              "explain": "Square both sides of \\(x+y+z=1\\).",
-              "work": "\\((x+y+z)^{2}=x^{2}+y^{2}+z^{2}+2(xy+yz+zx)=1\\)"
+              "explain": "Square both sides of the given condition.",
+              "work": "\\((x+y+z)^{2}=1\\)"
             },
             {
-              "explain": "Make the sum of squares the subject: \\(x^{2}+y^{2}+z^{2}=1-2S\\). Now use (ii): \\(x^{2}+y^{2}+z^{2}\\ge S\\).",
+              "explain": "Expand the square of three terms.",
+              "work": "\\(x^{2}+y^{2}+z^{2}+2(xy+yz+zx)=1\\)"
+            },
+            {
+              "explain": "Call the sum of products \\(S\\) and make the sum of squares the subject.",
+              "work": "\\(x^{2}+y^{2}+z^{2}=1-2S\\)"
+            },
+            {
+              "explain": "Part (ii) says the sum of squares is at least \\(S\\).",
               "work": "\\(1-2S\\ge S\\)"
             },
             {
-              "explain": "Solve: \\(1\\ge3S\\).",
-              "work": "\\(S=xy+yz+zx\\le\\dfrac{1}{3}\\ \\ \\blacksquare\\)"
+              "explain": "Solve this inequality for \\(S\\).",
+              "work": "\\(1\\ge 3S,\\qquad S\\le\\dfrac{1}{3}\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B, C confuse the sum with the sum of products/squares; D doesn’t help.",
@@ -14833,16 +14897,28 @@
           "hint": "Combine \\(-\\dfrac{1}{k}+\\dfrac1{k+1}\\) into ONE fraction: \\(-\\left(\\dfrac{1}{k}-\\dfrac{1}{k+1}\\right)=-\\dfrac{(k+1)-k}{k(k+1)}=-\\dfrac1{k(k+1)}\\). Then compare denominators.",
           "steps": [
             {
-              "explain": "Group the last two terms: \\(-\\dfrac{1}{k}+\\dfrac1{k+1}=-\\dfrac{(k+1)-k}{k(k+1)}=-\\dfrac1{k(k+1)}\\).",
-              "work": "\\(\\text{expression}=\\dfrac1{(k+1)^{2}}-\\dfrac{1}{k(k+1)}\\)"
+              "explain": "Combine the last two terms of the expression first.",
+              "work": "\\(-\\dfrac{1}{k}+\\dfrac{1}{k+1}=-\\dfrac{(k+1)-k}{k(k+1)}\\)"
             },
             {
-              "explain": "For \\(k>0\\): \\(k<k+1\\), so \\(k(k+1)<(k+1)^{2}\\). A SMALLER denominator gives a BIGGER fraction.",
-              "work": "\\(\\dfrac1{k(k+1)}>\\dfrac{1}{(k+1)^{2}}\\)"
+              "explain": "Simplify the numerator of this fraction.",
+              "work": "\\(=-\\dfrac{1}{k(k+1)}\\)"
             },
             {
-              "explain": "So we subtract a bigger number from a smaller one: the result is NEGATIVE. ∎",
-              "work": "\\(\\dfrac1{(k+1)^{2}}-\\dfrac1{k(k+1)}<0\\)"
+              "explain": "So the whole expression is a difference of two fractions.",
+              "work": "\\(\\dfrac{1}{(k+1)^{2}}-\\dfrac{1}{k(k+1)}\\)"
+            },
+            {
+              "explain": "For positive \\(k\\), compare the two denominators.",
+              "work": "\\(k(k+1)<(k+1)^{2}\\)"
+            },
+            {
+              "explain": "A smaller denominator gives a bigger fraction.",
+              "work": "\\(\\dfrac{1}{k(k+1)}>\\dfrac{1}{(k+1)^{2}}\\)"
+            },
+            {
+              "explain": "We subtract the bigger from the smaller, so the result is negative.",
+              "work": "\\(\\text{expression}<0\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -21564,23 +21640,31 @@
           "hint": "MATHEMATICAL INDUCTION: (1) Prove true for \\(n=1\\). (2) ASSUME true for \\(n=k\\). (3) Prove true for \\(n=k+1\\): write the sum to \\(k+1\\) as (the sum to \\(k\\)) \\(+\\) (the \\((k+1)\\)th term), use the assumption, and simplify to the SAME form with \\(n=k+1\\): \\(k\\cdot2^{k+2}+2\\).",
           "steps": [
             {
-              "explain": "Step 1, \\(n=1\\): LHS \\(=1\\cdot2^{1}=2\\); RHS \\(=(1-1)2^{2}+2=2\\). ✓ True for \\(n=1\\).",
-              "work": "\\(\\text{LHS}=2=\\text{RHS}\\)"
+              "explain": "The question intends the sum of \\(r2^{r}\\) from \\(r=1\\). Check the first case.",
+              "work": "\\(n=1:\\ \\text{LHS}=2,\\ \\text{RHS}=0+2=2\\ \\checkmark\\)"
             },
             {
-              "explain": "Step 2: assume \\(\\displaystyle\\sum_{r=1}^{k}r2^{r}=(k-1)2^{k+1}+2\\).",
+              "explain": "Assume the formula is true for some positive integer \\(k\\).",
               "work": "\\(\\sum_{r=1}^{k}r2^{r}=(k-1)2^{k+1}+2\\)"
             },
             {
-              "explain": "Step 3: the sum to \\(k+1\\) equals the sum to \\(k\\) plus the next term \\((k+1)2^{k+1}\\); use the assumption.",
-              "work": "\\(\\text{LHS}=(k-1)2^{k+1}+2+(k+1)2^{k+1}\\)"
+              "explain": "For the next case, add one more term to both sides.",
+              "work": "\\((k-1)2^{k+1}+2+(k+1)2^{k+1}\\)"
             },
             {
-              "explain": "Factor out \\(2^{k+1}\\): \\((k-1)+(k+1)=2k\\). Then \\(2k\\cdot2^{k+1}=k\\cdot2^{k+2}\\).",
-              "work": "\\(=2k\\cdot2^{k+1}+2=k\\cdot2^{k+2}+2=((k+1)-1)2^{(k+1)+1}+2=\\text{RHS}\\)"
+              "explain": "Take out the common factor and add the two brackets.",
+              "work": "\\(=2^{k+1}(k-1+k+1)+2=2k\\cdot 2^{k+1}+2\\)"
             },
             {
-              "explain": "So true for \\(n=k+1\\) whenever true for \\(n=k\\); with \\(n=1\\) true, true for all positive integers \\(n\\) by induction. Why not the others: B states the result without proving it; C checks examples only; D is a guess.",
+              "explain": "Combine the powers of two to get the required form.",
+              "work": "\\(=k\\cdot 2^{k+2}+2\\)"
+            },
+            {
+              "explain": "This is the formula with \\(k+1\\) in place of \\(n\\), so by induction it holds for all \\(n\\).",
+              "work": "\\(\\sum_{r=1}^{n}r2^{r}=(n-1)2^{n+1}+2\\quad\\blacksquare\\)"
+            },
+            {
+              "explain": "Why not the others: B states the result without proving it; C checks examples only; D is a guess.",
               "work": ""
             }
           ],
@@ -21614,20 +21698,28 @@
           "hint": "INDUCTION with an inequality: (1) base case \\(n=2\\); (2) assume \\(\\displaystyle\\sum_{r=1}^{k}\\dfrac1{r^{2}}<2-\\dfrac{1}{k}\\); (3) ADD the next term \\(\\dfrac1{(k+1)^{2}}\\) to BOTH sides and use part (i) to show the new right side is LESS than \\(2-\\dfrac1{k+1}\\).",
           "steps": [
             {
-              "explain": "Base case \\(n=2\\): LHS \\(=1+\\dfrac{1}{4}=\\dfrac{5}{4}\\); RHS \\(=2-\\dfrac{1}{2}=\\dfrac{3}{2}\\). \\(\\dfrac{5}{4}<\\dfrac{3}{2}\\) ✓.",
-              "work": "\\(\\dfrac{5}{4}<\\dfrac{3}{2}\\)"
+              "explain": "Check the first allowed value of \\(n\\).",
+              "work": "\\(n=2:\\ \\ \\dfrac{5}{4}<\\dfrac{3}{2}\\ \\checkmark\\)"
             },
             {
-              "explain": "Assume \\(\\displaystyle\\sum_{r=1}^{k}\\dfrac1{r^{2}}<2-\\dfrac{1}{k}\\) for some \\(k\\ge2\\). Add \\(\\dfrac1{(k+1)^{2}}\\) to both sides.",
-              "work": "\\(\\sum_{r=1}^{k+1}\\dfrac1{r^{2}}<2-\\dfrac{1}{k}+\\dfrac1{(k+1)^{2}}\\)"
+              "explain": "Assume the inequality is true for some \\(k\\ge 2\\).",
+              "work": "\\(\\sum_{r=1}^{k}\\dfrac{1}{r^{2}}<2-\\dfrac{1}{k}\\)"
             },
             {
-              "explain": "Part (i): \\(\\dfrac1{(k+1)^{2}}-\\dfrac{1}{k}+\\dfrac1{k+1}<0\\), i.e. \\(-\\dfrac{1}{k}+\\dfrac1{(k+1)^{2}}<-\\dfrac1{k+1}\\). Add 2 to both sides.",
-              "work": "\\(2-\\dfrac{1}{k}+\\dfrac1{(k+1)^{2}}<2-\\dfrac1{k+1}\\)"
+              "explain": "Add the next term to both sides.",
+              "work": "\\(\\sum_{r=1}^{k+1}\\dfrac{1}{r^{2}}<2-\\dfrac{1}{k}+\\dfrac{1}{(k+1)^{2}}\\)"
             },
             {
-              "explain": "Chain the inequalities: \\(\\displaystyle\\sum_{r=1}^{k+1}\\dfrac1{r^{2}}<2-\\dfrac1{k+1}\\): true for \\(n=k+1\\). By induction, true for all \\(n\\ge2\\). ∎",
-              "work": "\\(\\sum_{r=1}^{k+1}\\dfrac1{r^{2}}<2-\\dfrac1{k+1}\\)"
+              "explain": "Part (i) rearranged gives a bound for the two new terms.",
+              "work": "\\(-\\dfrac{1}{k}+\\dfrac{1}{(k+1)^{2}}<-\\dfrac{1}{k+1}\\)"
+            },
+            {
+              "explain": "Chain the two inequalities together to compare the two ends.",
+              "work": "\\(\\sum_{r=1}^{k+1}\\dfrac{1}{r^{2}}<2-\\dfrac{1}{k+1}\\)"
+            },
+            {
+              "explain": "This is the same statement with the next value in place of the old one, so by induction it holds for every integer from two onwards.",
+              "work": "\\(\\text{proved}\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B gives no calculation; C reverses the inequality; D checks examples only.",
@@ -21662,23 +21754,31 @@
           "hint": "INDUCTION: (1) true for \\(n=1\\); (2) assume true for \\(n=k\\); (3) prove for \\(n=k+1\\). Here the trick is to write \\(x^{k+1}=x\\cdot x^{k}\\) and use the PRODUCT rule \\((uv)'=u'v+uv'\\) together with the assumption for \\(\\dfrac{d}{dx}x^{k}\\).",
           "steps": [
             {
-              "explain": "Step 1, \\(n=1\\): \\(\\dfrac{d}{dx}(x)=1=1\\cdot x^{0}\\) ✓.",
-              "work": "\\(\\dfrac{d}{dx}(x^{1})=1\\cdot x^{0}=1\\)"
+              "explain": "Check the first case, using the derivative of \\(x\\).",
+              "work": "\\(n=1:\\ \\dfrac{d}{dx}x=1=1\\cdot x^{0}\\ \\checkmark\\)"
             },
             {
-              "explain": "Step 2: assume \\(\\dfrac{d}{dx}(x^{k})=kx^{k-1}\\) for some \\(k\\ge1\\).",
-              "work": "\\(\\dfrac{d}{dx}(x^{k})=kx^{k-1}\\)"
+              "explain": "Assume the rule is true for some positive integer \\(k\\).",
+              "work": "\\(\\dfrac{d}{dx}x^{k}=kx^{k-1}\\)"
             },
             {
-              "explain": "Step 3: write \\(x^{k+1}=x\\cdot x^{k}\\) and use the product rule with \\(u=x\\) (\\(u'=1\\)), \\(v=x^{k}\\) (\\(v'=kx^{k-1}\\) by the assumption).",
-              "work": "\\(\\dfrac{d}{dx}\\left(x^{k+1}\\right)=1\\cdot x^{k}+x\\cdot kx^{k-1}\\)"
+              "explain": "Write the next power as a product so that the product rule applies.",
+              "work": "\\(x^{k+1}=x\\cdot x^{k}\\)"
             },
             {
-              "explain": "Simplify: \\(x\\cdot x^{k-1}=x^{k}\\), so \\(kx^{k}\\). Add \\(x^{k}+kx^{k}=(k+1)x^{k}\\).",
-              "work": "\\(=(k+1)x^{k}=(k+1)x^{(k+1)-1}\\)"
+              "explain": "Use the product rule, with the assumption for the second factor.",
+              "work": "\\(\\dfrac{d}{dx}x^{k+1}=1\\cdot x^{k}+x\\cdot kx^{k-1}\\)"
             },
             {
-              "explain": "This is the result with \\(n=k+1\\). True for \\(n=1\\) and true for \\(k+1\\) whenever true for \\(k\\): true for all positive integers \\(n\\). ∎ Why not the others: B misuses the product rule (it is NOT the product of derivatives); C is not a proof; D assumes what is to be proved.",
+              "explain": "Simplify the two terms, which are now alike.",
+              "work": "\\(=x^{k}+kx^{k}=(k+1)x^{k}\\)"
+            },
+            {
+              "explain": "This is the rule with \\(k+1\\), so by induction it holds for all positive integers.",
+              "work": "\\(\\dfrac{d}{dx}x^{n}=nx^{n-1}\\quad\\blacksquare\\)"
+            },
+            {
+              "explain": "Why not the others: B misuses the product rule (it is NOT the product of derivatives); C is not a proof; D assumes what is to be proved.",
               "work": ""
             }
           ],

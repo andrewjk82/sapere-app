@@ -3187,20 +3187,28 @@
           "hint": "With \\(u=e^{x}+1\\): \\(du=e^{x}dx\\) and \\(e^{x}=u-1\\). Split \\(e^{2x}dx=e^{x}\\cdot e^{x}dx=(u-1)\\,du\\). Then divide: \\(\\dfrac{u-1}{u^{2}}=\\dfrac{1}{u}-\\dfrac1{u^{2}}\\).",
           "steps": [
             {
-              "explain": "\\(u=e^{x}+1\\Rightarrow du=e^{x}dx\\) and \\(e^{x}=u-1\\). So \\(e^{2x}dx=(u-1)\\,du\\).",
-              "work": "\\(\\int\\dfrac{e^{2x}}{(e^{x}+1)^{2}}dx=\\int\\dfrac{u-1}{u^{2}}du\\)"
+              "explain": "Use the given substitution and find its differential.",
+              "work": "\\(u=e^{x}+1,\\qquad du=e^{x}\\,dx\\)"
             },
             {
-              "explain": "Split the fraction.",
-              "work": "\\(=\\int\\left(\\dfrac{1}{u}-u^{-2}\\right)du\\)"
+              "explain": "Write the top of the fraction using the new variable.",
+              "work": "\\(e^{2x}\\,dx=e^{x}\\cdot e^{x}dx=(u-1)\\,du\\)"
             },
             {
-              "explain": "Integrate: \\(\\ln u-\\dfrac{u^{-1}}{-1}=\\ln u+\\dfrac{1}{u}\\).",
+              "explain": "Rewrite the whole integral in terms of \\(u\\).",
+              "work": "\\(\\int\\dfrac{u-1}{u^{2}}\\,du\\)"
+            },
+            {
+              "explain": "Split the fraction into two simple terms.",
+              "work": "\\(\\int\\left(\\dfrac{1}{u}-u^{-2}\\right)du\\)"
+            },
+            {
+              "explain": "Integrate each term. The second one changes sign twice.",
               "work": "\\(=\\ln u+\\dfrac{1}{u}+C\\)"
             },
             {
-              "explain": "Substitute back \\(u=e^{x}+1\\) (positive, so no absolute value needed).",
-              "work": "\\(\\ln\\left(e^{x}+1\\right)+\\dfrac{1}{e^{x}+1}+C\\)"
+              "explain": "Return to the variable \\(x\\).",
+              "work": "\\(\\ln(e^{x}+1)+\\dfrac{1}{e^{x}+1}+C\\)"
             },
             {
               "explain": "Why not the others: B has the wrong sign on \\(\\dfrac{1}{u}\\) (\\(\\int-u^{-2}du=+u^{-1}\\)); C forgets the \\(\\dfrac{1}{u}\\) term; D is not related.",
@@ -10304,20 +10312,28 @@
           "hint": "Multiply both sides by \\(\\left(x^{2}+4\\right)(2-x)\\): \\(16=(ax+b)(2-x)+c\\left(x^{2}+4\\right)\\). Find \\(c\\) with a clever \\(x\\) (\\(x=2\\) kills the first term); then compare COEFFICIENTS for \\(a\\) and \\(b\\).",
           "steps": [
             {
-              "explain": "Clear the fractions.",
-              "work": "\\(16=(ax+b)(2-x)+c\\left(x^{2}+4\\right)\\)"
+              "explain": "Multiply both sides by the whole denominator to remove the fractions.",
+              "work": "\\(16=(ax+b)(2-x)+c(x^{2}+4)\\)"
             },
             {
-              "explain": "Let \\(x=2\\): the first term vanishes.",
-              "work": "\\(16=c(4+4)=8c\\ \\Rightarrow\\ c=2\\)"
+              "explain": "Choose \\(x=2\\), which makes the first term vanish.",
+              "work": "\\(16=8c,\\qquad c=2\\)"
             },
             {
-              "explain": "Compare constant terms (\\(x=0\\)): \\(16=2b+4c=2b+8\\Rightarrow b=4\\). Compare \\(x^{2}\\) terms: \\(0=-a+c\\Rightarrow a=2\\).",
-              "work": "\\(b=4,\\qquad a=2\\)"
+              "explain": "Choose \\(x=0\\) to find the second unknown.",
+              "work": "\\(\\begin{aligned}16=2b+4c=2b+8\\\\ b=4\\end{aligned}\\)"
             },
             {
-              "explain": "Check the \\(x\\) terms: \\(0=2a-b=4-4\\) ✓. Why not the others: B, D have a wrong sign or swapped values (\\(x^{2}\\) terms: \\(-a+c=0\\) needs \\(a=c\\)).",
-              "work": "\\(a=2,\\ b=4,\\ c=2\\)"
+              "explain": "Compare the coefficients of the squared term, which is missing on the left.",
+              "work": "\\(0=-a+c,\\qquad a=2\\)"
+            },
+            {
+              "explain": "Check with the coefficients of \\(x\\).",
+              "work": "\\(2a-b=4-4=0\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the others: B, D have a wrong sign or swapped values (\\(x^{2}\\) terms: \\(-a+c=0\\) needs \\(a=c\\)).",
+              "work": ""
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
@@ -15218,19 +15234,27 @@
           "hint": "The denominator has NO real roots, so COMPLETE THE SQUARE to reach the form \\((x+p)^{2}+a^{2}\\) and use \\(\\displaystyle\\int\\dfrac{dx}{x^{2}+a^{2}}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{x}{a}+C\\).",
           "steps": [
             {
-              "explain": "Complete the square: \\(x^{2}+6x+13=(x+3)^{2}+9-9+13\\) (half of 6 is 3).",
+              "explain": "The bottom does not factorise over the reals, so complete the square. Half of \\(6\\) is \\(3\\).",
               "work": "\\(x^{2}+6x+13=(x+3)^{2}+4\\)"
             },
             {
-              "explain": "So \\(a^{2}=4\\), \\(a=2\\) and the variable is \\(u=x+3\\) (with \\(du=dx\\)).",
+              "explain": "Write the constant as a square to match the standard form.",
               "work": "\\(\\int\\dfrac{dx}{(x+3)^{2}+2^{2}}\\)"
             },
             {
-              "explain": "Standard integral with \\(\\dfrac{1}{a}=\\dfrac{1}{2}\\).",
+              "explain": "The standard result for this shape is an inverse tangent.",
+              "work": "\\(\\int\\dfrac{dx}{u^{2}+a^{2}}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{u}{a}+C\\)"
+            },
+            {
+              "explain": "Here \\(u=x+3\\) and \\(a=2\\), so substitute them.",
               "work": "\\(=\\dfrac{1}{2}\\tan^{-1}\\left(\\dfrac{x+3}{2}\\right)+C\\)"
             },
             {
-              "explain": "Check by differentiating: \\(\\dfrac{1}{2}\\cdot\\dfrac{\\dfrac{1}{2}}{1+\\dfrac{(x+3)^{2}}{4}}=\\dfrac{1}{4+(x+3)^{2}}\\) ✓. Why not the others: B forgets the \\(\\dfrac{1}{a}\\); C uses \\(a=3\\) (a slip with 13−9 vs 13); D is a \\(\\ln\\) integral (the numerator is not the derivative of the denominator).",
+              "explain": "Check by differentiating, which should give the integrand back.",
+              "work": "\\(\\dfrac{1}{2}\\times\\dfrac{\\dfrac{1}{2}}{1+\\dfrac{(x+3)^{2}}{4}}=\\dfrac{1}{(x+3)^{2}+4}\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Why not the others: B forgets the \\(\\dfrac{1}{a}\\); C uses \\(a=3\\) (a slip with 13−9 vs 13); D is a \\(\\ln\\) integral (the numerator is not the derivative of the denominator).",
               "work": ""
             },
             {
@@ -15268,20 +15292,24 @@
           "hint": "Use part (i): \\(\\dfrac{16}{\\left(x^{2}+4\\right)(2-x)}=\\dfrac{2x+4}{x^{2}+4}+\\dfrac{2}{2-x}\\). Split \\(\\dfrac{2x+4}{x^{2}+4}=\\dfrac{2x}{x^{2}+4}+\\dfrac{4}{x^{2}+4}\\): the first is \\(\\dfrac{f'}{f}\\) (a log); the second is a \\(\\tan^{-1}\\). For \\(\\int\\dfrac{2}{2-x}dx\\) remember the CHAIN rule sign: \\(-2\\ln|2-x|\\).",
           "steps": [
             {
-              "explain": "Substitute \\(a=2,b=4,c=2\\) and split the first fraction.",
-              "work": "\\(\\int\\dfrac{2x}{x^{2}+4}dx+\\int\\dfrac{4}{x^{2}+4}dx+\\int\\dfrac{2}{2-x}dx\\)"
+              "explain": "Use the values from part (i) and split the first fraction into two.",
+              "work": "\\(\\int\\left(\\dfrac{2x}{x^{2}+4}+\\dfrac{4}{x^{2}+4}+\\dfrac{2}{2-x}\\right)dx\\)"
             },
             {
-              "explain": "First: \\(\\dfrac{f'}{f}\\) with \\(f=x^{2}+4\\): \\(\\ln\\left(x^{2}+4\\right)\\). Second: \\(4\\times\\dfrac{1}{2}\\tan^{-1}\\dfrac{x}{2}=2\\tan^{-1}\\dfrac{x}{2}\\).",
-              "work": "\\(\\ln\\left(x^{2}+4\\right)+2\\tan^{-1}\\dfrac{x}{2}\\)"
+              "explain": "The first term has the derivative of the bottom on top, so it gives a logarithm.",
+              "work": "\\(\\int\\dfrac{2x}{x^{2}+4}dx=\\ln(x^{2}+4)\\)"
             },
             {
-              "explain": "Third: the derivative of \\(2-x\\) is \\(-1\\), so \\(\\displaystyle\\int\\dfrac{2}{2-x}dx=-2\\ln|2-x|\\).",
-              "work": "\\(=-2\\ln|2-x|\\)"
+              "explain": "The second term is an inverse tangent with \\(a=2\\).",
+              "work": "\\(\\int\\dfrac{4}{x^{2}+4}dx=4\\times\\dfrac{1}{2}\\tan^{-1}\\dfrac{x}{2}\\)"
             },
             {
-              "explain": "Combine.",
-              "work": "\\(\\ln\\left(x^{2}+4\\right)+2\\tan^{-1}\\dfrac{x}{2}-2\\ln|2-x|+C\\)"
+              "explain": "The third term gives a negative logarithm, because the derivative of the bottom is \\(-1\\).",
+              "work": "\\(\\int\\dfrac{2}{2-x}dx=-2\\ln|2-x|\\)"
+            },
+            {
+              "explain": "Add the three results and include the constant.",
+              "work": "\\(\\ln(x^{2}+4)+2\\tan^{-1}\\dfrac{x}{2}-2\\ln|2-x|+C\\)"
             },
             {
               "explain": "Why not the others: B, D have \\(+2\\ln|2-x|\\) (the chain-rule sign is missed); B forgets the 2 in \\(2\\tan^{-1}\\); C has \\(\\dfrac{1}{2}\\ln\\) (should be \\(\\dfrac{f'}{f}\\) with \\(f'=2x\\)).",
@@ -15322,16 +15350,30 @@
           "hint": "\\(I_{1}=\\displaystyle\\int_{0}^{\\frac{1}{2}}\\dfrac{dx}{1+4x^{2}}\\). Write \\(1+4x^{2}=1+(2x)^{2}\\): a \\(\\tan^{-1}\\) integral with \\(u=2x\\) (\\(du=2\\,dx\\)): the \\(\\dfrac{1}{2}\\) from \\(\\dfrac{du}{2}\\) must appear.",
           "steps": [
             {
-              "explain": "\\(\\displaystyle\\int\\dfrac{dx}{1+(2x)^{2}}=\\dfrac{1}{2}\\tan^{-1}(2x)\\) (check: derivative \\(=\\dfrac{1}{2}\\cdot\\dfrac{2}{1+4x^{2}}\\) ✓).",
-              "work": "\\(I_{1}=\\left[\\dfrac{1}{2}\\tan^{-1}(2x)\\right]_{0}^{\\frac{1}{2}}\\)"
+              "explain": "With \\(n=1\\) the integrand is the derivative of an inverse tangent.",
+              "work": "\\(I_{1}=\\int_{0}^{\\frac{1}{2}}\\dfrac{dx}{1+(2x)^{2}}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 220\" width=\"100%\" height=\"auto\" style=\"max-width:380px;display:block;margin:0 auto\"><polygon points=\"50.0,190.0 50.0,50.0 58.3,50.2 66.7,50.6 75.0,51.4 83.3,52.4 91.7,53.8 100.0,55.4 108.3,57.2 116.7,59.3 125.0,61.6 133.3,64.0 141.7,66.6 150.0,69.3 158.3,72.1 166.7,75.0 175.0,78.0 183.3,81.0 191.7,84.0 200.0,87.1 208.3,90.1 216.7,93.1 225.0,96.0 233.3,99.0 241.7,101.8 250.0,104.6 258.3,107.4 266.7,110.1 275.0,112.7 283.3,115.2 291.7,117.6 300.0,120.0 300.0,190.0\" fill=\"#2563eb\" fill-opacity=\"0.3\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"12.0\" y1=\"190.0\" x2=\"348.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"348.0,190.0 338.9,185.9 338.9,194.1\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"210.0\" x2=\"50.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"50.0,12.0 45.9,21.1 54.1,21.1\" fill=\"#1e293b\"/><text x=\"346.0\" y=\"207.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><text x=\"66.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y</text><text x=\"300.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1/2</text><text x=\"36.0\" y=\"55.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text><text x=\"230.0\" y=\"40.0\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">n = 1</text></svg>"
+              }
             },
             {
-              "explain": "Substitute: \\(\\tan^{-1}(1)=\\dfrac\\pi4\\) and \\(\\tan^{-1}0=0\\).",
-              "work": "\\(=\\dfrac{1}{2}\\left(\\dfrac\\pi4-0\\right)\\)"
+              "explain": "Because the inside is \\(2x\\), divide by two.",
+              "work": "\\(I_{1}=\\left[\\dfrac{1}{2}\\tan^{-1}2x\\right]_{0}^{\\frac{1}{2}}\\)"
             },
             {
-              "explain": "Calculate.",
-              "work": "\\(I_{1}=\\dfrac\\pi8\\)"
+              "explain": "Substitute the upper limit.",
+              "work": "\\(\\tan^{-1}1=\\dfrac{\\pi}{4}\\)"
+            },
+            {
+              "explain": "The lower limit contributes nothing.",
+              "work": "\\(\\tan^{-1}0=0\\)"
+            },
+            {
+              "explain": "Multiply by the half to get the value of the shaded area.",
+              "work": "\\(I_{1}=\\dfrac{\\pi}{8}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 220\" width=\"100%\" height=\"auto\" style=\"max-width:380px;display:block;margin:0 auto\"><polygon points=\"50.0,190.0 50.0,50.0 58.3,50.2 66.7,50.6 75.0,51.4 83.3,52.4 91.7,53.8 100.0,55.4 108.3,57.2 116.7,59.3 125.0,61.6 133.3,64.0 141.7,66.6 150.0,69.3 158.3,72.1 166.7,75.0 175.0,78.0 183.3,81.0 191.7,84.0 200.0,87.1 208.3,90.1 216.7,93.1 225.0,96.0 233.3,99.0 241.7,101.8 250.0,104.6 258.3,107.4 266.7,110.1 275.0,112.7 283.3,115.2 291.7,117.6 300.0,120.0 300.0,190.0\" fill=\"#2563eb\" fill-opacity=\"0.3\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"12.0\" y1=\"190.0\" x2=\"348.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"348.0,190.0 338.9,185.9 338.9,194.1\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"210.0\" x2=\"50.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"50.0,12.0 45.9,21.1 54.1,21.1\" fill=\"#1e293b\"/><text x=\"346.0\" y=\"207.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><text x=\"66.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y</text><text x=\"300.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1/2</text><text x=\"36.0\" y=\"55.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text><text x=\"230.0\" y=\"40.0\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">n = 1</text></svg>"
+              }
             },
             {
               "explain": "Why not the others: B forgets the \\(\\dfrac{1}{2}\\); C, D come from the wrong limits/coefficient.",
@@ -18884,20 +18926,28 @@
           "hint": "Integrate by parts TWICE: the integral REPEATS (a ‘cyclic’ integral), so call it \\(I\\) and SOLVE for \\(I\\). Keep the same choice both times (\\(u=e^{x}\\), \\(dv=\\) the trig function) so the integral does not become more complicated.",
           "steps": [
             {
-              "explain": "\\(I=\\int e^{x}\\cos x\\,dx\\). Parts with \\(u=e^{x}\\), \\(dv=\\cos x\\,dx\\) (\\(du=e^{x}dx\\), \\(v=\\sin x\\)).",
-              "work": "\\(I=e^{x}\\sin x-\\int e^{x}\\sin x\\,dx\\)"
+              "explain": "Call the integral \\(I\\) and integrate by parts once.",
+              "work": "\\(\\begin{aligned}u=e^{x},\\quad dv=\\cos x\\,dx\\\\ I=e^{x}\\sin x-\\int e^{x}\\sin x\\,dx\\end{aligned}\\)"
             },
             {
-              "explain": "Parts again on \\(\\int e^{x}\\sin x\\,dx\\): \\(u=e^{x}\\), \\(dv=\\sin x\\,dx\\) (\\(v=-\\cos x\\)).",
-              "work": "\\(\\int e^{x}\\sin x\\,dx=-e^{x}\\cos x+\\int e^{x}\\cos x\\,dx=-e^{x}\\cos x+I\\)"
+              "explain": "Integrate the new integral by parts in the same way.",
+              "work": "\\(u=e^{x},\\quad dv=\\sin x\\,dx,\\quad v=-\\cos x\\)"
             },
             {
-              "explain": "Substitute back (careful with the minus sign in front!).",
-              "work": "\\(I=e^{x}\\sin x-\\left(-e^{x}\\cos x+I\\right)=e^{x}\\sin x+e^{x}\\cos x-I\\)"
+              "explain": "Apply the formula to this second integral.",
+              "work": "\\(\\int e^{x}\\sin x\\,dx=-e^{x}\\cos x+I\\)"
             },
             {
-              "explain": "Solve: add \\(I\\) to both sides, divide by 2.",
-              "work": "\\(I=\\dfrac{e^{x}}{2}(\\sin x+\\cos x)\\ (+C)\\)"
+              "explain": "Substitute back, taking care with the minus sign in front.",
+              "work": "\\(I=e^{x}\\sin x+e^{x}\\cos x-I\\)"
+            },
+            {
+              "explain": "The original integral has reappeared, so add \\(I\\) to both sides.",
+              "work": "\\(2I=e^{x}(\\sin x+\\cos x)\\)"
+            },
+            {
+              "explain": "Divide by two and include the constant.",
+              "work": "\\(I=\\dfrac{e^{x}}{2}(\\sin x+\\cos x)+C\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B drops the minus sign when expanding \\(-\\left(-e^{x}\\cos x\\right)\\); C has the wrong sign; D is not an antiderivative.",
@@ -26583,20 +26633,31 @@
           "hint": "Parts with \\(u=(1+4x^{2})^{-n}\\) (so \\(du=-n\\cdot8x(1+4x^{2})^{-n-1}dx\\)) and \\(dv=dx\\) (\\(v=x\\)). The new integral contains \\(x^{2}\\): rewrite \\(4x^{2}=(1+4x^{2})-1\\) (the HINT) to get \\(I_{n}\\) and \\(I_{n+1}\\) again, then SOLVE for \\(I_{n}\\).",
           "steps": [
             {
-              "explain": "By parts: \\(\\displaystyle\\int u\\,dv=uv-\\int v\\,du\\) with \\(u=(1+4x^{2})^{-n}\\), \\(v=x\\).",
-              "work": "\\(I_{n}=\\left[\\dfrac{x}{(1+4x^{2})^{n}}\\right]_{0}^{\\frac{1}{2}}+8n\\int_{0}^{\\frac{1}{2}}\\dfrac{x^{2}}{(1+4x^{2})^{n+1}}dx\\)"
+              "explain": "Integrate by parts, with the whole integrand as one factor and one as the other.",
+              "work": "\\(u=(1+4x^{2})^{-n},\\qquad v=x\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 220\" width=\"100%\" height=\"auto\" style=\"max-width:380px;display:block;margin:0 auto\"><polygon points=\"50.0,190.0 50.0,50.0 58.3,50.3 66.7,51.2 75.0,52.8 83.3,54.8 91.7,57.5 100.0,60.6 108.3,64.1 116.7,68.0 125.0,72.2 133.3,76.6 141.7,81.2 150.0,86.0 158.3,90.8 166.7,95.6 175.0,100.4 183.3,105.1 191.7,109.8 200.0,114.3 208.3,118.7 216.7,122.9 225.0,126.9 233.3,130.8 241.7,134.5 250.0,137.9 258.3,141.2 266.7,144.3 275.0,147.3 283.3,150.0 291.7,152.6 300.0,155.0 300.0,190.0\" fill=\"#2563eb\" fill-opacity=\"0.3\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"12.0\" y1=\"190.0\" x2=\"348.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"348.0,190.0 338.9,185.9 338.9,194.1\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"210.0\" x2=\"50.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"50.0,12.0 45.9,21.1 54.1,21.1\" fill=\"#1e293b\"/><text x=\"346.0\" y=\"207.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><text x=\"66.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y</text><text x=\"300.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1/2</text><text x=\"36.0\" y=\"55.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text><text x=\"230.0\" y=\"40.0\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">n = 2</text></svg>"
+              }
             },
             {
-              "explain": "Boundary term: at \\(x=\\dfrac{1}{2}\\): \\(1+4\\cdot\\dfrac{1}{4}=2\\), so \\(\\dfrac{\\dfrac{1}{2}}{2^{n}}=2^{-(n+1)}\\); at 0 it is 0. Integral: \\(8x^{2}=2\\cdot4x^{2}\\) and \\(4x^{2}=(1+4x^{2})-1\\).",
-              "work": "\\(8n\\int\\dfrac{x^{2}}{(\\cdot)^{n+1}}=2n\\int\\dfrac{(1+4x^{2})-1}{(1+4x^{2})^{n+1}}dx=2n\\left(I_{n}-I_{n+1}\\right)\\)"
+              "explain": "Apply the formula and differentiate by the chain rule.",
+              "work": "\\(I_{n}=\\left[\\dfrac{x}{(1+4x^{2})^{n}}\\right]_{0}^{\\frac{1}{2}}+8n\\int_{0}^{\\frac{1}{2}}\\dfrac{x^{2}\\,dx}{(1+4x^{2})^{n+1}}\\)"
             },
             {
-              "explain": "So \\(I_{n}=2^{-(n+1)}+2nI_{n}-2nI_{n+1}\\). Collect \\(I_{n}\\): \\((1-2n)I_{n}=2^{-(n+1)}-2nI_{n+1}\\).",
-              "work": "\\((1-2n)I_{n}=\\dfrac{1}{2^{n+1}}-2nI_{n+1}\\)"
+              "explain": "Evaluate the boundary term, where the bracket equals two at the upper limit.",
+              "work": "\\(\\left[\\ \\right]=\\dfrac{1}{2^{n+1}}\\)"
             },
             {
-              "explain": "Divide by \\((1-2n)\\) (note \\(\\dfrac{-2n}{1-2n}=\\dfrac{2n}{2n-1}\\)).",
-              "work": "\\(I_{n}=\\dfrac{2nI_{n+1}}{2n-1}+\\dfrac{1}{2^{n+1}(1-2n)}\\ \\ \\blacksquare\\)"
+              "explain": "Rewrite the top so that the bottom appears in it.",
+              "work": "\\(8x^{2}=2\\left[(1+4x^{2})-1\\right]\\)"
+            },
+            {
+              "explain": "Split the integral into two integrals of the same family.",
+              "work": "\\(I_{n}=\\dfrac{1}{2^{n+1}}+2n(I_{n}-I_{n+1})\\)"
+            },
+            {
+              "explain": "Collect the terms with \\(I_{n}\\) and divide.",
+              "work": "\\(I_{n}=\\dfrac{2nI_{n+1}}{2n-1}+\\dfrac{1}{2^{n+1}(1-2n)}\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B makes the new integral harder; C and D are not valid techniques.",
@@ -26637,19 +26698,40 @@
           "hint": "Use the reduction formula to climb UP: \\(n=1\\) gives \\(I_{1}\\) in terms of \\(I_{2}\\) (so find \\(I_{2}\\)); then \\(n=2\\) gives \\(I_{2}\\) in terms of \\(I_{3}\\) (so find \\(I_{3}\\)). Rearrange each time to isolate the NEXT integral.",
           "steps": [
             {
-              "explain": "\\(n=1\\): \\(I_{1}=2I_{2}+\\dfrac{1}{4(-1)}=2I_{2}-\\dfrac{1}{4}\\). Solve for \\(I_{2}\\) with \\(I_{1}=\\dfrac\\pi8\\).",
-              "work": "\\(I_{2}=\\dfrac{1}{2}\\left(I_{1}+\\dfrac{1}{4}\\right)=\\dfrac\\pi{16}+\\dfrac{1}{8}\\)"
+              "explain": "Use the formula with \\(n=1\\) to link the first two integrals.",
+              "work": "\\(I_{1}=2I_{2}-\\dfrac{1}{4}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 220\" width=\"100%\" height=\"auto\" style=\"max-width:380px;display:block;margin:0 auto\"><polygon points=\"50.0,190.0 50.0,50.0 58.3,50.2 66.7,50.6 75.0,51.4 83.3,52.4 91.7,53.8 100.0,55.4 108.3,57.2 116.7,59.3 125.0,61.6 133.3,64.0 141.7,66.6 150.0,69.3 158.3,72.1 166.7,75.0 175.0,78.0 183.3,81.0 191.7,84.0 200.0,87.1 208.3,90.1 216.7,93.1 225.0,96.0 233.3,99.0 241.7,101.8 250.0,104.6 258.3,107.4 266.7,110.1 275.0,112.7 283.3,115.2 291.7,117.6 300.0,120.0 300.0,190.0\" fill=\"#2563eb\" fill-opacity=\"0.3\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"12.0\" y1=\"190.0\" x2=\"348.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"348.0,190.0 338.9,185.9 338.9,194.1\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"210.0\" x2=\"50.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"50.0,12.0 45.9,21.1 54.1,21.1\" fill=\"#1e293b\"/><text x=\"346.0\" y=\"207.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><text x=\"66.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y</text><text x=\"300.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1/2</text><text x=\"36.0\" y=\"55.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text><text x=\"230.0\" y=\"40.0\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">n = 1</text></svg>"
+              }
             },
             {
-              "explain": "\\(n=2\\): \\(I_{2}=\\dfrac{4I_{3}}{3}+\\dfrac{1}{8(-3)}=\\dfrac43I_{3}-\\dfrac1{24}\\). Solve for \\(I_{3}\\).",
+              "explain": "Solve for the second integral using the value of the first.",
+              "work": "\\(I_{2}=\\dfrac{\\pi}{16}+\\dfrac{1}{8}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 220\" width=\"100%\" height=\"auto\" style=\"max-width:380px;display:block;margin:0 auto\"><polygon points=\"50.0,190.0 50.0,50.0 58.3,50.3 66.7,51.2 75.0,52.8 83.3,54.8 91.7,57.5 100.0,60.6 108.3,64.1 116.7,68.0 125.0,72.2 133.3,76.6 141.7,81.2 150.0,86.0 158.3,90.8 166.7,95.6 175.0,100.4 183.3,105.1 191.7,109.8 200.0,114.3 208.3,118.7 216.7,122.9 225.0,126.9 233.3,130.8 241.7,134.5 250.0,137.9 258.3,141.2 266.7,144.3 275.0,147.3 283.3,150.0 291.7,152.6 300.0,155.0 300.0,190.0\" fill=\"#2563eb\" fill-opacity=\"0.3\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"12.0\" y1=\"190.0\" x2=\"348.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"348.0,190.0 338.9,185.9 338.9,194.1\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"210.0\" x2=\"50.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"50.0,12.0 45.9,21.1 54.1,21.1\" fill=\"#1e293b\"/><text x=\"346.0\" y=\"207.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><text x=\"66.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y</text><text x=\"300.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1/2</text><text x=\"36.0\" y=\"55.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text><text x=\"230.0\" y=\"40.0\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">n = 2</text></svg>"
+              }
+            },
+            {
+              "explain": "Use the formula again with \\(n=2\\).",
+              "work": "\\(I_{2}=\\dfrac{4}{3}I_{3}-\\dfrac{1}{24}\\)"
+            },
+            {
+              "explain": "Make the third integral the subject.",
               "work": "\\(I_{3}=\\dfrac{3}{4}\\left(I_{2}+\\dfrac{1}{24}\\right)\\)"
             },
             {
-              "explain": "Substitute \\(I_{2}\\): \\(\\dfrac\\pi{16}+\\dfrac{1}{8}+\\dfrac1{24}=\\dfrac\\pi{16}+\\dfrac{3+1}{24}=\\dfrac\\pi{16}+\\dfrac{1}{6}\\).",
-              "work": "\\(I_{3}=\\dfrac{3}{4}\\left(\\dfrac\\pi{16}+\\dfrac{1}{6}\\right)=\\dfrac{3\\pi}{64}+\\dfrac{1}{8}\\)"
+              "explain": "Substitute the second integral and add the constants.",
+              "work": "\\(I_{3}=\\dfrac{3}{4}\\left(\\dfrac{\\pi}{16}+\\dfrac{1}{6}\\right)\\)"
             },
             {
-              "explain": "Check numerically: \\(\\dfrac{3\\pi}{64}+\\dfrac{1}{8}=0.1473+0.125=0.272\\): the integrand falls from 1 to \\(\\dfrac{1}{8}\\) over \\(\\left[0,\\dfrac{1}{2}\\right]\\), average about 0.55: area \\(\\approx0.27\\) ✓. Why not the others: B has the wrong sign for \\(\\dfrac1{24}\\); C stops at \\(I_{2}\\); D doubles.",
+              "explain": "Expand, and check that the value is about the size of the shaded area.",
+              "work": "\\(I_{3}=\\dfrac{3\\pi}{64}+\\dfrac{1}{8}\\approx 0.272\\ \\checkmark\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 220\" width=\"100%\" height=\"auto\" style=\"max-width:380px;display:block;margin:0 auto\"><polygon points=\"50.0,190.0 50.0,50.0 58.3,50.5 66.7,51.9 75.0,54.1 83.3,57.2 91.7,61.0 100.0,65.5 108.3,70.6 116.7,76.1 125.0,81.9 133.3,87.9 141.7,94.1 150.0,100.3 158.3,106.5 166.7,112.5 175.0,118.3 183.3,123.9 191.7,129.3 200.0,134.3 208.3,139.1 216.7,143.5 225.0,147.7 233.3,151.5 241.7,155.0 250.0,158.3 258.3,161.2 266.7,163.9 275.0,166.4 283.3,168.6 291.7,170.7 300.0,172.5 300.0,190.0\" fill=\"#2563eb\" fill-opacity=\"0.3\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"12.0\" y1=\"190.0\" x2=\"348.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"348.0,190.0 338.9,185.9 338.9,194.1\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"210.0\" x2=\"50.0\" y2=\"12.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><polygon points=\"50.0,12.0 45.9,21.1 54.1,21.1\" fill=\"#1e293b\"/><text x=\"346.0\" y=\"207.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">x</text><text x=\"66.0\" y=\"20.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">y</text><text x=\"300.0\" y=\"208.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1/2</text><text x=\"36.0\" y=\"55.0\" fill=\"#1e293b\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">1</text><text x=\"230.0\" y=\"40.0\" fill=\"#2563eb\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\" font-family=\"system-ui,sans-serif\">n = 3</text></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: B has the wrong sign for \\(\\dfrac1{24}\\); C stops at \\(I_{2}\\); D doubles.",
               "work": ""
             },
             {
@@ -34277,16 +34359,24 @@
           "hint": "The substitution \\(u=\\) (upper limit \\(+\\) lower limit) \\(-x\\) REVERSES the interval: \\(\\displaystyle\\int_{0}^{b}f(x)\\,dx=\\int_{0}^{b}f(b-x)\\,dx\\). Here \\(b=2a\\). Check the limits and the sign of \\(du\\).",
           "steps": [
             {
-              "explain": "Let \\(u=2a-x\\). Then \\(du=-dx\\). Limits: \\(x=0\\Rightarrow u=2a\\); \\(x=2a\\Rightarrow u=0\\).",
+              "explain": "Test the substitution that reflects the interval about its middle.",
+              "work": "\\(u=2a-x,\\qquad du=-dx\\)"
+            },
+            {
+              "explain": "Change the limits to match the new variable.",
+              "work": "\\(x=0\\to u=2a,\\qquad x=2a\\to u=0\\)"
+            },
+            {
+              "explain": "Rewrite the integral in terms of \\(u\\).",
               "work": "\\(\\int_{0}^{2a}f(2a-x)\\,dx=-\\int_{2a}^{0}f(u)\\,du\\)"
             },
             {
-              "explain": "Swap the limits (this removes the minus sign).",
+              "explain": "Swapping the limits removes the minus sign in front.",
               "work": "\\(=\\int_{0}^{2a}f(u)\\,du\\)"
             },
             {
-              "explain": "\\(u\\) is a dummy variable: this equals \\(\\displaystyle\\int_{0}^{2a}f(x)\\,dx\\). ✓",
-              "work": "\\(\\int_{0}^{2a}f(2a-x)\\,dx=\\int_{0}^{2a}f(x)\\,dx\\)"
+              "explain": "The letter used inside a definite integral does not matter.",
+              "work": "\\(=\\int_{0}^{2a}f(x)\\,dx\\ \\checkmark\\)"
             },
             {
               "explain": "Why not the others: B uses \\(a-x\\) (wrong reflection point); C and D double the integral.",
