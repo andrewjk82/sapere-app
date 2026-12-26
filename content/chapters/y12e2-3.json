@@ -822,28 +822,20 @@
           "hint": "If \\(P(a)=0\\) AND \\(P'(a)=0\\) then \\(a\\) is a REPEATED root (multiplicity at least 2). Differentiate carefully, then substitute \\(z=-1+2i\\), working out \\(z^{2}\\) and \\(z^{3}\\) first with \\(i^{2}=-1\\).",
           "steps": [
             {
-              "explain": "Differentiate the polynomial term by term.",
-              "work": "\\(P'(z)=4z^3+12z^2+28z+20\\)"
+              "explain": "Differentiate.",
+              "work": "\\(P'(z)=4z^{3}+12z^{2}+28z+20\\)"
             },
             {
-              "explain": "Find the square of the given number.",
-              "work": "\\((-1+2i)^2=-3-4i\\)"
+              "explain": "Powers of \\(z=-1+2i\\): \\(z^{2}=1-4i+4i^{2}=-3-4i\\); \\(z^{3}=z\\cdot z^{2}=(-1+2i)(-3-4i)=3+4i-6i-8i^{2}=11-2i\\).",
+              "work": "\\(z^{2}=-3-4i,\\qquad z^{3}=11-2i\\)"
             },
             {
-              "explain": "Multiply once more to get the cube.",
-              "work": "\\((-1+2i)^3=11-2i\\)"
+              "explain": "Substitute: \\(4(11-2i)+12(-3-4i)+28(-1+2i)+20\\).",
+              "work": "\\(=44-8i-36-48i-28+56i+20=0+0i=0\\)"
             },
             {
-              "explain": "Substitute these into the derivative for this question.",
-              "work": "\\(44-8i-36-48i-28+56i+20\\)"
-            },
-            {
-              "explain": "Collect the real parts and the imaginary parts.",
-              "work": "\\(0+0i=0\\)"
-            },
-            {
-              "explain": "Both the polynomial and its derivative vanish, so this is a repeated root.",
-              "work": "\\(P=P'=0\\Rightarrow\\text{double root}\\ \\blacksquare\\)"
+              "explain": "Significance: \\(P(a)=0\\) and \\(P'(a)=0\\) means \\(a=-1+2i\\) is a repeated (DOUBLE) root of \\(P(z)\\).",
+              "work": "\\(P(-1+2i)=P'(-1+2i)=0\\ \\Rightarrow\\ \\text{double root}\\)"
             }
           ],
           "keyPoints": [
@@ -876,27 +868,19 @@
           "hint": "The CONJUGATE ROOT THEOREM: if a polynomial has REAL coefficients and \\(a+ib\\) is a root, then \\(a-ib\\) is also a root. (Reason: \\(P(\\bar z)=\\overline{P(z)}\\) when the coefficients are real.)",
           "steps": [
             {
-              "explain": "The coefficients of this polynomial are all real numbers.",
-              "work": "\\(P(z)\\ \\text{has real coefficients}\\)"
+              "explain": "If \\(P(z)=0\\) and the coefficients are real, take the conjugate of both sides.",
+              "work": "\\(\\overline{P(z)}=P(\\bar z)=\\bar0=0\\)"
             },
             {
-              "explain": "Taking conjugates commutes with sums and products.",
-              "work": "\\(\\overline{P(z)}=P(\\bar z)\\)"
-            },
-            {
-              "explain": "Apply this to the known root.",
-              "work": "\\(P(\\overline{-1+2i})=\\overline{P(-1+2i)}\\)"
-            },
-            {
-              "explain": "The right side is the conjugate of zero.",
-              "work": "\\(\\bar0=0\\)"
-            },
-            {
-              "explain": "So the conjugate is also a root.",
+              "explain": "So the conjugate \\(\\overline{-1+2i}=-1-2i\\) is also a root.",
               "work": "\\(P(-1-2i)=0\\)"
             },
             {
               "explain": "Why not the others: B (the negative) is not the conjugate; C is about repeated roots; D is not a reason.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -980,27 +964,27 @@
           "hint": "For a polynomial with REAL coefficients, complex roots come in conjugate pairs. Then use the sum of roots \\(\\alpha+\\beta+\\gamma=-\\dfrac{\\text{coefficient of }x^{2}}{\\text{coefficient of }x^{3}}\\).",
           "steps": [
             {
-              "explain": "Real coefficients mean the conjugate is also a root.",
-              "work": "\\(\\beta=3+2\\sqrt2\\,i\\)"
+              "explain": "Real coefficients \\(\\Rightarrow\\) the conjugate \\(3+2\\sqrt2\\,i\\) is also a root. Call the roots \\(\\alpha=3-2\\sqrt2\\,i\\), \\(\\beta=3+2\\sqrt2\\,i\\) and \\(\\gamma\\).",
+              "work": "\\(\\alpha=3-2\\sqrt2\\,i,\\quad\\beta=3+2\\sqrt2\\,i\\)"
             },
             {
-              "explain": "The sum of the three roots equals minus the next coefficient.",
+              "explain": "Sum of roots \\(=-\\dfrac{-5}{1}=5\\).",
               "work": "\\(\\alpha+\\beta+\\gamma=5\\)"
             },
             {
-              "explain": "Add the two complex roots for this question.",
-              "work": "\\(\\alpha+\\beta=6\\)"
+              "explain": "The imaginary parts cancel: \\(\\alpha+\\beta=6\\). Then \\(6+\\gamma=5\\).",
+              "work": "\\(\\gamma=5-6=-1\\)"
             },
             {
-              "explain": "Solve for the third root for this question.",
-              "work": "\\(\\gamma=-1\\)"
-            },
-            {
-              "explain": "List all the solutions for this question.",
-              "work": "\\(x=3\\pm2\\sqrt2\\,i,\\ -1\\)"
+              "explain": "So the three roots are:",
+              "work": "\\(x=3-2\\sqrt2\\,i,\\quad 3+2\\sqrt2\\,i,\\quad-1\\)"
             },
             {
               "explain": "Why not the others: B, C, D have the right pair but the wrong third root (\\(1\\), \\(-5\\), \\(5\\)): the sum of all roots must be 5, so \\(\\gamma=5-6=-1\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -1034,27 +1018,31 @@
           "hint": "For \\(x^{3}-5x^{2}+ax+b\\): \\(\\alpha\\beta+\\alpha\\gamma+\\beta\\gamma=a\\) and \\(\\alpha\\beta\\gamma=-b\\). First find the product \\(\\alpha\\beta=(3-2\\sqrt2 i)(3+2\\sqrt2 i)=9+8\\).",
           "steps": [
             {
-              "explain": "Find the product of the conjugate pair.",
-              "work": "\\(\\alpha\\beta=9+8=17\\)"
+              "explain": "Product of the conjugate pair: \\((x-iy)(x+iy)=x^{2}+y^{2}\\).",
+              "work": "\\(\\alpha\\beta=3^{2}+\\left(2\\sqrt2\\right)^{2}=9+8=17\\)"
             },
             {
-              "explain": "Find the sum of the conjugate pair.",
+              "explain": "Sum of the pair: \\(\\alpha+\\beta=6\\). Use \\(\\gamma=-1\\).",
               "work": "\\(\\alpha+\\beta=6\\)"
             },
             {
-              "explain": "The sum of products in pairs gives the middle coefficient.",
-              "work": "\\(a=17+(-1)(6)=11\\)"
+              "explain": "Sum of products in pairs \\(=a\\): group \\(\\alpha\\gamma+\\beta\\gamma=\\gamma(\\alpha+\\beta)\\).",
+              "work": "\\(a=\\alpha\\beta+\\gamma(\\alpha+\\beta)=17+(-1)(6)=11\\)"
             },
             {
-              "explain": "The product of all roots equals minus the constant.",
-              "work": "\\(17\\times(-1)=-b\\)"
+              "explain": "Product of all roots \\(=-b\\) (for a cubic with leading coefficient 1).",
+              "work": "\\(\\alpha\\beta\\gamma=17\\times(-1)=-17=-b\\ \\Rightarrow\\ b=17\\)"
             },
             {
-              "explain": "Solve for the constant for this question.",
-              "work": "\\(b=17\\)"
+              "explain": "Check: \\(P(x)=(x+1)\\left(x^{2}-6x+17\\right)=x^{3}-5x^{2}+11x+17\\) ✓.",
+              "work": "\\(a=11,\\quad b=17\\)"
             },
             {
               "explain": "Why not the others: B and C have a sign error (the product of roots is \\(-b\\), not \\(b\\); \\(a\\) is a plain sum, no extra minus); D swaps \\(a\\) and \\(b\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -1302,27 +1290,23 @@
           "hint": "\\(|z|\\) is the distance from the origin: compute it for each root. Then take the triangle with the vertical side \\(BC\\) as the BASE and the horizontal distance from \\(A\\) to the line \\(BC\\) as the HEIGHT.",
           "steps": [
             {
-              "explain": "Find the distance of each point from the origin.",
-              "work": "\\(|5|=|3\\pm4i|=5\\)"
+              "explain": "Modulus of each root: \\(|5|=5\\); \\(|3\\pm4i|=\\sqrt{9+16}=5\\). All three equal 5, so they lie on the circle \\(|z|=5\\).",
+              "work": "\\(|5|=|3+4i|=|3-4i|=5\\ \\Rightarrow\\ k=5\\)"
             },
             {
-              "explain": "So all three lie on the circle of this radius.",
-              "work": "\\(k=5\\)"
+              "explain": "\\(B(3,4)\\) and \\(C(3,-4)\\) lie on the vertical line \\(x=3\\): the base \\(BC\\) has length \\(4-(-4)=8\\).",
+              "work": "\\(BC=8\\)"
             },
             {
-              "explain": "The side joining the conjugate points is vertical.",
-              "work": "\\(BC=8\\)",
-              "figure": {
-                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"100%\" height=\"auto\" style=\"max-width:370px;display:block;margin:0 auto\"><line x1=\"0.4\" y1=\"150.0\" x2=\"308.8\" y2=\"150.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"278.8\" x2=\"150.0\" y2=\"17.2\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"308.8\" y1=\"150.0\" x2=\"301.9\" y2=\"146.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"308.8\" y1=\"150.0\" x2=\"301.9\" y2=\"154.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"17.2\" x2=\"146.0\" y2=\"24.1\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"17.2\" x2=\"154.0\" y2=\"24.1\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"304.8\" y=\"166.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">Re(z)</text><text x=\"158.0\" y=\"23.2\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">Im(z)</text><circle cx=\"150.0\" cy=\"150.0\" r=\"130.0\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"280.0\" cy=\"150.0\" r=\"4.6\" fill=\"#dc2626\"/><text x=\"288.0\" y=\"142.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">A (5)</text><circle cx=\"228.0\" cy=\"46.0\" r=\"4.6\" fill=\"#047857\"/><text x=\"236.0\" y=\"40.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">B (3 + 4i)</text><circle cx=\"228.0\" cy=\"254.0\" r=\"4.6\" fill=\"#d97706\"/><text x=\"236.0\" y=\"270.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">C (3 − 4i)</text><polygon points=\"280.0,150.0 228.0,46.0 228.0,254.0\" fill=\"#c4cae5\" fill-opacity=\"0.75\" stroke=\"#3b4ea8\" stroke-width=\"2\"/><line x1=\"228.0\" y1=\"254.0\" x2=\"228.0\" y2=\"46.0\" stroke=\"#7c3aed\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><text x=\"222.0\" y=\"144.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#7c3aed\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">base 8</text><line x1=\"228.0\" y1=\"150.0\" x2=\"280.0\" y2=\"150.0\" stroke=\"#d97706\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><text x=\"254.0\" y=\"142.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">height 2</text></svg>"
-              }
-            },
-            {
-              "explain": "The height is the gap from that side to \\(A\\).",
+              "explain": "The height is the horizontal distance from \\(A(5,0)\\) to the line \\(x=3\\).",
               "work": "\\(h=5-3=2\\)"
             },
             {
-              "explain": "Apply the triangle area formula for this question.",
-              "work": "\\(\\dfrac12\\times8\\times2=8\\)"
+              "explain": "Area of a triangle \\(=\\dfrac{1}{2}\\times\\text{base}\\times\\text{height}\\) (the base and height are marked on the diagram).",
+              "work": "\\(\\text{Area}=\\dfrac{1}{2}\\times8\\times2=8\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"100%\" height=\"auto\" style=\"max-width:370px;display:block;margin:0 auto\"><line x1=\"0.4\" y1=\"150.0\" x2=\"308.8\" y2=\"150.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"278.8\" x2=\"150.0\" y2=\"17.2\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"308.8\" y1=\"150.0\" x2=\"301.9\" y2=\"146.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"308.8\" y1=\"150.0\" x2=\"301.9\" y2=\"154.0\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"17.2\" x2=\"146.0\" y2=\"24.1\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"17.2\" x2=\"154.0\" y2=\"24.1\" stroke=\"#334155\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"304.8\" y=\"166.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">Re(z)</text><text x=\"158.0\" y=\"23.2\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">Im(z)</text><circle cx=\"150.0\" cy=\"150.0\" r=\"130.0\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"280.0\" cy=\"150.0\" r=\"4.6\" fill=\"#dc2626\"/><text x=\"288.0\" y=\"142.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">A (5)</text><circle cx=\"228.0\" cy=\"46.0\" r=\"4.6\" fill=\"#047857\"/><text x=\"236.0\" y=\"40.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">B (3 + 4i)</text><circle cx=\"228.0\" cy=\"254.0\" r=\"4.6\" fill=\"#d97706\"/><text x=\"236.0\" y=\"270.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">C (3 − 4i)</text><polygon points=\"280.0,150.0 228.0,46.0 228.0,254.0\" fill=\"#c4cae5\" fill-opacity=\"0.75\" stroke=\"#3b4ea8\" stroke-width=\"2\"/><line x1=\"228.0\" y1=\"254.0\" x2=\"228.0\" y2=\"46.0\" stroke=\"#7c3aed\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><text x=\"222.0\" y=\"144.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#7c3aed\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">base 8</text><line x1=\"228.0\" y1=\"150.0\" x2=\"280.0\" y2=\"150.0\" stroke=\"#d97706\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><text x=\"254.0\" y=\"142.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">height 2</text></svg>"
+              }
             }
           ],
           "keyPoints": [
@@ -1355,31 +1339,31 @@
           "hint": "Real coefficients mean the CONJUGATE \\(2-i\\) is also a root. For a cubic \\(z^{3}+az^{2}+\\dots+5=0\\): sum of roots \\(=-a\\) and product of roots \\(=-5\\). Use the product to find the third root, then the sum.",
           "steps": [
             {
-              "explain": "Real coefficients mean that complex roots come in conjugate pairs.",
-              "work": "\\(\\alpha=2+i,\\ \\beta=2-i\\)"
+              "explain": "Real coefficients \\(\\Rightarrow\\) \\(2-i\\) is also a root. Let the third root be \\(r\\) (it must be real).",
+              "work": "\\(\\alpha=2+i,\\ \\beta=2-i,\\ \\gamma=r\\)"
             },
             {
-              "explain": "The product of all three roots of this cubic equals minus the constant.",
-              "work": "\\(\\alpha\\beta\\gamma=-5\\)"
+              "explain": "Product of the roots of \\(z^{3}+az^{2}-bz+5\\) is \\(-\\dfrac{5}{1}=-5\\). \\(\\alpha\\beta=(2+i)(2-i)=4+1=5\\).",
+              "work": "\\(5r=-5\\ \\Rightarrow\\ r=-1\\)"
             },
             {
-              "explain": "Multiply the conjugate pair first for this question.",
-              "work": "\\((2+i)(2-i)=5\\)"
+              "explain": "Sum of the roots \\(=-\\dfrac{a}{1}=-a\\).",
+              "work": "\\((2+i)+(2-i)+(-1)=3=-a\\)"
             },
             {
-              "explain": "Solve for the third root for this question.",
-              "work": "\\(5\\gamma=-5\\Rightarrow\\gamma=-1\\)"
-            },
-            {
-              "explain": "The sum of the roots equals minus the coefficient of the squared term.",
-              "work": "\\((2+i)+(2-i)-1=3=-a\\)"
-            },
-            {
-              "explain": "Solve for the unknown for this question.",
+              "explain": "Solve for \\(a\\).",
               "work": "\\(a=-3\\)"
             },
             {
+              "explain": "Check: \\((z^{2}-4z+5)(z+1)=z^{3}-3z^{2}+z+5\\), so \\(a=-3\\) and \\(-b=1\\) ✓.",
+              "work": ""
+            },
+            {
               "explain": "Why not the others: \\(3\\) forgets the minus (sum \\(=-a\\)); \\(\\pm5\\) are the product of the pair or the constant.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
               "work": ""
             }
           ],
@@ -1471,27 +1455,23 @@
           "hint": "Each CONJUGATE PAIR \\(p\\pm qi\\) gives a real quadratic \\(x^{2}-2p\\,x+\\left(p^{2}+q^{2}\\right)\\) (sum of roots \\(=2p\\), product \\(=p^{2}+q^{2}\\)). Multiply the two quadratics to check.",
           "steps": [
             {
-              "explain": "For real coefficients, roots come in conjugate pairs. Each pair makes one quadratic.",
-              "work": "\\((x-\\alpha)(x-\\bar\\alpha)=x^2-2\\,\\mathrm{Re}(\\alpha)x+|\\alpha|^2\\)"
+              "explain": "Pair \\(-2\\pm4i\\): sum \\(=-4\\), product \\(=(-2)^{2}+4^{2}=20\\). Quadratic: \\(x^{2}-(\\text{sum})x+\\text{product}\\).",
+              "work": "\\(x^{2}+4x+20\\)"
             },
             {
-              "explain": "Form the quadratic factor from the pair \\(-2\\pm4i\\).",
-              "work": "\\(x^2-2(-2)x+(4+16)=x^2+4x+20\\)"
+              "explain": "Pair \\(-6\\pm2i\\): sum \\(=-12\\), product \\(=36+4=40\\).",
+              "work": "\\(x^{2}+12x+40\\)"
             },
             {
-              "explain": "Form the quadratic factor from the pair \\(-6\\pm2i\\).",
-              "work": "\\(x^2-2(-6)x+(36+4)=x^2+12x+40\\)"
-            },
-            {
-              "explain": "Multiply the quadratics to form the polynomial.",
-              "work": "\\(P(x)=(x^2+4x+20)(x^2+12x+40)\\)"
-            },
-            {
-              "explain": "Check the constant term and the coefficient of \\(x^3\\).",
-              "work": "\\(20\\times40=800,\\quad4+12=16\\)"
+              "explain": "Check by expanding: \\(\\left(x^{2}+4x+20\\right)\\left(x^{2}+12x+40\\right)=x^{4}+12x^{3}+40x^{2}+4x^{3}+48x^{2}+160x+20x^{2}+240x+800\\).",
+              "work": "\\(=x^{4}+16x^{3}+108x^{2}+400x+800\\ \\checkmark\\)"
             },
             {
               "explain": "Why not the others: B has the wrong sign of the middle terms (roots would be positive); C uses \\(16\\) and \\(36\\) (squares of the real parts only); D uses \\(x^{2}+6x+10\\) (the sum of roots is \\(-12\\), not \\(-6\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -1895,27 +1875,19 @@
           "hint": "\\(\\dfrac{P'}{P}=\\dfrac{d}{dz}\\ln P\\). Take the logarithm of the product so that it becomes a SUM, then differentiate each term (or use the product rule repeatedly).",
           "steps": [
             {
-              "explain": "Take the natural log of the product to turn it into a sum.",
-              "work": "\\(\\ln P(z)=\\ln(z-\\omega)+\\cdots+\\ln(z-\\omega^{n-1})\\)"
+              "explain": "Take \\(\\ln\\) of the product \\(P(z)=(z-\\omega)(z-\\omega^{2})\\cdots(z-\\omega^{n-1})\\): the product becomes a sum.",
+              "work": "\\(\\ln P(z)=\\ln(z-\\omega)+\\ln(z-\\omega^{2})+\\cdots+\\ln(z-\\omega^{n-1})\\)"
             },
             {
-              "explain": "Differentiate the left side using the chain rule.",
-              "work": "\\(\\dfrac{d}{dz}\\ln P(z)=\\dfrac{P'(z)}{P(z)}\\)"
-            },
-            {
-              "explain": "Differentiate each log on the right side.",
-              "work": "\\(\\dfrac{d}{dz}\\ln(z-\\omega^k)=\\dfrac{1}{z-\\omega^k}\\)"
-            },
-            {
-              "explain": "Add all the terms together for this question.",
-              "work": "\\(\\dfrac{P'(z)}{P(z)}=\\dfrac{1}{z-\\omega}+\\cdots+\\dfrac{1}{z-\\omega^{n-1}}\\)"
-            },
-            {
-              "explain": "The result has one fraction for each root of the polynomial.",
-              "work": "\\(\\sum_{k=1}^{n-1}\\dfrac{1}{z-\\omega^k}\\)"
+              "explain": "Differentiate both sides w.r.t. \\(z\\): \\(\\dfrac{d}{dz}\\ln P=\\dfrac{P'}{P}\\) and \\(\\dfrac{d}{dz}\\ln(z-a)=\\dfrac{1}{z-a}\\).",
+              "work": "\\(\\dfrac{P'(z)}{P(z)}=\\dfrac{1}{z-\\omega}+\\dfrac{1}{z-\\omega^{2}}+\\cdots+\\dfrac{1}{z-\\omega^{n-1}}\\)"
             },
             {
               "explain": "Why not the others: B multiplies the reciprocals (product rule for logs would add, not multiply). C has an extra minus sign. D assumes all the factors equal \\(z-\\omega\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -1949,31 +1921,27 @@
           "hint": "Put \\(z=1\\) in \\(\\dfrac{P'(z)}{P(z)}=\\sum\\dfrac{1}{z-\\omega^{k}}\\): the right side becomes exactly the required sum. Then evaluate \\(P(1)\\) and \\(P'(1)\\) using \\(P(z)=1+z+z^{2}+\\cdots+z^{n-1}\\) (part (ii)).",
           "steps": [
             {
-              "explain": "The required sum is the previous result with \\(z=1\\).",
-              "work": "\\(\\dfrac{P'(1)}{P(1)}=\\dfrac1{1-\\omega}+\\cdots+\\dfrac1{1-\\omega^{n-1}}\\)"
+              "explain": "Put \\(z=1\\) in the result of part A.",
+              "work": "\\(\\dfrac{P'(1)}{P(1)}=\\dfrac{1}{1-\\omega}+\\dfrac{1}{1-\\omega^{2}}+\\cdots+\\dfrac{1}{1-\\omega^{n-1}}\\)"
             },
             {
-              "explain": "The same polynomial can be written as a geometric series.",
-              "work": "\\(P(z)=1+z+z^2+\\cdots+z^{n-1}\\)"
+              "explain": "From (ii): \\(P(z)=\\dfrac{z^{n}-1}{z-1}=1+z+z^{2}+\\cdots+z^{n-1}\\). So \\(P(1)\\) is the sum of \\(n\\) ones, and differentiate to get \\(P'\\).",
+              "work": "\\(\\begin{aligned}P(1)&=n\\\\ P'(z)&=1+2z+3z^{2}+\\cdots+(n-1)z^{n-2}\\end{aligned}\\)"
             },
             {
-              "explain": "Substitute one to find its value.",
-              "work": "\\(P(1)=n\\)"
-            },
-            {
-              "explain": "Differentiate the series term by term.",
-              "work": "\\(P'(z)=1+2z+\\cdots+(n-1)z^{n-2}\\)"
-            },
-            {
-              "explain": "At one this is the sum of the first whole numbers.",
+              "explain": "\\(P'(1)=1+2+3+\\cdots+(n-1)=\\dfrac{(n-1)n}{2}\\) (sum of the first \\(n-1\\) integers).",
               "work": "\\(P'(1)=\\dfrac{n(n-1)}{2}\\)"
             },
             {
-              "explain": "Divide the derivative by the value.",
-              "work": "\\(\\dfrac{P'(1)}{P(1)}=\\dfrac{n-1}{2}\\)"
+              "explain": "Divide.",
+              "work": "\\(\\dfrac{P'(1)}{P(1)}=\\dfrac{n(n-1)}{2n}=\\dfrac{n-1}{2}\\)"
             },
             {
               "explain": "Why not the others: B is \\(\\dfrac n2\\) (using \\(n\\) terms instead of \\(n-1\\)). C is \\(n-1\\), the NUMBER of terms, not their sum. D is \\(\\dfrac{n+1}{2}\\) (sum to \\(n\\) instead of \\(n-1\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -2007,27 +1975,31 @@
           "hint": "\\(f\\) has REAL coefficients, so non-real roots come in CONJUGATE pairs: \\(2-3i\\) is also a root. The pair gives a real quadratic factor \\(x^{2}-(\\text{sum})x+(\\text{product})\\). Divide it out to find the other factor.",
           "steps": [
             {
-              "explain": "Real coefficients mean the conjugate is also a root.",
-              "work": "\\(2-3i\\)"
+              "explain": "Real coefficients \\(\\Rightarrow\\) the conjugate \\(2-3i\\) is also a root.",
+              "work": ""
             },
             {
-              "explain": "Multiply the two linear factors for this question.",
-              "work": "\\(x^2-4x+13\\)"
+              "explain": "Quadratic factor from the pair: sum \\(=4\\), product \\(=2^{2}+3^{2}=13\\).",
+              "work": "\\((x-(2+3i))(x-(2-3i))=x^{2}-4x+13\\)"
             },
             {
-              "explain": "Divide the polynomial by this quadratic factor.",
-              "work": "\\((x^2-4x+13)(x^2+6x+13)\\)"
+              "explain": "Divide \\(f(x)\\) by \\(x^{2}-4x+13\\) (long division).",
+              "work": "\\(\\begin{aligned}x^{4}+2x^{3}+2x^{2}+26x+169&=(x^{2}-4x+13)(x^{2}+6x+13)\\end{aligned}\\)"
             },
             {
-              "explain": "Solve the second quadratic for this question.",
-              "work": "\\(x=-3\\pm2i\\)"
+              "explain": "Check the expansion: \\(x^{4}+6x^{3}+13x^{2}-4x^{3}-24x^{2}-52x+13x^{2}+78x+169=x^{4}+2x^{3}+2x^{2}+26x+169\\) ✓.",
+              "work": ""
             },
             {
-              "explain": "Write all four linear factors for this question.",
+              "explain": "Solve \\(x^{2}+6x+13=0\\): \\(x=\\dfrac{-6\\pm\\sqrt{36-52}}{2}=-3\\pm2i\\). So all four linear factors are:",
               "work": "\\((x-2-3i)(x-2+3i)(x+3-2i)(x+3+2i)\\)"
             },
             {
               "explain": "Why not the others: B has the wrong roots \\(3\\pm2i\\) (sign slip). C uses \\(-2\\pm3i\\) instead of \\(2\\pm3i\\). D is only partly factorised (the quadratic \\(x^{2}+6x+13\\) still splits over the complex numbers).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -2055,36 +2027,36 @@
           "hint": "After verifying, use the CONJUGATE ROOT theorem (real coefficients) to get a second root, form the quadratic factor with the two roots, then divide it into the quartic and solve the remaining quadratic.",
           "steps": [
             {
-              "explain": "Find the square of the given number.",
-              "work": "\\(z^2=-2-2\\sqrt3\\,i\\)"
+              "explain": "Verify by substitution. Compute the powers of \\(z=-1+i\\sqrt3\\).",
+              "work": "\\(\\begin{aligned}z^{2}&=1-2i\\sqrt3+3i^{2}=1-2i\\sqrt3-3=-2-2i\\sqrt3\\\\ z^{4}&=\\left(-2-2i\\sqrt3\\right)^{2}=4+8i\\sqrt3-12=-8+8i\\sqrt3\\end{aligned}\\)"
             },
             {
-              "explain": "Square again to get the fourth power.",
-              "work": "\\(z^4=-8+8\\sqrt3\\,i\\)"
+              "explain": "Substitute into \\(z^{4}-4z^{2}-16z-16\\).",
+              "work": "\\(\\begin{aligned}&=\\left(-8+8i\\sqrt3\\right)-4\\left(-2-2i\\sqrt3\\right)-16\\left(-1+i\\sqrt3\\right)-16\\\\ &=-8+8i\\sqrt3+8+8i\\sqrt3+16-16i\\sqrt3-16\\\\ &=0\\ \\ \\checkmark\\end{aligned}\\)"
             },
             {
-              "explain": "Substitute all the powers into the equation.",
-              "work": "\\((-8+8\\sqrt3i)-4(-2-2\\sqrt3i)-16(-1+\\sqrt3i)-16\\)"
+              "explain": "The coefficients are all real, so complex roots occur in conjugate pairs: \\(\\bar z=-1-i\\sqrt3\\) is also a root.",
+              "work": ""
             },
             {
-              "explain": "Collect real and imaginary parts, which cancel.",
-              "work": "\\(0+0i=0\\)"
+              "explain": "Form the quadratic factor from the conjugate pair: sum \\(=-2\\), product \\(=(-1)^{2}+(\\sqrt3)^{2}=4\\).",
+              "work": "\\(z^{2}+2z+4\\)"
             },
             {
-              "explain": "Real coefficients mean the conjugate is also a root.",
-              "work": "\\(z=-1-\\sqrt3\\,i\\)"
+              "explain": "Divide \\(z^{4}+0z^{3}-4z^{2}-16z-16\\) by \\(z^{2}+2z+4\\).",
+              "work": "\\(\\begin{aligned}z^{4}-4z^{2}-16z-16&=\\left(z^{2}+2z+4\\right)\\left(z^{2}-2z-4\\right)\\end{aligned}\\)"
             },
             {
-              "explain": "These two roots give a quadratic factor.",
-              "work": "\\(z^2+2z+4\\)"
+              "explain": "Check the division by expanding: \\(z^{4}-2z^{3}-4z^{2}+2z^{3}-4z^{2}-8z+4z^{2}-8z-16=z^{4}-4z^{2}-16z-16\\) ✓.",
+              "work": ""
             },
             {
-              "explain": "Divide the polynomial by this factor.",
-              "work": "\\((z^2+2z+4)(z^2-2z-4)\\)"
+              "explain": "Solve \\(z^{2}-2z-4=0\\) with the quadratic formula.",
+              "work": "\\(\\begin{aligned}z&=\\dfrac{2\\pm\\sqrt{4+16}}{2}=\\dfrac{2\\pm2\\sqrt5}{2}=1\\pm\\sqrt5\\end{aligned}\\)"
             },
             {
-              "explain": "Solve the second quadratic for the last two roots.",
-              "work": "\\(z=1\\pm\\sqrt5\\)",
+              "explain": "The four roots (plotted): two complex conjugates and two real numbers.",
+              "work": "\\(z=-1\\pm i\\sqrt3,\\quad 1\\pm\\sqrt5\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 250\" width=\"100%\" style=\"max-width:340px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"26.0\" y1=\"125.0\" x2=\"317.8\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"322.0,125.0 315.6,127.7 315.6,122.3\" fill=\"#1e293b\"/><line x1=\"130.7\" y1=\"230.0\" x2=\"130.7\" y2=\"16.2\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"130.7,12.0 133.5,18.4 128.0,18.4\" fill=\"#1e293b\"/><text x=\"322.0\" y=\"140.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"140.7\" y=\"14.0\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"174.4\" y1=\"122.0\" x2=\"174.4\" y2=\"128.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"174.4\" y=\"141.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"218.0\" y1=\"122.0\" x2=\"218.0\" y2=\"128.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"218.0\" y=\"141.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"261.6\" y1=\"122.0\" x2=\"261.6\" y2=\"128.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"261.6\" y=\"141.0\" font-size=\"11.5\" fill=\"#1e293b\" font-weight=\"500\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><circle cx=\"87.1\" cy=\"49.2\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"87.1\" cy=\"200.8\" r=\"5\" fill=\"#dc2626\"/><circle cx=\"271.9\" cy=\"125.0\" r=\"5\" fill=\"#047857\"/><circle cx=\"76.8\" cy=\"125.0\" r=\"5\" fill=\"#047857\"/><text x=\"78.1\" y=\"53.2\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1 + i√3</text><text x=\"78.1\" y=\"204.8\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1 − i√3</text><text x=\"271.9\" y=\"113.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 + √5</text><text x=\"70.8\" y=\"113.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"800\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1 − √5</text><line x1=\"87.1\" y1=\"49.2\" x2=\"87.1\" y2=\"200.8\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/></svg>"
               }
@@ -2114,28 +2086,28 @@
           "hint": "Because the coefficients are real, a purely imaginary root \\(\\alpha i\\) forces its CONJUGATE \\(-\\alpha i\\) to be a root too. The third root \\(\\beta\\) is real. Use the sum, pair-sum and product of roots for a cubic.",
           "steps": [
             {
-              "explain": "Real coefficients mean complex roots come in conjugate pairs.",
-              "work": "\\(\\alpha i,\\ -\\alpha i,\\ \\beta,\\quad\\alpha\\ne0\\)"
+              "explain": "Real coefficients \\(\\Rightarrow\\) complex roots come in conjugate pairs. If \\(\\alpha i\\) (\\(\\alpha\\) real, \\(\\alpha\\neq0\\)) is a root then so is \\(-\\alpha i\\). Let the third root be \\(\\beta\\) (it must be real: a cubic has three roots and the non-real ones come in pairs).",
+              "work": ""
             },
             {
-              "explain": "Use the sum of the roots.",
-              "work": "\\(\\beta=-b\\)"
+              "explain": "Sum of roots \\(=-b\\).",
+              "work": "\\(\\begin{aligned}\\alpha i-\\alpha i+\\beta&=-b\\\\ \\beta&=-b\\end{aligned}\\)"
             },
             {
-              "explain": "Use the sum of products in pairs.",
-              "work": "\\(\\alpha^2+0=c\\)"
+              "explain": "Sum of products of roots two at a time \\(=c\\).",
+              "work": "\\(\\begin{aligned}(\\alpha i)(-\\alpha i)+\\beta(\\alpha i)+\\beta(-\\alpha i)&=c\\\\ -\\alpha^{2}i^{2}+0&=c\\\\ \\alpha^{2}&=c\\end{aligned}\\)"
             },
             {
-              "explain": "Since \\(\\alpha\\) is real and non-zero, this is positive.",
-              "work": "\\(c=\\alpha^2>0\\)"
+              "explain": "Product of the roots \\(=-d\\).",
+              "work": "\\(\\begin{aligned}(\\alpha i)(-\\alpha i)\\beta&=-d\\\\ \\alpha^{2}\\beta&=-d\\end{aligned}\\)"
             },
             {
-              "explain": "Use the product of the roots.",
-              "work": "\\(\\alpha^2\\beta=-d\\)"
+              "explain": "Substitute \\(\\alpha^{2}=c\\) and \\(\\beta=-b\\) into the product equation.",
+              "work": "\\(\\begin{aligned}c(-b)&=-d\\\\ d&=bc\\ \\ \\checkmark\\end{aligned}\\)"
             },
             {
-              "explain": "Substitute the earlier results for this question.",
-              "work": "\\(c(-b)=-d\\Rightarrow d=bc\\ \\blacksquare\\)"
+              "explain": "Finally \\(c=\\alpha^{2}\\) where \\(\\alpha\\) is a non-zero real number, so \\(c>0\\). ✓",
+              "work": ""
             }
           ],
           "keyPoints": [
@@ -6602,27 +6574,23 @@
           "hint": "Use De Moivre’s theorem on the mod-arg form: \\(\\left[r\\operatorname{cis}\\theta\\right]^{n}=r^{n}\\operatorname{cis}n\\theta\\). Cube the modulus and TRIPLE the argument.",
           "steps": [
             {
-              "explain": "Use the form from the previous part.",
-              "work": "\\(z^3=\\left(2\\sqrt2\\,\\text{cis}(-\\dfrac\\pi3)\\right)^3\\)"
+              "explain": "From part (i): \\(z=2\\sqrt2\\operatorname{cis}\\left(-\\dfrac\\pi3\\right)\\).",
+              "work": "\\(z^{3}=\\left[2\\sqrt2\\operatorname{cis}\\left(-\\dfrac\\pi3\\right)\\right]^{3}\\)"
             },
             {
-              "explain": "Cube the modulus and multiply the argument by three.",
-              "work": "\\((2\\sqrt2)^3\\,\\text{cis}(-\\pi)\\)"
+              "explain": "Modulus: \\(\\left(2\\sqrt2\\right)^{3}=8\\cdot2\\sqrt2=16\\sqrt2\\). Argument: \\(3\\times\\left(-\\dfrac\\pi3\\right)=-\\pi\\).",
+              "work": "\\(z^{3}=16\\sqrt2\\operatorname{cis}(-\\pi)\\)"
             },
             {
-              "explain": "Evaluate the cube of the modulus.",
-              "work": "\\((2\\sqrt2)^3=16\\sqrt2\\)"
-            },
-            {
-              "explain": "Evaluate the cis term for this question.",
-              "work": "\\(\\text{cis}(-\\pi)=-1\\)"
-            },
-            {
-              "explain": "Multiply to get the answer for this question.",
-              "work": "\\(-16\\sqrt2\\)"
+              "explain": "Evaluate \\(\\operatorname{cis}(-\\pi)=\\cos\\pi-i\\sin\\pi=-1-0i=-1\\).",
+              "work": "\\(z^{3}=16\\sqrt2\\times(-1)=-16\\sqrt2\\)"
             },
             {
               "explain": "Why not the others: B forgets \\(\\operatorname{cis}(-\\pi)=-1\\); C has \\((2\\sqrt2)^{3}=16\\) (the \\(\\sqrt2\\) was lost); D has an extra \\(i\\) (\\(\\operatorname{cis}(-\\pi)\\) is real).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -6656,27 +6624,27 @@
           "hint": "Raise the exponential form to the power: \\(\\left(re^{i\\theta}\\right)^{n}=r^{n}e^{in\\theta}\\). Then REDUCE the angle by multiples of \\(2\\pi\\) (a full turn) to find a simple angle.",
           "steps": [
             {
-              "explain": "Use the exponential form and raise to the power.",
-              "work": "\\(z^{22}=2^{22}e^{-\\frac{22i\\pi}{4}}\\)"
+              "explain": "Raise to the power 22: modulus \\(2^{22}\\), argument multiplied by 22.",
+              "work": "\\(z^{22}=2^{22}e^{-\\frac{22i\\pi}{4}}=2^{22}e^{-\\frac{11i\\pi}{2}}\\)"
             },
             {
-              "explain": "Simplify the angle for this question.",
-              "work": "\\(-\\dfrac{11\\pi}2\\)"
+              "explain": "Reduce the angle: add \\(6\\pi=\\dfrac{12\\pi}{2}\\) (three full turns) to \\(-\\dfrac{11\\pi}{2}\\).",
+              "work": "\\(-\\dfrac{11\\pi}{2}+6\\pi=\\dfrac\\pi2\\)"
             },
             {
-              "explain": "Add a multiple of two pi to bring it into range.",
-              "work": "\\(-\\dfrac{11\\pi}2+6\\pi=\\dfrac\\pi2\\)"
+              "explain": "So \\(e^{-\\frac{11i\\pi}{2}}=e^{\\frac{i\\pi}{2}}=\\cos\\dfrac\\pi2+i\\sin\\dfrac\\pi2=i\\).",
+              "work": "\\(z^{22}=2^{22}i=4\\,194\\,304\\,i\\)"
             },
             {
-              "explain": "This angle points along the imaginary axis.",
-              "work": "\\(e^{\\frac{i\\pi}{2}}=i\\)"
-            },
-            {
-              "explain": "Write the number in the requested form.",
-              "work": "\\(2^{22}i\\)"
+              "explain": "Check another way: \\(z^{2}=4e^{-\\frac{i\\pi}{2}}=-4i\\), and \\(\\left(-4i\\right)^{11}=(-4)^{11}i^{11}=-4^{11}\\cdot(-i)=4^{11}i=2^{22}i\\) ✓.",
+              "work": ""
             },
             {
               "explain": "Why not the others: \\(-2^{22}i\\) has the sign of the angle wrong after reducing; \\(2^{22}\\) and \\(-2^{22}\\) are real (the angle \\(\\dfrac\\pi2\\) gives a purely imaginary number).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -6762,24 +6730,16 @@
           "hint": "Use de Moivre's theorem for \\(z^{n}\\) and then for \\(z^{-n}\\) (replace \\(n\\) by \\(-n\\)). Remember that cosine is EVEN and sine is ODD.",
           "steps": [
             {
-              "explain": "Apply De Moivre's theorem to the positive power.",
-              "work": "\\(z^n=\\cos n\\theta+i\\sin n\\theta\\)"
+              "explain": "de Moivre's theorem for the \\(n\\)-th power.",
+              "work": "\\(z^{n}=\\cos n\\theta+i\\sin n\\theta\\)"
             },
             {
-              "explain": "Apply it to the negative power too.",
-              "work": "\\(z^{-n}=\\cos(-n\\theta)+i\\sin(-n\\theta)\\)"
+              "explain": "Same theorem with exponent \\(-n\\); then use \\(\\cos(-A)=\\cos A\\) (even) and \\(\\sin(-A)=-\\sin A\\) (odd).",
+              "work": "\\(\\begin{aligned}z^{-n}&=\\cos(-n\\theta)+i\\sin(-n\\theta)\\\\ &=\\cos n\\theta-i\\sin n\\theta\\end{aligned}\\)"
             },
             {
-              "explain": "Cosine is even and sine is odd.",
-              "work": "\\(z^{-n}=\\cos n\\theta-i\\sin n\\theta\\)"
-            },
-            {
-              "explain": "Add the two expressions for this question.",
-              "work": "\\(z^n+z^{-n}=2\\cos n\\theta\\)"
-            },
-            {
-              "explain": "The imaginary parts cancel, as required.",
-              "work": "\\(\\blacksquare\\)"
+              "explain": "Add: the \\(i\\sin n\\theta\\) terms cancel and the cosines double.",
+              "work": "\\(\\begin{aligned}z^{n}+z^{-n}&=(\\cos n\\theta+i\\sin n\\theta)+(\\cos n\\theta-i\\sin n\\theta)\\\\ &=2\\cos n\\theta\\ \\blacksquare\\end{aligned}\\)"
             }
           ],
           "keyPoints": [
@@ -6812,24 +6772,28 @@
           "hint": "Cube \\(u=z+\\dfrac{1}{z}\\) with the binomial theorem \\((p+q)^{3}=p^{3}+3p^{2}q+3pq^{2}+q^{3}\\). The middle terms simplify to \\(3z+\\dfrac{3}{z}=3u\\).",
           "steps": [
             {
-              "explain": "Cube both sides of the given equation.",
-              "work": "\\(u^3=\\left(z+\\dfrac1z\\right)^3\\)"
+              "explain": "Cube both sides of \\(u=z+\\dfrac{1}{z}\\) and expand with \\((p+q)^{3}=p^{3}+3p^{2}q+3pq^{2}+q^{3}\\), \\(p=z\\), \\(q=\\dfrac{1}{z}\\).",
+              "work": "\\(\\begin{aligned}u^{3}&=z^{3}+3z^{2}\\cdot\\dfrac{1}{z}+3z\\cdot\\dfrac{1}{z^{2}}+\\dfrac{1}{z^{3}}\\end{aligned}\\)"
             },
             {
-              "explain": "Expand using the binomial theorem for this question.",
-              "work": "\\(z^3+3z+\\dfrac3z+\\dfrac1{z^3}\\)"
+              "explain": "Simplify the middle terms: \\(3z^{2}\\cdot\\dfrac{1}{z}=3z\\) and \\(3z\\cdot\\dfrac{1}{z^{2}}=\\dfrac{3}{z}\\).",
+              "work": "\\(u^{3}=z^{3}+\\dfrac{1}{z^{3}}+3\\left(z+\\dfrac{1}{z}\\right)\\)"
             },
             {
-              "explain": "Group the middle terms together for this question.",
-              "work": "\\(z^3+\\dfrac1{z^3}+3\\left(z+\\dfrac1z\\right)\\)"
+              "explain": "Recognise \\(z+\\dfrac{1}{z}=u\\) inside the bracket.",
+              "work": "\\(u^{3}=z^{3}+\\dfrac{1}{z^{3}}+3u\\)"
             },
             {
-              "explain": "Replace the bracket with \\(u\\) for this question.",
-              "work": "\\(u^3=z^3+\\dfrac1{z^3}+3u\\)"
+              "explain": "Make \\(z^{3}+\\dfrac{1}{z^{3}}\\) the subject.",
+              "work": "\\(z^{3}+\\dfrac{1}{z^{3}}=u^{3}-3u\\)"
             },
             {
-              "explain": "Rearrange for the required expression for this question.",
-              "work": "\\(u^3-3u\\)"
+              "explain": "Check with \\(z=1\\): \\(u=2\\), \\(z^{3}+\\dfrac{1}{z^{3}}=2\\) and \\(u^{3}-3u=8-6=2\\) ✓. Why not the others: B has the wrong sign of the \\(3u\\) term; C drops the \\(u\\) from \\(3u\\); D has a coefficient \\(1\\) instead of \\(3\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
             }
           ],
           "keyPoints": [
@@ -8650,27 +8614,27 @@
           "hint": "De Moivre: \\((\\cos\\theta+i\\sin\\theta)^{5}=\\cos5\\theta+i\\sin5\\theta\\). Expand the left side with the binomial theorem (coefficients \\(1,5,10,10,5,1\\)), use \\(i^{2}=-1,\\ i^{3}=-i,\\ i^{4}=1,\\ i^{5}=i\\), then equate REAL and IMAGINARY parts.",
           "steps": [
             {
-              "explain": "Raise the unit complex number to the fifth power.",
-              "work": "\\((\\cos\\theta+i\\sin\\theta)^5=\\cos5\\theta+i\\sin5\\theta\\)"
+              "explain": "By De Moivre's theorem.",
+              "work": "\\((\\cos\\theta+i\\sin\\theta)^{5}=\\cos5\\theta+i\\sin5\\theta\\)"
             },
             {
-              "explain": "Expand with the binomial theorem, writing \\(c\\) and \\(s\\).",
-              "work": "\\(c^5+5ic^4s-10c^3s^2-10ic^2s^3+5cs^4+is^5\\)"
+              "explain": "Expand the left side with the binomial theorem; the coefficients are \\(1,5,10,10,5,1\\) and the powers of \\(i\\) are \\(i^{0}=1,\\ i^{1}=i,\\ i^{2}=-1,\\ i^{3}=-i,\\ i^{4}=1,\\ i^{5}=i\\).",
+              "work": "\\(\\cos^{5}\\theta+5i\\cos^{4}\\theta\\sin\\theta-10\\cos^{3}\\theta\\sin^{2}\\theta-10i\\cos^{2}\\theta\\sin^{3}\\theta+5\\cos\\theta\\sin^{4}\\theta+i\\sin^{5}\\theta\\)"
             },
             {
-              "explain": "Take the real terms for cosine.",
-              "work": "\\(\\cos5\\theta=c^5-10c^3s^2+5cs^4\\)"
+              "explain": "Equate REAL parts (the terms without \\(i\\)).",
+              "work": "\\(\\cos5\\theta=\\cos^{5}\\theta-10\\cos^{3}\\theta\\sin^{2}\\theta+5\\cos\\theta\\sin^{4}\\theta\\)"
             },
             {
-              "explain": "Take the imaginary terms for sine.",
-              "work": "\\(\\sin5\\theta=5c^4s-10c^2s^3+s^5\\)"
-            },
-            {
-              "explain": "Here \\(c\\) and \\(s\\) mean cosine and sine.",
-              "work": "\\(c=\\cos\\theta,\\ s=\\sin\\theta\\)"
+              "explain": "Equate IMAGINARY parts (the coefficients of \\(i\\)).",
+              "work": "\\(\\sin5\\theta=5\\cos^{4}\\theta\\sin\\theta-10\\cos^{2}\\theta\\sin^{3}\\theta+\\sin^{5}\\theta\\)"
             },
             {
               "explain": "Why not the others: B ignores the signs from \\(i^{2}\\) and \\(i^{3}\\); C swaps real and imaginary parts; D uses the wrong coefficient (5 instead of 10).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -8704,27 +8668,23 @@
           "hint": "\\(\\tan5\\theta=\\dfrac{\\sin5\\theta}{\\cos5\\theta}\\). Use the part (i) results, then divide TOP and BOTTOM by \\(\\cos^{5}\\theta\\) so that every \\(\\dfrac{\\sin\\theta}{\\cos\\theta}\\) becomes \\(t\\).",
           "steps": [
             {
-              "explain": "Tangent is sine divided by cosine.",
-              "work": "\\(\\tan5\\theta=\\dfrac{\\sin5\\theta}{\\cos5\\theta}\\)"
+              "explain": "Write the quotient using part (i).",
+              "work": "\\(\\tan5\\theta=\\dfrac{5\\cos^{4}\\theta\\sin\\theta-10\\cos^{2}\\theta\\sin^{3}\\theta+\\sin^{5}\\theta}{\\cos^{5}\\theta-10\\cos^{3}\\theta\\sin^{2}\\theta+5\\cos\\theta\\sin^{4}\\theta}\\)"
             },
             {
-              "explain": "Use the two expansions from before.",
-              "work": "\\(\\dfrac{5c^4s-10c^2s^3+s^5}{c^5-10c^3s^2+5cs^4}\\)"
+              "explain": "Divide every term (top and bottom) by \\(\\cos^{5}\\theta\\). Each term has total degree 5, so \\(\\sin^{a}\\theta\\cos^{5-a}\\theta\\div\\cos^{5}\\theta=\\tan^{a}\\theta\\).",
+              "work": "\\(=\\dfrac{5\\tan\\theta-10\\tan^{3}\\theta+\\tan^{5}\\theta}{1-10\\tan^{2}\\theta+5\\tan^{4}\\theta}\\)"
             },
             {
-              "explain": "Divide top and bottom by cosine to the fifth.",
-              "work": "\\(\\dfrac{5\\tan\\theta-10\\tan^3\\theta+\\tan^5\\theta}{1-10\\tan^2\\theta+5\\tan^4\\theta}\\)"
-            },
-            {
-              "explain": "Replace tangent with the letter \\(t\\).",
-              "work": "\\(t=\\tan\\theta\\)"
-            },
-            {
-              "explain": "Write the final expression for this question.",
-              "work": "\\(\\dfrac{5t-10t^3+t^5}{1-10t^2+5t^4}\\)"
+              "explain": "Replace \\(\\tan\\theta\\) by \\(t\\).",
+              "work": "\\(\\tan5\\theta=\\dfrac{5t-10t^{3}+t^{5}}{1-10t^{2}+5t^{4}}\\)"
             },
             {
               "explain": "Why not the others: B is upside down (that is \\(\\cot5\\theta\\)); C has the wrong signs; D has \\(t^{4}\\) with coefficient 1 instead of 5 in the denominator.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -9112,31 +9072,27 @@
           "hint": "\\(\\tan5\\theta=\\dfrac{\\sin5\\theta}{\\cos5\\theta}\\). Use the results of part (i), then divide the top and bottom by \\(\\cos^{5}\\theta\\) so that every term becomes a power of \\(t=\\tan\\theta\\).",
           "steps": [
             {
-              "explain": "Divide the sine expansion by the cosine expansion.",
-              "work": "\\(\\tan5\\theta=\\dfrac{\\sin5\\theta}{\\cos5\\theta}\\)"
+              "explain": "Write \\(\\tan5\\theta\\) as \\(\\dfrac{\\sin5\\theta}{\\cos5\\theta}\\) and substitute from part (i).",
+              "work": "\\(\\tan5\\theta=\\dfrac{5c^{4}s-10c^{2}s^{3}+s^{5}}{c^{5}-10c^{3}s^{2}+5cs^{4}}\\)"
             },
             {
-              "explain": "Write them with \\(c\\) and \\(s\\) for cosine and sine.",
-              "work": "\\(\\dfrac{5c^4s-10c^2s^3+s^5}{c^5-10c^3s^2+5cs^4}\\)"
+              "explain": "Divide EVERY term in the numerator and the denominator by \\(c^{5}=\\cos^{5}\\theta\\). Each term has total power 5, so \\(\\dfrac{c^{4}s}{c^{5}}=\\dfrac{s}{c}=t\\), \\(\\dfrac{c^{2}s^{3}}{c^{5}}=t^{3}\\), \\(\\dfrac{s^{5}}{c^{5}}=t^{5}\\).",
+              "work": "\\(\\text{numerator}\\to5t-10t^{3}+t^{5}\\)"
             },
             {
-              "explain": "Divide top and bottom by the fifth power of cosine.",
-              "work": "\\(t=\\dfrac sc\\)"
+              "explain": "Denominator: \\(\\dfrac{c^{5}}{c^{5}}=1\\), \\(\\dfrac{c^{3}s^{2}}{c^{5}}=t^{2}\\), \\(\\dfrac{cs^{4}}{c^{5}}=t^{4}\\).",
+              "work": "\\(\\text{denominator}\\to1-10t^{2}+5t^{4}\\)"
             },
             {
-              "explain": "Rewrite the top for this question.",
-              "work": "\\(5t-10t^3+t^5\\)"
-            },
-            {
-              "explain": "Rewrite the bottom for this question.",
-              "work": "\\(1-10t^2+5t^4\\)"
-            },
-            {
-              "explain": "Put them together for this question.",
-              "work": "\\(\\tan5\\theta=\\dfrac{5t-10t^3+t^5}{1-10t^2+5t^4}\\)"
+              "explain": "Combine.",
+              "work": "\\(\\tan5\\theta=\\dfrac{5t-10t^{3}+t^{5}}{1-10t^{2}+5t^{4}}\\)"
             },
             {
               "explain": "Why not the others: B is upside down (\\(\\cot5\\theta\\)); C and D have a sign error in one of the middle terms.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -9224,31 +9180,31 @@
           "hint": "With \\(x=z\\) and \\(y=z^{-1}\\): \\(x+y=z+z^{-1}=2\\cos\\theta\\) and \\(xy=1\\), so the identity only involves \\(2\\cos\\theta\\). The left side \\(z^{5}+z^{-5}\\) equals \\(2\\cos5\\theta\\). Watch the factor 2 and the powers of 2: \\((2c)^{5}=32c^{5}\\), \\((2c)^{3}=8c^{3}\\).",
           "steps": [
             {
-              "explain": "Choose the two numbers in the identity as z and its reciprocal.",
-              "work": "\\(x=z,\\ y=z^{-1},\\ xy=1\\)"
+              "explain": "Let \\(z=\\cos\\theta+i\\sin\\theta\\), \\(x=z\\), \\(y=z^{-1}=\\cos\\theta-i\\sin\\theta\\). Then \\(xy=1\\).",
+              "work": "\\(x+y=z+z^{-1}=2\\cos\\theta,\\qquad xy=1\\)"
             },
             {
-              "explain": "The sum of z and its reciprocal is twice cosine.",
-              "work": "\\(x+y=2\\cos\\theta\\)"
+              "explain": "Left side of the identity: \\(x^{5}+y^{5}=z^{5}+z^{-5}\\). By De Moivre, \\(z^{n}+z^{-n}=2\\cos n\\theta\\).",
+              "work": "\\(x^{5}+y^{5}=2\\cos5\\theta\\)"
             },
             {
-              "explain": "The fifth powers give the cosine of five times the angle.",
-              "work": "\\(x^5+y^5=z^5+z^{-5}=2\\cos5\\theta\\)"
+              "explain": "Substitute \\(xy=1\\) and \\(x+y=2\\cos\\theta\\) into the identity.",
+              "work": "\\(2\\cos5\\theta=(2\\cos\\theta)^{5}-5(2\\cos\\theta)^{3}+5(2\\cos\\theta)\\)"
             },
             {
-              "explain": "Substitute everything into the identity for this question.",
-              "work": "\\(2\\cos5\\theta=(2\\cos\\theta)^5-5(2\\cos\\theta)^3+5(2\\cos\\theta)\\)"
+              "explain": "Evaluate the powers: \\((2\\cos\\theta)^{5}=32\\cos^{5}\\theta\\) and \\((2\\cos\\theta)^{3}=8\\cos^{3}\\theta\\), so \\(5\\cdot8=40\\).",
+              "work": "\\(2\\cos5\\theta=32\\cos^{5}\\theta-40\\cos^{3}\\theta+10\\cos\\theta\\)"
             },
             {
-              "explain": "Evaluate the powers of two for this question.",
-              "work": "\\(2\\cos5\\theta=32\\cos^5\\theta-40\\cos^3\\theta+10\\cos\\theta\\)"
-            },
-            {
-              "explain": "Divide every term by two to finish the proof.",
-              "work": "\\(\\cos5\\theta=16\\cos^5\\theta-20\\cos^3\\theta+5\\cos\\theta\\ \\blacksquare\\)"
+              "explain": "Divide by 2.",
+              "work": "\\(\\cos5\\theta=16\\cos^{5}\\theta-20\\cos^{3}\\theta+5\\cos\\theta\\)"
             },
             {
               "explain": "Why not the others: B forgets that \\(z^{5}+z^{-5}=2\\cos5\\theta\\) (not \\(\\cos5\\theta\\)); C uses \\(x+y=\\cos\\theta\\) (it is \\(2\\cos\\theta\\)); D forgets to raise the 2 to the powers 5 and 3.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -9282,27 +9238,27 @@
           "hint": "Put \\(x=\\cos\\theta\\). The left side \\(16x^{5}-20x^{3}+5x\\) is exactly \\(\\cos5\\theta\\), so the equation becomes \\(\\cos5\\theta=1\\). Cosine equals 1 only at multiples of \\(2\\pi\\).",
           "steps": [
             {
-              "explain": "Let the variable be a cosine so the quintic matches the identity.",
-              "work": "\\(x=\\cos\\theta\\)"
+              "explain": "Substitute \\(x=\\cos\\theta\\) using part (i).",
+              "work": "\\(16x^{5}-20x^{3}+5x-1=\\cos5\\theta-1\\)"
             },
             {
-              "explain": "The equation then reduces to a simple trigonometric equation.",
-              "work": "\\(\\cos5\\theta-1=0\\)"
+              "explain": "So the equation is \\(\\cos5\\theta=1\\). \\(\\cos\\varphi=1\\) when \\(\\varphi=0,2\\pi,4\\pi,\\dots\\) (even multiples of \\(\\pi\\) only: \\(\\cos\\pi=-1\\)).",
+              "work": "\\(5\\theta=2\\pi k\\ \\Rightarrow\\ \\theta=\\dfrac{2\\pi k}{5}\\)"
             },
             {
-              "explain": "Solve it, using all the angles where the cosine is one.",
-              "work": "\\(5\\theta=2\\pi k\\Rightarrow\\theta=\\dfrac{2\\pi k}{5}\\)"
+              "explain": "Take \\(k=0,1,2,3,4\\) (five values, matching the five roots of a quintic).",
+              "work": "\\(\\theta=0,\\ \\dfrac{2\\pi}{5},\\ \\dfrac{4\\pi}{5},\\ \\dfrac{6\\pi}{5},\\ \\dfrac{8\\pi}{5}\\)"
             },
             {
-              "explain": "Take five values of k that give five different angles.",
-              "work": "\\(k=0,1,2,3,4\\)"
-            },
-            {
-              "explain": "Write the roots as cosines of these angles.",
-              "work": "\\(x=1,\\cos\\dfrac{2\\pi}{5},\\cos\\dfrac{4\\pi}{5},\\cos\\dfrac{6\\pi}{5},\\cos\\dfrac{8\\pi}{5}\\)"
+              "explain": "The corresponding roots are \\(x=\\cos\\theta\\); and \\(\\cos0=1\\).",
+              "work": "\\(x=1,\\ \\cos\\dfrac{2\\pi}{5},\\ \\cos\\dfrac{4\\pi}{5},\\ \\cos\\dfrac{6\\pi}{5},\\ \\cos\\dfrac{8\\pi}{5}\\)"
             },
             {
               "explain": "Why not the others: B uses \\(\\cos5\\theta=0\\) (the equation is \\(\\cos5\\theta=1\\)); C uses \\(-1\\); D uses \\(5\\theta=\\pi k\\), which also includes odd multiples of \\(\\pi\\), where \\(\\cos5\\theta=-1\\), not 1.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -9336,27 +9292,27 @@
           "hint": "If \\(x=1\\) is a root of a polynomial \\(P(x)\\), then \\((x-1)\\) is a FACTOR. Divide \\(P(x)\\) by \\((x-1)\\) (long division or synthetic division with root 1). The remaining roots are the roots of the quotient.",
           "steps": [
             {
-              "explain": "Since one is a root, x minus one is a factor of the quintic.",
-              "work": "\\(P(1)=16-20+5-1=0\\)"
+              "explain": "\\(x=1\\) is a root (from part (ii)), so \\((x-1)\\) is a factor. Synthetic division with root 1 on the coefficients \\(16,0,-20,0,5,-1\\): bring down 16; \\(0+16=16\\); \\(-20+16=-4\\); \\(0+(-4)=-4\\); \\(5+(-4)=1\\); \\(-1+1=0\\) (remainder 0 ✓).",
+              "work": "\\(16\\to16\\to-4\\to-4\\to1\\to0\\)"
             },
             {
-              "explain": "Divide the quintic by this factor using synthetic division.",
-              "work": "\\(16\\ \\ 16\\ \\ {-4}\\ \\ {-4}\\ \\ 1\\ \\ \\text{remainder}\\ 0\\)"
+              "explain": "The quotient has coefficients \\(16,16,-4,-4,1\\).",
+              "work": "\\(16x^{5}-20x^{3}+5x-1=(x-1)\\left(16x^{4}+16x^{3}-4x^{2}-4x+1\\right)\\)"
             },
             {
-              "explain": "Write the quintic as a product of the two factors.",
-              "work": "\\((x-1)(16x^4+16x^3-4x^2-4x+1)=0\\)"
+              "explain": "Check by expanding: \\((x-1)\\left(16x^{4}+16x^{3}-4x^{2}-4x+1\\right)=16x^{5}+16x^{4}-4x^{3}-4x^{2}+x-16x^{4}-16x^{3}+4x^{2}+4x-1=16x^{5}-20x^{3}+5x-1\\) ✓.",
+              "work": ""
             },
             {
-              "explain": "The factor x minus one gives the root one, already listed.",
-              "work": "\\(x=1\\)"
-            },
-            {
-              "explain": "So the quartic has exactly the other four roots.",
-              "work": "\\(x=\\cos\\dfrac{2\\pi}{5},\\cos\\dfrac{4\\pi}{5},\\cos\\dfrac{6\\pi}{5},\\cos\\dfrac{8\\pi}{5}\\)"
+              "explain": "The remaining four roots \\(\\cos\\dfrac{2\\pi}{5},\\cos\\dfrac{4\\pi}{5},\\cos\\dfrac{6\\pi}{5},\\cos\\dfrac{8\\pi}{5}\\) are not equal to 1, so they must make the second factor zero.",
+              "work": "\\(16x^{4}+16x^{3}-4x^{2}-4x+1=0\\)"
             },
             {
               "explain": "Why not the others: B divides by \\((x+1)\\) (but \\(-1\\) is not a root); C has the wrong signs in the quotient (expanding does not return the quintic); D is false: 1 is a root of the quintic but \\(16+16-4-4+1=25\\ne0\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -9390,27 +9346,27 @@
           "hint": "Expand \\(\\left(4x^{2}+bx+c\\right)^{2}\\) and compare the coefficients of \\(x^{3}\\), \\(x\\) and the constant term with \\(16x^{4}+16x^{3}-4x^{2}-4x+1\\). Check your answer against the \\(x^{2}\\) coefficient.",
           "steps": [
             {
-              "explain": "Expand the square of the quadratic on the right side.",
-              "work": "\\(16x^4+8bx^3+(b^2+8c)x^2+2bcx+c^2\\)"
+              "explain": "Expand the square: \\((p+q+r)^{2}=p^{2}+q^{2}+r^{2}+2pq+2pr+2qr\\) with \\(p=4x^{2}\\), \\(q=bx\\), \\(r=c\\).",
+              "work": "\\(\\left(4x^{2}+bx+c\\right)^{2}=16x^{4}+8bx^{3}+\\left(b^{2}+8c\\right)x^{2}+2bcx+c^{2}\\)"
             },
             {
-              "explain": "Compare the coefficients of the cubic term.",
-              "work": "\\(8b=16\\Rightarrow b=2\\)"
+              "explain": "Coefficient of \\(x^{3}\\): \\(8b=16\\).",
+              "work": "\\(b=2\\)"
             },
             {
-              "explain": "Compare the coefficients of the squared term.",
-              "work": "\\(b^2+8c=-4\\Rightarrow c=-1\\)"
+              "explain": "Constant term: \\(c^{2}=1\\), so \\(c=\\pm1\\). Coefficient of \\(x\\): \\(2bc=-4\\), so \\(4c=-4\\), \\(c=-1\\).",
+              "work": "\\(c=-1\\)"
             },
             {
-              "explain": "Check the linear term with these values.",
-              "work": "\\(2bc=-4\\)"
-            },
-            {
-              "explain": "Check the constant term as well.",
-              "work": "\\(c^2=1\\)"
+              "explain": "Check the \\(x^{2}\\) coefficient: \\(b^{2}+8c=4-8=-4\\) ✓.",
+              "work": "\\(b=2,\\quad c=-1\\)"
             },
             {
               "explain": "Why not the others: B has \\(8b=-16\\) (wrong sign); C has \\(c=1\\), giving \\(2bc=+4\\), not \\(-4\\); D has \\(8b=32\\) (wrong).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -9444,27 +9400,26 @@
           "hint": "A square equals zero only when what is squared is zero: solve \\(4x^{2}+2x-1=0\\) with the quadratic formula. Then decide which root is \\(\\cos72^{\\circ}\\) (positive, acute) and which is \\(\\cos144^{\\circ}\\) (negative, obtuse).",
           "steps": [
             {
-              "explain": "The quartic is a perfect square, so solve the quadratic inside.",
-              "work": "\\(4x^2+2x-1=0\\)"
+              "explain": "\\(\\left(4x^{2}+2x-1\\right)^{2}=0\\) means \\(4x^{2}+2x-1=0\\) (the other two roots are repeats: \\(\\cos\\dfrac{6\\pi}{5}=\\cos\\dfrac{4\\pi}{5}\\) and \\(\\cos\\dfrac{8\\pi}{5}=\\cos\\dfrac{2\\pi}{5}\\)).",
+              "work": "\\(4x^{2}+2x-1=0\\)"
             },
             {
-              "explain": "Use the quadratic formula on this equation.",
-              "work": "\\(x=\\dfrac{-2\\pm\\sqrt{20}}{8}\\)"
+              "explain": "Quadratic formula with \\(a=4\\), \\(b=2\\), \\(c=-1\\): \\(\\Delta=4+16=20\\), \\(\\sqrt{20}=2\\sqrt5\\).",
+              "work": "\\(x=\\dfrac{-2\\pm\\sqrt{20}}{8}=\\dfrac{-2\\pm2\\sqrt5}{8}=\\dfrac{-1\\pm\\sqrt5}{4}\\)"
             },
             {
-              "explain": "Simplify the surd and cancel the common factor.",
-              "work": "\\(x=\\dfrac{-1\\pm\\sqrt5}{4}\\)"
-            },
-            {
-              "explain": "The angle seventy two degrees is acute, so its cosine is positive.",
-              "work": "\\(\\cos\\dfrac{2\\pi}{5}=\\dfrac{\\sqrt5-1}{4}\\)"
-            },
-            {
-              "explain": "The angle one hundred and forty four is obtuse, so its cosine is negative.",
-              "work": "\\(\\cos\\dfrac{4\\pi}{5}=-\\dfrac{\\sqrt5+1}{4}\\)"
+              "explain": "Which is which? \\(\\dfrac{2\\pi}{5}=72^{\\circ}\\) is in the 1st quadrant, so its cosine is POSITIVE: \\(\\dfrac{\\sqrt5-1}{4}\\approx0.309\\). \\(\\dfrac{4\\pi}{5}=144^{\\circ}\\) is in the 2nd quadrant, so its cosine is NEGATIVE: \\(\\dfrac{-1-\\sqrt5}{4}\\approx-0.809\\).",
+              "work": "\\(\\cos\\dfrac{2\\pi}{5}=\\dfrac{\\sqrt5-1}{4},\\qquad\\cos\\dfrac{4\\pi}{5}=-\\dfrac{1+\\sqrt5}{4}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"100%\" height=\"auto\" style=\"max-width:360px;display:block;margin:0 auto\"><line x1=\"10.0\" y1=\"150.0\" x2=\"350.0\" y2=\"150.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"185.0\" y1=\"292.0\" x2=\"185.0\" y2=\"10.0\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"350.0\" y1=\"150.0\" x2=\"343.9\" y2=\"146.5\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"350.0\" y1=\"150.0\" x2=\"343.9\" y2=\"153.5\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"185.0\" y1=\"10.0\" x2=\"181.5\" y2=\"16.1\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"185.0\" y1=\"10.0\" x2=\"188.5\" y2=\"16.1\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><circle cx=\"185\" cy=\"150\" r=\"110\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"185.0\" y1=\"150.0\" x2=\"219.0\" y2=\"45.4\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"219.0\" y1=\"45.4\" x2=\"219.0\" y2=\"150.0\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><circle cx=\"219.0\" cy=\"45.4\" r=\"4.6\" fill=\"#dc2626\"/><circle cx=\"219.0\" cy=\"150.0\" r=\"4.6\" fill=\"#dc2626\"/><polyline points=\"211.0,150.0 211.0,149.2 210.9,148.4 210.9,147.6 210.8,146.7 210.7,145.9 210.5,145.1 210.4,144.3 210.2,143.5 210.0,142.7 209.7,142.0 209.5,141.2 209.2,140.4 208.9,139.7 208.5,138.9 208.2,138.2 207.8,137.5 207.4,136.8 207.0,136.1 206.5,135.4 206.0,134.7 205.5,134.1 205.0,133.4 204.5,132.8 204.0,132.2 203.4,131.6 202.8,131.0 202.2,130.5 201.6,130.0 200.9,129.5 200.3,129.0 199.6,128.5 198.9,128.0 198.2,127.6 197.5,127.2 196.8,126.8 196.1,126.5 195.3,126.1 194.6,125.8 193.8,125.5 193.0,125.3\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/><line x1=\"185.0\" y1=\"150.0\" x2=\"96.0\" y2=\"85.3\" stroke=\"#047857\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"96.0\" y1=\"85.3\" x2=\"96.0\" y2=\"150.0\" stroke=\"#047857\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><circle cx=\"96.0\" cy=\"85.3\" r=\"4.6\" fill=\"#047857\"/><circle cx=\"96.0\" cy=\"150.0\" r=\"4.6\" fill=\"#047857\"/><polyline points=\"221.0,150.0 220.9,147.7 220.7,145.5 220.4,143.3 219.9,141.0 219.2,138.9 218.5,136.7 217.6,134.7 216.5,132.7 215.4,130.7 214.1,128.8 212.7,127.1 211.2,125.4 209.6,123.8 207.9,122.3 206.2,120.9 204.3,119.6 202.3,118.5 200.3,117.4 198.3,116.5 196.1,115.8 194.0,115.1 191.7,114.6 189.5,114.3 187.3,114.1 185.0,114.0 182.7,114.1 180.5,114.3 178.3,114.6 176.0,115.1 173.9,115.8 171.7,116.5 169.7,117.4 167.7,118.5 165.7,119.6 163.8,120.9 162.1,122.3 160.4,123.8 158.8,125.4 157.3,127.1 155.9,128.8\" fill=\"none\" stroke=\"#047857\" stroke-width=\"2\"/><text x=\"223.0\" y=\"166.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">cos 72°</text><text x=\"96.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">cos 144°</text><text x=\"229.0\" y=\"41.4\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">72°</text><text x=\"88.0\" y=\"79.3\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">144°</text></svg>"
+              }
             },
             {
               "explain": "Why not the others: B swaps the two values (cosine of an obtuse angle must be negative); C has \\(\\dfrac{\\sqrt5+1}{4}\\approx0.809\\), which is \\(\\cos36^{\\circ}\\); D lacks the division by 4 (a cosine must lie between \\(-1\\) and 1).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -9498,27 +9453,27 @@
           "hint": "Expand \\((c+is)^{5}\\) with the binomial coefficients \\(1,5,10,10,5,1\\) and \\(i^{2}=-1\\). The REAL part gives \\(\\cos5\\theta\\). Then replace every \\(s^{2}\\) by \\(1-c^{2}\\) and expand \\((1-c^{2})^{2}\\).",
           "steps": [
             {
-              "explain": "Raise the unit complex number to the fifth power.",
-              "work": "\\((\\cos\\theta+i\\sin\\theta)^5=\\cos5\\theta+i\\sin5\\theta\\)"
+              "explain": "De Moivre: \\((\\cos\\theta+i\\sin\\theta)^{5}=\\cos5\\theta+i\\sin5\\theta\\). Binomial expansion with \\(c=\\cos\\theta\\), \\(s=\\sin\\theta\\).",
+              "work": "\\((c+is)^{5}=c^{5}+5c^{4}(is)+10c^{3}(is)^{2}+10c^{2}(is)^{3}+5c(is)^{4}+(is)^{5}\\)"
             },
             {
-              "explain": "Expand with the binomial theorem for this question.",
-              "work": "\\(c^5+5c^4(is)+10c^3(is)^2+10c^2(is)^3+5c(is)^4+(is)^5\\)"
+              "explain": "Real terms only (the even powers of \\(i\\): \\(i^{2}=-1\\), \\(i^{4}=1\\)).",
+              "work": "\\(\\cos5\\theta=c^{5}-10c^{3}s^{2}+5cs^{4}\\)"
             },
             {
-              "explain": "Keep the real terms only for this question.",
-              "work": "\\(\\cos5\\theta=c^5-10c^3s^2+5cs^4\\)"
+              "explain": "Replace \\(s^{2}=1-c^{2}\\) and \\(s^{4}=\\left(1-c^{2}\\right)^{2}=1-2c^{2}+c^{4}\\).",
+              "work": "\\(=c^{5}-10c^{3}\\left(1-c^{2}\\right)+5c\\left(1-2c^{2}+c^{4}\\right)\\)"
             },
             {
-              "explain": "Replace the sine squared for this question.",
-              "work": "\\(c^5-10c^3(1-c^2)+5c(1-c^2)^2\\)"
-            },
-            {
-              "explain": "Collect the powers of cosine for this question.",
-              "work": "\\(16c^5-20c^3+5c\\ \\blacksquare\\)"
+              "explain": "Expand: \\(c^{5}-10c^{3}+10c^{5}+5c-10c^{3}+5c^{5}\\).",
+              "work": "\\(=(1+10+5)c^{5}-(10+10)c^{3}+5c=16c^{5}-20c^{3}+5c\\)"
             },
             {
               "explain": "Why not the others: B uses \\(s^{2}=1+c^{2}\\) (the identity is \\(1-c^{2}\\)); C uses the imaginary part (that is \\(\\sin5\\theta\\)); D has wrong binomial coefficients.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -9552,27 +9507,23 @@
           "hint": "\\(\\cos\\varphi=-1\\) when \\(\\varphi=\\pi,3\\pi,5\\pi,\\dots\\) (ODD multiples of \\(\\pi\\)). Here \\(\\varphi=5\\theta\\), and \\(0\\le\\theta\\le2\\pi\\) means \\(0\\le5\\theta\\le10\\pi\\).",
           "steps": [
             {
-              "explain": "The angle five theta runs through this range.",
+              "explain": "Let \\(\\varphi=5\\theta\\). Range: \\(0\\le\\varphi\\le10\\pi\\).",
               "work": "\\(0\\le5\\theta\\le10\\pi\\)"
             },
             {
-              "explain": "Cosine equals minus one at odd multiples of \\(\\pi\\).",
-              "work": "\\(5\\theta=\\pi,\\,3\\pi,\\,5\\pi,\\,7\\pi,\\,9\\pi\\)"
+              "explain": "\\(\\cos\\varphi=-1\\) at the odd multiples of \\(\\pi\\) in this range.",
+              "work": "\\(5\\theta=\\pi,\\ 3\\pi,\\ 5\\pi,\\ 7\\pi,\\ 9\\pi\\)"
             },
             {
-              "explain": "Divide every value by five for this question.",
-              "work": "\\(\\theta=\\dfrac\\pi5,\\,\\dfrac{3\\pi}5,\\,\\pi\\)"
-            },
-            {
-              "explain": "Add the remaining two values for this question.",
-              "work": "\\(\\theta=\\dfrac{7\\pi}5,\\,\\dfrac{9\\pi}5\\)"
-            },
-            {
-              "explain": "These are all the solutions in the range.",
-              "work": "\\(\\dfrac\\pi5,\\dfrac{3\\pi}5,\\pi,\\dfrac{7\\pi}5,\\dfrac{9\\pi}5\\)"
+              "explain": "Divide by 5.",
+              "work": "\\(\\theta=\\dfrac\\pi5,\\ \\dfrac{3\\pi}{5},\\ \\pi,\\ \\dfrac{7\\pi}{5},\\ \\dfrac{9\\pi}{5}\\)"
             },
             {
               "explain": "Why not the others: B solves \\(\\cos5\\theta=+1\\) (EVEN multiples of \\(\\pi\\)); C solves \\(\\cos5\\theta=0\\); D includes values where \\(5\\theta\\) is an EVEN multiple of \\(\\pi\\) (\\(\\cos=+1\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -9606,31 +9557,31 @@
           "hint": "Put \\(x=\\cos\\theta\\): \\(\\cos5\\theta=-1\\) becomes \\(16x^{5}-20x^{3}+5x+1=0\\). Factor out \\((x+1)\\) (since \\(\\theta=\\pi\\) gives \\(x=-1\\)); the quartic left is a perfect square. Use sum \\(=-\\dfrac{b}{a}\\) and product \\(=\\dfrac{c}{a}\\) for \\(ax^{2}+bx+c\\).",
           "steps": [
             {
-              "explain": "Let \\(x\\) be the cosine in the identity.",
-              "work": "\\(16x^5-20x^3+5x+1=0\\)"
+              "explain": "\\(\\cos5\\theta=-1\\) means \\(16x^{5}-20x^{3}+5x=-1\\), i.e. \\(16x^{5}-20x^{3}+5x+1=0\\), where \\(x=\\cos\\theta\\).",
+              "work": "\\(16x^{5}-20x^{3}+5x+1=0\\)"
             },
             {
-              "explain": "The angle \\(\\pi\\) gives the root minus one.",
-              "work": "\\(x=-1\\)"
+              "explain": "\\(\\theta=\\pi\\) gives the root \\(x=-1\\), so \\((x+1)\\) is a factor. Division: \\(16x^{5}-20x^{3}+5x+1=(x+1)\\left(16x^{4}-16x^{3}-4x^{2}+4x+1\\right)\\).",
+              "work": "\\(16x^{4}-16x^{3}-4x^{2}+4x+1=\\left(4x^{2}-2x-1\\right)^{2}\\)"
             },
             {
-              "explain": "Factorise the quintic for this question.",
-              "work": "\\((x+1)(4x^2-2x-1)^2=0\\)"
+              "explain": "Check the square: \\(\\left(4x^{2}-2x-1\\right)^{2}=16x^{4}-16x^{3}+4x^{2}-8x^{2}+4x+1=16x^{4}-16x^{3}-4x^{2}+4x+1\\) ✓.",
+              "work": ""
             },
             {
-              "explain": "The other two roots come from the quadratic.",
-              "work": "\\(4x^2-2x-1=0\\)"
+              "explain": "The other four solutions are \\(\\cos\\dfrac\\pi5\\), \\(\\cos\\dfrac{3\\pi}{5}\\), \\(\\cos\\dfrac{7\\pi}{5}=\\cos\\dfrac{3\\pi}{5}\\) and \\(\\cos\\dfrac{9\\pi}{5}=\\cos\\dfrac\\pi5\\): so \\(\\cos\\dfrac\\pi5\\) and \\(\\cos\\dfrac{3\\pi}{5}\\) are the two roots of \\(4x^{2}-2x-1=0\\).",
+              "work": "\\(4x^{2}-2x-1=0\\)"
             },
             {
-              "explain": "Its sum of roots gives the first result.",
-              "work": "\\(\\cos\\dfrac\\pi5+\\cos\\dfrac{3\\pi}5=\\dfrac12\\)"
-            },
-            {
-              "explain": "Its product of roots gives the second.",
-              "work": "\\(\\cos\\dfrac\\pi5\\cos\\dfrac{3\\pi}5=-\\dfrac14\\ \\blacksquare\\)"
+              "explain": "For \\(ax^{2}+bx+c\\): sum \\(=-\\dfrac{b}{a}=\\dfrac{2}{4}\\) and product \\(=\\dfrac{c}{a}=-\\dfrac{1}{4}\\).",
+              "work": "\\(\\cos\\dfrac\\pi5+\\cos\\dfrac{3\\pi}{5}=\\dfrac{1}{2},\\qquad\\cos\\dfrac\\pi5\\cos\\dfrac{3\\pi}{5}=-\\dfrac{1}{4}\\)"
             },
             {
               "explain": "Why not the others: B has the signs of sum and product reversed; C uses \\(\\cos5\\theta=+1\\) (different equation); D skips the factor \\((x+1)\\) and the repeated roots.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -9664,27 +9615,23 @@
           "hint": "De Moivre: \\(Z^{n}=\\cos n\\theta+i\\sin n\\theta\\). For \\(Z^{-n}\\) use \\(n\\to-n\\) and the facts \\(\\cos(-x)=\\cos x\\), \\(\\sin(-x)=-\\sin x\\). Add.",
           "steps": [
             {
-              "explain": "Use De Moivre's theorem for the power.",
-              "work": "\\(Z^n=\\cos n\\theta+i\\sin n\\theta\\)"
+              "explain": "De Moivre: \\(Z^{n}=\\cos n\\theta+i\\sin n\\theta\\).",
+              "work": "\\(Z^{n}=\\cos n\\theta+i\\sin n\\theta\\)"
             },
             {
-              "explain": "A negative power uses the negative angle.",
-              "work": "\\(Z^{-n}=\\cos(-n\\theta)+i\\sin(-n\\theta)\\)"
-            },
-            {
-              "explain": "Cosine is even and sine is odd.",
+              "explain": "\\(Z^{-n}=\\left(\\cos\\theta+i\\sin\\theta\\right)^{-n}=\\cos(-n\\theta)+i\\sin(-n\\theta)=\\cos n\\theta-i\\sin n\\theta\\).",
               "work": "\\(Z^{-n}=\\cos n\\theta-i\\sin n\\theta\\)"
             },
             {
-              "explain": "Add the two expressions for this question.",
-              "work": "\\(Z^n+Z^{-n}=2\\cos n\\theta\\)"
-            },
-            {
-              "explain": "The imaginary parts cancel for this question.",
-              "work": "\\(2\\cos n\\theta\\)"
+              "explain": "Add: the imaginary parts cancel and the cosines double.",
+              "work": "\\(Z^{n}+Z^{-n}=2\\cos n\\theta\\)"
             },
             {
               "explain": "Why not the others: B is \\(Z^{n}-Z^{-n}\\); C has \\(\\theta^{n}\\) in the wrong place; D drops the 2 and the \\(i\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -9718,27 +9665,27 @@
           "hint": "Replace each \\(\\cos n\\theta\\) by \\(\\dfrac{1}{2}\\left(Z^{n}+Z^{-n}\\right)\\). The series splits into two GPs: \\(\\sum(kZ)^{n}\\) and \\(\\sum(kZ^{-1})^{n}\\), each with \\(|\\text{ratio}|=|k|<1\\), so each sums to \\(\\dfrac{1}{1-\\text{ratio}}\\). Combine over a common denominator and use \\(Z+Z^{-1}=2\\cos\\theta\\), \\(ZZ^{-1}=1\\).",
           "steps": [
             {
-              "explain": "Replace each cosine using the previous result.",
-              "work": "\\(k^n\\cos n\\theta=\\dfrac12k^n(Z^n+Z^{-n})\\)"
+              "explain": "From part (i), \\(\\cos n\\theta=\\dfrac{1}{2}\\left(Z^{n}+Z^{-n}\\right)\\). The \\(n=0\\) term is \\(\\dfrac{1}{2}(1+1)=1\\) ✓.",
+              "work": "\\(f(\\theta)=\\dfrac{1}{2}\\sum_{n=0}^{\\infty}(kZ)^{n}+\\dfrac{1}{2}\\sum_{n=0}^{\\infty}\\left(kZ^{-1}\\right)^{n}\\)"
             },
             {
-              "explain": "Split the series into two geometric series.",
-              "work": "\\(\\dfrac12\\sum(kZ)^n+\\dfrac12\\sum(kZ^{-1})^n\\)"
+              "explain": "Each is an infinite GP with first term 1 and ratio \\(kZ\\) or \\(kZ^{-1}\\). Since \\(|Z|=1\\), the ratios have modulus \\(|k|<1\\), so the sums are \\(\\dfrac{1}{1-\\text{ratio}}\\).",
+              "work": "\\(f=\\dfrac{1}{2}\\left[\\dfrac{1}{1-kZ}+\\dfrac{1}{1-kZ^{-1}}\\right]\\)"
             },
             {
-              "explain": "Use the limiting sum formula since \\(|k|<1\\).",
-              "work": "\\(\\dfrac12\\left(\\dfrac1{1-kZ}+\\dfrac1{1-kZ^{-1}}\\right)\\)"
+              "explain": "Common denominator: \\((1-kZ)\\left(1-kZ^{-1}\\right)=1-k\\left(Z+Z^{-1}\\right)+k^{2}ZZ^{-1}=1-2k\\cos\\theta+k^{2}\\). Numerator: \\(\\left(1-kZ^{-1}\\right)+(1-kZ)=2-k\\left(Z+Z^{-1}\\right)=2-2k\\cos\\theta\\).",
+              "work": "\\(f=\\dfrac{1}{2}\\cdot\\dfrac{2-2k\\cos\\theta}{1-2k\\cos\\theta+k^{2}}\\)"
             },
             {
-              "explain": "Add the fractions over a common denominator.",
-              "work": "\\(\\dfrac12\\cdot\\dfrac{2-2k\\cos\\theta}{1-2k\\cos\\theta+k^2}\\)"
-            },
-            {
-              "explain": "Cancel the factor of two for this question.",
-              "work": "\\(f(\\theta)=\\dfrac{1-k\\cos\\theta}{1-2k\\cos\\theta+k^2}\\ \\blacksquare\\)"
+              "explain": "Cancel the \\(\\dfrac{1}{2}\\) with the 2.",
+              "work": "\\(f(\\theta)=\\dfrac{1-k\\cos\\theta}{1-2k\\cos\\theta+k^{2}}\\)"
             },
             {
               "explain": "Why not the others: B forgets the \\(\\dfrac{1}{2}\\) (the result would be doubled); C treats \\(\\cos n\\theta\\) as \\(\\cos^{n}\\theta\\); D uses \\(\\dfrac{Z^{n}-Z^{-n}}{2}\\) (that is \\(i\\sin n\\theta\\), not \\(\\cos n\\theta\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -9772,27 +9719,27 @@
           "hint": "Substitute \\(\\theta=\\dfrac\\pi2\\) in BOTH sides. For the series list \\(\\cos\\dfrac{n\\pi}{2}\\) for \\(n=0,1,2,3,4\\): \\(1,0,-1,0,1\\). The series becomes a GP; compare its sum with the formula (use \\(\\cos\\dfrac\\pi2=0\\)).",
           "steps": [
             {
-              "explain": "Put the angle into the series.",
-              "work": "\\(\\cos\\dfrac{n\\pi}2\\in\\{1,0,-1,0\\}\\)"
+              "explain": "Series: \\(\\cos0=1\\); \\(\\cos\\dfrac\\pi2=0\\); \\(\\cos\\pi=-1\\); \\(\\cos\\dfrac{3\\pi}{2}=0\\); \\(\\cos2\\pi=1\\); … So only EVEN terms survive.",
+              "work": "\\(f\\left(\\dfrac\\pi2\\right)=1+0-k^{2}+0+k^{4}-\\cdots=1-k^{2}+k^{4}-k^{6}+\\cdots\\)"
             },
             {
-              "explain": "Only the even terms remain, with alternating signs.",
-              "work": "\\(1-k^2+k^4-k^6+\\cdots\\)"
+              "explain": "A GP with first term 1 and common ratio \\(-k^{2}\\); \\(|-k^{2}|<1\\), so the sum is \\(\\dfrac{1}{1-(-k^{2})}\\).",
+              "work": "\\(f\\left(\\dfrac\\pi2\\right)=\\dfrac{1}{1+k^{2}}\\)"
             },
             {
-              "explain": "This is a geometric series with ratio \\(-k^2\\).",
-              "work": "\\(\\dfrac1{1+k^2}\\)"
+              "explain": "Formula: \\(\\cos\\dfrac\\pi2=0\\).",
+              "work": "\\(\\dfrac{1-k\\cdot0}{1-2k\\cdot0+k^{2}}=\\dfrac{1}{1+k^{2}}\\)"
             },
             {
-              "explain": "Now substitute into the closed formula.",
-              "work": "\\(\\dfrac{1-0}{1-0+k^2}=\\dfrac1{1+k^2}\\)"
-            },
-            {
-              "explain": "The two results agree, so the formula is verified.",
-              "work": "\\(\\blacksquare\\)"
+              "explain": "Both agree, so the result is verified for \\(\\theta=\\dfrac\\pi2\\).",
+              "work": ""
             },
             {
               "explain": "Why not the others: B takes \\(\\cos\\dfrac{n\\pi}{2}=1\\) always (false); C takes the ratio as \\(k^{2}\\) (the signs alternate: ratio \\(-k^{2}\\)); D uses \\(\\cos\\dfrac\\pi2=1\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -9826,27 +9773,23 @@
           "hint": "De Moivre for any integer \\(n\\): \\((\\cos\\theta+i\\sin\\theta)^{n}=\\cos n\\theta+i\\sin n\\theta\\). For \\(-n\\) use \\(\\cos(-x)=\\cos x\\), \\(\\sin(-x)=-\\sin x\\). Subtract.",
           "steps": [
             {
-              "explain": "De Moivre gives the powers of the number.",
-              "work": "\\(z^n=\\cos n\\theta+i\\sin n\\theta\\)"
+              "explain": "\\(z^{n}=\\cos n\\theta+i\\sin n\\theta\\) (de Moivre).",
+              "work": "\\(z^{n}=\\cos n\\theta+i\\sin n\\theta\\)"
             },
             {
-              "explain": "A negative power uses the negative angle.",
-              "work": "\\(z^{-n}=\\cos(-n\\theta)+i\\sin(-n\\theta)\\)"
-            },
-            {
-              "explain": "Cosine is even and sine is odd.",
+              "explain": "\\(z^{-n}=\\cos(-n\\theta)+i\\sin(-n\\theta)\\), and cosine is even, sine is odd.",
               "work": "\\(z^{-n}=\\cos n\\theta-i\\sin n\\theta\\)"
             },
             {
-              "explain": "Subtract the second expression from the first.",
-              "work": "\\(z^n-z^{-n}=2i\\sin n\\theta\\)"
-            },
-            {
-              "explain": "This holds for every whole number.",
-              "work": "\\(\\blacksquare\\)"
+              "explain": "Subtract: the cosines cancel and the sines double.",
+              "work": "\\(z^{n}-z^{-n}=2i\\sin n\\theta\\)"
             },
             {
               "explain": "Why not the others: B has the wrong \\(z^{-n}\\) (it is the conjugate, not the negative); C confuses with the SUM; D forgets the sign change of sine.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -9880,31 +9823,31 @@
           "hint": "From part (i): \\(z-\\dfrac{1}{z}=2i\\sin\\theta\\), so \\(\\left(z-\\dfrac{1}{z}\\right)^{5}=32i\\sin^{5}\\theta\\). Expand the left side with the binomial theorem (coefficients \\(1,5,10,10,5,1\\)) and GROUP the terms \\(z^{k}-z^{-k}\\) so that part (i) can be used again.",
           "steps": [
             {
-              "explain": "Raise the case \\(n=1\\) to the fifth power.",
-              "work": "\\(\\left(z-\\dfrac1z\\right)^5=(2i\\sin\\theta)^5=32i\\sin^5\\theta\\)"
+              "explain": "LEFT: \\(\\left(z-\\dfrac{1}{z}\\right)^{5}=(2i\\sin\\theta)^{5}=32\\,i^{5}\\sin^{5}\\theta=32i\\sin^{5}\\theta\\) (since \\(i^{5}=i\\)).",
+              "work": "\\(\\left(z-\\dfrac{1}{z}\\right)^{5}=32i\\sin^{5}\\theta\\)"
             },
             {
-              "explain": "Expand the left side using the binomial theorem.",
-              "work": "\\(z^5-5z^3+10z-\\dfrac{10}{z}+\\dfrac5{z^3}-\\dfrac1{z^5}\\)"
+              "explain": "RIGHT: binomial expansion \\(z^{5}-5z^{3}+10z-10z^{-1}+5z^{-3}-z^{-5}\\) (signs alternate, \\(\\left(-\\dfrac{1}{z}\\right)^{k}\\)).",
+              "work": "\\(=\\left(z^{5}-z^{-5}\\right)-5\\left(z^{3}-z^{-3}\\right)+10\\left(z-z^{-1}\\right)\\)"
             },
             {
-              "explain": "Group the terms in matching pairs.",
-              "work": "\\((z^5-z^{-5})-5(z^3-z^{-3})+10(z-z^{-1})\\)"
+              "explain": "Use part (i) for each bracket: \\(z^{k}-z^{-k}=2i\\sin k\\theta\\).",
+              "work": "\\(=2i\\sin5\\theta-10i\\sin3\\theta+20i\\sin\\theta\\)"
             },
             {
-              "explain": "Use the previous result on each pair.",
-              "work": "\\(2i\\sin5\\theta-10i\\sin3\\theta+20i\\sin\\theta\\)"
+              "explain": "Equate and divide by \\(32i\\).",
+              "work": "\\(\\sin^{5}\\theta=\\dfrac{1}{16}\\sin5\\theta-\\dfrac{5}{16}\\sin3\\theta+\\dfrac{5}{8}\\sin\\theta\\)"
             },
             {
-              "explain": "Divide by \\(32i\\) to finish for this question.",
-              "work": "\\(\\sin^5\\theta=\\dfrac1{16}\\sin5\\theta-\\dfrac5{16}\\sin3\\theta+\\dfrac58\\sin\\theta\\)"
-            },
-            {
-              "explain": "Read off the three coefficients for this question.",
-              "work": "\\(a=\\dfrac1{16},\\ b=-\\dfrac5{16},\\ c=\\dfrac58\\)"
+              "explain": "Check with \\(\\theta=\\dfrac\\pi2\\): LHS \\(=1\\); RHS \\(=\\dfrac1{16}(1)-\\dfrac5{16}(-1)+\\dfrac{5}{8}(1)=\\dfrac{1+5+10}{16}=1\\) ✓.",
+              "work": "\\(a=\\dfrac1{16},\\ b=-\\dfrac5{16},\\ c=\\dfrac{5}{8}\\)"
             },
             {
               "explain": "Why not the others: B has the wrong sign of \\(b\\) (\\(-5z^{3}\\)); C divides by 64 instead of 32; D forgets to divide.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -10048,24 +9991,16 @@
           "hint": "Use Euler’s formula \\(e^{i\\phi}=\\cos\\phi+i\\sin\\phi\\) with \\(\\phi=n\\theta\\) and \\(\\phi=-n\\theta\\), then use \\(\\cos(-x)=\\cos x\\) and \\(\\sin(-x)=-\\sin x\\).",
           "steps": [
             {
-              "explain": "Write the first exponential using Euler's formula.",
+              "explain": "Euler’s formula (de Moivre): \\(e^{i\\phi}=\\cos\\phi+i\\sin\\phi\\). With \\(\\phi=n\\theta\\):",
               "work": "\\(e^{in\\theta}=\\cos n\\theta+i\\sin n\\theta\\)"
             },
             {
-              "explain": "The negative exponent uses the negative angle.",
-              "work": "\\(e^{-in\\theta}=\\cos(-n\\theta)+i\\sin(-n\\theta)\\)"
-            },
-            {
-              "explain": "Cosine is even and sine is odd.",
+              "explain": "With \\(\\phi=-n\\theta\\) and the parity of the trig functions (\\(\\cos\\) even, \\(\\sin\\) odd): \\(\\cos(-n\\theta)=\\cos n\\theta\\) and \\(\\sin(-n\\theta)=-\\sin n\\theta\\).",
               "work": "\\(e^{-in\\theta}=\\cos n\\theta-i\\sin n\\theta\\)"
             },
             {
-              "explain": "Subtract the two expressions for this question.",
-              "work": "\\(e^{in\\theta}-e^{-in\\theta}=2i\\sin n\\theta\\)"
-            },
-            {
-              "explain": "This holds for any integer for this question.",
-              "work": "\\(\\blacksquare\\)"
+              "explain": "Subtract: the cosines cancel and the sines double.",
+              "work": "\\(\\begin{aligned}e^{in\\theta}-e^{-in\\theta}&=(\\cos n\\theta+i\\sin n\\theta)-(\\cos n\\theta-i\\sin n\\theta)\\\\ &=2i\\sin n\\theta\\end{aligned}\\)"
             }
           ],
           "keyPoints": [
@@ -10152,24 +10087,32 @@
           "hint": "From part (ii): \\(4\\sin^{3}\\theta-3\\sin\\theta=-\\sin3\\theta\\). So the equation becomes \\(\\sin3\\theta=-\\dfrac{1}{\\sqrt2}\\). Solve for \\(3\\theta\\), divide by \\(3\\), then keep only the DISTINCT values of \\(\\sin\\theta\\).",
           "steps": [
             {
-              "explain": "The substitution turns the cubic into a triple angle expression.",
-              "work": "\\(4\\sin^3\\theta-3\\sin\\theta=-\\sin3\\theta\\)"
+              "explain": "Substitute \\(x=\\sin\\theta\\): \\(4x^{3}-3x=4\\sin^{3}\\theta-3\\sin\\theta\\). From part (ii), \\(\\sin3\\theta=3\\sin\\theta-4\\sin^{3}\\theta\\), so \\(4\\sin^{3}\\theta-3\\sin\\theta=-\\sin3\\theta\\).",
+              "work": "\\(-\\sin3\\theta=\\dfrac{1}{\\sqrt2}\\ \\Rightarrow\\ \\sin3\\theta=-\\dfrac{1}{\\sqrt2}\\)"
             },
             {
-              "explain": "Set this equal to the given value.",
-              "work": "\\(\\sin3\\theta=-\\dfrac1{\\sqrt2}\\)"
+              "explain": "Solve for \\(3\\theta\\) in one period \\([0,6\\pi)\\) (we need \\(\\theta\\in[0,2\\pi)\\)). \\(\\sin\\) is \\(-\\dfrac1{\\sqrt2}\\) in the 3rd and 4th quadrants: \\(\\dfrac{5\\pi}{4}\\) and \\(\\dfrac{7\\pi}{4}\\), plus multiples of \\(2\\pi\\).",
+              "work": "\\(3\\theta=\\dfrac{5\\pi}{4},\\ \\dfrac{7\\pi}{4},\\ \\dfrac{13\\pi}{4},\\ \\dfrac{15\\pi}{4},\\ \\dfrac{21\\pi}{4},\\ \\dfrac{23\\pi}{4}\\)"
             },
             {
-              "explain": "Find the angles for three theta.",
-              "work": "\\(3\\theta=\\dfrac{5\\pi}4,\\ \\dfrac{7\\pi}4,\\ \\dfrac{13\\pi}4,\\dots\\)"
+              "explain": "Divide by \\(3\\).",
+              "work": "\\(\\theta=\\dfrac{5\\pi}{12},\\ \\dfrac{7\\pi}{12},\\ \\dfrac{13\\pi}{12},\\ \\dfrac{15\\pi}{12},\\ \\dfrac{21\\pi}{12},\\ \\dfrac{23\\pi}{12}\\)"
             },
             {
-              "explain": "Divide each angle by three for this question.",
-              "work": "\\(\\theta=\\dfrac{5\\pi}{12},\\ \\dfrac{7\\pi}{12},\\ \\dfrac{13\\pi}{12},\\dots\\)"
+              "explain": "Six values of \\(\\theta\\) but a cubic has only 3 roots: find which \\(\\sin\\theta\\) coincide. \\(\\sin\\dfrac{7\\pi}{12}=\\sin\\left(\\pi-\\dfrac{7\\pi}{12}\\right)=\\sin\\dfrac{5\\pi}{12}\\). \\(\\sin\\dfrac{23\\pi}{12}=\\sin\\left(2\\pi-\\dfrac{\\pi}{12}\\right)=-\\sin\\dfrac{\\pi}{12}=\\sin\\dfrac{13\\pi}{12}\\). \\(\\sin\\dfrac{21\\pi}{12}=\\sin\\dfrac{7\\pi}{4}=-\\dfrac{1}{\\sqrt2}=\\sin\\dfrac{15\\pi}{12}\\).",
+              "work": "\\(\\begin{aligned}\\sin\\dfrac{7\\pi}{12}&=\\sin\\dfrac{5\\pi}{12}\\\\ \\sin\\dfrac{23\\pi}{12}&=\\sin\\dfrac{13\\pi}{12}\\\\ \\sin\\dfrac{21\\pi}{12}&=\\sin\\dfrac{15\\pi}{12}=\\sin\\dfrac{5\\pi}{4}\\end{aligned}\\)"
             },
             {
-              "explain": "Keep only the values with different sines.",
-              "work": "\\(x=\\sin\\dfrac{5\\pi}{12},\\ \\sin\\dfrac{13\\pi}{12},\\ \\sin\\dfrac{5\\pi}4\\)"
+              "explain": "The three distinct real roots:",
+              "work": "\\(x=\\sin\\dfrac{5\\pi}{12},\\quad\\sin\\dfrac{13\\pi}{12},\\quad\\sin\\dfrac{5\\pi}{4}\\)"
+            },
+            {
+              "explain": "Check numerically: \\(x=\\sin75^{\\circ}\\approx0.9659\\): \\(4(0.9012)-3(0.9659)=3.605-2.898=0.707\\) ✓. \\(x=\\sin\\dfrac{5\\pi}{4}=-\\dfrac{1}{\\sqrt2}\\): \\(4(-0.3536)+2.1213=0.7071\\) ✓. Why not the others: B and D use angles whose sine does not satisfy \\(\\sin3\\theta=-\\dfrac1{\\sqrt2}\\); C uses \\(\\dfrac{7\\pi}{4}\\) and \\(\\dfrac{9\\pi}{4}\\) (wrong, e.g. \\(\\sin\\dfrac{9\\pi}{4}=\\dfrac{1}{\\sqrt2}\\) gives \\(4x^3-3x=-\\dfrac{1}{\\sqrt{2}}\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
             }
           ],
           "keyPoints": [
@@ -10294,28 +10237,24 @@
           "hint": "Part (i) gives \\(u=z+\\dfrac{1}{z}=2\\cos\\theta\\) and \\(z^{5}+\\dfrac{1}{z^{5}}=2\\cos5\\theta\\). Put these in the given identity to find \\(\\cos5\\theta\\). Then use the double-angle formula \\(\\cos10\\theta=2\\cos^{2}5\\theta-1\\).",
           "steps": [
             {
-              "explain": "Write \\(u\\) and the fifth power in terms of the angle.",
-              "work": "\\(u=2\\cos\\theta,\\ z^5+z^{-5}=2\\cos5\\theta\\)"
+              "explain": "From part (i) with \\(n=1\\) and \\(n=5\\): the two sides of the given identity become cosines.",
+              "work": "\\(\\begin{aligned}u&=z+\\dfrac{1}{z}=2\\cos\\theta\\\\ z^{5}+\\dfrac{1}{z^{5}}&=2\\cos5\\theta\\end{aligned}\\)"
             },
             {
-              "explain": "Substitute into the given identity for this question.",
-              "work": "\\(2\\cos5\\theta=32c^5-40c^3+10c\\)"
+              "explain": "Substitute these into \\(z^{5}+\\dfrac{1}{z^{5}}=u^{5}-5u^{3}+5u\\).",
+              "work": "\\(\\begin{aligned}2\\cos5\\theta&=(2\\cos\\theta)^{5}-5(2\\cos\\theta)^{3}+5(2\\cos\\theta)\\\\ &=32\\cos^{5}\\theta-40\\cos^{3}\\theta+10\\cos\\theta\\end{aligned}\\)"
             },
             {
-              "explain": "Divide both sides by two for this question.",
-              "work": "\\(\\cos5\\theta=16c^5-20c^3+5c\\)"
+              "explain": "Divide by \\(2\\) to get \\(\\cos5\\theta\\).",
+              "work": "\\(\\cos5\\theta=16\\cos^{5}\\theta-20\\cos^{3}\\theta+5\\cos\\theta\\)"
             },
             {
-              "explain": "Use the double angle formula for this question.",
-              "work": "\\(1+\\cos10\\theta=2\\cos^25\\theta\\)"
+              "explain": "Now the left side: use \\(\\cos2A=2\\cos^{2}A-1\\) with \\(A=5\\theta\\), so \\(\\cos10\\theta=2\\cos^{2}5\\theta-1\\).",
+              "work": "\\(\\begin{aligned}1+\\cos10\\theta&=1+2\\cos^{2}5\\theta-1\\\\ &=2\\cos^{2}5\\theta\\end{aligned}\\)"
             },
             {
-              "explain": "Substitute the expression for cosine for this question.",
-              "work": "\\(2\\left(16c^5-20c^3+5c\\right)^2\\)"
-            },
-            {
-              "explain": "Here \\(c\\) means cosine of theta.",
-              "work": "\\(\\blacksquare\\)"
+              "explain": "Replace \\(\\cos5\\theta\\) using the result above.",
+              "work": "\\(1+\\cos10\\theta=2\\left(16\\cos^{5}\\theta-20\\cos^{3}\\theta+5\\cos\\theta\\right)^{2}\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -10342,24 +10281,20 @@
           "hint": "Write \\(e^{i\\theta}\\) and \\(e^{-i\\theta}\\) using Euler's formula (\\(\\cos(-\\theta)=\\cos\\theta\\), \\(\\sin(-\\theta)=-\\sin\\theta\\)). ADD them to get \\(\\cos\\), SUBTRACT them to get \\(\\sin\\).",
           "steps": [
             {
-              "explain": "Write the two exponentials using Euler's formula.",
-              "work": "\\(e^{i\\theta}=\\cos\\theta+i\\sin\\theta\\)"
+              "explain": "Euler's formula for \\(\\theta\\) and \\(-\\theta\\).",
+              "work": "\\(\\begin{aligned}e^{i\\theta}&=\\cos\\theta+i\\sin\\theta\\\\ e^{-i\\theta}&=\\cos(-\\theta)+i\\sin(-\\theta)=\\cos\\theta-i\\sin\\theta\\end{aligned}\\)"
             },
             {
-              "explain": "Use that cosine is even and sine is odd.",
-              "work": "\\(e^{-i\\theta}=\\cos\\theta-i\\sin\\theta\\)"
+              "explain": "ADD the two equations: the \\(i\\sin\\theta\\) terms cancel.",
+              "work": "\\(\\begin{aligned}e^{i\\theta}+e^{-i\\theta}&=2\\cos\\theta\\\\ \\cos\\theta&=\\dfrac12\\left(e^{i\\theta}+e^{-i\\theta}\\right)\\ \\checkmark\\end{aligned}\\)"
             },
             {
-              "explain": "Add the two equations and halve.",
-              "work": "\\(\\cos\\theta=\\dfrac12(e^{i\\theta}+e^{-i\\theta})\\)"
+              "explain": "SUBTRACT: the \\(\\cos\\theta\\) terms cancel and we get \\(2i\\sin\\theta\\).",
+              "work": "\\(\\begin{aligned}e^{i\\theta}-e^{-i\\theta}&=2i\\sin\\theta\\end{aligned}\\)"
             },
             {
-              "explain": "Subtract the two equations instead for this question.",
-              "work": "\\(e^{i\\theta}-e^{-i\\theta}=2i\\sin\\theta\\)"
-            },
-            {
-              "explain": "Divide to find the sine result.",
-              "work": "\\(\\sin\\theta=\\dfrac1{2i}(e^{i\\theta}-e^{-i\\theta})\\ \\blacksquare\\)"
+              "explain": "Divide by \\(2i\\).",
+              "work": "\\(\\sin\\theta=\\dfrac{1}{2i}\\left(e^{i\\theta}-e^{-i\\theta}\\right)\\)"
             }
           ],
           "keyPoints": [
@@ -10386,24 +10321,20 @@
           "hint": "Replace \\(z\\) by \\(e^{i\\theta}\\). Multiply top and bottom by \\(e^{-\\dfrac{i\\theta}{2}}\\) so each side becomes \\(e^{\\frac{i\\theta}{2}}\\pm e^{-\\dfrac{i\\theta}{2}}\\), which are the sine and cosine forms from (ii) with angle \\(\\dfrac{\\theta}{2}\\).",
           "steps": [
             {
-              "explain": "Replace \\(z\\) by its exponential form.",
-              "work": "\\(\\dfrac{e^{i\\theta}-1}{e^{i\\theta}+1}\\)"
+              "explain": "Substitute \\(z=e^{i\\theta}\\).",
+              "work": "\\(\\dfrac{z-1}{z+1}=\\dfrac{e^{i\\theta}-1}{e^{i\\theta}+1}\\)"
             },
             {
-              "explain": "Multiply top and bottom by the half angle exponential.",
-              "work": "\\(\\dfrac{e^{i\\theta/2}-e^{-i\\theta/2}}{e^{i\\theta/2}+e^{-i\\theta/2}}\\)"
+              "explain": "Multiply numerator and denominator by \\(e^{-\\dfrac{i\\theta}{2}}\\) (half the exponent).",
+              "work": "\\(\\begin{aligned}\\dfrac{e^{i\\theta}-1}{e^{i\\theta}+1}&=\\dfrac{e^{i\\theta}e^{-\\dfrac{i\\theta}{2}}-e^{-\\dfrac{i\\theta}{2}}}{e^{i\\theta}e^{-\\dfrac{i\\theta}{2}}+e^{-\\dfrac{i\\theta}{2}}}\\\\ &=\\dfrac{e^{\\frac{i\\theta}{2}}-e^{-\\dfrac{i\\theta}{2}}}{e^{\\frac{i\\theta}{2}}+e^{-\\dfrac{i\\theta}{2}}}\\end{aligned}\\)"
             },
             {
-              "explain": "Use the sine result for the top.",
-              "work": "\\(2i\\sin\\dfrac\\theta2\\)"
+              "explain": "Use (ii) with angle \\(\\dfrac\\theta2\\): \\(e^{\\frac{i\\theta}{2}}-e^{-\\dfrac{i\\theta}{2}}=2i\\sin\\dfrac\\theta2\\) and \\(e^{\\frac{i\\theta}{2}}+e^{-\\dfrac{i\\theta}{2}}=2\\cos\\dfrac\\theta2\\).",
+              "work": "\\(\\begin{aligned}&=\\dfrac{2i\\sin\\dfrac{\\theta}{2}}{2\\cos\\dfrac{\\theta}{2}}\\end{aligned}\\)"
             },
             {
-              "explain": "Use the cosine result for the bottom.",
-              "work": "\\(2\\cos\\dfrac\\theta2\\)"
-            },
-            {
-              "explain": "Divide to get the tangent for this question.",
-              "work": "\\(i\\tan\\dfrac\\theta2\\ \\blacksquare\\)"
+              "explain": "Cancel the \\(2\\) and use \\(\\dfrac{\\sin}{\\cos}=\\tan\\).",
+              "work": "\\(=i\\tan\\dfrac{\\theta}{2}\\ \\checkmark\\)"
             }
           ],
           "keyPoints": [
@@ -10430,24 +10361,20 @@
           "hint": "First write \\(\\cot\\theta\\pm i\\) over \\(\\sin\\theta\\) in terms of \\(\\cos\\theta\\pm i\\sin\\theta=\\operatorname{cis}(\\pm\\theta)\\). Then raise to the power \\(2n+1\\) using De Moivre: \\((\\operatorname{cis}\\theta)^{m}=\\operatorname{cis}m\\theta\\). Finally \\(\\operatorname{cis}\\alpha-\\operatorname{cis}(-\\alpha)=2i\\sin\\alpha\\).",
           "steps": [
             {
-              "explain": "Write the cotangent with a common denominator.",
-              "work": "\\(\\cot\\theta+i=\\dfrac{\\cos\\theta+i\\sin\\theta}{\\sin\\theta}\\)"
+              "explain": "Write \\(\\cot\\theta=\\dfrac{\\cos\\theta}{\\sin\\theta}\\) and put over a common denominator.",
+              "work": "\\(\\begin{aligned}\\cot\\theta+i&=\\dfrac{\\cos\\theta+i\\sin\\theta}{\\sin\\theta}=\\dfrac{\\operatorname{cis}\\theta}{\\sin\\theta}\\\\ \\cot\\theta-i&=\\dfrac{\\cos\\theta-i\\sin\\theta}{\\sin\\theta}=\\dfrac{\\operatorname{cis}(-\\theta)}{\\sin\\theta}\\end{aligned}\\)"
             },
             {
-              "explain": "Write the other expression the same way.",
-              "work": "\\(\\cot\\theta-i=\\dfrac{\\text{cis}(-\\theta)}{\\sin\\theta}\\)"
+              "explain": "Raise to the power \\(2n+1\\). De Moivre's theorem: \\((\\operatorname{cis}\\theta)^{m}=\\operatorname{cis}(m\\theta)\\).",
+              "work": "\\(\\begin{aligned}(\\cot\\theta+i)^{2n+1}&=\\dfrac{\\operatorname{cis}(2n+1)\\theta}{\\sin^{2n+1}\\theta}\\\\ (\\cot\\theta-i)^{2n+1}&=\\dfrac{\\operatorname{cis}\\left(-(2n+1)\\theta\\right)}{\\sin^{2n+1}\\theta}\\end{aligned}\\)"
             },
             {
-              "explain": "Raise both to the power using De Moivre.",
-              "work": "\\(\\dfrac{\\text{cis}(\\pm(2n+1)\\theta)}{\\sin^{2n+1}\\theta}\\)"
+              "explain": "Substitute into the left side and take out the common factor \\(\\dfrac{1}{2i\\sin^{2n+1}\\theta}\\).",
+              "work": "\\(\\begin{aligned}\\text{LHS}&=\\dfrac{1}{2i\\sin^{2n+1}\\theta}\\left[\\operatorname{cis}(2n+1)\\theta-\\operatorname{cis}\\left(-(2n+1)\\theta\\right)\\right]\\end{aligned}\\)"
             },
             {
-              "explain": "Subtract the two results for this question.",
-              "work": "\\(\\dfrac{2i\\sin(2n+1)\\theta}{\\sin^{2n+1}\\theta}\\)"
-            },
-            {
-              "explain": "Divide by \\(2i\\) to finish for this question.",
-              "work": "\\(\\dfrac{\\sin(2n+1)\\theta}{\\sin^{2n+1}\\theta}\\ \\blacksquare\\)"
+              "explain": "Use \\(\\operatorname{cis}\\alpha-\\operatorname{cis}(-\\alpha)=(\\cos\\alpha+i\\sin\\alpha)-(\\cos\\alpha-i\\sin\\alpha)=2i\\sin\\alpha\\) with \\(\\alpha=(2n+1)\\theta\\).",
+              "work": "\\(\\begin{aligned}\\text{LHS}&=\\dfrac{2i\\sin(2n+1)\\theta}{2i\\sin^{2n+1}\\theta}=\\dfrac{\\sin(2n+1)\\theta}{\\sin^{2n+1}\\theta}=\\text{RHS}\\ \\blacksquare\\end{aligned}\\)"
             }
           ],
           "keyPoints": [
@@ -10518,24 +10445,16 @@
           "hint": "The \\(\\cot^{2}\\) values are the ROOTS of the polynomial in (ii). Use the SUM OF ROOTS \\(=-\\dfrac{b}{a}\\) (coefficient of \\(x^{n-1}\\) over coefficient of \\(x^{n}\\)), then put \\(2n+1=17\\).",
           "steps": [
             {
-              "explain": "The roots of the polynomial are the squared cotangents.",
-              "work": "\\(x=\\cot^2\\dfrac{m\\pi}{2n+1}\\)"
+              "explain": "The \\(n\\) roots of the degree-\\(n\\) polynomial \\(a_{n}x^{n}+a_{n-1}x^{n-1}+\\cdots\\) have sum \\(-\\dfrac{a_{n-1}}{a_{n}}\\). Here \\(a_{n}=\\dbinom{2n+1}{1}\\) and \\(a_{n-1}=-\\dbinom{2n+1}{3}\\).",
+              "work": "\\(\\sum_{m=1}^{n}\\cot^{2}\\dfrac{m\\pi}{2n+1}=-\\dfrac{-\\binom{2n+1}{3}}{\\binom{2n+1}{1}}=\\dfrac{\\binom{2n+1}{3}}{\\binom{2n+1}{1}}\\)"
             },
             {
-              "explain": "The sum of roots uses the two highest coefficients.",
-              "work": "\\(\\sum=\\dfrac{\\binom{2n+1}{3}}{\\binom{2n+1}{1}}\\)"
+              "explain": "Evaluate the binomial coefficients: \\(\\dbinom{2n+1}{1}=2n+1\\), \\(\\dbinom{2n+1}{3}=\\dfrac{(2n+1)(2n)(2n-1)}{3\\cdot2\\cdot1}\\).",
+              "work": "\\(\\begin{aligned}\\sum&=\\dfrac{(2n+1)(2n)(2n-1)}{6(2n+1)}=\\dfrac{2n(2n-1)}{6}=\\dfrac{n(2n-1)}{3}\\end{aligned}\\)"
             },
             {
-              "explain": "Write out the binomial coefficients for this question.",
-              "work": "\\(\\dfrac{(2n+1)(2n)(2n-1)}{6(2n+1)}\\)"
-            },
-            {
-              "explain": "Simplify the fraction for this question.",
-              "work": "\\(\\sum=\\dfrac{n(2n-1)}3\\)"
-            },
-            {
-              "explain": "Choose \\(n=8\\) for seventeenths for this question.",
-              "work": "\\(\\dfrac{8\\times15}3=40\\ \\blacksquare\\)"
+              "explain": "Now \\(2n+1=17\\Rightarrow n=8\\). The sum \\(\\cot^{2}\\dfrac{\\pi}{17}+\\cdots+\\cot^{2}\\dfrac{8\\pi}{17}\\) has \\(m=1,\\ldots,8\\).",
+              "work": "\\(\\begin{aligned}\\sum&=\\dfrac{8(2\\cdot8-1)}{3}=\\dfrac{8\\times15}{3}=40\\ \\blacksquare\\end{aligned}\\)"
             }
           ],
           "keyPoints": [
@@ -10562,28 +10481,28 @@
           "hint": "Expand \\((\\cos\\theta+i\\sin\\theta)^{4}\\) in two ways: by de Moivre (gives \\(\\cos4\\theta+i\\sin4\\theta\\)) and by the binomial theorem. EQUATE REAL PARTS, then replace \\(\\sin^{2}\\theta\\) by \\(1-\\cos^{2}\\theta\\).",
           "steps": [
             {
-              "explain": "Use de Moivre's theorem for the fourth power.",
-              "work": "\\((\\cos\\theta+i\\sin\\theta)^4=\\cos4\\theta+i\\sin4\\theta\\)"
+              "explain": "By de Moivre's theorem.",
+              "work": "\\(\\begin{aligned}(\\cos\\theta+i\\sin\\theta)^{4}&=\\cos4\\theta+i\\sin4\\theta\\end{aligned}\\)"
             },
             {
-              "explain": "Expand the left side with the binomial theorem.",
-              "work": "\\(c^4+4ic^3s-6c^2s^2-4ics^3+s^4\\)"
+              "explain": "Binomial expansion with coefficients \\(1,4,6,4,1\\) and \\(i^{2}=-1,\\ i^{3}=-i,\\ i^{4}=1\\).",
+              "work": "\\(\\begin{aligned}(\\cos\\theta+i\\sin\\theta)^{4}&=\\cos^{4}\\theta+4i\\cos^{3}\\theta\\sin\\theta+6i^{2}\\cos^{2}\\theta\\sin^{2}\\theta+4i^{3}\\cos\\theta\\sin^{3}\\theta+i^{4}\\sin^{4}\\theta\\\\ &=\\cos^{4}\\theta+4i\\cos^{3}\\theta\\sin\\theta-6\\cos^{2}\\theta\\sin^{2}\\theta-4i\\cos\\theta\\sin^{3}\\theta+\\sin^{4}\\theta\\end{aligned}\\)"
             },
             {
-              "explain": "Equate the real parts, writing \\(c\\) and \\(s\\) for cosine and sine.",
-              "work": "\\(\\cos4\\theta=c^4-6c^2s^2+s^4\\)"
+              "explain": "Equate the REAL parts (terms without \\(i\\)).",
+              "work": "\\(\\begin{aligned}\\cos4\\theta&=\\cos^{4}\\theta-6\\cos^{2}\\theta\\sin^{2}\\theta+\\sin^{4}\\theta\\end{aligned}\\)"
             },
             {
-              "explain": "Replace the sine squared using the Pythagorean identity.",
-              "work": "\\(s^2=1-c^2\\)"
+              "explain": "Replace \\(\\sin^{2}\\theta=1-\\cos^{2}\\theta\\) so everything is in terms of \\(\\cos\\theta\\).",
+              "work": "\\(\\begin{aligned}\\cos4\\theta&=\\cos^{4}\\theta-6\\cos^{2}\\theta\\left(1-\\cos^{2}\\theta\\right)+\\left(1-\\cos^{2}\\theta\\right)^{2}\\end{aligned}\\)"
             },
             {
-              "explain": "Expand and simplify each term for this question.",
-              "work": "\\(c^4-6c^2(1-c^2)+(1-c^2)^2\\)"
+              "explain": "Expand the brackets: \\(-6\\cos^{2}\\theta+6\\cos^{4}\\theta\\) and \\(1-2\\cos^{2}\\theta+\\cos^{4}\\theta\\).",
+              "work": "\\(\\begin{aligned}&=\\cos^{4}\\theta-6\\cos^{2}\\theta+6\\cos^{4}\\theta+1-2\\cos^{2}\\theta+\\cos^{4}\\theta\\end{aligned}\\)"
             },
             {
-              "explain": "Collect the like terms to finish.",
-              "work": "\\(\\cos4\\theta=8\\cos^4\\theta-8\\cos^2\\theta+1\\ \\blacksquare\\)"
+              "explain": "Collect like terms: \\(\\cos^{4}\\theta:\\ 1+6+1=8\\); \\(\\cos^{2}\\theta:\\ -6-2=-8\\); constant \\(1\\).",
+              "work": "\\(\\begin{aligned}\\cos4\\theta&=8\\cos^{4}\\theta-8\\cos^{2}\\theta+1\\ \\ \\checkmark\\end{aligned}\\)"
             }
           ],
           "keyPoints": [
@@ -10610,24 +10529,16 @@
           "hint": "Write \\(z^{n}=e^{in\\theta}\\) and \\(\\dfrac{1}{z^{n}}=e^{-in\\theta}\\), then use \\(e^{i\\phi}=\\cos\\phi+i\\sin\\phi\\) (cos is EVEN, sin is ODD).",
           "steps": [
             {
-              "explain": "Write powers using de Moivre's theorem.",
-              "work": "\\(z^n=\\cos n\\theta+i\\sin n\\theta\\)"
+              "explain": "Use de Moivre: \\(z^{n}=\\left(e^{i\\theta}\\right)^{n}=e^{in\\theta}\\) and \\(\\dfrac{1}{z^{n}}=e^{-in\\theta}\\).",
+              "work": ""
             },
             {
-              "explain": "A negative power uses the negative angle.",
-              "work": "\\(\\dfrac1{z^n}=\\cos(-n\\theta)+i\\sin(-n\\theta)\\)"
+              "explain": "Expand with \\(e^{i\\phi}=\\cos\\phi+i\\sin\\phi\\).",
+              "work": "\\(\\begin{aligned}z^{n}&=\\cos n\\theta+i\\sin n\\theta\\\\ \\dfrac{1}{z^{n}}&=\\cos(-n\\theta)+i\\sin(-n\\theta)=\\cos n\\theta-i\\sin n\\theta\\end{aligned}\\)"
             },
             {
-              "explain": "Cosine is even and sine is odd.",
-              "work": "\\(\\dfrac1{z^n}=\\cos n\\theta-i\\sin n\\theta\\)"
-            },
-            {
-              "explain": "Subtract the second line from the first.",
-              "work": "\\(z^n-\\dfrac1{z^n}=2i\\sin n\\theta\\)"
-            },
-            {
-              "explain": "This proves the result for every whole number.",
-              "work": "\\(\\blacksquare\\)"
+              "explain": "Subtract: the \\(\\cos n\\theta\\) terms cancel and the \\(i\\sin n\\theta\\) terms double.",
+              "work": "\\(\\begin{aligned}z^{n}-\\dfrac{1}{z^{n}}&=(\\cos n\\theta+i\\sin n\\theta)-(\\cos n\\theta-i\\sin n\\theta)\\\\ &=2i\\sin n\\theta\\ \\ \\checkmark\\end{aligned}\\)"
             }
           ],
           "keyPoints": [
@@ -10654,24 +10565,16 @@
           "hint": "Expand with the binomial theorem (coefficients \\(1,5,10,10,5,1\\), alternating signs because of the MINUS), then GROUP terms with matching powers \\(z^{k}\\) and \\(z^{-k}\\).",
           "steps": [
             {
-              "explain": "Expand using the binomial theorem with a minus sign.",
-              "work": "\\(\\sum\\binom5kz^{5-k}\\left(-\\dfrac1z\\right)^k\\)"
+              "explain": "Binomial theorem with \\(a=z\\) and \\(b=-\\dfrac1z\\); coefficients \\(1,5,10,10,5,1\\).",
+              "work": "\\(\\begin{aligned}\\left(z-\\dfrac1z\\right)^{5}&=z^{5}+5z^{4}\\left(-\\dfrac1z\\right)+10z^{3}\\left(-\\dfrac1z\\right)^{2}+10z^{2}\\left(-\\dfrac1z\\right)^{3}+5z\\left(-\\dfrac1z\\right)^{4}+\\left(-\\dfrac1z\\right)^{5}\\end{aligned}\\)"
             },
             {
-              "explain": "Write out all six terms for this question.",
-              "work": "\\(z^5-5z^3+10z-\\dfrac{10}{z}+\\dfrac5{z^3}-\\dfrac1{z^5}\\)"
+              "explain": "Simplify each term (powers of \\(-1\\) alternate): \\(z^{4}\\cdot\\dfrac{1}{z}=z^{3}\\), \\(z^{3}\\cdot\\dfrac{1}{z^{2}}=z\\), \\(z^{2}\\cdot\\dfrac{1}{z^{3}}=\\dfrac1z\\), \\(z\\cdot\\dfrac{1}{z^{4}}=\\dfrac{1}{z^{3}}\\).",
+              "work": "\\(\\begin{aligned}&=z^{5}-5z^{3}+10z-\\dfrac{10}{z}+\\dfrac{5}{z^{3}}-\\dfrac{1}{z^{5}}\\end{aligned}\\)"
             },
             {
-              "explain": "Pair the fifth powers for this question.",
-              "work": "\\(z^5-\\dfrac1{z^5}\\)"
-            },
-            {
-              "explain": "Pair the third powers with their coefficient.",
-              "work": "\\(-5\\left(z^3-\\dfrac1{z^3}\\right)\\)"
-            },
-            {
-              "explain": "Pair the first powers with their coefficient.",
-              "work": "\\(10\\left(z-\\dfrac1z\\right)\\ \\blacksquare\\)"
+              "explain": "Group the matching pairs \\(z^{5}\\) with \\(-\\dfrac{1}{z^{5}}\\), \\(-5z^{3}\\) with \\(+\\dfrac{5}{z^{3}}\\), \\(10z\\) with \\(-\\dfrac{10}{z}\\).",
+              "work": "\\(\\begin{aligned}&=\\left(z^{5}-\\dfrac{1}{z^{5}}\\right)-5\\left(z^{3}-\\dfrac{1}{z^{3}}\\right)+10\\left(z-\\dfrac1z\\right)\\ \\ \\checkmark\\end{aligned}\\)"
             }
           ],
           "keyPoints": [
@@ -16017,31 +15920,27 @@
           "hint": "Cube roots of unity satisfy \\(\\omega^{3}=1\\) and \\(1+\\omega+\\omega^{2}=0\\). Use the second fact to simplify the bracket first, then reduce the huge power of \\(\\omega\\) using \\(\\omega^{3}=1\\) (divide the power by 3 and keep the REMAINDER).",
           "steps": [
             {
-              "explain": "A complex cube root of unity satisfies this relation between its powers.",
-              "work": "\\(1+\\omega+\\omega^2=0\\)"
+              "explain": "From \\(1+\\omega+\\omega^{2}=0\\): \\(1+\\omega=-\\omega^{2}\\). Substitute into the bracket.",
+              "work": "\\(1+\\omega-\\omega^{2}=-\\omega^{2}-\\omega^{2}=-2\\omega^{2}\\)"
             },
             {
-              "explain": "Replace the first two terms of the bracket using that relation.",
-              "work": "\\(1+\\omega=-\\omega^2\\)"
+              "explain": "Raise to the power 2020: \\((-2)^{2020}=2^{2020}\\) (even power) and \\(\\left(\\omega^{2}\\right)^{2020}=\\omega^{4040}\\).",
+              "work": "\\(\\left(-2\\omega^{2}\\right)^{2020}=2^{2020}\\,\\omega^{4040}\\)"
             },
             {
-              "explain": "Add the last term to simplify the whole bracket.",
-              "work": "\\(1+\\omega-\\omega^2=-2\\omega^2\\)"
+              "explain": "Reduce \\(\\omega^{4040}\\): \\(\\omega^{3}=1\\), so divide the power by 3: \\(4040=3\\times1346+2\\). Then \\(\\omega^{4040}=(\\omega^{3})^{1346}\\,\\omega^{2}=\\omega^{2}\\).",
+              "work": "\\(\\omega^{4040}=\\omega^{2}\\)"
             },
             {
-              "explain": "Raise to the power, dealing with the number and the root separately.",
-              "work": "\\((-2\\omega^2)^{2020}=2^{2020}\\omega^{4040}\\)"
-            },
-            {
-              "explain": "Reduce the power of the root using its cube being one.",
-              "work": "\\(4040=3\\times1346+2\\ \\Rightarrow\\ \\omega^{4040}=\\omega^2\\)"
-            },
-            {
-              "explain": "Write the final answer for this question.",
-              "work": "The value is \\(2^{2020}\\omega^2\\)."
+              "explain": "Combine.",
+              "work": "\\(2^{2020}\\omega^{2}\\)"
             },
             {
               "explain": "Why not the others: A, B have \\(\\omega\\) (a remainder of 1); A, C have the wrong sign (an even power of \\(-2\\) is positive).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
               "work": ""
             }
           ],
@@ -16075,24 +15974,24 @@
           "hint": "Let \\((a+ib)^{2}=-24-10i\\) with \\(a,b\\) REAL. Expand and EQUATE real and imaginary parts: \\(a^{2}-b^{2}=-24\\) and \\(2ab=-10\\). Also use the MODULUS: \\(a^{2}+b^{2}=|-24-10i|=\\sqrt{576+100}=26\\).",
           "steps": [
             {
-              "explain": "Let the square root be a complex number with unknown parts.",
-              "work": "\\((a+ib)^2=-24-10i\\)"
+              "explain": "Expand \\((a+ib)^{2}=a^{2}-b^{2}+2abi\\) and equate parts.",
+              "work": "\\(a^{2}-b^{2}=-24,\\qquad2ab=-10\\)"
             },
             {
-              "explain": "Compare the real parts and the imaginary parts.",
-              "work": "\\(a^2-b^2=-24,\\quad2ab=-10\\)"
+              "explain": "Modulus trick: \\(a^{2}+b^{2}=\\sqrt{(-24)^{2}+(-10)^{2}}=26\\). Add and subtract the two equations.",
+              "work": "\\(2a^{2}=2\\Rightarrow a^{2}=1,\\qquad2b^{2}=50\\Rightarrow b^{2}=25\\)"
             },
             {
-              "explain": "The moduli of both sides give another equation.",
-              "work": "\\(a^2+b^2=26\\)"
-            },
-            {
-              "explain": "Add the equations to find the first part.",
-              "work": "\\(a^2=1,\\quad b^2=25\\)"
-            },
-            {
-              "explain": "The product is negative, so the two parts have opposite signs.",
+              "explain": "\\(a=\\pm1\\), \\(b=\\pm5\\) with \\(ab=-5\\) (opposite signs): \\((a,b)=(1,-5)\\) or \\((-1,5)\\).",
               "work": "\\(\\pm(1-5i)\\)"
+            },
+            {
+              "explain": "Check: \\((1-5i)^{2}=1-10i+25i^{2}=-24-10i\\) ✓. Why not the others: B has the wrong sign (\\(ab=+5\\)); C, D don’t square to \\(-24-10i\\).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
+              "work": ""
             }
           ],
           "keyPoints": [
@@ -16187,31 +16086,31 @@
           "hint": "Cube roots of unity: \\(\\omega^{3}=1\\) and \\(1+\\omega+\\omega^{2}=0\\). Simplify each bracket first (\\(1+\\omega=-\\omega^{2}\\), \\(1+\\omega^{2}=-\\omega\\)), then reduce the big powers using \\(\\omega^{3}=1\\).",
           "steps": [
             {
-              "explain": "A complex cube root of unity satisfies these two facts.",
-              "work": "\\(\\omega^3=1,\\quad1+\\omega+\\omega^2=0\\)"
+              "explain": "First bracket: put over a common denominator and use \\(1+\\omega=-\\omega^{2}\\).",
+              "work": "\\(1+\\dfrac1\\omega=\\dfrac{\\omega+1}{\\omega}=\\dfrac{-\\omega^{2}}{\\omega}=-\\omega\\)"
             },
             {
-              "explain": "Simplify the first bracket using the two facts above.",
-              "work": "\\(1+\\dfrac1\\omega=1+\\omega^2=-\\omega\\)"
+              "explain": "Second bracket: use \\(1+\\omega^{2}=-\\omega\\).",
+              "work": "\\(1+\\dfrac1{\\omega^{2}}=\\dfrac{\\omega^{2}+1}{\\omega^{2}}=\\dfrac{-\\omega}{\\omega^{2}}=-\\dfrac1\\omega=-\\omega^{2}\\)"
             },
             {
-              "explain": "Simplify the second bracket in the same way.",
-              "work": "\\(1+\\dfrac{1}{\\omega^2}=1+\\omega=-\\omega^2\\)"
+              "explain": "Raise to the powers. \\((-\\omega)^{2020}=\\omega^{2020}\\) (even power); \\(\\left(-\\omega^{2}\\right)^{2021}=-\\omega^{4042}\\) (odd power).",
+              "work": "\\(\\omega^{2020}\\times\\left(-\\omega^{4042}\\right)\\)"
             },
             {
-              "explain": "Raise the first bracket to the power, reducing in multiples of three.",
-              "work": "\\((-\\omega)^{2020}=\\omega^{2020}=\\omega\\)"
+              "explain": "Reduce the powers: divide the index by 3 and keep the REMAINDER. \\(2020=3(673)+1\\), so \\(\\omega^{2020}=\\omega\\). \\(4042=3(1347)+1\\), so \\(\\omega^{4042}=\\omega\\).",
+              "work": "\\(\\omega\\times(-\\omega)=-\\omega^{2}\\)"
             },
             {
-              "explain": "Raise the second to its odd power, so the minus sign stays.",
-              "work": "\\((-\\omega^2)^{2021}=-\\omega^{4042}=-\\omega\\)"
-            },
-            {
-              "explain": "Multiply the two results and write the answer as a reciprocal.",
-              "work": "\\(\\omega\\times(-\\omega)=-\\omega^2=-\\dfrac1\\omega\\)"
+              "explain": "Convert to the form in the options: \\(\\omega^{2}=\\dfrac{1}{\\omega}\\) (since \\(\\omega^{3}=1\\)).",
+              "work": "\\(-\\omega^{2}=-\\dfrac1\\omega\\)"
             },
             {
               "explain": "Why not the others: B and C come from reducing a power wrongly (e.g. treating \\(\\left(-\\omega^{2}\\right)^{2021}\\) as \\(\\omega\\)); D would need the whole product to equal 1, which it does not.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -16245,31 +16144,27 @@
           "hint": "Let \\((a+ib)^{2}=-24-10i\\) and equate real and imaginary parts. There are always TWO square roots (negatives of each other).",
           "steps": [
             {
-              "explain": "Let the square root be a complex number with real parts to find.",
-              "work": "\\((a+ib)^2=-24-10i\\)"
+              "explain": "Expand \\((a+ib)^{2}\\).",
+              "work": "\\(a^{2}-b^{2}+2abi=-24-10i\\)"
             },
             {
-              "explain": "Expand the left side and compare real and imaginary parts.",
-              "work": "\\(a^2-b^2=-24,\\quad2ab=-10\\)"
+              "explain": "Equate real and imaginary parts.",
+              "work": "\\(\\begin{aligned}&a^{2}-b^{2}&=-24\\quad(1)\\\\ &2ab&=-10\\ \\Rightarrow\\ ab=-5\\quad(2)\\end{aligned}\\)"
             },
             {
-              "explain": "The modulus of each side gives a third simple equation.",
-              "work": "\\(a^2+b^2=\\sqrt{576+100}=26\\)"
+              "explain": "Look for integers: \\(ab=-5\\) gives \\((a,b)=(1,-5),(-1,5),(5,-1),(-5,1)\\). Test (1): \\(a^{2}-b^{2}=-24\\) needs \\(b^{2}\\) bigger than \\(a^{2}\\) by 24: \\(1-25=-24\\) ✓ for \\(a=\\pm1\\), \\(b=\\mp5\\).",
+              "work": "\\(a=1,\\ b=-5\\quad\\text{or}\\quad a=-1,\\ b=5\\)"
             },
             {
-              "explain": "Add the first and third equations to find the first part.",
-              "work": "\\(2a^2=2\\Rightarrow a=\\pm1\\)"
-            },
-            {
-              "explain": "Use the product to find the second part with the matching sign.",
-              "work": "\\(b=-\\dfrac5a=\\mp5\\)"
-            },
-            {
-              "explain": "Write the two square roots as one answer with a plus or minus.",
-              "work": "\\(\\pm(1-5i)\\)"
+              "explain": "Check: \\((1-5i)^{2}=1-10i+25i^{2}=1-10i-25=-24-10i\\) ✓.",
+              "work": "\\(\\sqrt{-24-10i}=\\pm(1-5i)\\)"
             },
             {
               "explain": "Why not the others: \\((1+5i)^{2}=-24+10i\\) (sign of the imaginary part); \\((5-i)^{2}=24-10i\\) (real part wrong); D gives only one of the two roots.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -16303,27 +16198,23 @@
           "hint": "Let \\((a+ib)^{2}=-35+12i\\), expand, and equate real and imaginary parts. Look for integers \\(a\\), \\(b\\) with \\(ab=\\) half the imaginary part. Remember there are TWO square roots.",
           "steps": [
             {
-              "explain": "Let the square root be \\(a+ib\\) and square it.",
-              "work": "\\((a+ib)^2=-35+12i\\)"
+              "explain": "Expand \\((a+ib)^{2}\\) and equate.",
+              "work": "\\(\\begin{aligned}&a^{2}-b^{2}&=-35\\quad(1)\\\\ &2ab&=12\\ \\Rightarrow\\ ab=6\\quad(2)\\end{aligned}\\)"
             },
             {
-              "explain": "Compare real and imaginary parts for this question.",
-              "work": "\\(a^2-b^2=-35,\\ ab=6\\)"
+              "explain": "Integer pairs with \\(ab=6\\): \\((1,6),(2,3),(3,2),(6,1)\\) and negatives. Test (1): \\(a=1,b=6\\): \\(1-36=-35\\) ✓.",
+              "work": "\\(a=1,\\ b=6\\quad\\text{or}\\quad a=-1,\\ b=-6\\)"
             },
             {
-              "explain": "The moduli give another equation for this question.",
-              "work": "\\(a^2+b^2=37\\)"
-            },
-            {
-              "explain": "Add the equations to find \\(a\\).",
-              "work": "\\(a^2=1,\\ b^2=36\\)"
-            },
-            {
-              "explain": "The product is positive, so the signs agree.",
-              "work": "\\(\\pm(1+6i)\\)"
+              "explain": "Check: \\((1+6i)^{2}=1+12i+36i^{2}=1+12i-36=-35+12i\\) ✓.",
+              "work": "\\(\\sqrt{-35+12i}=\\pm(1+6i)\\)"
             },
             {
               "explain": "Why not the others: \\((1-6i)^{2}=-35-12i\\); \\((6+i)^{2}=35+12i\\); the last option gives only one of the two roots.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -16351,24 +16242,16 @@
           "hint": "The cube roots of 1 satisfy \\(z^{3}=1\\), i.e. \\(z^{3}-1=0\\). Factorise the difference of two cubes: \\(z^{3}-1=(z-1)\\left(z^{2}+z+1\\right)\\). A non-real root is NOT a root of the factor \\((z-1)\\), so it must be a root of the other factor.",
           "steps": [
             {
-              "explain": "A cube root of one solves this equation.",
-              "work": "\\(z^3-1=0\\)"
+              "explain": "Each cube root \\(z\\) satisfies \\(z^{3}-1=0\\). Factorise (difference of two cubes \\(a^{3}-b^{3}=(a-b)\\left(a^{2}+ab+b^{2}\\right)\\)).",
+              "work": "\\(z^{3}-1=(z-1)\\left(z^{2}+z+1\\right)=0\\)"
             },
             {
-              "explain": "Factorise the difference of cubes for this question.",
-              "work": "\\((z-1)(z^2+z+1)=0\\)"
+              "explain": "For \\(\\omega_{1}\\) (which is NOT equal to 1), \\(\\omega_{1}-1\\ne0\\). A product is zero only if a factor is zero, so the other factor must be zero.",
+              "work": "\\(\\omega_{1}^{2}+\\omega_{1}+1=0\\)"
             },
             {
-              "explain": "The first root \\(\\omega_1\\) is not one.",
-              "work": "\\(\\omega_1\\ne1\\)"
-            },
-            {
-              "explain": "So it solves the quadratic factor.",
-              "work": "\\(1+\\omega_1+\\omega_1^2=0\\)"
-            },
-            {
-              "explain": "The same argument works for the other root.",
-              "work": "\\(1+\\omega_2+\\omega_2^2=0\\ \\blacksquare\\)"
+              "explain": "The same reasoning for \\(\\omega_{2}\\ne1\\).",
+              "work": "\\(\\omega_{2}^{2}+\\omega_{2}+1=0\\)"
             }
           ],
           "keyPoints": [
@@ -16455,31 +16338,23 @@
           "hint": "Let \\((a+ib)^{2}=15-8i\\): equate real and imaginary parts, find integer pairs, and remember there are TWO square roots.",
           "steps": [
             {
-              "explain": "Let the square root be a complex number with unknown parts.",
-              "work": "\\((a+ib)^2=15-8i\\)"
+              "explain": "Expand \\((a+ib)^{2}=a^{2}-b^{2}+2abi\\) and equate.",
+              "work": "\\(\\begin{aligned}&a^{2}-b^{2}&=15\\quad(1)\\\\ &2ab&=-8\\ \\Rightarrow\\ ab=-4\\quad(2)\\end{aligned}\\)"
             },
             {
-              "explain": "Compare the real and the imaginary parts.",
-              "work": "\\(a^2-b^2=15,\\quad2ab=-8\\)"
+              "explain": "Integer pairs with \\(ab=-4\\): \\((4,-1),(-4,1),(2,-2),(1,-4),\\dots\\). Test (1): \\(a=4,b=-1\\): \\(16-1=15\\) ✓.",
+              "work": "\\(a=4,\\ b=-1\\quad\\text{or}\\quad a=-4,\\ b=1\\)"
             },
             {
-              "explain": "The moduli of both sides give a third equation.",
-              "work": "\\(a^2+b^2=\\sqrt{225+64}=17\\)"
-            },
-            {
-              "explain": "Add the first and third equations.",
-              "work": "\\(2a^2=32\\Rightarrow a=\\pm4\\)"
-            },
-            {
-              "explain": "Use the product to find the matching second part.",
-              "work": "\\(b=-\\dfrac4a=\\mp1\\)"
-            },
-            {
-              "explain": "Write the two square roots together.",
-              "work": "\\(\\pm(4-i)\\)"
+              "explain": "Check: \\((4-i)^{2}=16-8i+i^{2}=15-8i\\) ✓.",
+              "work": "\\(\\sqrt{15-8i}=\\pm(4-i)\\)"
             },
             {
               "explain": "Why not the others: \\((4+i)^{2}=15+8i\\) (wrong sign of imaginary part); \\((5-3i)^{2}=16-30i\\); D gives only one root.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -16513,27 +16388,23 @@
           "hint": "The 7th roots of 1 are equally spaced on the unit circle: \\(z=e^{\\frac{2\\pi ik}{7}}\\) for \\(k=0,1,\\dots,6\\). Then bring each angle into the range \\(-\\pi<\\theta\\le\\pi\\) (subtract \\(2\\pi\\) from angles bigger than \\(\\pi\\)).",
           "steps": [
             {
-              "explain": "Write one in polar form using every possible angle.",
-              "work": "\\(z^7=1=e^{2k\\pi i}\\)"
+              "explain": "\\(z^{7}=1=e^{2\\pi ki}\\): modulus \\(r=1\\); argument \\(7\\theta=2\\pi k\\), so \\(\\theta=\\dfrac{2\\pi k}{7}\\).",
+              "work": "\\(\\theta=0,\\ \\dfrac{2\\pi}{7},\\ \\dfrac{4\\pi}{7},\\ \\dfrac{6\\pi}{7},\\ \\dfrac{8\\pi}{7},\\ \\dfrac{10\\pi}{7},\\ \\dfrac{12\\pi}{7}\\)"
             },
             {
-              "explain": "Divide the angle by seven to find the roots.",
-              "work": "\\(z=e^{\\frac{2k\\pi}{7}i}\\)"
+              "explain": "Reduce the angles bigger than \\(\\pi\\): \\(\\dfrac{8\\pi}{7}-2\\pi=-\\dfrac{6\\pi}{7}\\); \\(\\dfrac{10\\pi}{7}-2\\pi=-\\dfrac{4\\pi}{7}\\); \\(\\dfrac{12\\pi}{7}-2\\pi=-\\dfrac{2\\pi}{7}\\).",
+              "work": "\\(\\theta=0,\\ \\pm\\dfrac{2\\pi}{7},\\ \\pm\\dfrac{4\\pi}{7},\\ \\pm\\dfrac{6\\pi}{7}\\)"
             },
             {
-              "explain": "Choose values of \\(k\\) so that all angles lie in the required range.",
-              "work": "\\(k=0,\\pm1,\\pm2,\\pm3\\)"
-            },
-            {
-              "explain": "List the seven distinct angles for this question.",
-              "work": "\\(\\theta=0,\\pm\\dfrac{2\\pi}{7},\\pm\\dfrac{4\\pi}{7},\\pm\\dfrac{6\\pi}{7}\\)"
-            },
-            {
-              "explain": "Write the roots in the form asked for.",
-              "work": "\\(1,\\ e^{\\pm\\frac{2\\pi}{7}i},\\ e^{\\pm\\frac{4\\pi}{7}i},\\ e^{\\pm\\frac{6\\pi}{7}i}\\)"
+              "explain": "So the roots (they come in conjugate pairs) are \\(1\\) and \\(e^{\\pm\\frac{2\\pi i}{7}}\\), \\(e^{\\pm\\frac{4\\pi i}{7}}\\), \\(e^{\\pm\\frac{6\\pi i}{7}}\\).",
+              "work": "\\(1,\\ e^{\\pm\\frac{2\\pi i}{7}},\\ e^{\\pm\\frac{4\\pi i}{7}},\\ e^{\\pm\\frac{6\\pi i}{7}}\\)"
             },
             {
               "explain": "Why not the others: B leaves angles outside \\(-\\pi<\\theta\\le\\pi\\); C and D use the wrong spacing (\\(\\dfrac{\\pi}{7}\\), as for \\(z^{14}=1\\)) or include \\(-1\\) (which is not a root of \\(z^{7}=1\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -16567,27 +16438,23 @@
           "hint": "The roots of \\(z^{7}-1=0\\) add up to \\(-\\dfrac{\\text{coefficient of }z^{6}}{\\text{coefficient of }z^{7}}=0\\). Group the 7 roots into conjugate pairs: \\(e^{i\\theta}+e^{-i\\theta}=2\\cos\\theta\\); the root 1 is by itself.",
           "steps": [
             {
-              "explain": "The sum of the roots equals minus the coefficient of the next power.",
-              "work": "\\(\\text{sum of roots}=0\\)"
+              "explain": "\\(z^{7}-1=0\\) has no \\(z^{6}\\) term, so the sum of its 7 roots is 0.",
+              "work": "\\(1+\\sum_{k=1}^{3}\\left(e^{\\frac{2k\\pi i}{7}}+e^{-\\frac{2k\\pi i}{7}}\\right)=0\\)"
             },
             {
-              "explain": "Add up all seven roots from the previous part.",
-              "work": "\\(1+\\sum_{k=1}^3\\left(e^{\\frac{2k\\pi}{7}i}+e^{-\\frac{2k\\pi}{7}i}\\right)=0\\)"
-            },
-            {
-              "explain": "Each conjugate pair adds to twice a cosine.",
-              "work": "\\(e^{i\\theta}+e^{-i\\theta}=2\\cos\\theta\\)"
-            },
-            {
-              "explain": "Replace each pair in the sum.",
+              "explain": "Each conjugate pair adds to \\(2\\cos\\theta\\).",
               "work": "\\(1+2\\cos\\dfrac{2\\pi}{7}+2\\cos\\dfrac{4\\pi}{7}+2\\cos\\dfrac{6\\pi}{7}=0\\)"
             },
             {
-              "explain": "Rearrange and divide by two for this question.",
-              "work": "\\(\\cos\\dfrac{2\\pi}{7}+\\cos\\dfrac{4\\pi}{7}+\\cos\\dfrac{6\\pi}{7}=-\\dfrac12\\)"
+              "explain": "Rearrange: subtract 1 and divide by 2.",
+              "work": "\\(\\cos\\dfrac{2\\pi}{7}+\\cos\\dfrac{4\\pi}{7}+\\cos\\dfrac{6\\pi}{7}=-\\dfrac{1}{2}\\)"
             },
             {
               "explain": "Why not the others: B uses the product (not the sum); C forgets the root \\(1\\) in the sum; D uses the constant term as the sum of the roots (that is the product, with sign).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -16839,31 +16706,23 @@
           "hint": "Use the facts for a non-real cube root of unity: \\(1+\\omega+\\omega^{2}=0\\) and \\(\\omega^{3}=1\\). Combine each bracket into one fraction, then group the two brackets so the big power becomes \\(1\\).",
           "steps": [
             {
-              "explain": "A complex cube root of unity satisfies these two facts.",
-              "work": "\\(\\omega^3=1,\\quad1+\\omega+\\omega^2=0\\)"
+              "explain": "Combine each bracket: \\(1+\\dfrac1\\omega=\\dfrac{1+\\omega}{\\omega}\\) and \\(1+\\dfrac{1}{\\omega^{2}}=\\dfrac{1+\\omega^{2}}{\\omega^{2}}\\). From \\(1+\\omega+\\omega^{2}=0\\): \\(1+\\omega=-\\omega^{2}\\) and \\(1+\\omega^{2}=-\\omega\\).",
+              "work": "\\(\\begin{aligned}1+\\dfrac1\\omega&=\\dfrac{-\\omega^{2}}{\\omega}=-\\omega\\\\ 1+\\dfrac{1}{\\omega^{2}}&=\\dfrac{-\\omega}{\\omega^{2}}=-\\dfrac{1}{\\omega}=-\\omega^{2}\\end{aligned}\\)"
             },
             {
-              "explain": "Simplify the first bracket. Multiply the reciprocal by \\(\\omega^3=1\\).",
-              "work": "\\(1+\\dfrac1\\omega=1+\\omega^2=-\\omega\\)"
+              "explain": "Write \\(2021=2020+1\\) to pair the brackets.",
+              "work": "\\(\\begin{aligned}&\\left[(-\\omega)(-\\omega^{2})\\right]^{2020}\\cdot\\left(-\\omega^{2}\\right)\\end{aligned}\\)"
             },
             {
-              "explain": "Simplify the second bracket in the same way.",
-              "work": "\\(1+\\dfrac1{\\omega^2}=1+\\omega=-\\omega^2\\)"
-            },
-            {
-              "explain": "Raise the first bracket to an even power, reducing the exponent in multiples of three.",
-              "work": "\\((-\\omega)^{2020}=\\omega^{2020}=\\omega\\)"
-            },
-            {
-              "explain": "Raise the second bracket to an odd power, so the minus sign stays.",
-              "work": "\\((-\\omega^2)^{2021}=-\\omega^{4042}=-\\omega\\)"
-            },
-            {
-              "explain": "Multiply the two results and write the answer as a reciprocal.",
-              "work": "\\(\\omega\\times(-\\omega)=-\\omega^2=-\\dfrac1\\omega\\)"
+              "explain": "\\((-\\omega)(-\\omega^{2})=\\omega^{3}=1\\), so the first part is \\(1^{2020}=1\\).",
+              "work": "\\(\\begin{aligned}&=1\\times\\left(-\\omega^{2}\\right)=-\\omega^{2}=-\\dfrac{1}{\\omega}\\ \\ (\\text{since }\\omega^{3}=1)\\end{aligned}\\)"
             },
             {
               "explain": "Why not the others: B and D come from slips with the signs; C would need a bracket equal to \\(0\\) (it is not: \\(1+\\dfrac1\\omega=-\\omega\\neq0\\)).",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -16891,24 +16750,20 @@
           "hint": "This is an arithmetico-geometric series. Multiply it by \\(\\omega\\) and SUBTRACT: the coefficients \\(1,2,3,\\ldots\\) turn into \\(1,1,1,\\ldots\\), which sum to \\(0\\) by the given fact. Don't forget \\(\\omega^{n}=1\\) and \\(\\omega\\neq1\\).",
           "steps": [
             {
-              "explain": "Name the sum so that it can be manipulated.",
-              "work": "\\(S=1+2\\omega+3\\omega^2+\\cdots+n\\omega^{n-1}\\)"
+              "explain": "Let \\(S=1+2\\omega+3\\omega^{2}+\\cdots+n\\omega^{n-1}\\). Multiply by \\(\\omega\\) (each power goes up by one).",
+              "work": "\\(\\begin{aligned}S&=1+2\\omega+3\\omega^{2}+\\cdots+n\\omega^{n-1}\\\\ \\omega S&=\\ \\ \\ \\ \\omega+2\\omega^{2}+\\cdots+(n-1)\\omega^{n-1}+n\\omega^{n}\\end{aligned}\\)"
             },
             {
-              "explain": "Multiply every term by \\(\\omega\\), which shifts the powers along.",
-              "work": "\\(\\omega S=\\omega+2\\omega^2+\\cdots+n\\omega^n\\)"
+              "explain": "Subtract: matching powers have coefficient differences \\(1\\).",
+              "work": "\\(\\begin{aligned}S-\\omega S&=1+\\omega+\\omega^{2}+\\cdots+\\omega^{n-1}-n\\omega^{n}\\end{aligned}\\)"
             },
             {
-              "explain": "Subtract the second line from the first, matching equal powers.",
-              "work": "\\((1-\\omega)S=1+\\omega+\\cdots+\\omega^{n-1}-n\\omega^n\\)"
+              "explain": "The sum \\(1+\\omega+\\cdots+\\omega^{n-1}=0\\) (given) and \\(\\omega^{n}=1\\) (\\(\\omega\\) is an \\(n\\)-th root of unity).",
+              "work": "\\(\\begin{aligned}S(1-\\omega)&=0-n\\cdot1=-n\\end{aligned}\\)"
             },
             {
-              "explain": "The geometric sum is zero and \\(\\omega^n=1\\).",
-              "work": "\\((1-\\omega)S=0-n\\)"
-            },
-            {
-              "explain": "Divide, taking \\(\\omega\\ne1\\) for this question.",
-              "work": "\\(S=\\dfrac{-n}{1-\\omega}=\\dfrac{n}{\\omega-1}\\ \\blacksquare\\)"
+              "explain": "Divide by \\(1-\\omega\\) (\\(\\omega\\neq1\\), so non-zero).",
+              "work": "\\(S=\\dfrac{-n}{1-\\omega}=\\dfrac{n}{\\omega-1}\\ \\text{ as required}\\)"
             }
           ],
           "keyPoints": [
@@ -16935,24 +16790,16 @@
           "hint": "A polynomial with roots \\(r_{1},\\ldots,r_{n}\\) factorises as a product of \\((z-r_{k})\\). The \\(n\\) roots of \\(z^{n}-1\\) are the \\(n\\)-th roots of unity \\(1,\\omega,\\omega^{2},\\ldots,\\omega^{n-1}\\). Divide off \\((z-1)\\), then substitute \\(z=1\\).",
           "steps": [
             {
-              "explain": "The solutions of this equation are all the powers of \\(\\omega\\), taken as a primitive root.",
-              "work": "\\(z^n-1=0:\\ z=1,\\omega,\\ldots,\\omega^{n-1}\\)"
+              "explain": "\\(z^{n}-1=0\\) has the \\(n\\) roots \\(1,\\omega,\\ldots,\\omega^{n-1}\\), so it factorises into \\(n\\) linear factors (monic polynomial).",
+              "work": "\\(z^{n}-1=(z-1)(z-\\omega)(z-\\omega^{2})\\cdots(z-\\omega^{n-1})\\)"
             },
             {
-              "explain": "So the polynomial factorises with one factor for each root.",
-              "work": "\\(z^n-1=(z-1)(z-\\omega)\\cdots(z-\\omega^{n-1})\\)"
+              "explain": "Divide both sides by \\(z-1\\). The left side is a geometric series: \\(\\dfrac{z^{n}-1}{z-1}=1+z+z^{2}+\\cdots+z^{n-1}\\).",
+              "work": "\\(1+z+z^{2}+\\cdots+z^{n-1}=(z-\\omega)(z-\\omega^{2})\\cdots(z-\\omega^{n-1})\\)"
             },
             {
-              "explain": "Divide both sides by the first factor.",
-              "work": "\\(\\dfrac{z^n-1}{z-1}=(z-\\omega)\\cdots(z-\\omega^{n-1})\\)"
-            },
-            {
-              "explain": "The left side is a geometric series.",
-              "work": "\\(1+z+\\cdots+z^{n-1}=(z-\\omega)\\cdots(z-\\omega^{n-1})\\)"
-            },
-            {
-              "explain": "Substitute \\(z=1\\), so each of the \\(n\\) terms on the left is one.",
-              "work": "\\(n=(1-\\omega)(1-\\omega^2)\\cdots(1-\\omega^{n-1})\\ \\blacksquare\\)"
+              "explain": "Substitute \\(z=1\\): the left side is \\(n\\) ones.",
+              "work": "\\(n=(1-\\omega)(1-\\omega^{2})\\cdots(1-\\omega^{n-1})\\ \\text{ as required}\\)"
             }
           ],
           "keyPoints": [
@@ -16985,27 +16832,31 @@
           "hint": "Write \\(\\sqrt3-i=re^{i\\theta}\\) first. For \\(z^{4}\\) take the 4th root of \\(r\\) and DIVIDE the argument by 4, adding \\(\\dfrac{2\\pi k}{4}\\) for \\(k=0,1,2,3\\). Finally bring every argument into \\(-\\pi<\\theta\\le\\pi\\).",
           "steps": [
             {
-              "explain": "Find the modulus and argument of the number.",
-              "work": "\\(r=2,\\ \\theta=-\\dfrac\\pi6\\)"
+              "explain": "Modulus and argument of \\(\\sqrt3-i\\) (fourth quadrant, \\(\\tan^{-1}\\dfrac{1}{\\sqrt3}=\\dfrac{\\pi}{6}\\)).",
+              "work": "\\(\\begin{aligned}r&=\\sqrt{3+1}=2\\\\ \\theta&=-\\dfrac{\\pi}{6}\\\\ \\sqrt3-i&=2e^{-\\dfrac{i\\pi}{6}}\\end{aligned}\\)"
             },
             {
-              "explain": "Write it in exponential form with all angles.",
-              "work": "\\(z^4=2e^{i(-\\frac\\pi6+2k\\pi)}\\)"
+              "explain": "Solve \\(z^{4}=2e^{i\\left(-\\dfrac{\\pi}{6}+2\\pi k\\right)}\\). Fourth root of the modulus and divide the argument by \\(4\\).",
+              "work": "\\(z=\\sqrt[4]{2}\\,e^{i\\left(-\\dfrac{\\pi}{24}+\\dfrac{\\pi k}{2}\\right)},\\ k=0,1,2,3\\)"
             },
             {
-              "explain": "Take the fourth root of the modulus and divide the angle.",
-              "work": "\\(z=\\sqrt[4]2\\,e^{i(-\\frac\\pi{24}+\\frac{k\\pi}2)}\\)"
+              "explain": "Compute the four arguments.",
+              "work": "\\(\\begin{aligned}k=0:&\\ -\\dfrac{\\pi}{24}\\\\ k=1:&\\ -\\dfrac{\\pi}{24}+\\dfrac{12\\pi}{24}=\\dfrac{11\\pi}{24}\\\\ k=2:&\\ -\\dfrac{\\pi}{24}+\\dfrac{24\\pi}{24}=\\dfrac{23\\pi}{24}\\\\ k=3:&\\ -\\dfrac{\\pi}{24}+\\dfrac{36\\pi}{24}=\\dfrac{35\\pi}{24}\\end{aligned}\\)"
             },
             {
-              "explain": "Use four values of \\(k\\) to get four different roots.",
-              "work": "\\(-\\dfrac\\pi{24},\\ \\dfrac{11\\pi}{24},\\ \\dfrac{23\\pi}{24},\\ -\\dfrac{13\\pi}{24}\\)"
+              "explain": "Principal argument must lie in \\((-\\pi,\\pi]\\). \\(\\dfrac{35\\pi}{24}>\\pi\\), so subtract \\(2\\pi=\\dfrac{48\\pi}{24}\\).",
+              "work": "\\(\\dfrac{35\\pi}{24}-\\dfrac{48\\pi}{24}=-\\dfrac{13\\pi}{24}\\)"
             },
             {
-              "explain": "All these angles lie in the principal range.",
-              "work": "\\(\\sqrt[4]2\\,e^{-\\frac{i\\pi}{24}},\\ \\sqrt[4]2\\,e^{\\frac{11i\\pi}{24}},\\ \\sqrt[4]2\\,e^{\\frac{23i\\pi}{24}},\\ \\sqrt[4]2\\,e^{-\\frac{13i\\pi}{24}}\\)"
+              "explain": "Roots: \\(\\sqrt[4]{2}\\,e^{-\\dfrac{i\\pi}{24}},\\ \\sqrt[4]{2}\\,e^{\\frac{11i\\pi}{24}},\\ \\sqrt[4]{2}\\,e^{\\frac{23i\\pi}{24}},\\ \\sqrt[4]{2}\\,e^{-\\dfrac{13i\\pi}{24}}\\).",
+              "work": ""
             },
             {
               "explain": "Why not the others: B uses the argument \\(+\\dfrac{\\pi}{6}\\) (wrong quadrant). C uses modulus \\(\\sqrt2\\) (took a square root instead of a fourth root). D leaves \\(\\dfrac{35\\pi}{24}\\) which is not a principal argument.",
+              "work": ""
+            },
+            {
+              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
