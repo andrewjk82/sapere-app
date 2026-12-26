@@ -980,27 +980,27 @@
           "hint": "For a polynomial with REAL coefficients, complex roots come in conjugate pairs. Then use the sum of roots \\(\\alpha+\\beta+\\gamma=-\\dfrac{\\text{coefficient of }x^{2}}{\\text{coefficient of }x^{3}}\\).",
           "steps": [
             {
-              "explain": "Real coefficients \\(\\Rightarrow\\) the conjugate \\(3+2\\sqrt2\\,i\\) is also a root. Call the roots \\(\\alpha=3-2\\sqrt2\\,i\\), \\(\\beta=3+2\\sqrt2\\,i\\) and \\(\\gamma\\).",
-              "work": "\\(\\alpha=3-2\\sqrt2\\,i,\\quad\\beta=3+2\\sqrt2\\,i\\)"
+              "explain": "Real coefficients mean the conjugate is also a root.",
+              "work": "\\(\\beta=3+2\\sqrt2\\,i\\)"
             },
             {
-              "explain": "Sum of roots \\(=-\\dfrac{-5}{1}=5\\).",
+              "explain": "The sum of the three roots equals minus the next coefficient.",
               "work": "\\(\\alpha+\\beta+\\gamma=5\\)"
             },
             {
-              "explain": "The imaginary parts cancel: \\(\\alpha+\\beta=6\\). Then \\(6+\\gamma=5\\).",
-              "work": "\\(\\gamma=5-6=-1\\)"
+              "explain": "Add the two complex roots for this question.",
+              "work": "\\(\\alpha+\\beta=6\\)"
             },
             {
-              "explain": "So the three roots are:",
-              "work": "\\(x=3-2\\sqrt2\\,i,\\quad 3+2\\sqrt2\\,i,\\quad-1\\)"
+              "explain": "Solve for the third root for this question.",
+              "work": "\\(\\gamma=-1\\)"
+            },
+            {
+              "explain": "List all the solutions for this question.",
+              "work": "\\(x=3\\pm2\\sqrt2\\,i,\\ -1\\)"
             },
             {
               "explain": "Why not the others: B, C, D have the right pair but the wrong third root (\\(1\\), \\(-5\\), \\(5\\)): the sum of all roots must be 5, so \\(\\gamma=5-6=-1\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -1034,31 +1034,27 @@
           "hint": "For \\(x^{3}-5x^{2}+ax+b\\): \\(\\alpha\\beta+\\alpha\\gamma+\\beta\\gamma=a\\) and \\(\\alpha\\beta\\gamma=-b\\). First find the product \\(\\alpha\\beta=(3-2\\sqrt2 i)(3+2\\sqrt2 i)=9+8\\).",
           "steps": [
             {
-              "explain": "Product of the conjugate pair: \\((x-iy)(x+iy)=x^{2}+y^{2}\\).",
-              "work": "\\(\\alpha\\beta=3^{2}+\\left(2\\sqrt2\\right)^{2}=9+8=17\\)"
+              "explain": "Find the product of the conjugate pair.",
+              "work": "\\(\\alpha\\beta=9+8=17\\)"
             },
             {
-              "explain": "Sum of the pair: \\(\\alpha+\\beta=6\\). Use \\(\\gamma=-1\\).",
+              "explain": "Find the sum of the conjugate pair.",
               "work": "\\(\\alpha+\\beta=6\\)"
             },
             {
-              "explain": "Sum of products in pairs \\(=a\\): group \\(\\alpha\\gamma+\\beta\\gamma=\\gamma(\\alpha+\\beta)\\).",
-              "work": "\\(a=\\alpha\\beta+\\gamma(\\alpha+\\beta)=17+(-1)(6)=11\\)"
+              "explain": "The sum of products in pairs gives the middle coefficient.",
+              "work": "\\(a=17+(-1)(6)=11\\)"
             },
             {
-              "explain": "Product of all roots \\(=-b\\) (for a cubic with leading coefficient 1).",
-              "work": "\\(\\alpha\\beta\\gamma=17\\times(-1)=-17=-b\\ \\Rightarrow\\ b=17\\)"
+              "explain": "The product of all roots equals minus the constant.",
+              "work": "\\(17\\times(-1)=-b\\)"
             },
             {
-              "explain": "Check: \\(P(x)=(x+1)\\left(x^{2}-6x+17\\right)=x^{3}-5x^{2}+11x+17\\) ✓.",
-              "work": "\\(a=11,\\quad b=17\\)"
+              "explain": "Solve for the constant for this question.",
+              "work": "\\(b=17\\)"
             },
             {
               "explain": "Why not the others: B and C have a sign error (the product of roots is \\(-b\\), not \\(b\\); \\(a\\) is a plain sum, no extra minus); D swaps \\(a\\) and \\(b\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -6606,23 +6602,27 @@
           "hint": "Use De Moivre’s theorem on the mod-arg form: \\(\\left[r\\operatorname{cis}\\theta\\right]^{n}=r^{n}\\operatorname{cis}n\\theta\\). Cube the modulus and TRIPLE the argument.",
           "steps": [
             {
-              "explain": "From part (i): \\(z=2\\sqrt2\\operatorname{cis}\\left(-\\dfrac\\pi3\\right)\\).",
-              "work": "\\(z^{3}=\\left[2\\sqrt2\\operatorname{cis}\\left(-\\dfrac\\pi3\\right)\\right]^{3}\\)"
+              "explain": "Use the form from the previous part.",
+              "work": "\\(z^3=\\left(2\\sqrt2\\,\\text{cis}(-\\dfrac\\pi3)\\right)^3\\)"
             },
             {
-              "explain": "Modulus: \\(\\left(2\\sqrt2\\right)^{3}=8\\cdot2\\sqrt2=16\\sqrt2\\). Argument: \\(3\\times\\left(-\\dfrac\\pi3\\right)=-\\pi\\).",
-              "work": "\\(z^{3}=16\\sqrt2\\operatorname{cis}(-\\pi)\\)"
+              "explain": "Cube the modulus and multiply the argument by three.",
+              "work": "\\((2\\sqrt2)^3\\,\\text{cis}(-\\pi)\\)"
             },
             {
-              "explain": "Evaluate \\(\\operatorname{cis}(-\\pi)=\\cos\\pi-i\\sin\\pi=-1-0i=-1\\).",
-              "work": "\\(z^{3}=16\\sqrt2\\times(-1)=-16\\sqrt2\\)"
+              "explain": "Evaluate the cube of the modulus.",
+              "work": "\\((2\\sqrt2)^3=16\\sqrt2\\)"
+            },
+            {
+              "explain": "Evaluate the cis term for this question.",
+              "work": "\\(\\text{cis}(-\\pi)=-1\\)"
+            },
+            {
+              "explain": "Multiply to get the answer for this question.",
+              "work": "\\(-16\\sqrt2\\)"
             },
             {
               "explain": "Why not the others: B forgets \\(\\operatorname{cis}(-\\pi)=-1\\); C has \\((2\\sqrt2)^{3}=16\\) (the \\(\\sqrt2\\) was lost); D has an extra \\(i\\) (\\(\\operatorname{cis}(-\\pi)\\) is real).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -9104,27 +9104,31 @@
           "hint": "\\(\\tan5\\theta=\\dfrac{\\sin5\\theta}{\\cos5\\theta}\\). Use the results of part (i), then divide the top and bottom by \\(\\cos^{5}\\theta\\) so that every term becomes a power of \\(t=\\tan\\theta\\).",
           "steps": [
             {
-              "explain": "Write \\(\\tan5\\theta\\) as \\(\\dfrac{\\sin5\\theta}{\\cos5\\theta}\\) and substitute from part (i).",
-              "work": "\\(\\tan5\\theta=\\dfrac{5c^{4}s-10c^{2}s^{3}+s^{5}}{c^{5}-10c^{3}s^{2}+5cs^{4}}\\)"
+              "explain": "Divide the sine expansion by the cosine expansion.",
+              "work": "\\(\\tan5\\theta=\\dfrac{\\sin5\\theta}{\\cos5\\theta}\\)"
             },
             {
-              "explain": "Divide EVERY term in the numerator and the denominator by \\(c^{5}=\\cos^{5}\\theta\\). Each term has total power 5, so \\(\\dfrac{c^{4}s}{c^{5}}=\\dfrac{s}{c}=t\\), \\(\\dfrac{c^{2}s^{3}}{c^{5}}=t^{3}\\), \\(\\dfrac{s^{5}}{c^{5}}=t^{5}\\).",
-              "work": "\\(\\text{numerator}\\to5t-10t^{3}+t^{5}\\)"
+              "explain": "Write them with \\(c\\) and \\(s\\) for cosine and sine.",
+              "work": "\\(\\dfrac{5c^4s-10c^2s^3+s^5}{c^5-10c^3s^2+5cs^4}\\)"
             },
             {
-              "explain": "Denominator: \\(\\dfrac{c^{5}}{c^{5}}=1\\), \\(\\dfrac{c^{3}s^{2}}{c^{5}}=t^{2}\\), \\(\\dfrac{cs^{4}}{c^{5}}=t^{4}\\).",
-              "work": "\\(\\text{denominator}\\to1-10t^{2}+5t^{4}\\)"
+              "explain": "Divide top and bottom by the fifth power of cosine.",
+              "work": "\\(t=\\dfrac sc\\)"
             },
             {
-              "explain": "Combine.",
-              "work": "\\(\\tan5\\theta=\\dfrac{5t-10t^{3}+t^{5}}{1-10t^{2}+5t^{4}}\\)"
+              "explain": "Rewrite the top for this question.",
+              "work": "\\(5t-10t^3+t^5\\)"
+            },
+            {
+              "explain": "Rewrite the bottom for this question.",
+              "work": "\\(1-10t^2+5t^4\\)"
+            },
+            {
+              "explain": "Put them together for this question.",
+              "work": "\\(\\tan5\\theta=\\dfrac{5t-10t^3+t^5}{1-10t^2+5t^4}\\)"
             },
             {
               "explain": "Why not the others: B is upside down (\\(\\cot5\\theta\\)); C and D have a sign error in one of the middle terms.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],

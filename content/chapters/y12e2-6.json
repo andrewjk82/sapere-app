@@ -10301,27 +10301,27 @@
           "hint": "Multiply both sides by \\((2x+1)(2-x)\\) to clear the denominators, then substitute the value of \\(x\\) that makes each bracket zero (the “cover-up” trick).",
           "steps": [
             {
-              "explain": "Multiply through by \\((2x+1)(2-x)\\).",
+              "explain": "Multiply both sides by the common denominator.",
               "work": "\\(5=A(2-x)+B(2x+1)\\)"
             },
             {
-              "explain": "Let \\(x=2\\): this makes \\((2-x)=0\\) and removes \\(A\\).",
-              "work": "\\(5=A(0)+B(5)\\ \\Rightarrow\\ B=1\\)"
+              "explain": "Choose \\(x=2\\) to remove the first term.",
+              "work": "\\(5=5B\\)"
             },
             {
-              "explain": "Let \\(x=-\\dfrac{1}{2}\\): this makes \\((2x+1)=0\\) and removes \\(B\\).",
-              "work": "\\(5=A\\left(2+\\dfrac{1}{2}\\right)=\\dfrac52A\\ \\Rightarrow\\ A=2\\)"
+              "explain": "Solve for the second constant for this question.",
+              "work": "\\(B=1\\)"
             },
             {
-              "explain": "Check with \\(x=0\\): \\(A(2)+B(1)=4+1=5\\) ✓.",
-              "work": "\\(A=2,\\quad B=1\\)"
+              "explain": "Choose \\(x=-\\frac12\\) to remove the second term.",
+              "work": "\\(5=\\dfrac52A\\)"
+            },
+            {
+              "explain": "Solve for the first constant for this question.",
+              "work": "\\(A=2\\)"
             },
             {
               "explain": "Why not the others: at \\(x=0\\) the right side must equal 5, but A and B give \\(2A+B=0\\) and C gives \\(2A+B=3\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
               "work": ""
             }
           ],
@@ -10355,31 +10355,27 @@
           "hint": "Multiply both sides by \\((2-x)(x^{2}+2)\\), then substitute convenient values of \\(x\\) (\\(x=2\\) removes the \\(Bx+C\\) term) and compare coefficients of \\(x^{2}\\).",
           "steps": [
             {
-              "explain": "Clear the denominators.",
-              "work": "\\(4x+10=A\\left(x^{2}+2\\right)+(Bx+C)(2-x)\\)"
+              "explain": "Multiply both sides by the common denominator.",
+              "work": "\\(4x+10=A(x^2+2)+(Bx+C)(2-x)\\)"
             },
             {
-              "explain": "Let \\(x=2\\): the bracket \\((2-x)\\) is zero, so \\(B\\) and \\(C\\) disappear.",
-              "work": "\\(18=A(6)\\ \\Rightarrow\\ A=3\\)"
+              "explain": "Choose \\(x=2\\) to find the first constant.",
+              "work": "\\(18=6A\\)"
             },
             {
-              "explain": "Let \\(x=0\\): substitute \\(A=3\\).",
-              "work": "\\(10=3(2)+C(2)\\ \\Rightarrow\\ 2C=4\\ \\Rightarrow\\ C=2\\)"
+              "explain": "Solve for it for this question.",
+              "work": "\\(A=3\\)"
             },
             {
-              "explain": "Compare the coefficient of \\(x^{2}\\) on both sides: left has 0; right has \\(A\\) from the first term and \\(-B\\) from \\((Bx)(-x)\\).",
-              "work": "\\(0=A-B\\ \\Rightarrow\\ B=A=3\\)"
+              "explain": "Choose \\(x=0\\) to find the third constant.",
+              "work": "\\(10=6+2C\\Rightarrow C=2\\)"
             },
             {
-              "explain": "Check with \\(x=1\\): left \\(4+10=14\\); right \\(3(3)+(3+2)(1)=9+5=14\\) ✓.",
-              "work": "\\(A=3,\\ B=3,\\ C=2\\)"
+              "explain": "Compare the squared terms to find the second.",
+              "work": "\\(0=A-B\\Rightarrow B=3\\)"
             },
             {
               "explain": "Why not the others: B and C swap values; D has the wrong sign of \\(B\\) (the \\(x^{2}\\) terms must cancel: \\(A-B=0\\)).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -10407,16 +10403,24 @@
           "hint": "Make the numerator look like the denominator: the denominator is \\(4-x^{2}\\), so write the numerator as \\(-\\left(4-x^{2}\\right)+(\\text{a constant})\\) and split the fraction. Check by expanding.",
           "steps": [
             {
-              "explain": "We want \\(2+x^{2}\\) in terms of \\(4-x^{2}\\). The \\(x^{2}\\) term has coefficient \\(+1\\), so use \\(-(4-x^{2})=-4+x^{2}\\) and add the constant needed: \\(2-(-4)=6\\).",
-              "work": "\\(2+x^{2}=-\\left(4-x^{2}\\right)+6\\)"
+              "explain": "Write the top using the bottom.",
+              "work": "\\(2+x^2=-(4-x^2)+6\\)"
             },
             {
-              "explain": "Check: \\(-(4-x^{2})+6=-4+x^{2}+6=2+x^{2}\\) ✓.",
-              "work": ""
+              "explain": "Check this by expanding for this question.",
+              "work": "\\(-4+x^2+6=2+x^2\\)"
             },
             {
-              "explain": "Divide each part by \\(4-x^{2}\\).",
-              "work": "\\(f(x)=\\dfrac{-(4-x^{2})}{4-x^{2}}+\\dfrac{6}{4-x^{2}}=-1+\\dfrac{6}{4-x^{2}}\\)"
+              "explain": "Substitute it into the fraction for this question.",
+              "work": "\\(\\dfrac{-(4-x^2)+6}{4-x^2}\\)"
+            },
+            {
+              "explain": "Split into two fractions for this question.",
+              "work": "\\(\\dfrac{-(4-x^2)}{4-x^2}+\\dfrac6{4-x^2}\\)"
+            },
+            {
+              "explain": "Cancel the first fraction for this question.",
+              "work": "\\(-1+\\dfrac6{4-x^2}\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -10449,31 +10453,31 @@
           "hint": "Use \\(f(x)=-1+\\dfrac{6}{4-x^{2}}\\) and split \\(\\dfrac{6}{4-x^{2}}\\) into partial fractions. The graph is symmetric about the \\(y\\)-axis (even function), so area \\(=2\\int_{0}^{1}f(x)\\,dx\\).",
           "steps": [
             {
-              "explain": "\\(f(x)\\) is even (only \\(x^{2}\\) appears) and positive on \\([-1,1]\\), so double the area on \\([0,1]\\).",
-              "work": "\\(A=\\int_{-1}^{1}f(x)\\,dx=2\\int_{0}^{1}\\left(-1+\\dfrac{6}{4-x^{2}}\\right)dx\\)"
+              "explain": "The function is even, so double the area on the right half.",
+              "work": "\\(A=2\\int_0^1\\left(-1+\\dfrac6{4-x^2}\\right)dx\\)"
             },
             {
-              "explain": "Partial fractions: \\(\\dfrac{6}{(2-x)(2+x)}=\\dfrac{A}{2-x}+\\dfrac{B}{2+x}\\), \\(6=A(2+x)+B(2-x)\\). At \\(x=2\\): \\(6=4A\\), \\(A=\\dfrac{3}{2}\\). At \\(x=-2\\): \\(6=4B\\), \\(B=\\dfrac{3}{2}\\).",
-              "work": "\\(\\dfrac{6}{4-x^{2}}=\\dfrac{3}{2}\\cdot\\dfrac{1}{2-x}+\\dfrac{3}{2}\\cdot\\dfrac{1}{2+x}\\)"
+              "explain": "Split the fraction into partial fractions.",
+              "work": "\\(\\dfrac6{4-x^2}=\\dfrac{3/2}{2-x}+\\dfrac{3/2}{2+x}\\)"
             },
             {
-              "explain": "Integrate: \\(\\int\\dfrac{dx}{2-x}=-\\ln(2-x)\\) and \\(\\int\\dfrac{dx}{2+x}=\\ln(2+x)\\).",
-              "work": "\\(A=2\\left[-x-\\dfrac{3}{2}\\ln(2-x)+\\dfrac{3}{2}\\ln(2+x)\\right]_{0}^{1}=\\left[-2x+3\\ln\\dfrac{2+x}{2-x}\\right]_{0}^{1}\\)"
+              "explain": "Integrate each term for this question.",
+              "work": "\\(\\left[-x-\\dfrac32\\ln(2-x)+\\dfrac32\\ln(2+x)\\right]_0^1\\)"
             },
             {
-              "explain": "Substitute the limits: at \\(x=1\\): \\(-2+3\\ln3\\). At \\(x=0\\): \\(0+3\\ln1=0\\).",
-              "work": "\\(A=(-2+3\\ln3)-0=3\\ln3-2\\)"
+              "explain": "Multiply by two for this question.",
+              "work": "\\(\\left[-2x+3\\ln\\dfrac{2+x}{2-x}\\right]_0^1\\)"
             },
             {
-              "explain": "Sanity check: \\(3\\ln3-2\\approx1.30\\). \\(f(0)=0.5\\) and \\(f(\\pm1)=1\\), so the average height is about 0.65 over a width of 2 ✓.",
-              "work": ""
+              "explain": "Substitute the limits for this question.",
+              "work": "\\(-2+3\\ln3\\)"
+            },
+            {
+              "explain": "Write the exact area for this question.",
+              "work": "\\(3\\ln3-2\\)"
             },
             {
               "explain": "Why not the others: B forgets the \\(\\dfrac{3}{2}\\) in the partial fractions (coefficients 3 not \\(\\dfrac{3}{2}\\), then doubled); C and D lose the \\(-2x\\) term or the factor 3.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -15303,23 +15307,27 @@
           "hint": "Complete the square under the root so that it has the form \\(a^{2}-(x-h)^{2}\\). Then use \\(\\displaystyle\\int\\dfrac{dx}{\\sqrt{a^{2}-u^{2}}}=\\sin^{-1}\\dfrac{u}{a}+C\\).",
           "steps": [
             {
-              "explain": "Complete the square: \\(6+4x-x^{2}=-\\left(x^{2}-4x\\right)+6=-\\left(x^{2}-4x+4\\right)+4+6\\).",
-              "work": "\\(6+4x-x^{2}=10-(x-2)^{2}\\)"
+              "explain": "Complete the square inside the root.",
+              "work": "\\(6+4x-x^2=10-(x-2)^2\\)"
             },
             {
-              "explain": "Rewrite the integral. Now it has the form \\(\\sqrt{a^{2}-u^{2}}\\) with \\(a=\\sqrt{10}\\) and \\(u=x-2\\) (so \\(du=dx\\)).",
-              "work": "\\(\\int\\dfrac{dx}{\\sqrt{\\left(\\sqrt{10}\\right)^{2}-(x-2)^{2}}}\\)"
+              "explain": "Write the constant as a square.",
+              "work": "\\((\\sqrt{10})^2-(x-2)^2\\)"
             },
             {
-              "explain": "Apply the standard integral.",
-              "work": "\\(=\\sin^{-1}\\dfrac{x-2}{\\sqrt{10}}+C\\)"
+              "explain": "Use the inverse sine integral for this question.",
+              "work": "\\(\\int\\dfrac{du}{\\sqrt{a^2-u^2}}=\\sin^{-1}\\dfrac ua\\)"
+            },
+            {
+              "explain": "Identify the parts for this question.",
+              "work": "\\(u=x-2,\\ a=\\sqrt{10}\\)"
+            },
+            {
+              "explain": "Substitute these into the formula for this question.",
+              "work": "\\(\\sin^{-1}\\dfrac{x-2}{\\sqrt{10}}+C\\)"
             },
             {
               "explain": "Why not the others: B divides by 10 (it should be \\(a=\\sqrt{10}\\), not \\(a^{2}\\)); C has \\(x+2\\) (the centre of the square is \\(x-2\\)); D uses \\(\\tan^{-1}\\), which belongs to \\(\\dfrac{1}{a^{2}+u^{2}}\\), not to a square root.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -15353,31 +15361,27 @@
           "hint": "Use the partial fractions from (i): \\(\\dfrac{3}{2-x}+\\dfrac{3x+2}{x^{2}+2}\\). Split \\(\\dfrac{3x+2}{x^{2}+2}\\) into a \\(\\ln\\) part (numerator \\(\\propto\\) derivative of the denominator) and a \\(\\tan^{-1}\\) part.",
           "steps": [
             {
-              "explain": "Replace the integrand by its partial fractions (\\(A=3,B=3,C=2\\)) and split the second fraction in two.",
-              "work": "\\(\\int\\left[\\dfrac{3}{2-x}+\\dfrac{3x}{x^{2}+2}+\\dfrac{2}{x^{2}+2}\\right]dx\\)"
+              "explain": "Use the partial fractions from the previous part.",
+              "work": "\\(\\int\\left(\\dfrac3{2-x}+\\dfrac{3x}{x^2+2}+\\dfrac2{x^2+2}\\right)dx\\)"
             },
             {
-              "explain": "First term: \\(\\int\\dfrac{3}{2-x}dx=-3\\ln|2-x|\\) (the derivative of \\(2-x\\) is \\(-1\\), so a minus appears).",
-              "work": "\\(\\int\\dfrac{3}{2-x}dx=-3\\ln|2-x|\\)"
+              "explain": "The first term gives a logarithm with a negative sign.",
+              "work": "\\(-3\\ln|2-x|\\)"
             },
             {
-              "explain": "Second term: the derivative of \\(x^{2}+2\\) is \\(2x\\), so \\(\\dfrac{3x}{x^{2}+2}=\\dfrac{3}{2}\\cdot\\dfrac{2x}{x^{2}+2}\\).",
-              "work": "\\(\\int\\dfrac{3x}{x^{2}+2}dx=\\dfrac{3}{2}\\ln\\left(x^{2}+2\\right)\\)"
+              "explain": "The second term gives a logarithm.",
+              "work": "\\(\\dfrac32\\ln(x^2+2)\\)"
             },
             {
-              "explain": "Third term: \\(\\displaystyle\\int\\dfrac{dx}{x^{2}+a^{2}}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{x}{a}\\) with \\(a=\\sqrt2\\).",
-              "work": "\\(\\int\\dfrac{2}{x^{2}+2}dx=\\dfrac{2}{\\sqrt2}\\tan^{-1}\\dfrac{x}{\\sqrt2}=\\sqrt2\\tan^{-1}\\dfrac{x}{\\sqrt2}\\)"
+              "explain": "The third term is an inverse tangent.",
+              "work": "\\(\\sqrt2\\tan^{-1}\\dfrac x{\\sqrt2}\\)"
             },
             {
-              "explain": "Add the three results.",
-              "work": "\\(-3\\ln|2-x|+\\dfrac{3}{2}\\ln\\left(x^{2}+2\\right)+\\sqrt2\\tan^{-1}\\dfrac{x}{\\sqrt2}+C\\)"
+              "explain": "Combine all the terms with a constant.",
+              "work": "\\(-3\\ln|2-x|+\\dfrac32\\ln(x^2+2)+\\sqrt2\\tan^{-1}\\dfrac x{\\sqrt2}+C\\)"
             },
             {
               "explain": "Why not the others: B misses the minus from \\(\\dfrac{d}{dx}(2-x)=-1\\); C forgets the \\(\\dfrac{1}{2}\\) (\\(\\dfrac{3x}{x^{2}+2}\\) gives \\(\\dfrac{3}{2}\\ln\\), not \\(3\\ln\\)); D forgets the \\(\\dfrac1{\\sqrt2}\\) in the \\(\\tan^{-1}\\) rule.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -22461,35 +22465,27 @@
           "hint": "An ODD power of \\(\\sin x\\): split off one \\(\\sin x\\), write the rest using \\(\\sin^{2}x=1-\\cos^{2}x\\), then substitute \\(u=\\cos x\\) (so \\(du=-\\sin x\\,dx\\)).",
           "steps": [
             {
-              "explain": "Split \\(\\sin^{3}x=\\sin^{2}x\\cdot\\sin x\\) and replace \\(\\sin^{2}x\\) by \\(1-\\cos^{2}x\\).",
-              "work": "\\(\\int\\sin^{3}x\\cos^{2}x\\,dx=\\int\\left(1-\\cos^{2}x\\right)\\cos^{2}x\\,\\sin x\\,dx\\)"
+              "explain": "Split off one sine and use the identity for the rest.",
+              "work": "\\(\\sin^2x=1-\\cos^2x\\)"
             },
             {
-              "explain": "Substitute \\(u=\\cos x\\), so \\(du=-\\sin x\\,dx\\), i.e. \\(\\sin x\\,dx=-du\\).",
-              "work": "\\(=-\\int\\left(1-u^{2}\\right)u^{2}\\,du\\)"
+              "explain": "Rewrite the integral for this question.",
+              "work": "\\(\\int(1-\\cos^2x)\\cos^2x\\sin x\\,dx\\)"
             },
             {
-              "explain": "Expand and remove the minus sign by swapping the order of the terms.",
-              "work": "\\(=\\int\\left(u^{4}-u^{2}\\right)du\\)"
+              "explain": "Let cosine be the new variable.",
+              "work": "\\(u=\\cos x,\\ du=-\\sin x\\,dx\\)"
             },
             {
-              "explain": "Integrate each power: \\(\\int u^{n}du=\\dfrac{u^{n+1}}{n+1}\\).",
-              "work": "\\(=\\dfrac{u^{5}}{5}-\\dfrac{u^{3}}{3}+C\\)"
+              "explain": "Rewrite in terms of the new variable.",
+              "work": "\\(\\int(u^4-u^2)\\,du\\)"
             },
             {
-              "explain": "Substitute back \\(u=\\cos x\\).",
-              "work": "\\(=\\dfrac{\\cos^{5}x}{5}-\\dfrac{\\cos^{3}x}{3}+C\\)"
-            },
-            {
-              "explain": "Check by differentiating: \\(\\dfrac{d}{dx}\\left(\\dfrac{\\cos^{5}x}{5}-\\dfrac{\\cos^{3}x}{3}\\right)=-\\cos^{4}x\\sin x+\\cos^{2}x\\sin x=\\sin x\\cos^{2}x\\left(1-\\cos^{2}x\\right)=\\sin^{3}x\\cos^{2}x\\) ✓.",
-              "work": ""
+              "explain": "Integrate and return to cosine for this question.",
+              "work": "\\(\\dfrac{\\cos^5x}5-\\dfrac{\\cos^3x}3+C\\)"
             },
             {
               "explain": "Why not the others: B has the opposite sign; C has a wrong sign on the \\(\\cos^{3}x\\) term; D integrates each factor separately, which is never allowed for a product.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -26521,24 +26517,24 @@
           "hint": "\\(\\tan^{-1}x\\) is hard to integrate but easy to differentiate (\\(\\dfrac{1}{1+x^{2}}\\)), so let \\(u=\\tan^{-1}x\\) and \\(v'=x^{n}\\). Do NOT forget to divide by \\(n+1\\) when integrating \\(x^{n}\\).",
           "steps": [
             {
-              "explain": "Choose the parts: \\(u=\\tan^{-1}x\\Rightarrow u'=\\dfrac1{1+x^{2}}\\); \\(v'=x^{n}\\Rightarrow v=\\dfrac{x^{n+1}}{n+1}\\).",
-              "work": "\\(u=\\tan^{-1}x,\\ u'=\\dfrac1{1+x^{2}},\\ v'=x^{n},\\ v=\\dfrac{x^{n+1}}{n+1}\\)"
+              "explain": "Choose the parts for integration by parts.",
+              "work": "\\(u=\\tan^{-1}x,\\quad v'=x^n\\)"
             },
             {
-              "explain": "Apply \\(\\int u\\,v'\\,dx=\\left[uv\\right]-\\int v\\,u'\\,dx\\) between 0 and 1.",
-              "work": "\\(I_{n}=\\left[\\dfrac{x^{n+1}}{n+1}\\tan^{-1}x\\right]_{0}^{1}-\\int_{0}^{1}\\dfrac{x^{n+1}}{n+1}\\cdot\\dfrac{1}{1+x^{2}}\\,dx\\)"
+              "explain": "Differentiate and integrate the parts for this question.",
+              "work": "\\(u'=\\dfrac1{1+x^2},\\ v=\\dfrac{x^{n+1}}{n+1}\\)"
             },
             {
-              "explain": "Evaluate the boundary term: at \\(x=1\\), \\(\\tan^{-1}1=\\dfrac\\pi4\\); at \\(x=0\\) it is 0 (\\(\\tan^{-1}0=0\\)).",
-              "work": "\\(\\left[\\dfrac{x^{n+1}}{n+1}\\tan^{-1}x\\right]_{0}^{1}=\\dfrac{1}{n+1}\\cdot\\dfrac\\pi4-0=\\dfrac{\\pi}{4(n+1)}\\)"
+              "explain": "Apply the parts formula with the limits.",
+              "work": "\\(I_n=\\left[\\dfrac{x^{n+1}}{n+1}\\tan^{-1}x\\right]_0^1-\\int_0^1\\dfrac{x^{n+1}}{(n+1)(1+x^2)}dx\\)"
             },
             {
-              "explain": "Substitute and take out the constant factor \\(\\dfrac{1}{n+1}\\) from the integral.",
-              "work": "\\(I_{n}=\\dfrac{\\pi}{4(n+1)}-\\dfrac{1}{n+1}\\int_{0}^{1}\\dfrac{x^{n+1}}{1+x^{2}}\\,dx\\)"
+              "explain": "Evaluate the bracket at the limits.",
+              "work": "\\(\\dfrac\\pi{4(n+1)}\\)"
             },
             {
-              "explain": "Multiply both sides by \\((n+1)\\).",
-              "work": "\\((n+1)I_{n}=\\dfrac\\pi4-\\int_{0}^{1}\\dfrac{x^{n+1}}{1+x^{2}}\\,dx\\)"
+              "explain": "Multiply through by \\(n+1\\) for this question.",
+              "work": "\\((n+1)I_n=\\dfrac\\pi4-\\int_0^1\\dfrac{x^{n+1}}{1+x^2}dx\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -26571,31 +26567,27 @@
           "hint": "Put \\(n=0\\) in the formula. The remaining integral \\(\\int\\dfrac{x}{1+x^{2}}dx\\) has numerator \\(=\\dfrac{1}{2}\\) of the derivative of the denominator, so it is \\(\\dfrac{1}{2}\\ln\\left(1+x^{2}\\right)\\).",
           "steps": [
             {
-              "explain": "Let \\(n=0\\): \\((0+1)I_{0}=I_{0}\\).",
-              "work": "\\(I_{0}=\\dfrac\\pi4-\\int_{0}^{1}\\dfrac{x}{1+x^{2}}\\,dx\\)"
+              "explain": "Put \\(n=0\\) into the formula for this question.",
+              "work": "\\(I_0=\\dfrac\\pi4-\\int_0^1\\dfrac x{1+x^2}dx\\)"
             },
             {
-              "explain": "The derivative of \\(1+x^{2}\\) is \\(2x\\), so \\(\\dfrac{x}{1+x^{2}}=\\dfrac{1}{2}\\cdot\\dfrac{2x}{1+x^{2}}\\).",
-              "work": "\\(\\int\\dfrac{x}{1+x^{2}}dx=\\dfrac{1}{2}\\ln\\left(1+x^{2}\\right)\\)"
+              "explain": "The integrand is half the derivative of the bottom over the bottom.",
+              "work": "\\(\\int\\dfrac x{1+x^2}dx=\\dfrac12\\ln(1+x^2)\\)"
             },
             {
-              "explain": "Evaluate between 0 and 1: \\(\\ln2\\) at the top and \\(\\ln1=0\\) at the bottom.",
-              "work": "\\(\\int_{0}^{1}\\dfrac{x}{1+x^{2}}dx=\\dfrac{1}{2}\\ln2-\\dfrac{1}{2}\\ln1=\\dfrac{1}{2}\\ln2\\)"
+              "explain": "Substitute the upper limit for this question.",
+              "work": "\\(\\dfrac12\\ln2\\)"
             },
             {
-              "explain": "Substitute.",
-              "work": "\\(I_{0}=\\dfrac\\pi4-\\dfrac{1}{2}\\ln2\\)"
+              "explain": "The lower limit gives zero for this question.",
+              "work": "\\(\\dfrac12\\ln1=0\\)"
             },
             {
-              "explain": "Numerical check: \\(\\dfrac\\pi4-\\dfrac{1}{2}\\ln2\\approx0.7854-0.3466=0.4388\\), and \\(\\displaystyle\\int_{0}^{1}\\tan^{-1}x\\,dx\\approx0.4388\\) ✓.",
-              "work": ""
+              "explain": "Subtract to get the answer for this question.",
+              "work": "\\(I_0=\\dfrac\\pi4-\\dfrac12\\ln2\\)"
             },
             {
               "explain": "Why not the others: B forgets the \\(\\dfrac{1}{2}\\) in \\(\\dfrac{1}{2}\\ln(1+x^{2})\\); C has the wrong sign; D is the negative of the right answer.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -26629,31 +26621,31 @@
           "hint": "Write the formula a second time with \\(n\\) replaced by \\(n+2\\), then ADD the two equations. The two integrals combine because \\(x^{n+1}+x^{n+3}=x^{n+1}\\left(1+x^{2}\\right)\\), which cancels the denominator \\(1+x^{2}\\).",
           "steps": [
             {
-              "explain": "Original formula (A).",
-              "work": "\\((n+1)I_{n}=\\dfrac\\pi4-\\int_{0}^{1}\\dfrac{x^{n+1}}{1+x^{2}}dx\\)"
+              "explain": "Write the formula for \\(n\\) for this question.",
+              "work": "\\((n+1)I_n=\\dfrac\\pi4-\\int_0^1\\dfrac{x^{n+1}}{1+x^2}dx\\)"
             },
             {
-              "explain": "Replace \\(n\\) by \\(n+2\\) everywhere: \\(n+1\\to n+3\\) and \\(n+1\\) in the power \\(\\to n+3\\).",
-              "work": "\\((n+3)I_{n+2}=\\dfrac\\pi4-\\int_{0}^{1}\\dfrac{x^{n+3}}{1+x^{2}}dx\\)"
+              "explain": "Replace \\(n\\) with \\(n+2\\) for this question.",
+              "work": "\\((n+3)I_{n+2}=\\dfrac\\pi4-\\int_0^1\\dfrac{x^{n+3}}{1+x^2}dx\\)"
             },
             {
-              "explain": "Add the two equations. The \\(\\dfrac\\pi4\\) terms give \\(\\dfrac\\pi2\\) and the two integrals combine over the common denominator.",
-              "work": "\\((n+1)I_{n}+(n+3)I_{n+2}=\\dfrac\\pi2-\\int_{0}^{1}\\dfrac{x^{n+1}+x^{n+3}}{1+x^{2}}dx\\)"
+              "explain": "Add the two equations for this question.",
+              "work": "\\(\\dfrac\\pi2-\\int_0^1\\dfrac{x^{n+1}+x^{n+3}}{1+x^2}dx\\)"
             },
             {
-              "explain": "Factor the numerator: \\(x^{n+1}+x^{n+3}=x^{n+1}\\left(1+x^{2}\\right)\\), so the fraction simplifies to \\(x^{n+1}\\).",
-              "work": "\\(\\dfrac{x^{n+1}\\left(1+x^{2}\\right)}{1+x^{2}}=x^{n+1}\\)"
+              "explain": "Factor the top so it cancels with the bottom.",
+              "work": "\\(\\dfrac{x^{n+1}(1+x^2)}{1+x^2}=x^{n+1}\\)"
             },
             {
-              "explain": "Integrate: \\(\\int_{0}^{1}x^{n+1}dx=\\left[\\dfrac{x^{n+2}}{n+2}\\right]_{0}^{1}=\\dfrac{1}{n+2}\\).",
-              "work": "\\((n+3)I_{n+2}+(n+1)I_{n}=\\dfrac\\pi2-\\dfrac{1}{n+2}\\)"
+              "explain": "Integrate the simple power for this question.",
+              "work": "\\(\\int_0^1x^{n+1}dx=\\dfrac1{n+2}\\)"
+            },
+            {
+              "explain": "So the required identity follows for this question.",
+              "work": "\\((n+3)I_{n+2}+(n+1)I_n=\\dfrac\\pi2-\\dfrac1{n+2}\\ \\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B integrates \\(x^{n+1}\\) to \\(\\dfrac{1}{n+1}\\) (the power rule gives \\(\\dfrac{x^{n+2}}{n+2}\\)); C subtracts instead of adding; D keeps \\(\\dfrac\\pi4\\) (it is \\(\\dfrac\\pi4+\\dfrac\\pi4=\\dfrac\\pi2\\)).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -26687,35 +26679,27 @@
           "hint": "Use the recurrence twice: first with \\(n=0\\) to get \\(I_{2}\\) from \\(I_{0}\\); then with \\(n=2\\) to get \\(I_{4}\\) from \\(I_{2}\\).",
           "steps": [
             {
-              "explain": "Put \\(n=0\\): \\(3I_{2}+I_{0}=\\dfrac\\pi2-\\dfrac{1}{2}\\).",
-              "work": "\\(3I_{2}+I_{0}=\\dfrac\\pi2-\\dfrac{1}{2}\\)"
+              "explain": "Use the identity with \\(n=0\\) for this question.",
+              "work": "\\(3I_2+I_0=\\dfrac\\pi2-\\dfrac12\\)"
             },
             {
-              "explain": "Substitute \\(I_{0}=\\dfrac\\pi4-\\dfrac{1}{2}\\ln2\\) and solve for \\(I_{2}\\).",
-              "work": "\\(3I_{2}=\\dfrac\\pi2-\\dfrac{1}{2}-\\dfrac\\pi4+\\dfrac{1}{2}\\ln2=\\dfrac\\pi4-\\dfrac{1}{2}+\\dfrac{1}{2}\\ln2\\)"
+              "explain": "Substitute the value of the first integral.",
+              "work": "\\(3I_2=\\dfrac\\pi4-\\dfrac12+\\dfrac12\\ln2\\)"
             },
             {
-              "explain": "Put \\(n=2\\): \\((2+3)I_{4}+(2+1)I_{2}=\\dfrac\\pi2-\\dfrac{1}{4}\\). Note \\(3I_{2}\\) appears here and we already know it.",
-              "work": "\\(5I_{4}+3I_{2}=\\dfrac\\pi2-\\dfrac{1}{4}\\)"
+              "explain": "Use the identity with \\(n=2\\) for this question.",
+              "work": "\\(5I_4+3I_2=\\dfrac\\pi2-\\dfrac14\\)"
             },
             {
-              "explain": "Substitute \\(3I_{2}=\\dfrac\\pi4-\\dfrac{1}{2}+\\dfrac{1}{2}\\ln2\\).",
-              "work": "\\(5I_{4}=\\dfrac\\pi2-\\dfrac{1}{4}-\\left(\\dfrac\\pi4-\\dfrac{1}{2}+\\dfrac{1}{2}\\ln2\\right)=\\dfrac\\pi4+\\dfrac{1}{4}-\\dfrac{1}{2}\\ln2\\)"
+              "explain": "Substitute the value found above for this question.",
+              "work": "\\(5I_4=\\dfrac\\pi4+\\dfrac14-\\dfrac12\\ln2\\)"
             },
             {
-              "explain": "Divide by 5. Write over a common denominator of 4: \\(\\dfrac\\pi4+\\dfrac{1}{4}-\\dfrac{1}{2}\\ln2=\\dfrac{\\pi+1-2\\ln2}{4}\\).",
-              "work": "\\(I_{4}=\\dfrac{\\pi+1-2\\ln2}{20}\\)"
-            },
-            {
-              "explain": "Numerical check: \\(\\dfrac{3.1416+1-1.3863}{20}=0.1378\\), which matches \\(\\displaystyle\\int_{0}^{1}x^{4}\\tan^{-1}x\\,dx\\approx0.1378\\) ✓.",
-              "work": ""
+              "explain": "Divide by five and combine for this question.",
+              "work": "\\(I_4=\\dfrac{\\pi+1-2\\ln2}{20}\\)"
             },
             {
               "explain": "Why not the others: B forgets the 2 in \\(2\\ln2\\); C has the wrong signs; D divides by 5 instead of 20 (you must divide the \\(\\dfrac{1}{4}\\) form by 5).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],

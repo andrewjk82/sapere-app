@@ -26,42 +26,34 @@
           "hint": "The knot is in EQUILIBRIUM, so the forces balance in each direction. Resolve every force into a horizontal and a vertical part using the angle measured FROM THE VERTICAL: horizontal \\(=\\text{force}\\times\\sin\\), vertical \\(=\\text{force}\\times\\cos\\).",
           "steps": [
             {
-              "explain": "Mark the forces at the knot: \\(T\\) up-left at \\(45^{\\circ}\\) to the vertical, the rope tension 120 N down-right at \\(30^{\\circ}\\) to the vertical, and \\(F\\) vertically up. The angles are from the vertical, so horizontal parts use \\(\\sin\\) and vertical parts use \\(\\cos\\).",
-              "work": "\\(\\text{horizontal}=\\text{force}\\times\\sin\\theta,\\quad\\text{vertical}=\\text{force}\\times\\cos\\theta\\)"
+              "explain": "Resolve each force into horizontal and vertical parts.",
+              "work": "\\(\\text{horizontal}=F\\sin\\theta,\\ \\text{vertical}=F\\cos\\theta\\)"
             },
             {
-              "explain": "Resolve HORIZONTALLY (left = right since the knot is at rest). \\(T\\) pulls left by \\(T\\sin45^{\\circ}\\); the rope pulls right by \\(120\\sin30^{\\circ}\\). \\(F\\) has no horizontal part.",
-              "work": "\\(T\\sin45^{\\circ}=120\\sin30^{\\circ}\\)"
+              "explain": "The angles are measured from the vertical.",
+              "work": "\\(T\\text{ at }45^\\circ,\\ \\text{rope at }30^\\circ\\)"
             },
             {
-              "explain": "Substitute \\(\\sin45^{\\circ}=\\dfrac{1}{\\sqrt2}\\) and \\(\\sin30^{\\circ}=\\dfrac{1}{2}\\), then solve for \\(T\\).",
-              "work": "\\(\\dfrac{T}{\\sqrt2}=60\\ \\Rightarrow\\ T=60\\sqrt2\\)"
+              "explain": "Balance the horizontal forces for this question.",
+              "work": "\\(T\\sin45^\\circ=120\\sin30^\\circ\\)"
             },
             {
-              "explain": "Resolve VERTICALLY (up = down). Upward: \\(F\\) and \\(T\\cos45^{\\circ}\\). Downward: \\(120\\cos30^{\\circ}\\).",
-              "work": "\\(F+T\\cos45^{\\circ}=120\\cos30^{\\circ}\\)"
+              "explain": "Solve for the tension for this question.",
+              "work": "\\(T=60\\sqrt2\\)"
             },
             {
-              "explain": "Substitute \\(T=60\\sqrt2\\), \\(\\cos45^{\\circ}=\\dfrac{1}{\\sqrt2}\\) and \\(\\cos30^{\\circ}=\\dfrac{\\sqrt3}{2}\\): \\(T\\cos45^{\\circ}=60\\sqrt2\\cdot\\dfrac{1}{\\sqrt2}=60\\).",
-              "work": "\\(F+60=120\\cdot\\dfrac{\\sqrt3}{2}=60\\sqrt3\\)"
+              "explain": "Balance the vertical forces for this question.",
+              "work": "\\(F+T\\cos45^\\circ=120\\cos30^\\circ\\)"
             },
             {
-              "explain": "Solve for \\(F\\).",
-              "work": "\\(F=60\\sqrt3-60\\quad(\\approx44\\ \\text{N})\\)",
+              "explain": "Solve for the force in the pole.",
+              "work": "\\(F=60\\sqrt3-60\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 330\" width=\"100%\" height=\"auto\" style=\"max-width:420px;display:block;margin:0 auto\"><line x1=\"20.0\" y1=\"140.0\" x2=\"400.0\" y2=\"140.0\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"20.0\" x2=\"210.0\" y2=\"320.0\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"140.0\" x2=\"123.0\" y2=\"53.0\" stroke=\"#047857\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"123.0\" y1=\"53.0\" x2=\"125.6\" y2=\"62.7\" stroke=\"#047857\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"123.0\" y1=\"53.0\" x2=\"132.7\" y2=\"55.6\" stroke=\"#047857\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><text x=\"117.0\" y=\"47.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">T = 60√2</text><line x1=\"123.0\" y1=\"53.0\" x2=\"123.0\" y2=\"140.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"123.0\" y1=\"53.0\" x2=\"210.0\" y2=\"53.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"210.0\" y1=\"140.0\" x2=\"123.0\" y2=\"140.0\" stroke=\"#7c3aed\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"160.5\" y=\"158.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#7c3aed\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">T sin 45° = 60</text><line x1=\"218.0\" y1=\"140.0\" x2=\"218.0\" y2=\"53.0\" stroke=\"#d97706\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"226.0\" y=\"100.5\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">T cos 45° = 60</text><line x1=\"210.0\" y1=\"140.0\" x2=\"297.0\" y2=\"290.7\" stroke=\"#dc2626\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"297.0\" y1=\"290.7\" x2=\"297.0\" y2=\"280.7\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"297.0\" y1=\"290.7\" x2=\"288.3\" y2=\"285.7\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><text x=\"305.0\" y=\"294.7\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">120 N</text><line x1=\"297.0\" y1=\"140.0\" x2=\"297.0\" y2=\"290.7\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"210.0\" y1=\"290.7\" x2=\"297.0\" y2=\"290.7\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"210.0\" y1=\"140.0\" x2=\"297.0\" y2=\"140.0\" stroke=\"#7c3aed\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"288.0\" y=\"132.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#7c3aed\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">120 sin 30° = 60</text><line x1=\"210.0\" y1=\"142.0\" x2=\"210.0\" y2=\"290.7\" stroke=\"#d97706\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"202.0\" y=\"230.7\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">120 cos 30°</text><text x=\"202.0\" y=\"244.7\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">= 60√3</text><line x1=\"202.0\" y1=\"140.0\" x2=\"202.0\" y2=\"76.3\" stroke=\"#047857\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"202.0\" y1=\"76.3\" x2=\"197.0\" y2=\"85.0\" stroke=\"#047857\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"202.0\" y1=\"76.3\" x2=\"207.0\" y2=\"85.0\" stroke=\"#047857\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><text x=\"196.0\" y=\"72.3\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">F</text><circle cx=\"210.0\" cy=\"140.0\" r=\"4.5\" fill=\"#1e293b\"/></svg>"
               }
             },
             {
-              "explain": "The diagram shows all the components: the PURPLE horizontal parts (60 N each) balance, and the ORANGE vertical parts together with \\(F\\) balance.",
-              "work": ""
-            },
-            {
               "explain": "Why not the others: B has \\(+60\\) (the \\(T\\cos45^{\\circ}\\) was added to the wrong side); C uses \\(T=60\\) (forgot to divide by \\(\\sin45^{\\circ}\\)); D swaps the two answers.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -2745,27 +2737,27 @@
           "hint": "Acceleration in terms of \\(x\\): \\(a=v\\dfrac{dv}{dx}\\). Substitute the given \\(\\dfrac{dv}{dx}\\) and see whether the result depends on \\(v\\) or \\(x\\). Then use the SIGN of \\(a\\) to decide whether \\(v\\) increases or decreases.",
           "steps": [
             {
-              "explain": "Use \\(a=v\\dfrac{dv}{dx}\\) (this is the rate of change of velocity with time, since \\(\\dfrac{dv}{dt}=\\dfrac{dv}{dx}\\cdot\\dfrac{dx}{dt}\\)).",
-              "work": "\\(a=\\dfrac{dv}{dt}=v\\dfrac{dv}{dx}\\)"
+              "explain": "Write the acceleration using velocity and position.",
+              "work": "\\(a=v\\dfrac{dv}{dx}\\)"
             },
             {
-              "explain": "Substitute \\(\\dfrac{dv}{dx}=\\dfrac{1}{2v}\\): the \\(v\\) cancels.",
-              "work": "\\(a=v\\cdot\\dfrac{1}{2v}=\\dfrac{1}{2}\\)"
+              "explain": "Substitute the given derivative for this question.",
+              "work": "\\(a=v\\times\\dfrac{1}{2v}\\)"
             },
             {
-              "explain": "The acceleration is the constant \\(\\dfrac{1}{2}\\ \\text{ms}^{-2}\\), so it is CONSTANT (not increasing).",
-              "work": "\\(a=\\dfrac{1}{2}>0\\)"
+              "explain": "The velocities cancel to a constant.",
+              "work": "\\(a=\\dfrac12\\)"
             },
             {
-              "explain": "Positive acceleration means \\(\\dfrac{dv}{dt}>0\\): the velocity is always INCREASING, whichever way the particle moves.",
-              "work": "\\(\\dfrac{dv}{dt}=\\dfrac{1}{2}>0\\ \\Rightarrow\\ v\\ \\text{increases}\\)"
+              "explain": "A positive acceleration means velocity increases with time.",
+              "work": "\\(\\dfrac{dv}{dt}>0\\)"
+            },
+            {
+              "explain": "So the motion has constant acceleration and increasing velocity.",
+              "work": "\\(a=\\dfrac12\\ \\text{constant}\\)"
             },
             {
               "explain": "Why not the others: the velocity cannot be constant or decreasing because \\(a=\\dfrac{1}{2}\\ne0\\) and positive; D is wrong because the acceleration does not increase.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
               "work": ""
             }
           ],
@@ -2799,43 +2791,31 @@
           "hint": "Acceleration as a function of \\(x\\) uses \\(a=v\\dfrac{dv}{dx}\\). Separate the variables, integrate, use the initial condition to find the constant, then choose the correct sign for \\(v\\) from the given \\(v=-2\\).",
           "steps": [
             {
-              "explain": "Write \\(a=v\\dfrac{dv}{dx}\\) and equate to \\(v^{2}-3\\).",
-              "work": "\\(v\\dfrac{dv}{dx}=v^{2}-3\\)"
+              "explain": "Write the acceleration using velocity and position.",
+              "work": "\\(v\\dfrac{dv}{dx}=v^2-3\\)"
             },
             {
-              "explain": "Take the reciprocal to get \\(\\dfrac{dx}{dv}\\), then integrate with respect to \\(v\\).",
-              "work": "\\(\\dfrac{dx}{dv}=\\dfrac{v}{v^{2}-3}\\ \\Rightarrow\\ x=\\int\\dfrac{v}{v^{2}-3}\\,dv\\)"
+              "explain": "Separate the variables for this question.",
+              "work": "\\(dx=\\dfrac{v}{v^2-3}\\,dv\\)"
             },
             {
-              "explain": "The numerator is \\(\\dfrac{1}{2}\\) of the derivative of the denominator (\\(\\dfrac{d}{dv}\\left(v^{2}-3\\right)=2v\\)), so the integral is a logarithm.",
-              "work": "\\(x=\\dfrac{1}{2}\\ln\\left|v^{2}-3\\right|+C\\)"
+              "explain": "Integrate into a logarithm for this question.",
+              "work": "\\(x=\\dfrac12\\ln|v^2-3|+C\\)"
             },
             {
-              "explain": "Use \\(v=-2\\) at \\(x=1\\): \\(v^{2}-3=4-3=1\\) and \\(\\ln1=0\\).",
-              "work": "\\(1=\\dfrac{1}{2}\\ln1+C\\ \\Rightarrow\\ C=1\\)"
+              "explain": "Use the given values to find the constant.",
+              "work": "\\(1=\\dfrac12\\ln1+C\\Rightarrow C=1\\)"
             },
             {
-              "explain": "Rearrange: multiply by 2 and take the exponential.",
-              "work": "\\(2(x-1)=\\ln\\left|v^{2}-3\\right|\\ \\Rightarrow\\ \\left|v^{2}-3\\right|=e^{2(x-1)}\\)"
+              "explain": "Make the square of the velocity the subject.",
+              "work": "\\(v^2=3+e^{2(x-1)}\\)"
             },
             {
-              "explain": "At the start \\(v^{2}-3=1>0\\) and the expression \\(v^{2}-3=\\pm e^{2(x-1)}\\) can never change sign (the exponential is never zero), so the positive sign applies.",
-              "work": "\\(v^{2}=3+e^{2(x-1)}\\)"
-            },
-            {
-              "explain": "The velocity was NEGATIVE (\\(v=-2\\)) and cannot change sign (\\(v^{2}\\ge 3\\) means \\(v\\ne0\\)), so take the negative square root.",
+              "explain": "The velocity is negative at the start, so take the negative root.",
               "work": "\\(v=-\\sqrt{3+e^{2(x-1)}}\\)"
             },
             {
-              "explain": "Check: at \\(x=1\\): \\(v=-\\sqrt{3+1}=-2\\) ✓.",
-              "work": ""
-            },
-            {
               "explain": "Why not the others: B has the wrong sign; C has \\(3-e^{\\dots}\\) (wrong sign inside); D has \\(e^{x-1}\\) (the factor 2 in the exponent was lost).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -7354,27 +7334,27 @@
           "hint": "Use the SHM speed formula \\(v^{2}=n^{2}\\left(a^{2}-x^{2}\\right)\\) to find \\(n\\), then the period is \\(T=\\dfrac{2\\pi}{n}\\).",
           "steps": [
             {
-              "explain": "List the data: amplitude \\(a=4\\); at distance \\(x=2\\) the speed is \\(v=6\\).",
-              "work": "\\(a=4,\\quad x=2,\\quad v=6\\)"
+              "explain": "Use the velocity formula for simple harmonic motion.",
+              "work": "\\(v^2=n^2(a^2-x^2)\\)"
             },
             {
-              "explain": "Substitute into \\(v^{2}=n^{2}(a^{2}-x^{2})\\).",
-              "work": "\\(6^{2}=n^{2}\\left(4^{2}-2^{2}\\right)\\)"
+              "explain": "Substitute the speed, amplitude and position.",
+              "work": "\\(36=n^2(16-4)\\)"
             },
             {
-              "explain": "Simplify: \\(36=12n^{2}\\).",
-              "work": "\\(n^{2}=\\dfrac{36}{12}=3\\ \\Rightarrow\\ n=\\sqrt3\\)"
+              "explain": "Solve for the square of the constant.",
+              "work": "\\(n^2=3\\)"
             },
             {
-              "explain": "Period: \\(T=\\dfrac{2\\pi}{n}\\). Rationalise by multiplying top and bottom by \\(\\sqrt3\\).",
+              "explain": "Use the period formula for this question.",
+              "work": "\\(T=\\dfrac{2\\pi}{n}\\)"
+            },
+            {
+              "explain": "Rationalise the denominator for this question.",
               "work": "\\(T=\\dfrac{2\\pi}{\\sqrt3}=\\dfrac{2\\sqrt3\\,\\pi}{3}\\)"
             },
             {
               "explain": "Why not the others: A halves the answer; C uses \\(T=\\pi n\\) (wrong formula); D comes from an arithmetic slip in \\(n^{2}\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
               "work": ""
             }
           ],
@@ -12428,27 +12408,27 @@
           "hint": "Use \\(x=a\\cos(nt+\\alpha)\\). Starting at the extreme positive position means \\(x=a\\) at \\(t=0\\) (cosine with no phase). Get \\(n\\) from the period: \\(T=\\dfrac{2\\pi}{n}\\).",
           "steps": [
             {
-              "explain": "Amplitude \\(a=12\\) (the maximum distance from the centre), so the coefficient of the cosine is 12, not 24.",
+              "explain": "The particle starts at the positive extreme, so use a cosine.",
+              "work": "\\(x=a\\cos nt\\)"
+            },
+            {
+              "explain": "The amplitude is given for this question.",
               "work": "\\(a=12\\)"
             },
             {
-              "explain": "Initially at the extreme positive position: \\(x(0)=12\\). A cosine starts at its maximum, so no phase shift is needed.",
-              "work": "\\(x=12\\cos(nt)\\ \\Rightarrow\\ x(0)=12\\cos0=12\\ \\checkmark\\)"
+              "explain": "It returns to its start after one period.",
+              "work": "\\(T=3\\)"
             },
             {
-              "explain": "Period: it returns to the start every 3 seconds, so \\(T=3\\).",
-              "work": "\\(T=\\dfrac{2\\pi}{n}=3\\ \\Rightarrow\\ n=\\dfrac{2\\pi}{3}\\)"
+              "explain": "Use the period formula to find the constant.",
+              "work": "\\(n=\\dfrac{2\\pi}{3}\\)"
             },
             {
-              "explain": "Combine.",
+              "explain": "Write the displacement equation for this question.",
               "work": "\\(x=12\\cos\\dfrac{2\\pi t}{3}\\)"
             },
             {
               "explain": "Why not the others: B and D have amplitude 24 (double); C and D use \\(n=3\\), which is the PERIOD, not \\(\\dfrac{2\\pi}{T}\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
