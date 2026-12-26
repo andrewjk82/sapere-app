@@ -6319,20 +6319,28 @@
           "hint": "Assume x² − 4y = 2 and show x must be even; then reach a non-integer.",
           "steps": [
             {
-              "explain": "Use proof by contradiction: assume the opposite of what is to be proved.",
-              "work": "\\(\\text{Suppose }\\exists\\,x,y\\in\\mathbb Z\\text{ such that }x^2-4y=2\\)"
+              "explain": "Assume the opposite, that integers satisfy the equation exactly.",
+              "work": "\\(x^{2}-4y=2,\\quad x,y\\in\\mathbb{Z}\\)"
             },
             {
-              "explain": "Rearrange to see that \\(x^2\\) is even.",
-              "work": "\\(x^2=4y+2=2(2y+1)\\ \\Rightarrow\\ x^2\\text{ is even}\\ \\Rightarrow\\ x\\text{ is even}\\)"
+              "explain": "Rearrange to show that the square is an even number.",
+              "work": "\\(x^{2}=4y+2=2(2y+1)\\)"
             },
             {
-              "explain": "(If \\(x\\) were odd, \\(x^2\\) would be odd.) So write \\(x=2c\\) for some integer \\(c\\) and substitute.",
-              "work": "\\((2c)^2-4y=2\\ \\Rightarrow\\ 4c^2-4y=2\\ \\Rightarrow\\ c^2-y=\\frac12\\)"
+              "explain": "A square is even only when the number itself is even.",
+              "work": "\\(x=2c,\\quad c\\in\\mathbb{Z}\\)"
             },
             {
-              "explain": "\\(c\\) and \\(y\\) are integers, so \\(c^2-y\\) is an integer and cannot equal \\(\\frac12\\). This contradiction shows the assumption is false.",
-              "work": "\\(\\therefore\\ x^2-4y\\neq2\\ \\text{ for all } x,y\\in\\mathbb Z\\)"
+              "explain": "Substitute this into the equation and simplify the left side.",
+              "work": "\\(4c^{2}-4y=2\\)"
+            },
+            {
+              "explain": "Divide by four, which leaves an integer equal to a half.",
+              "work": "\\(c^{2}-y=\\dfrac12\\)"
+            },
+            {
+              "explain": "This is impossible, so the assumption must be false.",
+              "work": "\\(x^{2}-4y\\ne2\\quad\\blacksquare\\)"
             }
           ],
           "xp": 1,
@@ -8971,21 +8979,27 @@
           "hint": "Write the rule as P ⇒ Q and think about which statement is logically equivalent to it.",
           "steps": [
             {
-              "explain": "Write the rule as an implication \\(P\\Rightarrow Q\\).",
-              "work": "\\(P:\\ \\text{the card shows a tree},\\qquad Q:\\ \\text{the other side is yellow}\\)"
-            },
-            {
-              "explain": "The contrapositive \\(\\neg Q\\Rightarrow\\neg P\\) is logically equivalent to the rule: if the colour is not yellow, then the picture is not a tree.",
-              "work": "\\(P\\Rightarrow Q\\ \\ \\equiv\\ \\ \\neg Q\\Rightarrow\\neg P\\)"
-            },
-            {
-              "explain": "So the other card that must be turned over is the blue (not yellow) card — if it has a tree on the back, the rule is broken. The yellow card does not need checking (that would test the converse \\(Q\\Rightarrow P\\)), and the tiger card says nothing about trees.",
+              "explain": "Name the two statements contained in the rule about the cards.",
+              "work": "\\(P:\\ \\text{tree},\\qquad Q:\\ \\text{yellow}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 140\" width=\"420\" height=\"140\"><rect width=\"420\" height=\"140\" rx=\"8\" fill=\"white\"/><rect x=\"20\" y=\"14\" width=\"80\" height=\"90\" rx=\"4\" fill=\"white\" stroke=\"#475569\" stroke-width=\"1.6\"/><rect x=\"120\" y=\"14\" width=\"80\" height=\"90\" rx=\"4\" fill=\"white\" stroke=\"#475569\" stroke-width=\"1.6\"/><rect x=\"220\" y=\"14\" width=\"80\" height=\"90\" rx=\"4\" fill=\"#38bdf8\" stroke=\"#dc2626\" stroke-width=\"3\"/><rect x=\"320\" y=\"14\" width=\"80\" height=\"90\" rx=\"4\" fill=\"#fde047\" stroke=\"#475569\" stroke-width=\"1.6\"/><rect x=\"56\" y=\"62\" width=\"8\" height=\"30\" fill=\"#92400e\"/><circle cx=\"60\" cy=\"50\" r=\"20\" fill=\"#16a34a\"/><circle cx=\"48\" cy=\"58\" r=\"13\" fill=\"#16a34a\"/><circle cx=\"72\" cy=\"58\" r=\"13\" fill=\"#16a34a\"/><circle cx=\"60\" cy=\"36\" r=\"13\" fill=\"#16a34a\"/><ellipse cx=\"160\" cy=\"66\" rx=\"26\" ry=\"16\" fill=\"#f97316\"/><circle cx=\"160\" cy=\"42\" r=\"14\" fill=\"#f97316\"/><circle cx=\"150\" cy=\"30\" r=\"5\" fill=\"#f97316\"/><circle cx=\"170\" cy=\"30\" r=\"5\" fill=\"#f97316\"/><line x1=\"146\" y1=\"54\" x2=\"143\" y2=\"78\" stroke=\"#1e293b\" stroke-width=\"3\"/><line x1=\"156\" y1=\"54\" x2=\"153\" y2=\"78\" stroke=\"#1e293b\" stroke-width=\"3\"/><line x1=\"166\" y1=\"54\" x2=\"163\" y2=\"78\" stroke=\"#1e293b\" stroke-width=\"3\"/><line x1=\"176\" y1=\"54\" x2=\"173\" y2=\"78\" stroke=\"#1e293b\" stroke-width=\"3\"/><circle cx=\"155\" cy=\"40\" r=\"2\" fill=\"#1e293b\"/><circle cx=\"165\" cy=\"40\" r=\"2\" fill=\"#1e293b\"/><text x=\"60.0\" y=\"124.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"middle\">tree</text><text x=\"160.0\" y=\"124.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"middle\">tiger</text><text x=\"260.0\" y=\"124.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" text-anchor=\"middle\">blue</text><text x=\"360.0\" y=\"124.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"middle\">yellow</text></svg>"
               }
             },
             {
-              "explain": "The reasoning used is the contrapositive, which is option D."
+              "explain": "The rule says that whenever P is true, Q must be true.",
+              "work": "\\(P\\Rightarrow Q\\)"
+            },
+            {
+              "explain": "The contrapositive is logically equivalent to the original statement.",
+              "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
+            },
+            {
+              "explain": "So a card that is not yellow must not show a tree.",
+              "work": "\\(\\neg Q:\\ \\text{check for no tree}\\)"
+            },
+            {
+              "explain": "The argument used is therefore proof by contrapositive.",
+              "work": "\\(\\text{contrapositive}\\)"
             }
           ],
           "xp": 1,
@@ -13659,20 +13673,32 @@
           "hint": "Replace 1 − a by b + c, etc., expand, then use x² + y² ≥ 2xy three times.",
           "steps": [
             {
-              "explain": "Use \\(a+b+c=1\\) to rewrite each bracket. (As intended in the question, \\(a\\), \\(b\\), \\(c\\) are positive.)",
-              "work": "\\(1-a=b+c,\\qquad1-b=a+c,\\qquad1-c=a+b\\)\n\\(\\text{LHS}=(b+c)(a+c)(a+b)\\)"
+              "explain": "Use the condition to rewrite each factor as a sum of two numbers.",
+              "work": "\\(1-a=b+c,\\quad1-b=a+c,\\quad1-c=a+b\\)"
             },
             {
-              "explain": "Expand.",
-              "work": "\\((b+c)(a+c)=ab+bc+ac+c^2\\)\n\\((ab+bc+ac+c^2)(a+b)=a^2b+ab^2+abc+b^2c+a^2c+abc+ac^2+bc^2\\)"
+              "explain": "The left side is then a product of three pairwise sums.",
+              "work": "\\(\\text{LHS}=(b+c)(a+c)(a+b)\\)"
             },
             {
-              "explain": "Group the terms so that each pair \\(x^2+y^2\\) appears.",
-              "work": "\\(\\text{LHS}=b\\left(a^2+c^2\\right)+c\\left(a^2+b^2\\right)+a\\left(b^2+c^2\\right)+2abc\\)"
+              "explain": "Expand the first two brackets using the distributive law.",
+              "work": "\\((b+c)(a+c)=ab+bc+ac+c^{2}\\)"
             },
             {
-              "explain": "Apply \\(x^2+y^2\\ge2xy\\) to each bracket (multiplying by the positive numbers \\(a,b,c\\) keeps the direction of the inequality).",
-              "work": "\\(\\text{LHS}\\ge b(2ac)+c(2ab)+a(2bc)+2abc=8abc\\)"
+              "explain": "Multiply by the third bracket and collect the terms.",
+              "work": "\\(\\text{LHS}=a^{2}b+a^{2}c+ab^{2}+b^{2}c+ac^{2}+bc^{2}+2abc\\)"
+            },
+            {
+              "explain": "Group the terms by the single letter in front of squares.",
+              "work": "\\(=b(a^{2}+c^{2})+c(a^{2}+b^{2})+a(b^{2}+c^{2})+2abc\\)"
+            },
+            {
+              "explain": "Apply the given inequality to each bracket of squares.",
+              "work": "\\(\\ge2abc+2abc+2abc+2abc\\)"
+            },
+            {
+              "explain": "Add the four equal terms to finish the proof.",
+              "work": "\\(\\text{LHS}\\ge8abc\\quad\\blacksquare\\)"
             }
           ],
           "xp": 1,
@@ -13713,20 +13739,24 @@
               "hint": "Start from √k < √(k + 1) and add √k to both sides.",
               "steps": [
                 {
-                  "explain": "Start from a true statement. The square-root function is increasing, so for \\(k \\gt 0\\)",
-                  "work": "\\(\\sqrt{k} \\lt \\sqrt{k+1}\\)"
+                  "explain": "The square root function increases, so compare the two roots.",
+                  "work": "\\(\\sqrt k<\\sqrt{k+1}\\)"
                 },
                 {
-                  "explain": "Add \\(\\sqrt k\\) to both sides.",
-                  "work": "\\(2\\sqrt{k} \\lt \\sqrt{k+1}+\\sqrt{k}\\)"
+                  "explain": "Add the square root of k to both sides.",
+                  "work": "\\(2\\sqrt k<\\sqrt{k+1}+\\sqrt k\\)"
                 },
                 {
-                  "explain": "Both sides are positive, so taking reciprocals reverses the inequality.",
-                  "work": "\\(\\frac{1}{2\\sqrt k} \\gt \\frac{1}{\\sqrt{k+1}+\\sqrt{k}}\\)"
+                  "explain": "Both sides are positive, so reciprocals reverse the inequality.",
+                  "work": "\\(\\dfrac{1}{2\\sqrt k}>\\dfrac{1}{\\sqrt{k+1}+\\sqrt k}\\)"
                 },
                 {
-                  "explain": "Multiply both sides by 2.",
-                  "work": "\\(\\frac{2}{\\sqrt{k+1}+\\sqrt{k}} \\lt \\frac{1}{\\sqrt{k}}\\)"
+                  "explain": "Multiply both sides of this inequality by the number two.",
+                  "work": "\\(\\dfrac{1}{\\sqrt k}>\\dfrac{2}{\\sqrt{k+1}+\\sqrt k}\\)"
+                },
+                {
+                  "explain": "This is the required statement written the other way round.",
+                  "work": "\\(\\dfrac{2}{\\sqrt{k+1}+\\sqrt k}<\\dfrac{1}{\\sqrt k}\\quad\\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -13754,24 +13784,32 @@
               "hint": "Rationalise (i) to get 1/√k > 2(√(k+1) − √k) and sum — it telescopes. For the upper bound start from √(k−1) < √k.",
               "steps": [
                 {
-                  "explain": "Rationalise the left side of (i).",
-                  "work": "\\(\\frac{2}{\\sqrt{k+1}+\\sqrt{k}}\\times\\frac{\\sqrt{k+1}-\\sqrt{k}}{\\sqrt{k+1}-\\sqrt{k}}=\\frac{2\\left(\\sqrt{k+1}-\\sqrt{k}\\right)}{(k+1)-k}=2\\left(\\sqrt{k+1}-\\sqrt{k}\\right)\\)\n\\(\\therefore\\ \\frac{1}{\\sqrt k} \\gt 2\\left(\\sqrt{k+1}-\\sqrt k\\right)\\)"
+                  "explain": "Rationalise the left side of the inequality from the first part.",
+                  "work": "\\(\\dfrac{2}{\\sqrt{k+1}+\\sqrt k}=2(\\sqrt{k+1}-\\sqrt k)\\)"
                 },
                 {
-                  "explain": "Lower bound: add these inequalities for \\(k=1,2,\\dots,80\\). The sum telescopes.",
-                  "work": "\\(\\sum_{k=1}^{80}\\frac{1}{\\sqrt k} \\gt 2\\left[(\\sqrt2-\\sqrt1)+(\\sqrt3-\\sqrt2)+\\dots+(\\sqrt{81}-\\sqrt{80})\\right]=2\\left(\\sqrt{81}-1\\right)=16\\)"
+                  "explain": "Sum from one to eighty; the middle terms cancel in pairs.",
+                  "work": "\\(\\sum_{k=1}^{80}\\dfrac{1}{\\sqrt k}>2(\\sqrt{81}-\\sqrt1)\\)"
                 },
                 {
-                  "explain": "Upper bound: the same argument starting from \\(\\sqrt{k-1} \\lt \\sqrt k\\) (for \\(k\\ge2\\)) gives the inequality the other way.",
-                  "work": "\\(2\\sqrt k \\gt \\sqrt k+\\sqrt{k-1}\\ \\Rightarrow\\ \\frac{1}{\\sqrt k} \\lt \\frac{2}{\\sqrt k+\\sqrt{k-1}}=2\\left(\\sqrt k-\\sqrt{k-1}\\right)\\)"
+                  "explain": "Evaluate the two square roots to get the lower bound.",
+                  "work": "\\(2(9-1)=16\\)"
                 },
                 {
-                  "explain": "Add for \\(k=2,\\dots,80\\) (telescoping again), then add the \\(k=1\\) term separately.",
-                  "work": "\\(\\sum_{k=2}^{80}\\frac{1}{\\sqrt k} \\lt 2\\left(\\sqrt{80}-\\sqrt1\\right)\\ \\Rightarrow\\ \\sum_{k=1}^{80}\\frac{1}{\\sqrt k} \\lt 1+2\\sqrt{80}-2=2\\sqrt{80}-1\\approx16.89\\)"
+                  "explain": "Compare with the previous root to obtain an upper bound.",
+                  "work": "\\(\\dfrac{1}{\\sqrt k}<2(\\sqrt k-\\sqrt{k-1})\\)"
                 },
                 {
-                  "explain": "Combine the two bounds.",
-                  "work": "\\(16 \\lt \\sum_{k=1}^{80}\\frac{1}{\\sqrt k} \\lt 17\\)"
+                  "explain": "Sum this from two up to eighty, which telescopes again.",
+                  "work": "\\(\\sum_{k=2}^{80}\\dfrac{1}{\\sqrt k}<2(\\sqrt{80}-1)\\)"
+                },
+                {
+                  "explain": "Add the first term, one, to both sides.",
+                  "work": "\\(\\sum_{k=1}^{80}\\dfrac{1}{\\sqrt k}<2\\sqrt{80}-1\\approx16.89\\)"
+                },
+                {
+                  "explain": "Both bounds are now established, so the result follows.",
+                  "work": "\\(16<\\sum_{k=1}^{80}\\dfrac{1}{\\sqrt k}<17\\quad\\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -21222,19 +21260,24 @@
           "hint": "Substitute n = k + 1 into every factor, including inside 2n − 1 and 2n + 1.",
           "steps": [
             {
-              "explain": "In the inductive step we assume the statement for \\(n=k\\) and must prove it for \\(n=k+1\\). So replace every \\(n\\) by \\(k+1\\).",
-              "work": "\\(n(2n-1)(2n+1)\\ \\xrightarrow{\\;n\\,=\\,k+1\\;}\\ (k+1)\\bigl(2(k+1)-1\\bigr)\\bigl(2(k+1)+1\\bigr)\\)"
+              "explain": "Call the given expression the statement to be proved for each n.",
+              "work": "\\(n(2n-1)(2n+1)\\ \\text{divisible by 3}\\)"
             },
             {
-              "explain": "Simplify each bracket carefully: \\(2(k+1)=2k+2\\).",
-              "work": "\\(2(k+1)-1=2k+1,\\qquad 2(k+1)+1=2k+3\\)"
+              "explain": "The inductive step replaces n with the next integer k plus one.",
+              "work": "\\((k+1)(2(k+1)-1)(2(k+1)+1)\\)"
             },
             {
-              "explain": "So the expression to be proved divisible by 3 is \\((k+1)(2k+1)(2k+3)\\), which is option D.",
-              "work": "\\((k+1)(2k+1)(2k+3)\\ \\text{is divisible by }3\\)"
+              "explain": "Simplify the middle factor of the new expression.",
+              "work": "\\(2(k+1)-1=2k+1\\)"
             },
             {
-              "explain": "Common slip: substituting \\(n=k+1\\) only in the first factor, or replacing \\(2n\\) by \\(2k\\) instead of \\(2k+2\\). Those slips give options A–C."
+              "explain": "Simplify the last factor of the new expression.",
+              "work": "\\(2(k+1)+1=2k+3\\)"
+            },
+            {
+              "explain": "So we must show this product is divisible by three.",
+              "work": "\\((k+1)(2k+1)(2k+3)\\)"
             }
           ],
           "xp": 1,
@@ -21267,23 +21310,32 @@
           "hint": "Check n = 1 and n = 2, assume true for all n ≤ k, then use a_{k+1} = a_k + a_{k−1}.",
           "steps": [
             {
-              "explain": "Each term depends on the two previous terms, so use strong induction with two base cases.",
-              "work": "\\(n=1:\\ a_1=1\\le\\tfrac74,\\qquad n=2:\\ a_2=3\\le\\left(\\tfrac74\\right)^2=\\tfrac{49}{16}=3\\tfrac1{16}\\)"
+              "explain": "Check the first two terms directly against the bound.",
+              "work": "\\(a_{1}=1\\le\\dfrac74,\\qquad a_{2}=3\\le\\dfrac{49}{16}\\)"
             },
             {
-              "explain": "Inductive hypothesis: assume the result holds for every \\(n\\le k\\), where \\(k\\ge2\\). In particular,",
-              "work": "\\(a_k\\le\\left(\\tfrac74\\right)^k\\) and \\(a_{k-1}\\le\\left(\\tfrac74\\right)^{k-1}\\)"
+              "explain": "Assume the bound is true for all terms up to k.",
+              "work": "\\(a_{k}\\le\\left(\\dfrac74\\right)^{k},\\quad a_{k-1}\\le\\left(\\dfrac74\\right)^{k-1}\\)"
             },
             {
-              "explain": "Use the recurrence for \\(a_{k+1}\\), then factor out \\(\\left(\\frac74\\right)^{k-1}\\).",
-              "work": "\\(a_{k+1}=a_k+a_{k-1}\\le\\left(\\tfrac74\\right)^k+\\left(\\tfrac74\\right)^{k-1}=\\left(\\tfrac74\\right)^{k-1}\\left(\\tfrac74+1\\right)=\\left(\\tfrac74\\right)^{k-1}\\cdot\\tfrac{11}{4}\\)"
+              "explain": "Use the rule of the sequence for the next term.",
+              "work": "\\(a_{k+1}=a_{k}+a_{k-1}\\)"
             },
             {
-              "explain": "Compare with \\(\\left(\\frac74\\right)^2=\\frac{49}{16}\\). Write \\(\\frac{11}{4}=\\frac{44}{16} \\lt \\frac{49}{16}\\).",
-              "work": "\\(a_{k+1}\\le\\left(\\tfrac74\\right)^{k-1}\\cdot\\tfrac{44}{16} \\lt \\left(\\tfrac74\\right)^{k-1}\\cdot\\left(\\tfrac74\\right)^2=\\left(\\tfrac74\\right)^{k+1}\\)"
+              "explain": "Replace each term with its bound from the assumption.",
+              "work": "\\(a_{k+1}\\le\\left(\\dfrac74\\right)^{k}+\\left(\\dfrac74\\right)^{k-1}\\)"
             },
             {
-              "explain": "So the result for \\(n\\le k\\) implies it for \\(n=k+1\\). With the base cases, it holds for all \\(n\\ge1\\) by mathematical induction."
+              "explain": "Take out the smaller power as a common factor.",
+              "work": "\\(=\\left(\\dfrac74\\right)^{k-1}\\left(\\dfrac74+1\\right)=\\left(\\dfrac74\\right)^{k-1}\\times\\dfrac{11}{4}\\)"
+            },
+            {
+              "explain": "Compare with the square of seven quarters in sixteenths.",
+              "work": "\\(\\dfrac{11}{4}=\\dfrac{44}{16}<\\dfrac{49}{16}=\\left(\\dfrac74\\right)^{2}\\)"
+            },
+            {
+              "explain": "So the bound holds for the next term, completing induction.",
+              "work": "\\(a_{k+1}<\\left(\\dfrac74\\right)^{k+1}\\quad\\blacksquare\\)"
             }
           ],
           "xp": 1,

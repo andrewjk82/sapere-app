@@ -1198,24 +1198,24 @@
           "hint": "Multiply by √(5 − x)/√(5 − x) to get (5 − x)/√(25 − x²), then split.",
           "steps": [
             {
-              "explain": "Multiply top and bottom by \\(\\sqrt{5-x}\\) to make the numerator rational (valid for \\(-5 \\lt x \\lt 5\\)).",
-              "work": "\\(\\sqrt{\\frac{5-x}{5+x}}=\\frac{\\sqrt{5-x}}{\\sqrt{5+x}}\\times\\frac{\\sqrt{5-x}}{\\sqrt{5-x}}=\\frac{5-x}{\\sqrt{25-x^2}}\\)"
+              "explain": "Multiply inside the root to make the numerator rational.",
+              "work": "\\(\\sqrt{\\dfrac{5-x}{5+x}}=\\dfrac{5-x}{\\sqrt{25-x^{2}}}\\)"
             },
             {
-              "explain": "Split into two integrals.",
-              "work": "\\(\\int\\frac{5-x}{\\sqrt{25-x^2}}\\,dx=5\\int\\frac{dx}{\\sqrt{25-x^2}}-\\int\\frac{x}{\\sqrt{25-x^2}}\\,dx\\)"
+              "explain": "Split the fraction into two separate integrals.",
+              "work": "\\(\\int\\dfrac{5}{\\sqrt{25-x^{2}}}dx-\\int\\dfrac{x}{\\sqrt{25-x^{2}}}dx\\)"
             },
             {
-              "explain": "The first is a standard inverse-sine integral with \\(a=5\\).",
-              "work": "\\(5\\int\\frac{dx}{\\sqrt{25-x^2}}=5\\sin^{-1}\\frac{x}{5}\\)"
+              "explain": "The first integral is an inverse sine form.",
+              "work": "\\(5\\int\\dfrac{dx}{\\sqrt{25-x^{2}}}=5\\sin^{-1}\\dfrac x5\\)"
             },
             {
-              "explain": "For the second, note \\(\\frac{d}{dx}\\sqrt{25-x^2}=\\frac{-x}{\\sqrt{25-x^2}}\\).",
-              "work": "\\(-\\int\\frac{x}{\\sqrt{25-x^2}}\\,dx=\\sqrt{25-x^2}\\)"
+              "explain": "For the second, the top is related to the derivative of the bottom.",
+              "work": "\\(-\\int\\dfrac{x\\,dx}{\\sqrt{25-x^{2}}}=\\sqrt{25-x^{2}}\\)"
             },
             {
-              "explain": "Combine.",
-              "work": "\\(\\int\\sqrt{\\frac{5-x}{5+x}}\\,dx=5\\sin^{-1}\\frac{x}{5}+\\sqrt{25-x^2}+C\\)"
+              "explain": "Add both results and include the constant.",
+              "work": "\\(5\\sin^{-1}\\dfrac x5+\\sqrt{25-x^{2}}+C\\)"
             }
           ],
           "xp": 1,
@@ -1248,27 +1248,31 @@
           "hint": "Let x = 2 sin θ; the integral becomes ¼∫cosec²θ dθ.",
           "steps": [
             {
-              "explain": "\\(\\sqrt{4-x^2}\\) suggests \\(x=2\\sin\\theta\\), with \\(-\\frac\\pi2 \\lt \\theta \\lt \\frac\\pi2\\) so that \\(\\cos\\theta \\gt 0\\).",
-              "work": "\\(x=2\\sin\\theta,\\quad dx=2\\cos\\theta\\,d\\theta,\\quad\\sqrt{4-x^2}=\\sqrt{4-4\\sin^2\\theta}=2\\cos\\theta\\)"
-            },
-            {
-              "explain": "Substitute and simplify.",
-              "work": "\\(\\int\\frac{2\\cos\\theta\\,d\\theta}{4\\sin^2\\theta\\cdot2\\cos\\theta}=\\frac14\\int\\operatorname{cosec}^2\\theta\\,d\\theta\\)"
-            },
-            {
-              "explain": "Integrate.",
-              "work": "\\(\\frac14\\int\\operatorname{cosec}^2\\theta\\,d\\theta=-\\frac14\\cot\\theta+C\\)"
-            },
-            {
-              "explain": "Return to \\(x\\) using a right triangle with \\(\\sin\\theta=\\frac x2\\): opposite \\(x\\), hypotenuse 2, adjacent \\(\\sqrt{4-x^2}\\).",
-              "work": "\\(\\cot\\theta=\\frac{\\sqrt{4-x^2}}{x}\\)",
+              "explain": "Choose a sine substitution to remove the square root.",
+              "work": "\\(x=2\\sin\\theta,\\quad dx=2\\cos\\theta\\,d\\theta\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 170\" width=\"280\" height=\"170\"><rect width=\"280\" height=\"170\" rx=\"8\" fill=\"white\"/><path d=\"M40.0 140.0L220.0 140.0L220.0 30.0Z\" fill=\"#e0e7ff\" stroke=\"#475569\" stroke-width=\"2\" stroke-linejoin=\"round\" fill-opacity=\"0.45\"/><path d=\"M208 140L208 128L220 128\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><text x=\"122.0\" y=\"77.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\" text-anchor=\"end\">2</text><text x=\"228.0\" y=\"89.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#2563eb\" font-style=\"italic\">x</text><path d=\"M107.3 155.8L109.3 154.8L111.8 161.6L114.5 146.3L151.7 146.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.00\" stroke-linejoin=\"round\"/><text x=\"115.5\" y=\"160.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13.0\" fill=\"#2563eb\">4 − </text><text x=\"137.2\" y=\"160.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#2563eb\" font-style=\"italic\">x</text><text x=\"145.4\" y=\"154.5\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"8.8\" fill=\"#2563eb\">2</text><text x=\"74.0\" y=\"133.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#dc2626\" font-style=\"italic\">θ</text></svg>"
               }
             },
             {
-              "explain": "So",
-              "work": "\\(\\int\\frac{dx}{x^2\\sqrt{4-x^2}}=-\\frac{\\sqrt{4-x^2}}{4x}+C\\)"
+              "explain": "Simplify the square root with the Pythagorean identity.",
+              "work": "\\(\\sqrt{4-x^{2}}=2\\cos\\theta\\)"
+            },
+            {
+              "explain": "Substitute everything into the integral and cancel.",
+              "work": "\\(\\int\\dfrac{2\\cos\\theta\\,d\\theta}{4\\sin^{2}\\theta\\times2\\cos\\theta}=\\dfrac14\\int\\operatorname{cosec}^{2}\\theta\\,d\\theta\\)"
+            },
+            {
+              "explain": "Integrate cosecant squared using the standard result.",
+              "work": "\\(=-\\dfrac14\\cot\\theta+C\\)"
+            },
+            {
+              "explain": "Convert the cotangent back using the right triangle.",
+              "work": "\\(\\cot\\theta=\\dfrac{\\sqrt{4-x^{2}}}{x}\\)"
+            },
+            {
+              "explain": "Write the answer in terms of the original variable.",
+              "work": "\\(-\\dfrac{\\sqrt{4-x^{2}}}{4x}+C\\)"
             }
           ],
           "xp": 1,
@@ -1314,16 +1318,24 @@
               "hint": "Both square roots need a non-negative expression inside.",
               "steps": [
                 {
-                  "explain": "The inner square root \\(\\sqrt x\\) is only defined for non-negative \\(x\\).",
+                  "explain": "The inner square root needs a non negative number inside.",
                   "work": "\\(x\\ge0\\)"
                 },
                 {
-                  "explain": "The outer square root needs a non-negative expression inside it.",
-                  "work": "\\(2-\\sqrt{x}\\ge0\\ \\Rightarrow\\ \\sqrt{x}\\le2\\ \\Rightarrow\\ x\\le4\\)"
+                  "explain": "The outer root needs its contents to be non negative too.",
+                  "work": "\\(2-\\sqrt x\\ge0\\)"
                 },
                 {
-                  "explain": "Both conditions must hold at the same time.",
-                  "work": "\\(\\therefore\\ 0\\le x\\le4\\)"
+                  "explain": "Rearrange this to isolate the square root.",
+                  "work": "\\(\\sqrt x\\le2\\)"
+                },
+                {
+                  "explain": "Both sides are positive, so square them.",
+                  "work": "\\(x\\le4\\)"
+                },
+                {
+                  "explain": "Combine the two conditions into one interval.",
+                  "work": "\\(0\\le x\\le4\\)"
                 }
               ],
               "xp": 1,
@@ -1351,22 +1363,30 @@
               "hint": "Show f′(x) < 0, then evaluate f at the endpoints x = 0 and x = 4.",
               "steps": [
                 {
-                  "explain": "Differentiate with the chain rule.",
-                  "work": "\\(f(x)=\\left(2-x^{\\frac12}\\right)^{\\frac12}\\ \\Rightarrow\\ f'(x)=\\tfrac12\\left(2-\\sqrt x\\right)^{-\\frac12}\\cdot\\left(-\\tfrac12x^{-\\frac12}\\right)=\\frac{-1}{4\\sqrt{x}\\,\\sqrt{2-\\sqrt{x}}}\\)"
+                  "explain": "Write the function with powers ready for differentiation.",
+                  "work": "\\(f(x)=\\left(2-x^{\\dfrac12}\\right)^{\\dfrac12}\\)"
                 },
                 {
-                  "explain": "For \\(0 \\lt x \\lt 4\\) both roots in the denominator are positive, so \\(f'(x) \\lt 0\\). Hence \\(f\\) is decreasing on its domain.",
-                  "work": "\\(f'(x) \\lt 0\\ \\text{ for }\\ 0 \\lt x \\lt 4\\)"
+                  "explain": "Differentiate with the chain rule, outer then inner.",
+                  "work": "\\(f'(x)=\\dfrac12(2-\\sqrt x)^{-\\dfrac12}\\times\\left(-\\dfrac{1}{2\\sqrt x}\\right)\\)"
                 },
                 {
-                  "explain": "A decreasing function takes its largest value at the left end of the domain and its smallest at the right end.",
-                  "work": "\\(f(0)=\\sqrt{2-0}=\\sqrt2,\\qquad f(4)=\\sqrt{2-2}=0\\)",
+                  "explain": "Combine to see the sign of the derivative.",
+                  "work": "\\(f'(x)=-\\dfrac{1}{4\\sqrt x\\sqrt{2-\\sqrt x}}\\)"
+                },
+                {
+                  "explain": "This is negative inside the domain, so it decreases.",
+                  "work": "\\(f'(x)<0,\\quad0<x<4\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\" width=\"320\" height=\"210\"><defs><marker id=\"ah64748b\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#64748b\"/></marker></defs><rect width=\"320\" height=\"210\" rx=\"8\" fill=\"white\"/><line x1=\"14.0\" y1=\"180.0\" x2=\"306.0\" y2=\"180.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><line x1=\"40.0\" y1=\"202.0\" x2=\"40.0\" y2=\"14.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><path d=\"M40.0 38.6L42.1 45.2L44.1 48.0L46.2 50.2L48.3 52.1L50.3 53.8L52.4 55.4L54.5 56.8L56.5 58.2L58.6 59.5L60.7 60.7L62.7 61.9L64.8 63.1L66.9 64.2L68.9 65.2L71.0 66.3L73.1 67.3L75.1 68.3L77.2 69.3L79.3 70.3L81.3 71.2L83.4 72.1L85.5 73.1L87.5 74.0L89.6 74.9L91.7 75.7L93.7 76.6L95.8 77.5L97.9 78.3L99.9 79.2L102.0 80.0L104.1 80.8L106.1 81.7L108.2 82.5L110.3 83.3L112.3 84.1L114.4 84.9L116.5 85.7L118.5 86.5L120.6 87.3L122.7 88.1L124.7 88.8L126.8 89.6L128.9 90.4L130.9 91.2L133.0 92.0L135.1 92.7L137.1 93.5L139.2 94.3L141.3 95.0L143.3 95.8L145.4 96.6L147.5 97.3L149.5 98.1L151.6 98.9L153.7 99.6L155.7 100.4L157.8 101.2L159.9 101.9L161.9 102.7L164.0 103.5L166.1 104.2L168.1 105.0L170.2 105.8L172.3 106.6L174.3 107.3L176.4 108.1L178.5 108.9L180.5 109.7L182.6 110.5L184.7 111.3L186.7 112.1L188.8 112.9L190.9 113.7L192.9 114.5L195.0 115.3L197.1 116.1L199.1 116.9L201.2 117.7L203.3 118.6L205.3 119.4L207.4 120.3L209.5 121.1L211.5 122.0L213.6 122.8L215.7 123.7L217.7 124.6L219.8 125.5L221.9 126.4L223.9 127.3L226.0 128.2L228.1 129.2L230.1 130.1L232.2 131.1L234.3 132.1L236.3 133.0L238.4 134.0L240.5 135.1L242.5 136.1L244.6 137.2L246.7 138.3L248.7 139.4L250.8 140.5L252.9 141.6L254.9 142.8L257.0 144.1L259.1 145.3L261.1 146.6L263.2 148.0L265.3 149.4L267.3 150.8L269.4 152.3L271.5 154.0L273.5 155.7L275.6 157.5L277.7 159.5L279.7 161.7L281.8 164.1L283.9 167.1L285.9 170.9L288.0 180.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><circle cx=\"40.0\" cy=\"38.6\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"288.0\" cy=\"180.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"48.0\" y=\"30.6\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"12.0\" fill=\"#dc2626\">(0, </text><path d=\"M65.2 26.7L67.1 25.8L69.3 32.0L71.8 20.1L80.6 20.1\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.00\" stroke-linejoin=\"round\"/><text x=\"72.8\" y=\"30.6\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"12.0\" fill=\"#dc2626\">2</text><text x=\"81.6\" y=\"30.6\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"12.0\" fill=\"#dc2626\">)</text><text x=\"288.0\" y=\"198.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" text-anchor=\"middle\">4</text><text x=\"34.0\" y=\"196.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"end\">O</text><text x=\"296.8\" y=\"172.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"13.4\" fill=\"#64748b\" font-style=\"italic\">x</text><text x=\"24.8\" y=\"24.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"13.4\" fill=\"#64748b\" font-style=\"italic\">y</text><text x=\"182.6\" y=\"85.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#2563eb\" font-style=\"italic\">y</text><text x=\"190.3\" y=\"85.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13.0\" fill=\"#2563eb\"> = </text><path d=\"M204.8 80.8L206.8 79.8L209.2 86.6L211.9 71.1L253.5 71.1\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.00\" stroke-linejoin=\"round\"/><text x=\"212.9\" y=\"85.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13.0\" fill=\"#2563eb\">2 − </text><path d=\"M234.7 80.8L236.7 79.8L239.1 86.6L241.8 73.7L251.5 73.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.00\" stroke-linejoin=\"round\"/><text x=\"242.8\" y=\"85.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#2563eb\" font-style=\"italic\">x</text></svg>"
                   }
                 },
                 {
-                  "explain": "So the range is",
+                  "explain": "Evaluate the function at both end points of the domain.",
+                  "work": "\\(f(0)=\\sqrt2,\\quad f(4)=0\\)"
+                },
+                {
+                  "explain": "A decreasing continuous function takes all values between.",
                   "work": "\\(0\\le y\\le\\sqrt2\\)"
                 }
               ],
@@ -1394,27 +1414,35 @@
               "hint": "With u = 2 − √x: x = (2 − u)², dx = −2(2 − u) du, limits 2 → 0.",
               "steps": [
                 {
-                  "explain": "The curve runs from \\((0,\\sqrt2)\\) down to \\((4,0)\\), so the area is",
-                  "work": "\\(A=\\int_0^4\\sqrt{2-\\sqrt{x}}\\,dx\\)",
+                  "explain": "The area is the integral over the whole domain.",
+                  "work": "\\(A=\\int_{0}^{4}\\sqrt{2-\\sqrt x}\\,dx\\)"
+                },
+                {
+                  "explain": "Change the variable and express dx through u.",
+                  "work": "\\(u=2-\\sqrt x,\\quad x=(2-u)^{2},\\quad dx=-2(2-u)du\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\" width=\"320\" height=\"210\"><defs><marker id=\"ah64748b\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#64748b\"/></marker></defs><rect width=\"320\" height=\"210\" rx=\"8\" fill=\"white\"/><path d=\"M40.0 180.0L40.0 38.6L42.1 45.2L44.1 48.0L46.2 50.2L48.3 52.1L50.3 53.8L52.4 55.4L54.5 56.8L56.5 58.2L58.6 59.5L60.7 60.7L62.7 61.9L64.8 63.1L66.9 64.2L68.9 65.2L71.0 66.3L73.1 67.3L75.1 68.3L77.2 69.3L79.3 70.3L81.3 71.2L83.4 72.1L85.5 73.1L87.5 74.0L89.6 74.9L91.7 75.7L93.7 76.6L95.8 77.5L97.9 78.3L99.9 79.2L102.0 80.0L104.1 80.8L106.1 81.7L108.2 82.5L110.3 83.3L112.3 84.1L114.4 84.9L116.5 85.7L118.5 86.5L120.6 87.3L122.7 88.1L124.7 88.8L126.8 89.6L128.9 90.4L130.9 91.2L133.0 92.0L135.1 92.7L137.1 93.5L139.2 94.3L141.3 95.0L143.3 95.8L145.4 96.6L147.5 97.3L149.5 98.1L151.6 98.9L153.7 99.6L155.7 100.4L157.8 101.2L159.9 101.9L161.9 102.7L164.0 103.5L166.1 104.2L168.1 105.0L170.2 105.8L172.3 106.6L174.3 107.3L176.4 108.1L178.5 108.9L180.5 109.7L182.6 110.5L184.7 111.3L186.7 112.1L188.8 112.9L190.9 113.7L192.9 114.5L195.0 115.3L197.1 116.1L199.1 116.9L201.2 117.7L203.3 118.6L205.3 119.4L207.4 120.3L209.5 121.1L211.5 122.0L213.6 122.8L215.7 123.7L217.7 124.6L219.8 125.5L221.9 126.4L223.9 127.3L226.0 128.2L228.1 129.2L230.1 130.1L232.2 131.1L234.3 132.1L236.3 133.0L238.4 134.0L240.5 135.1L242.5 136.1L244.6 137.2L246.7 138.3L248.7 139.4L250.8 140.5L252.9 141.6L254.9 142.8L257.0 144.1L259.1 145.3L261.1 146.6L263.2 148.0L265.3 149.4L267.3 150.8L269.4 152.3L271.5 154.0L273.5 155.7L275.6 157.5L277.7 159.5L279.7 161.7L281.8 164.1L283.9 167.1L285.9 170.9L288.0 180.0L288.0 180.0Z\" fill=\"#93c5fd\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\" fill-opacity=\"0.55\"/><line x1=\"14.0\" y1=\"180.0\" x2=\"306.0\" y2=\"180.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><line x1=\"40.0\" y1=\"202.0\" x2=\"40.0\" y2=\"14.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><path d=\"M40.0 38.6L42.1 45.2L44.1 48.0L46.2 50.2L48.3 52.1L50.3 53.8L52.4 55.4L54.5 56.8L56.5 58.2L58.6 59.5L60.7 60.7L62.7 61.9L64.8 63.1L66.9 64.2L68.9 65.2L71.0 66.3L73.1 67.3L75.1 68.3L77.2 69.3L79.3 70.3L81.3 71.2L83.4 72.1L85.5 73.1L87.5 74.0L89.6 74.9L91.7 75.7L93.7 76.6L95.8 77.5L97.9 78.3L99.9 79.2L102.0 80.0L104.1 80.8L106.1 81.7L108.2 82.5L110.3 83.3L112.3 84.1L114.4 84.9L116.5 85.7L118.5 86.5L120.6 87.3L122.7 88.1L124.7 88.8L126.8 89.6L128.9 90.4L130.9 91.2L133.0 92.0L135.1 92.7L137.1 93.5L139.2 94.3L141.3 95.0L143.3 95.8L145.4 96.6L147.5 97.3L149.5 98.1L151.6 98.9L153.7 99.6L155.7 100.4L157.8 101.2L159.9 101.9L161.9 102.7L164.0 103.5L166.1 104.2L168.1 105.0L170.2 105.8L172.3 106.6L174.3 107.3L176.4 108.1L178.5 108.9L180.5 109.7L182.6 110.5L184.7 111.3L186.7 112.1L188.8 112.9L190.9 113.7L192.9 114.5L195.0 115.3L197.1 116.1L199.1 116.9L201.2 117.7L203.3 118.6L205.3 119.4L207.4 120.3L209.5 121.1L211.5 122.0L213.6 122.8L215.7 123.7L217.7 124.6L219.8 125.5L221.9 126.4L223.9 127.3L226.0 128.2L228.1 129.2L230.1 130.1L232.2 131.1L234.3 132.1L236.3 133.0L238.4 134.0L240.5 135.1L242.5 136.1L244.6 137.2L246.7 138.3L248.7 139.4L250.8 140.5L252.9 141.6L254.9 142.8L257.0 144.1L259.1 145.3L261.1 146.6L263.2 148.0L265.3 149.4L267.3 150.8L269.4 152.3L271.5 154.0L273.5 155.7L275.6 157.5L277.7 159.5L279.7 161.7L281.8 164.1L283.9 167.1L285.9 170.9L288.0 180.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><circle cx=\"40.0\" cy=\"38.6\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"288.0\" cy=\"180.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"48.0\" y=\"30.6\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"12.0\" fill=\"#dc2626\">(0, </text><path d=\"M65.2 26.7L67.1 25.8L69.3 32.0L71.8 20.1L80.6 20.1\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.00\" stroke-linejoin=\"round\"/><text x=\"72.8\" y=\"30.6\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"12.0\" fill=\"#dc2626\">2</text><text x=\"81.6\" y=\"30.6\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"12.0\" fill=\"#dc2626\">)</text><text x=\"288.0\" y=\"198.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" text-anchor=\"middle\">4</text><text x=\"34.0\" y=\"196.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"end\">O</text><text x=\"296.8\" y=\"172.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"13.4\" fill=\"#64748b\" font-style=\"italic\">x</text><text x=\"24.8\" y=\"24.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"13.4\" fill=\"#64748b\" font-style=\"italic\">y</text><text x=\"182.6\" y=\"85.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#2563eb\" font-style=\"italic\">y</text><text x=\"190.3\" y=\"85.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13.0\" fill=\"#2563eb\"> = </text><path d=\"M204.8 80.8L206.8 79.8L209.2 86.6L211.9 71.1L253.5 71.1\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.00\" stroke-linejoin=\"round\"/><text x=\"212.9\" y=\"85.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13.0\" fill=\"#2563eb\">2 − </text><path d=\"M234.7 80.8L236.7 79.8L239.1 86.6L241.8 73.7L251.5 73.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.00\" stroke-linejoin=\"round\"/><text x=\"242.8\" y=\"85.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#2563eb\" font-style=\"italic\">x</text><text x=\"96.3\" y=\"135.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"16.8\" fill=\"#1e293b\" font-style=\"italic\">A</text></svg>"
                   }
                 },
                 {
-                  "explain": "Substitute \\(u=2-\\sqrt x\\). Then \\(\\sqrt x=2-u\\), so \\(x=(2-u)^2\\) and \\(dx=-2(2-u)\\,du\\). Change the limits too.",
-                  "work": "\\(x=0\\Rightarrow u=2,\\qquad x=4\\Rightarrow u=0\\)"
+                  "explain": "Change the limits to values of u.",
+                  "work": "\\(x:0\\to4\\ \\Rightarrow\\ u:2\\to0\\)"
                 },
                 {
-                  "explain": "Rewrite the integral in \\(u\\) and swap the limits to remove the minus sign.",
-                  "work": "\\(A=\\int_2^0\\sqrt{u}\\,\\bigl(-2(2-u)\\bigr)\\,du=\\int_0^2\\left(4u^{\\frac12}-2u^{\\frac32}\\right)du\\)"
+                  "explain": "Reverse the limits to remove the minus sign.",
+                  "work": "\\(A=\\int_{0}^{2}\\left(4u^{\\dfrac12}-2u^{\\dfrac32}\\right)du\\)"
                 },
                 {
-                  "explain": "Integrate.",
-                  "work": "\\(A=\\left[\\frac{8}{3}u^{\\frac32}-\\frac{4}{5}u^{\\frac52}\\right]_0^2=\\frac83\\cdot2\\sqrt2-\\frac45\\cdot4\\sqrt2=\\frac{16\\sqrt2}{3}-\\frac{16\\sqrt2}{5}\\)"
+                  "explain": "Integrate each power term separately.",
+                  "work": "\\(\\left[\\dfrac83u^{\\dfrac32}-\\dfrac45u^{\\dfrac52}\\right]_{0}^{2}\\)"
                 },
                 {
-                  "explain": "Simplify.",
-                  "work": "\\(A=\\frac{80\\sqrt2-48\\sqrt2}{15}=\\frac{32\\sqrt2}{15}\\approx3.02\\ \\text{units}^2\\)"
+                  "explain": "Substitute two into both of the terms.",
+                  "work": "\\(=\\dfrac{16\\sqrt2}{3}-\\dfrac{16\\sqrt2}{5}\\)"
+                },
+                {
+                  "explain": "Subtract the fractions over a common denominator.",
+                  "work": "\\(A=\\dfrac{32\\sqrt2}{15}\\approx3.02\\)"
                 }
               ],
               "xp": 1,
@@ -9175,20 +9203,28 @@
           "hint": "Combine the two partial fractions into one fraction and compare numerators.",
           "steps": [
             {
-              "explain": "Put the two partial fractions over the common denominator \\((1+x)(1-x)=1-x^2\\).",
-              "work": "\\(\\frac{-1}{1+x}+\\frac{2}{1-x}=\\frac{-1(1-x)+2(1+x)}{(1+x)(1-x)}\\)"
+              "explain": "Add the two partial fractions over a common denominator.",
+              "work": "\\(\\dfrac{-1(1-x)+2(1+x)}{(1+x)(1-x)}\\)"
             },
             {
-              "explain": "Expand and collect the numerator.",
-              "work": "\\(-1(1-x)+2(1+x)=-1+x+2+2x=3x+1\\)\n\\(\\therefore\\ \\frac{-1}{1+x}+\\frac{2}{1-x}=\\frac{3x+1}{1-x^2}\\)"
+              "explain": "Expand the two products in the numerator.",
+              "work": "\\(-1+x+2+2x\\)"
             },
             {
-              "explain": "The two fractions have the same denominator, so their numerators must be identical for every \\(x\\).",
-              "work": "\\(3x-A\\equiv3x+1\\ \\Rightarrow\\ -A=1\\ \\Rightarrow\\ A=-1\\)"
+              "explain": "Collect like terms in the numerator.",
+              "work": "\\(=3x+1\\)"
             },
             {
-              "explain": "Quick check with \\(x=0\\): the original numerator gives \\(-A\\), and the partial fractions give \\(-1+2=1\\). So \\(-A=1\\) and \\(A=-1\\), which is option B.",
-              "work": "\\(x=0:\\ \\ \\frac{0-A}{1}=\\frac{-1}{1}+\\frac{2}{1}=1\\ \\Rightarrow\\ A=-1\\)"
+              "explain": "Compare this with the numerator of the integrand.",
+              "work": "\\(3x-A\\equiv3x+1\\)"
+            },
+            {
+              "explain": "The constant terms must match, which gives A.",
+              "work": "\\(-A=1,\\quad A=-1\\)"
+            },
+            {
+              "explain": "Check by putting x equal to zero in both sides.",
+              "work": "\\(-1+2=1=\\dfrac{0-(-1)}{1}\\ \\checkmark\\)"
             }
           ],
           "xp": 1,
@@ -9221,20 +9257,24 @@
           "hint": "Split into ∫1/(4 + x²) dx and ∫x/(4 + x²) dx.",
           "steps": [
             {
-              "explain": "Split the fraction into two standard integrals.",
-              "work": "\\(\\int\\frac{1+x}{4+x^2}\\,dx=\\int\\frac{1}{4+x^2}\\,dx+\\int\\frac{x}{4+x^2}\\,dx\\)"
+              "explain": "Split the fraction into two simpler integrals.",
+              "work": "\\(\\int\\dfrac{dx}{4+x^{2}}+\\int\\dfrac{x\\,dx}{4+x^{2}}\\)"
             },
             {
-              "explain": "First integral: use \\(\\int\\frac{dx}{a^2+x^2}=\\frac{1}{a}\\tan^{-1}\\frac{x}{a}\\) with \\(a=2\\).",
-              "work": "\\(\\int\\frac{1}{4+x^2}\\,dx=\\frac12\\tan^{-1}\\frac{x}{2}\\)"
+              "explain": "The first is a standard inverse tangent integral.",
+              "work": "\\(\\int\\dfrac{dx}{4+x^{2}}=\\dfrac12\\tan^{-1}\\dfrac x2\\)"
             },
             {
-              "explain": "Second integral: the numerator is half the derivative of the denominator, since \\(\\frac{d}{dx}(4+x^2)=2x\\).",
-              "work": "\\(\\int\\frac{x}{4+x^2}\\,dx=\\frac12\\int\\frac{2x}{4+x^2}\\,dx=\\frac12\\ln\\left(4+x^2\\right)\\quad(4+x^2 \\gt 0)\\)"
+              "explain": "In the second, the top is half the derivative of the bottom.",
+              "work": "\\(\\int\\dfrac{x\\,dx}{4+x^{2}}=\\dfrac12\\int\\dfrac{2x\\,dx}{4+x^{2}}\\)"
             },
             {
-              "explain": "Add the two results.",
-              "work": "\\(\\int\\frac{1+x}{4+x^2}\\,dx=\\frac12\\tan^{-1}\\frac{x}{2}+\\frac12\\ln\\left(4+x^2\\right)+C\\)"
+              "explain": "So it integrates to a natural logarithm.",
+              "work": "\\(=\\dfrac12\\ln(4+x^{2})\\)"
+            },
+            {
+              "explain": "Add the two parts and include the constant.",
+              "work": "\\(\\dfrac12\\tan^{-1}\\dfrac x2+\\dfrac12\\ln(4+x^{2})+C\\)"
             }
           ],
           "xp": 1,
@@ -9280,15 +9320,24 @@
               "hint": "Multiply through by x(π − 2x) and substitute x = π/2.",
               "steps": [
                 {
-                  "explain": "Multiply both sides by \\(x(\\pi-2x)\\).",
+                  "explain": "Multiply both sides by the common denominator.",
                   "work": "\\(1=A(\\pi-2x)+Bx\\)"
                 },
                 {
-                  "explain": "Substitute \\(x=\\frac\\pi2\\) to make the \\(A\\) term vanish.",
-                  "work": "\\(1=A\\cdot0+B\\cdot\\frac{\\pi}{2}\\ \\Rightarrow\\ B=\\frac{2}{\\pi}\\)"
+                  "explain": "Choose the value of x that removes the A term.",
+                  "work": "\\(x=\\dfrac{\\pi}{2}\\)"
                 },
                 {
-                  "explain": "Check by comparing coefficients of \\(x\\): \\(-2A+B=0\\), so \\(B=2A=\\frac2\\pi\\) ✓."
+                  "explain": "Substitute it into the identity.",
+                  "work": "\\(1=B\\times\\dfrac{\\pi}{2}\\)"
+                },
+                {
+                  "explain": "Solve this equation for the constant B.",
+                  "work": "\\(B=\\dfrac{2}{\\pi}\\)"
+                },
+                {
+                  "explain": "Check the other constant by putting x equal to zero.",
+                  "work": "\\(1=A\\pi,\\quad A=\\dfrac{1}{\\pi}\\ \\checkmark\\)"
                 }
               ],
               "xp": 1,
@@ -9321,20 +9370,28 @@
               "hint": "Integrate (1/π)(1/x + 2/(π − 2x)); note ∫2/(π − 2x) dx = −ln(π − 2x).",
               "steps": [
                 {
-                  "explain": "Use the partial fractions from (i), with \\(A=\\frac1\\pi\\) and \\(B=\\frac2\\pi\\).",
-                  "work": "\\(\\int_{\\frac\\pi6}^{\\frac\\pi3}\\frac{dx}{x(\\pi-2x)}=\\frac{1}{\\pi}\\int_{\\frac\\pi6}^{\\frac\\pi3}\\left(\\frac{1}{x}+\\frac{2}{\\pi-2x}\\right)dx\\)"
+                  "explain": "Use the partial fractions from the first part.",
+                  "work": "\\(\\dfrac{1}{\\pi}\\int_{\\dfrac{\\pi}{6}}^{\\dfrac{\\pi}{3}}\\left(\\dfrac1x+\\dfrac{2}{\\pi-2x}\\right)dx\\)"
                 },
                 {
-                  "explain": "Integrate. Watch the chain rule: \\(\\int\\frac{2}{\\pi-2x}\\,dx=-\\ln(\\pi-2x)\\). Both \\(x\\) and \\(\\pi-2x\\) are positive on the interval.",
-                  "work": "\\(=\\frac{1}{\\pi}\\Bigl[\\ln x-\\ln(\\pi-2x)\\Bigr]_{\\frac\\pi6}^{\\frac\\pi3}=\\frac{1}{\\pi}\\left[\\ln\\frac{x}{\\pi-2x}\\right]_{\\frac\\pi6}^{\\frac\\pi3}\\)"
+                  "explain": "Integrate each term, watching the sign from the chain rule.",
+                  "work": "\\(\\dfrac{1}{\\pi}\\left[\\ln x-\\ln(\\pi-2x)\\right]_{\\dfrac{\\pi}{6}}^{\\dfrac{\\pi}{3}}\\)"
                 },
                 {
-                  "explain": "Evaluate at the limits.",
-                  "work": "\\(x=\\tfrac\\pi3:\\ \\frac{\\pi/3}{\\pi/3}=1,\\qquad x=\\tfrac\\pi6:\\ \\frac{\\pi/6}{2\\pi/3}=\\frac14\\)"
+                  "explain": "Combine the two logarithms into one quotient.",
+                  "work": "\\(\\dfrac{1}{\\pi}\\left[\\ln\\dfrac{x}{\\pi-2x}\\right]_{\\dfrac{\\pi}{6}}^{\\dfrac{\\pi}{3}}\\)"
                 },
                 {
-                  "explain": "Finish.",
-                  "work": "\\(=\\frac{1}{\\pi}\\left(\\ln1-\\ln\\tfrac14\\right)=\\frac{1}{\\pi}\\ln4=\\frac{2}{\\pi}\\ln2\\)"
+                  "explain": "Evaluate the quotient at both of the limits.",
+                  "work": "\\(x=\\dfrac{\\pi}{3}:1,\\qquad x=\\dfrac{\\pi}{6}:\\dfrac14\\)"
+                },
+                {
+                  "explain": "Subtract the two logarithm values.",
+                  "work": "\\(\\dfrac{1}{\\pi}\\left(\\ln1-\\ln\\dfrac14\\right)=\\dfrac{1}{\\pi}\\ln4\\)"
+                },
+                {
+                  "explain": "Write the logarithm of four as twice log two.",
+                  "work": "\\(=\\dfrac{2}{\\pi}\\ln2\\quad\\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -9362,20 +9419,28 @@
               "hint": "Let u = a + b − x; then du = −dx and the limits swap.",
               "steps": [
                 {
-                  "explain": "Start from the right-hand side and substitute \\(u=a+b-x\\).",
-                  "work": "\\(I=\\int_a^bf(a+b-x)\\,dx,\\qquad u=a+b-x,\\quad du=-dx\\)"
+                  "explain": "Start from the right hand integral and substitute.",
+                  "work": "\\(I=\\int_{a}^{b}f(a+b-x)\\,dx\\)"
                 },
                 {
-                  "explain": "Change the limits.",
-                  "work": "\\(x=a\\Rightarrow u=b,\\qquad x=b\\Rightarrow u=a\\)"
+                  "explain": "Differentiate the substitution to replace dx.",
+                  "work": "\\(u=a+b-x,\\quad du=-dx\\)"
                 },
                 {
-                  "explain": "Substitute, then swap the limits to absorb the minus sign.",
-                  "work": "\\(I=\\int_b^af(u)(-du)=\\int_a^bf(u)\\,du\\)"
+                  "explain": "Find the new limits of the integral in u.",
+                  "work": "\\(x=a\\to u=b,\\quad x=b\\to u=a\\)"
                 },
                 {
-                  "explain": "The letter used for the variable of integration does not matter.",
-                  "work": "\\(\\int_a^bf(u)\\,du=\\int_a^bf(x)\\,dx\\)"
+                  "explain": "Substitute everything into the integral.",
+                  "work": "\\(I=\\int_{b}^{a}f(u)(-du)\\)"
+                },
+                {
+                  "explain": "The minus sign swaps the limits back again.",
+                  "work": "\\(I=\\int_{a}^{b}f(u)\\,du\\)"
+                },
+                {
+                  "explain": "The variable name is a dummy, so rename it.",
+                  "work": "\\(I=\\int_{a}^{b}f(x)\\,dx\\quad\\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -9403,20 +9468,28 @@
               "hint": "Use (iii) with a + b = π/2: cos² becomes sin², then add the two versions of I.",
               "steps": [
                 {
-                  "explain": "Apply (iii) with \\(a=\\frac\\pi6\\), \\(b=\\frac\\pi3\\), so \\(a+b=\\frac\\pi2\\). Replace \\(x\\) by \\(\\frac\\pi2-x\\).",
-                  "work": "\\(I=\\int_{\\frac\\pi6}^{\\frac\\pi3}\\frac{\\cos^2x}{x(\\pi-2x)}\\,dx=\\int_{\\frac\\pi6}^{\\frac\\pi3}\\frac{\\cos^2\\left(\\frac\\pi2-x\\right)}{\\left(\\frac\\pi2-x\\right)\\left(\\pi-2\\left(\\frac\\pi2-x\\right)\\right)}\\,dx\\)"
+                  "explain": "Apply the reflection rule with the sum of limits.",
+                  "work": "\\(a+b=\\dfrac{\\pi}{2}\\)"
                 },
                 {
-                  "explain": "Simplify: \\(\\cos\\left(\\frac\\pi2-x\\right)=\\sin x\\), and the denominator becomes the same as before.",
-                  "work": "\\(\\left(\\tfrac\\pi2-x\\right)(2x)=x(\\pi-2x)\\ \\Rightarrow\\ I=\\int_{\\frac\\pi6}^{\\frac\\pi3}\\frac{\\sin^2x}{x(\\pi-2x)}\\,dx\\)"
+                  "explain": "The cosine becomes a sine and the denominator is unchanged.",
+                  "work": "\\(I=\\int_{\\dfrac{\\pi}{6}}^{\\dfrac{\\pi}{3}}\\dfrac{\\sin^{2}x}{x(\\pi-2x)}dx\\)"
                 },
                 {
-                  "explain": "Add the two forms of \\(I\\) and use \\(\\cos^2x+\\sin^2x=1\\).",
-                  "work": "\\(2I=\\int_{\\frac\\pi6}^{\\frac\\pi3}\\frac{\\cos^2x+\\sin^2x}{x(\\pi-2x)}\\,dx=\\int_{\\frac\\pi6}^{\\frac\\pi3}\\frac{dx}{x(\\pi-2x)}=\\frac{2}{\\pi}\\ln2\\quad\\text{(from (ii))}\\)"
+                  "explain": "Add this to the original integral.",
+                  "work": "\\(2I=\\int_{\\dfrac{\\pi}{6}}^{\\dfrac{\\pi}{3}}\\dfrac{\\cos^{2}x+\\sin^{2}x}{x(\\pi-2x)}dx\\)"
                 },
                 {
-                  "explain": "Divide by 2.",
-                  "work": "\\(I=\\frac{1}{\\pi}\\ln2\\)"
+                  "explain": "The numerator equals one by the Pythagorean identity.",
+                  "work": "\\(2I=\\int_{\\dfrac{\\pi}{6}}^{\\dfrac{\\pi}{3}}\\dfrac{dx}{x(\\pi-2x)}\\)"
+                },
+                {
+                  "explain": "Use the value found in part two.",
+                  "work": "\\(2I=\\dfrac{2}{\\pi}\\ln2\\)"
+                },
+                {
+                  "explain": "Halve both sides to get the integral.",
+                  "work": "\\(I=\\dfrac{1}{\\pi}\\ln2\\)"
                 }
               ],
               "xp": 1,
@@ -14733,20 +14806,24 @@
           "hint": "6 − x² − x = 25/4 − (x + ½)²; then use the inverse-sine standard integral.",
           "steps": [
             {
-              "explain": "Complete the square on \\(x^2+x\\) inside the root.",
-              "work": "\\(6-x^2-x=6-\\left(x^2+x\\right)=6-\\left[\\left(x+\\tfrac12\\right)^2-\\tfrac14\\right]=\\tfrac{25}{4}-\\left(x+\\tfrac12\\right)^2\\)"
+              "explain": "Complete the square inside the square root.",
+              "work": "\\(6-x-x^{2}=\\dfrac{25}{4}-\\left(x+\\dfrac12\\right)^{2}\\)"
             },
             {
-              "explain": "Now the integrand matches \\(\\frac{1}{\\sqrt{a^2-u^2}}\\) with \\(a=\\frac52\\) and \\(u=x+\\frac12\\).",
-              "work": "\\(\\int\\frac{dx}{\\sqrt{\\left(\\tfrac52\\right)^2-\\left(x+\\tfrac12\\right)^2}}=\\sin^{-1}\\left(\\frac{x+\\tfrac12}{\\tfrac52}\\right)+C\\)"
+              "explain": "The integral now matches the inverse sine form.",
+              "work": "\\(\\int\\dfrac{dx}{\\sqrt{\\left(\\dfrac52\\right)^{2}-\\left(x+\\dfrac12\\right)^{2}}}\\)"
             },
             {
-              "explain": "Simplify the fraction by multiplying top and bottom by 2.",
-              "work": "\\(\\frac{x+\\tfrac12}{\\tfrac52}=\\frac{2x+1}{5}\\ \\Rightarrow\\ \\int\\frac{dx}{\\sqrt{6-x^2-x}}=\\sin^{-1}\\left(\\frac{2x+1}{5}\\right)+C\\)"
+              "explain": "Identify the variable and the constant in the form.",
+              "work": "\\(u=x+\\dfrac12,\\quad a=\\dfrac52\\)"
             },
             {
-              "explain": "Check by differentiating.",
-              "work": "\\(\\frac{d}{dx}\\sin^{-1}\\frac{2x+1}{5}=\\frac{\\tfrac25}{\\sqrt{1-\\tfrac{(2x+1)^2}{25}}}=\\frac{2}{\\sqrt{25-(2x+1)^2}}=\\frac{2}{\\sqrt{24-4x-4x^2}}=\\frac{1}{\\sqrt{6-x-x^2}}\\ \\checkmark\\)"
+              "explain": "Apply the standard inverse sine result.",
+              "work": "\\(\\sin^{-1}\\dfrac{x+\\dfrac12}{\\dfrac52}+C\\)"
+            },
+            {
+              "explain": "Simplify the fraction inside the inverse sine.",
+              "work": "\\(\\sin^{-1}\\dfrac{2x+1}{5}+C\\)"
             }
           ],
           "xp": 1,
@@ -14779,20 +14856,28 @@
           "hint": "Save one cos x, write cos²x = 1 − sin²x and let u = sin x.",
           "steps": [
             {
-              "explain": "The power of \\(\\cos x\\) is odd, so keep one \\(\\cos x\\) aside for \\(du\\).",
-              "work": "\\(\\int\\sin^3x\\cos^3x\\,dx=\\int\\sin^3x\\cos^2x\\cdot\\cos x\\,dx\\)"
+              "explain": "Keep one cosine aside to pair with dx.",
+              "work": "\\(\\int\\sin^{3}x\\cos^{2}x\\cos x\\,dx\\)"
             },
             {
-              "explain": "Replace \\(\\cos^2x\\) by \\(1-\\sin^2x\\).",
-              "work": "\\(=\\int\\sin^3x\\left(1-\\sin^2x\\right)\\cos x\\,dx=\\int\\left(\\sin^3x-\\sin^5x\\right)\\cos x\\,dx\\)"
+              "explain": "Write the other cosines in terms of sine.",
+              "work": "\\(\\cos^{2}x=1-\\sin^{2}x\\)"
             },
             {
-              "explain": "Substitute \\(u=\\sin x\\), \\(du=\\cos x\\,dx\\).",
-              "work": "\\(=\\int\\left(u^3-u^5\\right)du=\\frac{u^4}{4}-\\frac{u^6}{6}+C\\)"
+              "explain": "Multiply out to get powers of sine only.",
+              "work": "\\(\\int(\\sin^{3}x-\\sin^{5}x)\\cos x\\,dx\\)"
             },
             {
-              "explain": "Back-substitute.",
-              "work": "\\(\\int\\sin^3x\\cos^3x\\,dx=\\frac14\\sin^4x-\\frac16\\sin^6x+C\\)"
+              "explain": "Substitute u for sine x, with du equal to cosine x dx.",
+              "work": "\\(\\int(u^{3}-u^{5})\\,du\\)"
+            },
+            {
+              "explain": "Integrate each power of u.",
+              "work": "\\(\\dfrac{u^{4}}{4}-\\dfrac{u^{6}}{6}+C\\)"
+            },
+            {
+              "explain": "Return to the original variable.",
+              "work": "\\(\\dfrac14\\sin^{4}x-\\dfrac16\\sin^{6}x+C\\)"
             }
           ],
           "xp": 1,
@@ -18212,16 +18297,24 @@
           "hint": "Rearrange the given derivative so cos⁻¹x is on its own, then integrate both sides.",
           "steps": [
             {
-              "explain": "Make \\(\\cos^{-1}x\\) the subject of the given result.",
-              "work": "\\(\\cos^{-1}x=\\frac{d}{dx}\\bigl(x\\cos^{-1}x\\bigr)+\\frac{x}{\\sqrt{1-x^2}}\\)"
+              "explain": "Rearrange the given derivative to isolate inverse cosine.",
+              "work": "\\(\\cos^{-1}x=\\dfrac{d}{dx}(x\\cos^{-1}x)+\\dfrac{x}{\\sqrt{1-x^{2}}}\\)"
             },
             {
-              "explain": "Integrate both sides with respect to \\(x\\). Integrating a derivative gives back the original function.",
-              "work": "\\(\\int\\cos^{-1}x\\,dx=x\\cos^{-1}x+\\int\\frac{x}{\\sqrt{1-x^2}}\\,dx+C\\)"
+              "explain": "Integrate both sides with respect to x.",
+              "work": "\\(\\int\\cos^{-1}x\\,dx=x\\cos^{-1}x+\\int\\dfrac{x}{\\sqrt{1-x^{2}}}dx+C\\)"
             },
             {
-              "explain": "This is option A. (Option C wrongly writes the integrand \\(\\frac{x}{\\sqrt{1-x^2}}\\) instead of integrating it.) Finishing the integral confirms the result:",
-              "work": "\\(\\int\\frac{x}{\\sqrt{1-x^2}}\\,dx=-\\sqrt{1-x^2}\\ \\Rightarrow\\ \\int\\cos^{-1}x\\,dx=x\\cos^{-1}x-\\sqrt{1-x^2}+C\\)"
+              "explain": "The first term appears because integration undoes differentiation.",
+              "work": "\\(\\int\\dfrac{d}{dx}(x\\cos^{-1}x)\\,dx=x\\cos^{-1}x\\)"
+            },
+            {
+              "explain": "Evaluating the remaining integral gives a negative root.",
+              "work": "\\(\\int\\dfrac{x}{\\sqrt{1-x^{2}}}dx=-\\sqrt{1-x^{2}}\\)"
+            },
+            {
+              "explain": "The option matching the second line is correct.",
+              "work": "\\(x\\cos^{-1}x+\\int\\dfrac{x}{\\sqrt{1-x^{2}}}dx+C\\)"
             }
           ],
           "xp": 1,
@@ -18254,27 +18347,31 @@
           "hint": "Integrate by parts with u = x and v′ = e^(−x); remember e^(−ln 2) = ½.",
           "steps": [
             {
-              "explain": "Integrate by parts with \\(u=x\\) and \\(v'=e^{-x}\\).",
-              "work": "\\(u=x,\\ u'=1,\\qquad v'=e^{-x},\\ v=-e^{-x}\\)"
-            },
-            {
-              "explain": "Apply \\(\\int uv'\\,dx=uv-\\int u'v\\,dx\\).",
-              "work": "\\(\\int_0^{\\ln2}xe^{-x}\\,dx=\\Bigl[-xe^{-x}\\Bigr]_0^{\\ln2}+\\int_0^{\\ln2}e^{-x}\\,dx\\)"
-            },
-            {
-              "explain": "Evaluate the bracket using \\(e^{-\\ln2}=\\frac12\\).",
-              "work": "\\(\\Bigl[-xe^{-x}\\Bigr]_0^{\\ln2}=-\\ln2\\cdot e^{-\\ln2}-0=-\\frac12\\ln2\\)"
-            },
-            {
-              "explain": "Evaluate the remaining integral.",
-              "work": "\\(\\int_0^{\\ln2}e^{-x}\\,dx=\\Bigl[-e^{-x}\\Bigr]_0^{\\ln2}=-\\frac12-(-1)=\\frac12\\)"
-            },
-            {
-              "explain": "Add the two parts. The integrand is positive on \\([0,\\ln2]\\), so a small positive answer makes sense.",
-              "work": "\\(\\int_0^{\\ln2}xe^{-x}\\,dx=\\frac12-\\frac12\\ln2=\\frac12\\left(1-\\ln2\\right)\\approx0.153\\)",
+              "explain": "Choose the parts so that the polynomial gets simpler.",
+              "work": "\\(u=x,\\quad v'=e^{-x},\\quad v=-e^{-x}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><defs><marker id=\"ah64748b\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#64748b\"/></marker></defs><rect width=\"320\" height=\"200\" rx=\"8\" fill=\"white\"/><path d=\"M40.0 170.0L40.0 170.0L40.8 166.3L41.6 162.8L42.4 159.3L43.2 155.9L44.0 152.6L44.9 149.3L45.7 146.1L46.5 143.0L47.3 140.0L48.1 137.1L48.9 134.2L49.7 131.4L50.5 128.6L51.3 126.0L52.1 123.4L52.9 120.8L53.7 118.4L54.6 116.0L55.4 113.6L56.2 111.3L57.0 109.1L57.8 106.9L58.6 104.8L59.4 102.8L60.2 100.8L61.0 98.8L61.8 96.9L62.6 95.1L63.5 93.3L64.3 91.6L65.1 89.9L65.9 88.3L66.7 86.7L67.5 85.1L68.3 83.6L69.1 82.2L69.9 80.8L70.7 79.4L71.5 78.1L72.3 76.8L73.2 75.6L74.0 74.4L74.8 73.3L75.6 72.2L76.4 71.1L77.2 70.0L78.0 69.0L78.8 68.1L79.6 67.2L80.4 66.3L81.2 65.4L82.1 64.6L82.9 63.8L83.7 63.0L84.5 62.3L85.3 61.6L86.1 60.9L86.9 60.3L87.7 59.7L88.5 59.1L88.5 170.0Z\" fill=\"#93c5fd\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\" fill-opacity=\"0.6\"/><line x1=\"14.0\" y1=\"170.0\" x2=\"306.0\" y2=\"170.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><line x1=\"40.0\" y1=\"192.0\" x2=\"40.0\" y2=\"14.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><path d=\"M40.0 170.0L42.5 158.9L45.0 148.6L47.6 139.0L50.1 130.1L52.6 121.9L55.1 114.3L57.6 107.3L60.2 100.9L62.7 95.0L65.2 89.6L67.7 84.7L70.2 80.3L72.8 76.2L75.3 72.6L77.8 69.3L80.3 66.4L82.8 63.8L85.4 61.5L87.9 59.6L90.4 57.9L92.9 56.4L95.4 55.2L98.0 54.2L100.5 53.5L103.0 52.9L105.5 52.5L108.0 52.3L110.6 52.3L113.1 52.4L115.6 52.6L118.1 53.0L120.6 53.5L123.2 54.1L125.7 54.8L128.2 55.6L130.7 56.5L133.2 57.5L135.8 58.5L138.3 59.7L140.8 60.8L143.3 62.1L145.8 63.3L148.4 64.7L150.9 66.0L153.4 67.4L155.9 68.8L158.4 70.3L161.0 71.8L163.5 73.3L166.0 74.8L168.5 76.3L171.0 77.9L173.6 79.4L176.1 81.0L178.6 82.5L181.1 84.1L183.6 85.6L186.2 87.2L188.7 88.7L191.2 90.3L193.7 91.8L196.2 93.4L198.8 94.9L201.3 96.4L203.8 97.9L206.3 99.3L208.8 100.8L211.4 102.3L213.9 103.7L216.4 105.1L218.9 106.5L221.4 107.9L224.0 109.3L226.5 110.6L229.0 111.9L231.5 113.2L234.0 114.5L236.6 115.8L239.1 117.0L241.6 118.3L244.1 119.5L246.6 120.7L249.2 121.8L251.7 123.0L254.2 124.1L256.7 125.2L259.2 126.3L261.8 127.3L264.3 128.4L266.8 129.4L269.3 130.4L271.8 131.4L274.4 132.3L276.9 133.3L279.4 134.2L281.9 135.1L284.4 136.0L287.0 136.8L289.5 137.7L292.0 138.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><line x1=\"88.5\" y1=\"170.0\" x2=\"88.5\" y2=\"59.1\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"88.5\" y=\"187.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">ln 2</text><text x=\"34.0\" y=\"186.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"end\">O</text><text x=\"296.8\" y=\"162.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"13.4\" fill=\"#64748b\" font-style=\"italic\">x</text><text x=\"46.0\" y=\"24.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"13.4\" fill=\"#64748b\" font-style=\"italic\">y</text><text x=\"187.0\" y=\"67.6\" font-family=\"Times New Roman,Times,serif\" font-size=\"15.7\" fill=\"#2563eb\" font-style=\"italic\">y</text><text x=\"195.2\" y=\"67.6\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"14.0\" fill=\"#2563eb\"> = </text><text x=\"211.4\" y=\"67.6\" font-family=\"Times New Roman,Times,serif\" font-size=\"15.7\" fill=\"#2563eb\" font-style=\"italic\">x</text><text x=\"219.6\" y=\"67.6\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"14.0\" fill=\"#2563eb\">e</text><text x=\"227.9\" y=\"61.7\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"9.5\" fill=\"#2563eb\">−</text><text x=\"233.4\" y=\"61.7\" font-family=\"Times New Roman,Times,serif\" font-size=\"10.7\" fill=\"#2563eb\" font-style=\"italic\">x</text></svg>"
               }
+            },
+            {
+              "explain": "Apply the integration by parts formula.",
+              "work": "\\(\\left[-xe^{-x}\\right]_{0}^{\\ln2}+\\int_{0}^{\\ln2}e^{-x}dx\\)"
+            },
+            {
+              "explain": "Evaluate the first term at the two limits.",
+              "work": "\\(-\\ln2\\times\\dfrac12-0=-\\dfrac12\\ln2\\)"
+            },
+            {
+              "explain": "Integrate the exponential and evaluate it.",
+              "work": "\\(\\left[-e^{-x}\\right]_{0}^{\\ln2}=-\\dfrac12+1=\\dfrac12\\)"
+            },
+            {
+              "explain": "Add the two parts together.",
+              "work": "\\(\\dfrac12-\\dfrac12\\ln2\\)"
+            },
+            {
+              "explain": "Take out the common factor of a half.",
+              "work": "\\(\\dfrac12(1-\\ln2)\\approx0.153\\)"
             }
           ],
           "xp": 1,
@@ -22576,20 +22673,24 @@
               "hint": "Factor out tan^(n−2)x and use 1 + tan²x = sec²x.",
               "steps": [
                 {
-                  "explain": "Combine the two integrals and factor out \\(\\tan^{n-2}x\\).",
-                  "work": "\\(I_n+I_{n-2}=\\int_0^{\\frac\\pi4}\\left(\\tan^nx+\\tan^{n-2}x\\right)dx=\\int_0^{\\frac\\pi4}\\tan^{n-2}x\\left(\\tan^2x+1\\right)dx\\)"
+                  "explain": "Add the integrals, since their limits are identical.",
+                  "work": "\\(\\int_{0}^{\\dfrac{\\pi}{4}}(\\tan^{n}x+\\tan^{n-2}x)\\,dx\\)"
                 },
                 {
-                  "explain": "Use the identity \\(1+\\tan^2x=\\sec^2x\\).",
-                  "work": "\\(=\\int_0^{\\frac\\pi4}\\tan^{n-2}x\\,\\sec^2x\\,dx\\)"
+                  "explain": "Factorise the smaller power of tangent out.",
+                  "work": "\\(\\int_{0}^{\\dfrac{\\pi}{4}}\\tan^{n-2}x(\\tan^{2}x+1)\\,dx\\)"
                 },
                 {
-                  "explain": "Since \\(\\frac{d}{dx}\\tan x=\\sec^2x\\), this is of the form \\(\\int f(x)^{m}f'(x)\\,dx\\) with \\(m=n-2\\).",
-                  "work": "\\(=\\left[\\frac{\\tan^{n-1}x}{n-1}\\right]_0^{\\frac\\pi4}\\)"
+                  "explain": "Use the identity for one plus tangent squared.",
+                  "work": "\\(\\int_{0}^{\\dfrac{\\pi}{4}}\\tan^{n-2}x\\sec^{2}x\\,dx\\)"
                 },
                 {
-                  "explain": "Evaluate using \\(\\tan\\frac\\pi4=1\\) and \\(\\tan0=0\\).",
-                  "work": "\\(=\\frac{1}{n-1}\\left(1^{n-1}-0\\right)=\\frac{1}{n-1}\\)"
+                  "explain": "Secant squared is the derivative of tangent, so integrate.",
+                  "work": "\\(\\left[\\dfrac{\\tan^{n-1}x}{n-1}\\right]_{0}^{\\dfrac{\\pi}{4}}\\)"
+                },
+                {
+                  "explain": "Substitute both of the limits into the result.",
+                  "work": "\\(\\dfrac{1-0}{n-1}=\\dfrac{1}{n-1}\\quad\\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -22617,23 +22718,28 @@
               "hint": "Use I₄ = ⅓ − I₂ and I₂ = 1 − I₀ with I₀ = π/4.",
               "steps": [
                 {
-                  "explain": "Rearrange the result of part (i). (The same working is valid for \\(n=2\\), since \\(\\tan^0x=1\\).)",
-                  "work": "\\(I_n=\\frac{1}{n-1}-I_{n-2}\\)"
+                  "explain": "Rearrange the result to express each integral from the previous.",
+                  "work": "\\(I_{n}=\\dfrac{1}{n-1}-I_{n-2}\\)"
                 },
                 {
-                  "explain": "Apply it with \\(n=4\\), then with \\(n=2\\).",
-                  "work": "\\(I_4=\\frac13-I_2,\\qquad I_2=\\frac11-I_0=1-I_0\\)"
+                  "explain": "Apply it to n equal to four.",
+                  "work": "\\(I_{4}=\\dfrac13-I_{2}\\)"
                 },
                 {
-                  "explain": "\\(I_0\\) is just the length of the interval.",
-                  "work": "\\(I_0=\\int_0^{\\frac\\pi4}1\\,dx=\\frac{\\pi}{4}\\ \\Rightarrow\\ I_2=1-\\frac\\pi4\\)"
+                  "explain": "Apply it to n equal to two.",
+                  "work": "\\(I_{2}=1-I_{0}\\)"
                 },
                 {
-                  "explain": "Substitute back.",
-                  "work": "\\(I_4=\\frac13-\\left(1-\\frac\\pi4\\right)=\\frac\\pi4-\\frac23\\approx0.119\\)"
+                  "explain": "Evaluate the integral of one over the interval.",
+                  "work": "\\(I_{0}=\\dfrac{\\pi}{4}\\)"
                 },
                 {
-                  "explain": "The answer is positive and small, as expected since \\(0\\le\\tan^4x\\le1\\) on \\(\\left[0,\\frac\\pi4\\right]\\)."
+                  "explain": "Substitute back into the second integral.",
+                  "work": "\\(I_{2}=1-\\dfrac{\\pi}{4}\\)"
+                },
+                {
+                  "explain": "Substitute into the fourth integral and simplify.",
+                  "work": "\\(I_{4}=\\dfrac13-1+\\dfrac{\\pi}{4}=\\dfrac{\\pi}{4}-\\dfrac23\\)"
                 }
               ],
               "xp": 1,

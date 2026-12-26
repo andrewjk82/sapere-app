@@ -58,20 +58,28 @@
           "hint": "Use the conjugate root, find the third root from the product of roots, then use the sum of pairwise products.",
           "steps": [
             {
-              "explain": "The coefficients are real, so by the conjugate root theorem \\(1-2i\\) is also a root. Call the third root \\(\\alpha\\).",
-              "work": "\\(\\text{roots: }\\ 1+2i,\\ \\ 1-2i,\\ \\ \\alpha\\)"
+              "explain": "The coefficients are real, so the conjugate is also a root.",
+              "work": "\\(\\alpha_{1}=1+2i,\\quad\\alpha_{2}=1-2i\\)"
             },
             {
-              "explain": "Product of the roots of \\(az^3+bz^2+cz+d=0\\) is \\(-\\frac da\\).",
-              "work": "\\((1+2i)(1-2i)\\,\\alpha=-5\\ \\Rightarrow\\ (1+4)\\alpha=-5\\ \\Rightarrow\\ \\alpha=-1\\)"
+              "explain": "The product of the three roots equals minus the constant term.",
+              "work": "\\((1+2i)(1-2i)\\alpha=-5\\)"
             },
             {
-              "explain": "Sum of the roots taken two at a time is \\(\\frac ca=q\\).",
-              "work": "\\(q=(1+2i)(1-2i)+(1+2i)(-1)+(1-2i)(-1)=5-1-2i-1+2i=3\\)"
+              "explain": "The product of the conjugate pair is the sum of squares.",
+              "work": "\\(5\\alpha=-5,\\quad\\alpha=-1\\)"
             },
             {
-              "explain": "Check: with \\(q=3\\), \\(z=-1\\) gives \\(-1-1-3+5=0\\) ✓. So \\(q=3\\), option C.",
-              "work": "\\((-1)^3-(-1)^2+3(-1)+5=0\\)"
+              "explain": "The coefficient q is the sum of the products in pairs.",
+              "work": "\\(q=(1+2i)(1-2i)+(-1)(1+2i)+(-1)(1-2i)\\)"
+            },
+            {
+              "explain": "Add the three products; the imaginary parts cancel out.",
+              "work": "\\(q=5-1-2i-1+2i=3\\)"
+            },
+            {
+              "explain": "Check the real root in the equation with this value.",
+              "work": "\\((-1)^{3}-(-1)^{2}+3(-1)+5=0\\ \\checkmark\\)"
             }
           ],
           "xp": 1,
@@ -6090,22 +6098,27 @@
               "hint": "Find |w|, then locate the quadrant before choosing the argument.",
               "steps": [
                 {
-                  "explain": "Modulus:",
-                  "work": "\\(|w|=\\sqrt{\\left(-\\sqrt3\\right)^2+1^2}=\\sqrt{3+1}=2\\)"
+                  "explain": "Find the modulus with the square root of the squares.",
+                  "work": "\\(|w|=\\sqrt{(-\\sqrt3)^{2}+1^{2}}=2\\)"
                 },
                 {
-                  "explain": "\\(w\\) has negative real part and positive imaginary part, so it lies in the second quadrant. Find the related acute angle \\(\\alpha\\).",
-                  "work": "\\(\\tan\\alpha=\\frac{1}{\\sqrt3}\\ \\Rightarrow\\ \\alpha=\\frac{\\pi}{6}\\)",
+                  "explain": "The point is left of the axis and above it.",
+                  "work": "\\(w\\ \\text{in the second quadrant}\\)"
+                },
+                {
+                  "explain": "Find the reference angle from the ratio of the two parts.",
+                  "work": "\\(\\tan\\alpha=\\dfrac{1}{\\sqrt3},\\quad\\alpha=\\dfrac{\\pi}{6}\\)"
+                },
+                {
+                  "explain": "Subtract the reference angle from pi for this quadrant.",
+                  "work": "\\(\\arg w=\\pi-\\dfrac{\\pi}{6}=\\dfrac{5\\pi}{6}\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 190\" width=\"280\" height=\"190\"><defs><marker id=\"ah64748b\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#64748b\"/></marker></defs><rect width=\"280\" height=\"190\" rx=\"8\" fill=\"white\"/><line x1=\"20.0\" y1=\"140.0\" x2=\"265.0\" y2=\"140.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><line x1=\"170.0\" y1=\"180.0\" x2=\"170.0\" y2=\"12.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><text x=\"263.0\" y=\"132.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"end\">Re</text><text x=\"176.0\" y=\"22.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"start\">Im</text><line x1=\"170.0\" y1=\"140.0\" x2=\"83.4\" y2=\"90.0\" stroke=\"#2563eb\" stroke-width=\"2.3\" stroke-linecap=\"round\"/><line x1=\"83.4\" y1=\"90.0\" x2=\"83.4\" y2=\"140.0\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><circle cx=\"83.4\" cy=\"90.0\" r=\"4.5\" fill=\"#2563eb\"/><text x=\"44.4\" y=\"80.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#2563eb\" font-style=\"italic\">w</text><text x=\"55.3\" y=\"80.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13.0\" fill=\"#2563eb\"> = −</text><path d=\"M77.3 75.8L79.3 74.8L81.8 81.6L84.5 68.7L93.7 68.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.00\" stroke-linejoin=\"round\"/><text x=\"85.5\" y=\"80.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13.0\" fill=\"#2563eb\">3</text><text x=\"94.7\" y=\"80.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13.0\" fill=\"#2563eb\"> + </text><text x=\"109.2\" y=\"80.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#2563eb\" font-style=\"italic\">i</text><text x=\"71.7\" y=\"157.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"12.0\" fill=\"#64748b\">−</text><path d=\"M78.7 153.2L80.6 152.2L82.8 158.4L85.3 146.6L94.1 146.6\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.00\" stroke-linejoin=\"round\"/><text x=\"86.3\" y=\"157.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"12.0\" fill=\"#64748b\">3</text><text x=\"118.8\" y=\"127.5\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"9.4\" fill=\"#dc2626\">π</text><text x=\"119.4\" y=\"138.9\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"9.4\" fill=\"#dc2626\">6</text><line x1=\"117.8\" y1=\"130.1\" x2=\"126.2\" y2=\"130.1\" stroke=\"#dc2626\" stroke-width=\"1.00\"/><text x=\"130.7\" y=\"107.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\" text-anchor=\"start\">2</text><text x=\"176.0\" y=\"156.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"start\">O</text></svg>"
                   }
                 },
                 {
-                  "explain": "In the second quadrant the argument is \\(\\pi-\\alpha\\).",
-                  "work": "\\(\\arg w=\\pi-\\frac{\\pi}{6}=\\frac{5\\pi}{6}\\ \\Rightarrow\\ w=2\\operatorname{cis}\\frac{5\\pi}{6}\\)"
-                },
-                {
-                  "explain": "Check: \\(2\\left(\\cos\\frac{5\\pi}{6}+i\\sin\\frac{5\\pi}{6}\\right)=2\\left(-\\frac{\\sqrt3}{2}+\\frac12i\\right)=-\\sqrt3+i\\) ✓. A calculator \\(\\tan^{-1}\\!\\left(\\frac{1}{-\\sqrt3}\\right)=-\\frac\\pi6\\) gives the wrong quadrant."
+                  "explain": "Write the number using the modulus and the argument.",
+                  "work": "\\(w=2\\left(\\cos\\dfrac{5\\pi}{6}+i\\sin\\dfrac{5\\pi}{6}\\right)\\)"
                 }
               ],
               "xp": 1,
@@ -6138,20 +6151,28 @@
               "hint": "Use de Moivre's theorem on w = 2 cis(5π/6), then reduce the argument.",
               "steps": [
                 {
-                  "explain": "Use the result of part (i) and de Moivre's theorem \\((r\\operatorname{cis}\\theta)^n=r^n\\operatorname{cis}n\\theta\\).",
-                  "work": "\\(w^7=\\left(2\\operatorname{cis}\\frac{5\\pi}{6}\\right)^7=2^7\\operatorname{cis}\\frac{35\\pi}{6}=128\\operatorname{cis}\\frac{35\\pi}{6}\\)"
+                  "explain": "Apply De Moivre's theorem to the seventh power.",
+                  "work": "\\(w^{7}=2^{7}\\left(\\cos\\dfrac{35\\pi}{6}+i\\sin\\dfrac{35\\pi}{6}\\right)\\)"
                 },
                 {
-                  "explain": "Bring the argument into \\((-\\pi,\\pi]\\) by subtracting a multiple of \\(2\\pi\\).",
-                  "work": "\\(\\frac{35\\pi}{6}-6\\pi=-\\frac{\\pi}{6}\\ \\Rightarrow\\ w^7=128\\operatorname{cis}\\left(-\\frac{\\pi}{6}\\right)=128\\left(\\frac{\\sqrt3}{2}-\\frac12i\\right)=64\\sqrt3-64i\\)"
+                  "explain": "Subtract three full turns to get a principal angle.",
+                  "work": "\\(\\dfrac{35\\pi}{6}-6\\pi=-\\dfrac{\\pi}{6}\\)"
                 },
                 {
-                  "explain": "Now add \\(64w\\).",
-                  "work": "\\(64w=64\\left(-\\sqrt3+i\\right)=-64\\sqrt3+64i\\)\n\\(w^7+64w=\\left(64\\sqrt3-64i\\right)+\\left(-64\\sqrt3+64i\\right)=0\\)"
+                  "explain": "Evaluate the cosine and sine of this angle.",
+                  "work": "\\(w^{7}=128\\left(\\dfrac{\\sqrt3}{2}-\\dfrac12i\\right)\\)"
                 },
                 {
-                  "explain": "A shorter route: factor out \\(w\\) and use \\(w^6\\).",
-                  "work": "\\(w^6=2^6\\operatorname{cis}\\frac{30\\pi}{6}=64\\operatorname{cis}5\\pi=-64\\ \\Rightarrow\\ w^7+64w=w\\left(w^6+64\\right)=w\\cdot0=0\\)"
+                  "explain": "Multiply the modulus through the bracket.",
+                  "work": "\\(w^{7}=64\\sqrt3-64i\\)"
+                },
+                {
+                  "explain": "Multiply w by sixty four for the second term.",
+                  "work": "\\(64w=-64\\sqrt3+64i\\)"
+                },
+                {
+                  "explain": "Add the two results, and everything cancels to zero.",
+                  "work": "\\(w^{7}+64w=0\\quad\\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -7850,16 +7871,24 @@
               "hint": "Solve for 4θ in [0, 4π] first, using tan's period π, then divide by 4.",
               "steps": [
                 {
-                  "explain": "If \\(0\\le\\theta\\le\\pi\\) then \\(0\\le4\\theta\\le4\\pi\\), so look for all solutions of \\(\\tan(4\\theta)=1\\) in that range.",
+                  "explain": "Multiply the interval by four to find the range of the angle.",
                   "work": "\\(0\\le4\\theta\\le4\\pi\\)"
                 },
                 {
-                  "explain": "The basic angle is \\(\\frac\\pi4\\), and \\(\\tan\\) repeats every \\(\\pi\\).",
-                  "work": "\\(4\\theta=\\frac{\\pi}{4},\\ \\frac{5\\pi}{4},\\ \\frac{9\\pi}{4},\\ \\frac{13\\pi}{4}\\quad\\left(\\text{next is }\\tfrac{17\\pi}{4} \\gt 4\\pi\\right)\\)"
+                  "explain": "Tangent equals one at a quarter pi and repeats every pi.",
+                  "work": "\\(4\\theta=\\dfrac{\\pi}{4}+k\\pi\\)"
                 },
                 {
-                  "explain": "Divide by 4.",
-                  "work": "\\(\\theta=\\frac{\\pi}{16},\\ \\frac{5\\pi}{16},\\ \\frac{9\\pi}{16},\\ \\frac{13\\pi}{16}\\)"
+                  "explain": "List every value that stays inside the range.",
+                  "work": "\\(4\\theta=\\dfrac{\\pi}{4},\\dfrac{5\\pi}{4},\\dfrac{9\\pi}{4},\\dfrac{13\\pi}{4}\\)"
+                },
+                {
+                  "explain": "Divide each solution by four to return to theta.",
+                  "work": "\\(\\theta=\\dfrac{\\pi}{16},\\dfrac{5\\pi}{16},\\dfrac{9\\pi}{16},\\dfrac{13\\pi}{16}\\)"
+                },
+                {
+                  "explain": "The next value would exceed pi, so there are four only.",
+                  "work": "\\(\\dfrac{17\\pi}{16}>\\pi\\)"
                 }
               ],
               "xp": 1,
@@ -7892,11 +7921,24 @@
               "hint": "Put A = B = θ in tan(A + B).",
               "steps": [
                 {
-                  "explain": "Use the compound angle formula with \\(A=B=\\theta\\).",
-                  "work": "\\(\\tan(A+B)=\\frac{\\tan A+\\tan B}{1-\\tan A\\tan B}\\ \\Rightarrow\\ \\tan2\\theta=\\frac{\\tan\\theta+\\tan\\theta}{1-\\tan\\theta\\tan\\theta}=\\frac{2\\tan\\theta}{1-\\tan^2\\theta}\\)"
+                  "explain": "Start with the addition formula for the tangent of two angles.",
+                  "work": "\\(\\tan(A+B)=\\dfrac{\\tan A+\\tan B}{1-\\tan A\\tan B}\\)"
                 },
                 {
-                  "explain": "Note \\(\\frac{2\\tan\\theta}{1+\\tan^2\\theta}\\) is \\(\\sin2\\theta\\), not \\(\\tan2\\theta\\)."
+                  "explain": "Put both angles equal to theta in the formula.",
+                  "work": "\\(A=B=\\theta\\)"
+                },
+                {
+                  "explain": "The numerator becomes two times the tangent of theta.",
+                  "work": "\\(\\tan\\theta+\\tan\\theta=2\\tan\\theta\\)"
+                },
+                {
+                  "explain": "The denominator becomes one minus the tangent squared.",
+                  "work": "\\(1-\\tan\\theta\\tan\\theta=1-\\tan^{2}\\theta\\)"
+                },
+                {
+                  "explain": "Combine them to write the double angle formula.",
+                  "work": "\\(\\tan2\\theta=\\dfrac{2\\tan\\theta}{1-\\tan^{2}\\theta}\\)"
                 }
               ],
               "xp": 1,
@@ -7929,20 +7971,28 @@
               "hint": "Apply the tan 2θ formula to 4θ = 2(2θ), then clear the fractions.",
               "steps": [
                 {
-                  "explain": "Apply the double-angle formula to \\(4\\theta=2(2\\theta)\\). Write \\(t=\\tan\\theta\\).",
-                  "work": "\\(\\tan4\\theta=\\frac{2\\tan2\\theta}{1-\\tan^22\\theta},\\qquad\\tan2\\theta=\\frac{2t}{1-t^2}\\)"
+                  "explain": "Treat four theta as double of two theta.",
+                  "work": "\\(\\tan4\\theta=\\dfrac{2\\tan2\\theta}{1-\\tan^{2}2\\theta}\\)"
                 },
                 {
-                  "explain": "Substitute.",
-                  "work": "\\(\\tan4\\theta=\\frac{2\\cdot\\frac{2t}{1-t^2}}{1-\\left(\\frac{2t}{1-t^2}\\right)^2}=\\frac{\\frac{4t}{1-t^2}}{\\frac{(1-t^2)^2-4t^2}{(1-t^2)^2}}\\)"
+                  "explain": "Let t stand for the tangent of theta.",
+                  "work": "\\(\\tan2\\theta=\\dfrac{2t}{1-t^{2}}\\)"
                 },
                 {
-                  "explain": "Multiply top and bottom by \\((1-t^2)^2\\).",
-                  "work": "\\(=\\frac{4t(1-t^2)}{(1-t^2)^2-4t^2}\\)"
+                  "explain": "Substitute this into the double angle formula.",
+                  "work": "\\(\\tan4\\theta=\\dfrac{\\dfrac{4t}{1-t^{2}}}{1-\\dfrac{4t^{2}}{(1-t^{2})^{2}}}\\)"
                 },
                 {
-                  "explain": "Expand.",
-                  "work": "\\(=\\frac{4t-4t^3}{1-2t^2+t^4-4t^2}=\\frac{4\\tan\\theta-4\\tan^3\\theta}{1-6\\tan^2\\theta+\\tan^4\\theta}\\)"
+                  "explain": "Multiply top and bottom by the square of one minus t squared.",
+                  "work": "\\(=\\dfrac{4t(1-t^{2})}{(1-t^{2})^{2}-4t^{2}}\\)"
+                },
+                {
+                  "explain": "Expand the numerator and the denominator separately.",
+                  "work": "\\(=\\dfrac{4t-4t^{3}}{1-2t^{2}+t^{4}-4t^{2}}\\)"
+                },
+                {
+                  "explain": "Collect the t squared terms to reach the required form.",
+                  "work": "\\(=\\dfrac{4t-4t^{3}}{1-6t^{2}+t^{4}}\\quad\\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -7970,20 +8020,24 @@
               "hint": "Put x = tan θ in (iii) with tan 4θ = 1, then use the solutions from (i).",
               "steps": [
                 {
-                  "explain": "Let \\(x=\\tan\\theta\\) and use (iii) with \\(\\tan4\\theta=1\\).",
-                  "work": "\\(\\frac{4x-4x^3}{1-6x^2+x^4}=1\\)"
+                  "explain": "Let x be the tangent of theta where tangent of four theta is one.",
+                  "work": "\\(\\dfrac{4x-4x^{3}}{1-6x^{2}+x^{4}}=1\\)"
                 },
                 {
-                  "explain": "Multiply out and collect all terms on one side.",
-                  "work": "\\(1-6x^2+x^4=4x-4x^3\\ \\Rightarrow\\ x^4+4x^3-6x^2-4x+1=0\\)"
+                  "explain": "Multiply both sides by the denominator of the fraction.",
+                  "work": "\\(4x-4x^{3}=1-6x^{2}+x^{4}\\)"
                 },
                 {
-                  "explain": "So every \\(\\theta\\) with \\(\\tan4\\theta=1\\) gives a root \\(x=\\tan\\theta\\). From (i) there are four such \\(\\theta\\) in \\([0,\\pi]\\).",
-                  "work": "\\(\\theta=\\frac{\\pi}{16},\\ \\frac{5\\pi}{16},\\ \\frac{9\\pi}{16},\\ \\frac{13\\pi}{16}\\)"
+                  "explain": "Move every term to one side of the equation.",
+                  "work": "\\(x^{4}+4x^{3}-6x^{2}-4x+1=0\\)"
                 },
                 {
-                  "explain": "These four tangents are all different (two are positive, from the first quadrant; two are negative, from the second), and a quartic has at most four roots. So they are exactly the roots.",
-                  "work": "\\(x=\\tan\\frac{\\pi}{16},\\ \\tan\\frac{5\\pi}{16},\\ \\tan\\frac{9\\pi}{16},\\ \\tan\\frac{13\\pi}{16}\\)"
+                  "explain": "From the first part, the angle solutions are these four.",
+                  "work": "\\(\\theta=\\dfrac{\\pi}{16},\\dfrac{5\\pi}{16},\\dfrac{9\\pi}{16},\\dfrac{13\\pi}{16}\\)"
+                },
+                {
+                  "explain": "Their tangents are different, so they are all four roots.",
+                  "work": "\\(x=\\tan\\dfrac{\\pi}{16},\\tan\\dfrac{5\\pi}{16},\\tan\\dfrac{9\\pi}{16},\\tan\\dfrac{13\\pi}{16}\\)"
                 }
               ],
               "xp": 1,
@@ -8011,16 +8065,24 @@
               "hint": "Product of the roots of a quartic is e/a.",
               "steps": [
                 {
-                  "explain": "The four numbers are the roots of \\(x^4+4x^3-6x^2-4x+1=0\\) from (iv).",
+                  "explain": "Read the coefficients of the quartic equation from the previous part.",
                   "work": "\\(a=1,\\ b=4,\\ c=-6,\\ d=-4,\\ e=1\\)"
                 },
                 {
-                  "explain": "For a quartic \\(ax^4+bx^3+cx^2+dx+e=0\\), the product of the roots is \\(+\\frac ea\\).",
-                  "work": "\\(\\tan\\frac{\\pi}{16}\\tan\\frac{5\\pi}{16}\\tan\\frac{9\\pi}{16}\\tan\\frac{13\\pi}{16}=\\frac{e}{a}=\\frac11=1\\)"
+                  "explain": "The product of the four roots of a quartic is e over a.",
+                  "work": "\\(\\alpha\\beta\\gamma\\delta=\\dfrac ea\\)"
                 },
                 {
-                  "explain": "Check with complementary angles: \\(\\tan\\frac{9\\pi}{16}=-\\cot\\frac{\\pi}{16}\\) and \\(\\tan\\frac{13\\pi}{16}=-\\cot\\frac{5\\pi}{16}\\), so the product is \\((-1)(-1)\\cdot1\\cdot1=1\\).",
-                  "work": "\\(\\tan\\tfrac{\\pi}{16}\\cdot\\tan\\tfrac{5\\pi}{16}\\cdot\\left(-\\cot\\tfrac{\\pi}{16}\\right)\\cdot\\left(-\\cot\\tfrac{5\\pi}{16}\\right)=1\\)"
+                  "explain": "Substitute the values of e and a.",
+                  "work": "\\(=\\dfrac11=1\\)"
+                },
+                {
+                  "explain": "The roots are the four tangents, so this is their product.",
+                  "work": "\\(\\tan\\dfrac{\\pi}{16}\\tan\\dfrac{5\\pi}{16}\\tan\\dfrac{9\\pi}{16}\\tan\\dfrac{13\\pi}{16}=1\\)"
+                },
+                {
+                  "explain": "Check: two of these tangents are negative, so the sign is positive.",
+                  "work": "\\((+)(+)(-)(-)=(+)\\ \\checkmark\\)"
                 }
               ],
               "xp": 1,
@@ -8053,23 +8115,32 @@
               "hint": "Divide by x², use x² + 1/x² = u² + 2, then decide the sign of u for x = tan(π/16).",
               "steps": [
                 {
-                  "explain": "Divide the quartic by \\(x^2\\) (\\(x\\neq0\\), since 0 is not a root).",
-                  "work": "\\(x^2+4x-6-\\frac{4}{x}+\\frac{1}{x^2}=0\\ \\Rightarrow\\ \\left(x^2+\\frac{1}{x^2}\\right)+4\\left(x-\\frac{1}{x}\\right)-6=0\\)"
+                  "explain": "Zero is not a root, so divide every term by x squared.",
+                  "work": "\\(x^{2}+4x-6-\\dfrac4x+\\dfrac{1}{x^{2}}=0\\)"
                 },
                 {
-                  "explain": "Express \\(x^2+\\frac1{x^2}\\) in terms of \\(u=x-\\frac1x\\).",
-                  "work": "\\(u^2=x^2-2+\\frac{1}{x^2}\\ \\Rightarrow\\ x^2+\\frac{1}{x^2}=u^2+2\\)"
+                  "explain": "Group the matching terms into two brackets.",
+                  "work": "\\(\\left(x^{2}+\\dfrac{1}{x^{2}}\\right)+4\\left(x-\\dfrac1x\\right)-6=0\\)"
                 },
                 {
-                  "explain": "Substitute and solve the quadratic.",
-                  "work": "\\(u^2+2+4u-6=0\\ \\Rightarrow\\ u^2+4u-4=0\\ \\Rightarrow\\ u=\\frac{-4\\pm\\sqrt{16+16}}{2}=-2\\pm2\\sqrt2\\)"
+                  "explain": "Square u to express the first bracket in terms of u.",
+                  "work": "\\(u^{2}=x^{2}-2+\\dfrac{1}{x^{2}},\\quad x^{2}+\\dfrac{1}{x^{2}}=u^{2}+2\\)"
                 },
                 {
-                  "explain": "Choose the right root for \\(x=\\tan\\frac\\pi{16}\\). Since \\(0 \\lt \\frac\\pi{16} \\lt \\frac\\pi4\\), we have \\(0 \\lt x \\lt 1\\), so \\(\\frac1x \\gt 1 \\gt x\\) and \\(u=x-\\frac1x \\lt 0\\). Of the two roots, \\(-2+2\\sqrt2\\approx0.83\\) is positive, so",
-                  "work": "\\(\\tan\\frac{\\pi}{16}-\\frac{1}{\\tan\\frac{\\pi}{16}}=-2-2\\sqrt2\\ \\Rightarrow\\ \\tan\\frac{\\pi}{16}-\\cot\\frac{\\pi}{16}=-2-2\\sqrt2\\)"
+                  "explain": "Substitute to obtain a quadratic equation in u.",
+                  "work": "\\(u^{2}+4u-4=0\\)"
                 },
                 {
-                  "explain": "Numerical check: \\(\\tan\\frac\\pi{16}\\approx0.1989\\) and \\(\\cot\\frac\\pi{16}\\approx5.0273\\); the difference is \\(\\approx-4.828=-2-2\\sqrt2\\) ✓."
+                  "explain": "Solve with the quadratic formula and simplify the surd.",
+                  "work": "\\(u=\\dfrac{-4\\pm\\sqrt{32}}{2}=-2\\pm2\\sqrt2\\)"
+                },
+                {
+                  "explain": "The first root is below one, so u is negative there.",
+                  "work": "\\(x=\\tan\\dfrac{\\pi}{16}<1,\\quad u<0\\)"
+                },
+                {
+                  "explain": "Choose the negative value, giving the required result.",
+                  "work": "\\(\\tan\\dfrac{\\pi}{16}-\\cot\\dfrac{\\pi}{16}=-2-2\\sqrt2\\quad\\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -14602,18 +14673,27 @@
           "hint": "Raise e^(iπ/8) to the 4th power and see which number you get.",
           "steps": [
             {
-              "explain": "Raise \\(e^{i\\pi/8}\\) to the fourth power using index laws.",
-              "work": "\\(\\left(e^{\\frac{i\\pi}{8}}\\right)^4=e^{\\frac{i\\pi}{2}}=\\cos\\frac{\\pi}{2}+i\\sin\\frac{\\pi}{2}=i\\)"
+              "explain": "Raise the number to the fourth power to simplify it.",
+              "work": "\\(\\left(e^{\\dfrac{i\\pi}{8}}\\right)^{4}=e^{\\dfrac{i\\pi}{2}}\\)"
             },
             {
-              "explain": "So \\(e^{i\\pi/8}\\) is a fourth root of \\(i\\). It is the principal fourth root, because its argument \\(\\frac\\pi8\\) is the argument of \\(i\\) divided by 4.",
-              "work": "\\(e^{\\frac{i\\pi}{8}}=\\sqrt[4]{i}\\)",
+              "explain": "Use Euler's formula to evaluate this power.",
+              "work": "\\(e^{\\dfrac{i\\pi}{2}}=\\cos\\dfrac{\\pi}{2}+i\\sin\\dfrac{\\pi}{2}\\)"
+            },
+            {
+              "explain": "The cosine term vanishes and the sine term is one.",
+              "work": "\\(=0+i=i\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 230\" width=\"260\" height=\"230\"><defs><marker id=\"ah64748b\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#64748b\"/></marker></defs><rect width=\"260\" height=\"230\" rx=\"8\" fill=\"white\"/><line x1=\"18.0\" y1=\"125.0\" x2=\"245.0\" y2=\"125.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><line x1=\"120.0\" y1=\"220.0\" x2=\"120.0\" y2=\"14.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><text x=\"243.0\" y=\"117.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"end\">Re</text><text x=\"126.0\" y=\"24.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"start\">Im</text><circle cx=\"120.0\" cy=\"125.0\" r=\"85.0\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><line x1=\"120.0\" y1=\"125.0\" x2=\"198.5\" y2=\"92.5\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"198.5\" cy=\"92.5\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"120.0\" cy=\"40.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"202.5\" y=\"78.5\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"15.0\" fill=\"#2563eb\">e</text><text x=\"211.3\" y=\"72.2\" font-family=\"Times New Roman,Times,serif\" font-size=\"11.4\" fill=\"#2563eb\" font-style=\"italic\">i</text><text x=\"217.7\" y=\"67.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"7.3\" fill=\"#2563eb\">π</text><text x=\"218.2\" y=\"76.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"7.3\" fill=\"#2563eb\">8</text><line x1=\"216.7\" y1=\"69.1\" x2=\"223.7\" y2=\"69.1\" stroke=\"#2563eb\" stroke-width=\"1.00\"/><text x=\"105.8\" y=\"34.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#dc2626\" font-style=\"italic\">i</text><text x=\"174.7\" y=\"113.4\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"9.4\" fill=\"#2563eb\">π</text><text x=\"175.3\" y=\"124.8\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"9.4\" fill=\"#2563eb\">8</text><line x1=\"173.7\" y1=\"116.0\" x2=\"182.2\" y2=\"116.0\" stroke=\"#2563eb\" stroke-width=\"1.00\"/><text x=\"112.0\" y=\"141.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"end\">O</text></svg>"
               }
             },
             {
-              "explain": "Check the others: \\((e^{i\\pi/8})^8=e^{i\\pi}=-1\\), so it is an eighth root of \\(-1\\), not of \\(i\\) or \\(-i\\); and \\(\\sqrt[4]{-i}\\) has argument \\(-\\frac\\pi8\\). The answer is D."
+              "explain": "So the number is a fourth root of i.",
+              "work": "\\(e^{\\dfrac{i\\pi}{8}}=\\sqrt[4]{i}\\)"
+            },
+            {
+              "explain": "It is the principal root since its argument is small.",
+              "work": "\\(\\arg=\\dfrac{\\pi}{8}\\)"
             }
           ],
           "xp": 1,
