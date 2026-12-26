@@ -3415,20 +3415,24 @@
               "hint": "Multiply by the conjugate of the denominator.",
               "steps": [
                 {
-                  "explain": "Conjugate of \\(z\\).",
+                  "explain": "Take the conjugate of z.",
                   "work": "\\(\\bar z=4+3i\\)"
                 },
                 {
-                  "explain": "Multiply top and bottom.",
-                  "work": "\\(\\dfrac{(2+5i)(4-3i)}{16+9}\\)"
+                  "explain": "Multiply top and bottom by its conjugate.",
+                  "work": "\\(\\dfrac wz=\\dfrac{(2+5i)(4-3i)}{(4+3i)(4-3i)}\\)"
                 },
                 {
-                  "explain": "Expand.",
-                  "work": "\\(8-6i+20i+15=23+14i\\)"
+                  "explain": "Evaluate the denominator.",
+                  "work": "\\(4^{2}+3^{2}=25\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(\\dfrac{w}{\\bar z}=\\dfrac{23+14i}{25}\\ \\blacksquare\\)"
+                  "explain": "Expand the numerator.",
+                  "work": "\\(8-6i+20i-15i^{2}=23+14i\\)"
+                },
+                {
+                  "explain": "Write the result.",
+                  "work": "\\(\\dfrac{w}{\\bar z}=\\dfrac{23+14i}{25}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -3457,16 +3461,24 @@
               "hint": "The two brackets are conjugates.",
               "steps": [
                 {
-                  "explain": "First bracket.",
-                  "work": "\\(w+\\bar z=6+8i\\)"
+                  "explain": "Find the first bracket.",
+                  "work": "\\(w+\\bar z=(2+5i)+(4+3i)=6+8i\\)"
                 },
                 {
-                  "explain": "Second bracket.",
-                  "work": "\\(\\bar w+z=6-8i\\)"
+                  "explain": "Find the second bracket.",
+                  "work": "\\(\\bar w+z=(2-5i)+(4-3i)=6-8i\\)"
                 },
                 {
-                  "explain": "Multiply.",
-                  "work": "\\(36+64=100\\ \\blacksquare\\)"
+                  "explain": "These are conjugates of each other.",
+                  "work": "\\((6+8i)(6-8i)\\)"
+                },
+                {
+                  "explain": "Multiply using the difference of squares.",
+                  "work": "\\(36+64\\)"
+                },
+                {
+                  "explain": "Add the squares.",
+                  "work": "\\(=100\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -7659,16 +7671,24 @@
           "hint": "Square each option, or let \\(z=a+ib\\).",
           "steps": [
             {
-              "explain": "Let \\(z=a+ib\\).",
-              "work": "\\(a^2-b^2=7,\\quad2ab=24\\)"
+              "explain": "Let the square root be a plus bi.",
+              "work": "\\(a^{2}-b^{2}=7,\\quad2ab=24\\)"
             },
             {
-              "explain": "So \\(ab=12\\) with the same sign.",
+              "explain": "Test the option four plus three i.",
               "work": "\\(a=4,\\ b=3\\)"
             },
             {
-              "explain": "Check.",
-              "work": "\\((4+3i)^2=16+24i-9=7+24i\\)"
+              "explain": "Check the real part.",
+              "work": "\\(16-9=7\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Check the imaginary part.",
+              "work": "\\(2\\times4\\times3=24\\ \\checkmark\\)"
+            },
+            {
+              "explain": "So it is a square root.",
+              "work": "\\((4+3i)^{2}=7+24i\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -7706,20 +7726,28 @@
           "hint": "Let \\((a+ib)^2=15-8i\\).",
           "steps": [
             {
-              "explain": "Compare parts.",
-              "work": "\\(a^2-b^2=15,\\quad2ab=-8\\)"
+              "explain": "Let the root be a plus bi.",
+              "work": "\\(a^{2}-b^{2}=15,\\quad2ab=-8\\)"
             },
             {
-              "explain": "Substitute \\(b=-\\dfrac{4}{a}\\).",
-              "work": "\\(a^4-15a^2-16=0\\)"
+              "explain": "Substitute b into the first equation.",
+              "work": "\\(a^{2}-\\dfrac{16}{a^{2}}=15\\)"
             },
             {
-              "explain": "Factorise.",
-              "work": "\\((a^2-16)(a^2+1)=0\\)"
+              "explain": "Multiply through by a squared.",
+              "work": "\\(a^{4}-15a^{2}-16=0\\)"
             },
             {
-              "explain": "So",
-              "work": "\\(a=\\pm4,\\ b=\\mp1\\)"
+              "explain": "Factorise the quadratic in a squared.",
+              "work": "\\((a^{2}-16)(a^{2}+1)=0\\)"
+            },
+            {
+              "explain": "Find the matching b values.",
+              "work": "\\(a=\\pm4,\\quad b=\\mp1\\)"
+            },
+            {
+              "explain": "State both roots.",
+              "work": "\\(\\pm(4-i)\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -32073,15 +32101,27 @@
               "hint": "A circle and a ray from the origin.",
               "steps": [
                 {
-                  "explain": "The circle.",
-                  "work": "\\(\\text{centre}(4,4),\\ r=2\\)"
+                  "explain": "The first equation is a circle.",
+                  "work": "\\(|z-4-4i|=2\\)"
                 },
                 {
-                  "explain": "The ray passes through the centre and crosses the circle twice.",
-                  "work": "\\(y=x,\\ x>0\\)",
+                  "explain": "Read the centre and radius.",
+                  "work": "\\(\\text{centre}(4,4),\\ r=2\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 280\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.8\" y1=\"240.0\" x2=\"276.8\" y2=\"240.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"283.2,240.0 275.2,243.2 275.2,236.8\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"259.2\" x2=\"40.0\" y2=\"28.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"40.0,22.4 43.2,30.4 36.8,30.4\" fill=\"#1e293b\"/><text x=\"297.2\" y=\"244.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"40.0\" y=\"14.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><text x=\"30.0\" y=\"256.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"104.0\" y1=\"237.0\" x2=\"104.0\" y2=\"243.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"104.0\" y=\"257.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"37.0\" y1=\"176.0\" x2=\"43.0\" y2=\"176.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"27.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"168.0\" y1=\"237.0\" x2=\"168.0\" y2=\"243.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"168.0\" y=\"257.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"37.0\" y1=\"112.0\" x2=\"43.0\" y2=\"112.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"27.0\" y=\"116.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"232.0\" y1=\"237.0\" x2=\"232.0\" y2=\"243.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"232.0\" y=\"257.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"37.0\" y1=\"48.0\" x2=\"43.0\" y2=\"48.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"27.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><circle cx=\"168\" cy=\"112\" r=\"64\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><circle cx=\"168.0\" cy=\"112.0\" r=\"3\" fill=\"#2563eb\"/><text x=\"186.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(4, 4)</text><line x1=\"40.0\" y1=\"240.0\" x2=\"251.2\" y2=\"28.8\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"148.8\" y=\"208.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">arg z = π∕4</text><circle cx=\"122.7\" cy=\"157.3\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"213.3\" cy=\"66.7\" r=\"4\" fill=\"#dc2626\"/></svg>"
                   }
+                },
+                {
+                  "explain": "The second is a ray from the origin.",
+                  "work": "\\(\\arg z=\\dfrac{\\pi}{4}\\)"
+                },
+                {
+                  "explain": "The ray is the line with gradient one.",
+                  "work": "\\(y=x,\\ x>0\\)"
+                },
+                {
+                  "explain": "The origin is excluded and the ray passes the centre.",
+                  "work": "\\(\\text{sketch}\\)"
                 }
               ],
               "keyPoints": [
@@ -32110,19 +32150,27 @@
               "hint": "Go 2 units each way from the centre along the line.",
               "steps": [
                 {
-                  "explain": "A point on the ray.",
+                  "explain": "Points on the ray have equal parts.",
                   "work": "\\(z=t(1+i),\\ t>0\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 280\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.8\" y1=\"240.0\" x2=\"276.8\" y2=\"240.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"283.2,240.0 275.2,243.2 275.2,236.8\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"259.2\" x2=\"40.0\" y2=\"28.8\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"40.0,22.4 43.2,30.4 36.8,30.4\" fill=\"#1e293b\"/><text x=\"297.2\" y=\"244.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"40.0\" y=\"14.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><text x=\"30.0\" y=\"256.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><line x1=\"104.0\" y1=\"237.0\" x2=\"104.0\" y2=\"243.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"104.0\" y=\"257.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"37.0\" y1=\"176.0\" x2=\"43.0\" y2=\"176.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"27.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"168.0\" y1=\"237.0\" x2=\"168.0\" y2=\"243.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"168.0\" y=\"257.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"37.0\" y1=\"112.0\" x2=\"43.0\" y2=\"112.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"27.0\" y=\"116.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"232.0\" y1=\"237.0\" x2=\"232.0\" y2=\"243.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"232.0\" y=\"257.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><line x1=\"37.0\" y1=\"48.0\" x2=\"43.0\" y2=\"48.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"27.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><circle cx=\"168\" cy=\"112\" r=\"64\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><circle cx=\"168.0\" cy=\"112.0\" r=\"3\" fill=\"#2563eb\"/><text x=\"186.0\" y=\"130.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(4, 4)</text><line x1=\"40.0\" y1=\"240.0\" x2=\"251.2\" y2=\"28.8\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"148.8\" y=\"208.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">arg z = π∕4</text><circle cx=\"122.7\" cy=\"157.3\" r=\"4\" fill=\"#dc2626\"/><text x=\"86.7\" y=\"153.3\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"213.3\" cy=\"66.7\" r=\"4\" fill=\"#dc2626\"/><text x=\"247.3\" y=\"72.7\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text></svg>"
                   }
                 },
                 {
-                  "explain": "Distance from the centre.",
-                  "work": "\\(2(t-4)^2=4\\)"
+                  "explain": "Substitute into the circle equation.",
+                  "work": "\\((t-4)^{2}+(t-4)^{2}=4\\)"
                 },
                 {
-                  "explain": "Solve.",
+                  "explain": "Simplify this equation.",
+                  "work": "\\((t-4)^{2}=2\\)"
+                },
+                {
+                  "explain": "Solve for t.",
                   "work": "\\(t=4\\pm\\sqrt2\\)"
+                },
+                {
+                  "explain": "Write the two points.",
+                  "work": "\\(z=(4\\pm\\sqrt2)(1+i)\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",

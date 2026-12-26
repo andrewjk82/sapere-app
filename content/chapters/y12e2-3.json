@@ -12950,16 +12950,24 @@
               "hint": "Use De Moivre for \\(n\\) and \\(-n\\).",
               "steps": [
                 {
-                  "explain": "De Moivre.",
-                  "work": "\\(z^n=\\cos n\\theta+i\\sin n\\theta\\)"
+                  "explain": "Apply De Moivre to the positive power.",
+                  "work": "\\(z^{n}=\\cos n\\theta+i\\sin n\\theta\\)"
                 },
                 {
-                  "explain": "Reciprocal.",
+                  "explain": "Apply it to the negative power.",
+                  "work": "\\(z^{-n}=\\cos(-n\\theta)+i\\sin(-n\\theta)\\)"
+                },
+                {
+                  "explain": "Use even and odd properties.",
                   "work": "\\(z^{-n}=\\cos n\\theta-i\\sin n\\theta\\)"
                 },
                 {
-                  "explain": "Subtract.",
-                  "work": "\\(z^n-z^{-n}=2i\\sin n\\theta\\ \\blacksquare\\)"
+                  "explain": "Subtract the two results.",
+                  "work": "\\(z^{n}-z^{-n}=2i\\sin n\\theta\\)"
+                },
+                {
+                  "explain": "This proves the identity.",
+                  "work": "\\(\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -12988,24 +12996,28 @@
               "hint": "Expand and pair the terms.",
               "steps": [
                 {
-                  "explain": "Left side.",
-                  "work": "\\(\\left(z-\\dfrac{1}{z}\\right)^5=(2i\\sin\\theta)^5=32i\\sin^5\\theta\\)"
+                  "explain": "Replace the bracket using part one.",
+                  "work": "\\(\\left(z-\\dfrac{1}{z}\\right)^{5}=(2i\\sin\\theta)^{5}=32i\\sin^{5}\\theta\\)"
                 },
                 {
-                  "explain": "Expand.",
-                  "work": "\\(z^5-5z^3+10z-\\dfrac{10}{z}+\\dfrac{5}{z^3}-\\dfrac{1}{z^5}\\)"
+                  "explain": "Expand with the binomial theorem.",
+                  "work": "\\(z^{5}-5z^{3}+10z-\\dfrac{10}{z}+\\dfrac{5}{z^{3}}-\\dfrac{1}{z^{5}}\\)"
                 },
                 {
-                  "explain": "Pair.",
-                  "work": "\\(\\left(z^5-z^{-5}\\right)-5\\left(z^3-z^{-3}\\right)+10\\left(z-z^{-1}\\right)\\)"
+                  "explain": "Group the matching pairs.",
+                  "work": "\\((z^{5}-z^{-5})-5(z^{3}-z^{-3})+10(z-z^{-1})\\)"
                 },
                 {
-                  "explain": "Use part (i).",
+                  "explain": "Use part one on each pair.",
                   "work": "\\(2i\\sin5\\theta-10i\\sin3\\theta+20i\\sin\\theta\\)"
                 },
                 {
-                  "explain": "Divide by \\(32i\\).",
-                  "work": "\\(\\sin^5\\theta=\\dfrac{1}{16}\\sin5\\theta-\\dfrac{5}{16}\\sin3\\theta+\\dfrac{5}{8}\\sin\\theta\\ \\blacksquare\\)"
+                  "explain": "Set the two forms equal.",
+                  "work": "\\(32i\\sin^{5}\\theta\\)"
+                },
+                {
+                  "explain": "Divide by thirty two i.",
+                  "work": "\\(\\sin^{5}\\theta=\\dfrac1{16}\\sin5\\theta-\\dfrac5{16}\\sin3\\theta+\\dfrac58\\sin\\theta\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -19738,23 +19750,23 @@
           "hint": "Real coefficients give a conjugate root.",
           "steps": [
             {
-              "explain": "The other root.",
+              "explain": "Real coefficients give the conjugate root.",
               "work": "\\(2-i\\)"
             },
             {
-              "explain": "Product of the pair.",
+              "explain": "The product of the pair is five.",
               "work": "\\((2+i)(2-i)=5\\)"
             },
             {
-              "explain": "Product of all roots is \\(-5\\).",
-              "work": "\\(5r=-5\\Rightarrow r=-1\\)"
+              "explain": "The product of all roots is negative five.",
+              "work": "\\(5r=-5,\\quad r=-1\\)"
             },
             {
-              "explain": "Sum of roots is \\(-a\\).",
-              "work": "\\((2+i)+(2-i)-1=3=-a\\)"
+              "explain": "Add all three roots.",
+              "work": "\\((2+i)+(2-i)-1=3\\)"
             },
             {
-              "explain": "So",
+              "explain": "The sum of roots equals negative a.",
               "work": "\\(a=-3\\)"
             },
             {
@@ -19799,12 +19811,24 @@
               "hint": "Write 1 as \\(e^{2k\\pi i}\\).",
               "steps": [
                 {
-                  "explain": "Write",
-                  "work": "\\(z^7=e^{2k\\pi i}\\)"
+                  "explain": "Write one with full turns.",
+                  "work": "\\(z^{7}=e^{2k\\pi i}\\)"
                 },
                 {
                   "explain": "Take the seventh root.",
-                  "work": "\\(z=e^{\\frac{2k\\pi i}{7}},\\ k=0,\\ldots,6\\)"
+                  "work": "\\(z=e^{\\dfrac{2k\\pi}{7}i}\\)"
+                },
+                {
+                  "explain": "Choose seven values of k.",
+                  "work": "\\(k=0,1,\\dots,6\\)"
+                },
+                {
+                  "explain": "These are equally spaced on the circle.",
+                  "work": "\\(\\dfrac{2\\pi}{7}\\)"
+                },
+                {
+                  "explain": "State the roots.",
+                  "work": "\\(z=e^{\\dfrac{2k\\pi}{7}i},\\ k=0,\\dots,6\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -19842,20 +19866,24 @@
               "hint": "Divide the second factor by \\(z^3\\).",
               "steps": [
                 {
-                  "explain": "For \\(z=e^{i\\theta}\\ne1\\) a seventh root,",
-                  "work": "\\(z^6+z^5+z^4+z^3+z^2+z+1=0\\)"
+                  "explain": "The roots other than one satisfy the sextic.",
+                  "work": "\\(z^{6}+z^{5}+z^{4}+z^{3}+z^{2}+z+1=0\\)"
                 },
                 {
-                  "explain": "Divide by \\(z^3\\).",
-                  "work": "\\((z^3+z^{-3})+(z^2+z^{-2})+(z+z^{-1})+1=0\\)"
+                  "explain": "Divide by z cubed.",
+                  "work": "\\((z^{3}+z^{-3})+(z^{2}+z^{-2})+(z+z^{-1})+1=0\\)"
                 },
                 {
-                  "explain": "Use cosines.",
+                  "explain": "Use twice the cosine for each pair.",
+                  "work": "\\(z^{n}+z^{-n}=2\\cos n\\theta\\)"
+                },
+                {
+                  "explain": "Substitute into the equation.",
                   "work": "\\(2\\cos3\\theta+2\\cos2\\theta+2\\cos\\theta+1=0\\)"
                 },
                 {
-                  "explain": "The angles",
-                  "work": "\\(\\theta=\\dfrac{2\\pi}{7},\\ \\dfrac{4\\pi}{7},\\ \\dfrac{6\\pi}{7}\\ \\blacksquare\\)"
+                  "explain": "The roots have these three angles.",
+                  "work": "\\(\\theta=\\dfrac{2\\pi}{7},\\dfrac{4\\pi}{7},\\dfrac{6\\pi}{7}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -19884,12 +19912,24 @@
               "hint": "Put \\(\\theta=\\dfrac{2\\pi}{7}\\).",
               "steps": [
                 {
-                  "explain": "Substitute in (ii).",
+                  "explain": "Put theta equal to two sevenths pi.",
                   "work": "\\(2\\cos\\dfrac{6\\pi}{7}+2\\cos\\dfrac{4\\pi}{7}+2\\cos\\dfrac{2\\pi}{7}+1=0\\)"
                 },
                 {
-                  "explain": "Rearrange.",
-                  "work": "\\(\\cos\\dfrac{2\\pi}{7}+\\cos\\dfrac{4\\pi}{7}+\\cos\\dfrac{6\\pi}{7}=-\\dfrac{1}{2}\\ \\blacksquare\\)"
+                  "explain": "The angles match the three cosines.",
+                  "work": "\\(\\cos3\\theta=\\cos\\dfrac{6\\pi}{7}\\)"
+                },
+                {
+                  "explain": "Move the constant across.",
+                  "work": "\\(2\\left(\\cos\\dfrac{2\\pi}{7}+\\cos\\dfrac{4\\pi}{7}+\\cos\\dfrac{6\\pi}{7}\\right)=-1\\)"
+                },
+                {
+                  "explain": "Divide both sides by two.",
+                  "work": "\\(\\cos\\dfrac{2\\pi}{7}+\\cos\\dfrac{4\\pi}{7}+\\cos\\dfrac{6\\pi}{7}=-\\dfrac12\\)"
+                },
+                {
+                  "explain": "This is the required identity.",
+                  "work": "\\(\\blacksquare\\)"
                 }
               ],
               "keyPoints": [

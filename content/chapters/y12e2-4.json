@@ -3695,20 +3695,24 @@
           "hint": "One value of \\(\\lambda\\) must work for all three components.",
           "steps": [
             {
-              "explain": "Take the first component of each option to find \\(\\lambda\\).",
-              "work": "\\(1-2\\lambda=3\\Rightarrow\\lambda=-1\\)"
+              "explain": "Substitute the x coordinate of the option.",
+              "work": "\\(1-2\\lambda=3\\)"
             },
             {
-              "explain": "Check the second component.",
-              "work": "\\(2+3(-1)=-1\\)"
-            },
-            {
-              "explain": "Check the third.",
-              "work": "\\(-1+(-1)=-2\\)"
-            },
-            {
-              "explain": "So the point \\((3,-1,-2)\\) is on the line.",
+              "explain": "Solve for the parameter.",
               "work": "\\(\\lambda=-1\\)"
+            },
+            {
+              "explain": "Check the y coordinate.",
+              "work": "\\(2+3(-1)=-1\\ \\checkmark\\)"
+            },
+            {
+              "explain": "Check the z coordinate.",
+              "work": "\\(-1+(-1)=-2\\ \\checkmark\\)"
+            },
+            {
+              "explain": "So the point lies on the line.",
+              "work": "\\((3,-1,-2)\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -3746,16 +3750,24 @@
           "hint": "Make \\(c\\) the subject.",
           "steps": [
             {
-              "explain": "Rearrange.",
-              "work": "\\(\\underset{\\sim}{c}=\\dfrac{\\underset{\\sim}{b}-\\underset{\\sim}{a}}{2}\\)"
+              "explain": "Rearrange the equation for c.",
+              "work": "\\(2\\underset{\\sim}{c}=\\underset{\\sim}{b}-\\underset{\\sim}{a}\\)"
             },
             {
-              "explain": "Subtract.",
+              "explain": "Subtract the two vectors.",
               "work": "\\(\\underset{\\sim}{b}-\\underset{\\sim}{a}=(-1,-2,-8)\\)"
             },
             {
-              "explain": "Halve.",
-              "work": "\\(\\left(-\\dfrac{1}{2},-1,-4\\right)\\)"
+              "explain": "Halve each component.",
+              "work": "\\(\\underset{\\sim}{c}=\\left(-\\dfrac12,-1,-4\\right)\\)"
+            },
+            {
+              "explain": "Check the first component.",
+              "work": "\\(-1+2+2\\left(-\\dfrac12\\right)=0\\ \\checkmark\\)"
+            },
+            {
+              "explain": "State the vector.",
+              "work": "\\(\\left(-\\dfrac12,-1,-4\\right)\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -3799,23 +3811,27 @@
               "hint": "Show that \\(AD\\) is a multiple of \\(AB\\).",
               "steps": [
                 {
-                  "explain": "Write \\(OD\\).",
-                  "work": "\\(\\overrightarrow{OD}=\\dfrac{3}{5}\\underset{\\sim}{a}+\\dfrac{2}{5}\\underset{\\sim}{b}\\)"
-                },
-                {
-                  "explain": "Subtract \\(OA\\).",
-                  "work": "\\(\\overrightarrow{AD}=\\dfrac{2}{5}(\\underset{\\sim}{b}-\\underset{\\sim}{a})\\)"
-                },
-                {
-                  "explain": "So",
-                  "work": "\\(\\overrightarrow{AD}=\\dfrac{2}{5}\\overrightarrow{AB}\\)",
+                  "explain": "Express OD in terms of a and b.",
+                  "work": "\\(\\overrightarrow{OD}=\\dfrac15(3\\underset{\\sim}{a}+2\\underset{\\sim}{b})\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 210\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"150.0\" x2=\"300.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"190.0\" x2=\"40.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"190.0\" x2=\"300.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"190.0\" x2=\"142.2\" y2=\"112.2\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"144.0,106.0 144.9,114.6 138.7,112.8\" fill=\"#dc2626\"/><circle cx=\"144.0\" cy=\"106.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"108.0\" y=\"200.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"26.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"314.0\" y=\"40.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"138.0\" y=\"96.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text></svg>"
                   }
                 },
                 {
-                  "explain": "\\(AD\\) is parallel to \\(AB\\) and shares the point \\(A\\).",
-                  "work": "\\(D\\ \\text{lies on}\\ AB\\ \\blacksquare\\)"
+                  "explain": "Find the vector from A to D.",
+                  "work": "\\(\\overrightarrow{AD}=\\overrightarrow{OD}-\\underset{\\sim}{a}\\)"
+                },
+                {
+                  "explain": "Simplify it.",
+                  "work": "\\(\\overrightarrow{AD}=\\dfrac25(\\underset{\\sim}{b}-\\underset{\\sim}{a})\\)"
+                },
+                {
+                  "explain": "This is a multiple of AB.",
+                  "work": "\\(\\overrightarrow{AD}=\\dfrac25\\overrightarrow{AB}\\)"
+                },
+                {
+                  "explain": "So D lies on the line AB.",
+                  "work": "\\(\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -3844,15 +3860,27 @@
               "hint": "Use the fraction from part (i).",
               "steps": [
                 {
-                  "explain": "Distances.",
-                  "work": "\\(AD=\\dfrac{2}{5}AB,\\quad DB=\\dfrac{3}{5}AB\\)",
+                  "explain": "Find the length of AD from the ratio.",
+                  "work": "\\(AD=\\dfrac25AB\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 210\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"150.0\" x2=\"300.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"190.0\" x2=\"40.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"190.0\" x2=\"300.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"190.0\" x2=\"142.2\" y2=\"112.2\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"144.0,106.0 144.9,114.6 138.7,112.8\" fill=\"#dc2626\"/><circle cx=\"144.0\" cy=\"106.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"108.0\" y=\"200.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"26.0\" y=\"154.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"314.0\" y=\"40.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"138.0\" y=\"96.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text></svg>"
                   }
                 },
                 {
-                  "explain": "Since \\(\\dfrac25<\\dfrac35\\),",
-                  "work": "\\(D\\ \\text{is closer to}\\ A\\)"
+                  "explain": "Find the remaining part of the side.",
+                  "work": "\\(DB=AB-AD\\)"
+                },
+                {
+                  "explain": "Simplify this length.",
+                  "work": "\\(DB=\\dfrac35AB\\)"
+                },
+                {
+                  "explain": "Compare the two lengths.",
+                  "work": "\\(\\dfrac25<\\dfrac35\\)"
+                },
+                {
+                  "explain": "So D is closer to A.",
+                  "work": "\\(AD<DB\\)"
                 }
               ],
               "keyPoints": [
@@ -13953,15 +13981,23 @@
               "hint": "Perpendicular means zero dot product.",
               "steps": [
                 {
-                  "explain": "Vectors.",
+                  "explain": "Find the two vectors.",
                   "work": "\\(\\overrightarrow{AC}=(8,-4,-4),\\quad\\overrightarrow{BD}=(-4,2-\\lambda,-12)\\)"
                 },
                 {
-                  "explain": "Dot product.",
-                  "work": "\\(-32-8+4\\lambda+48=0\\)"
+                  "explain": "Perpendicular vectors have zero product.",
+                  "work": "\\(\\overrightarrow{AC}\\cdot\\overrightarrow{BD}=0\\)"
                 },
                 {
-                  "explain": "Solve.",
+                  "explain": "Multiply the matching components.",
+                  "work": "\\(-32-4(2-\\lambda)+48=0\\)"
+                },
+                {
+                  "explain": "Simplify the equation.",
+                  "work": "\\(8+4\\lambda=0\\)"
+                },
+                {
+                  "explain": "Solve for lambda.",
                   "work": "\\(\\lambda=-2\\)"
                 },
                 {
@@ -14000,28 +14036,28 @@
               "hint": "Parametrise both lines.",
               "steps": [
                 {
-                  "explain": "Line \\(AC\\).",
+                  "explain": "Write a point on line AC.",
                   "work": "\\((-4+8s,\\ 3-4s,\\ 3-4s)\\)"
                 },
                 {
-                  "explain": "Line \\(BD\\) from \\(D\\), with \\(B-D=(4,-4,12)\\).",
+                  "explain": "Write a point on line BD.",
                   "work": "\\((4t,\\ 2-4t,\\ -6+12t)\\)"
                 },
                 {
-                  "explain": "First two components.",
+                  "explain": "Equate the first two components.",
                   "work": "\\(-4+8s=4t,\\quad3-4s=2-4t\\)"
                 },
                 {
-                  "explain": "Solve.",
-                  "work": "\\(s=\\dfrac{3}{4},\\ t=\\dfrac{1}{2}\\)"
+                  "explain": "Solve these simultaneously.",
+                  "work": "\\(s=\\dfrac34,\\quad t=\\dfrac12\\)"
                 },
                 {
-                  "explain": "Check the third.",
-                  "work": "\\(0=0\\)"
+                  "explain": "Check the third component.",
+                  "work": "\\(3-3=-6+6=0\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(F=(2,0,0)\\)"
+                  "explain": "State the point.",
+                  "work": "\\(F=2\\underset{\\sim}{i}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -24530,20 +24566,24 @@
           "hint": "Use the dot product.",
           "steps": [
             {
-              "explain": "Dot product.",
-              "work": "\\(2-3+2=1\\)"
+              "explain": "Find the scalar product.",
+              "work": "\\(2\\times1+(-1)\\times3+1\\times2=1\\)"
             },
             {
-              "explain": "Lengths.",
-              "work": "\\(|u|=\\sqrt6,\\quad|v|=\\sqrt{14}\\)"
+              "explain": "Find the first magnitude.",
+              "work": "\\(|\\underset{\\sim}{u}|=\\sqrt6\\)"
             },
             {
-              "explain": "Cosine.",
+              "explain": "Find the second magnitude.",
+              "work": "\\(|\\underset{\\sim}{v}|=\\sqrt{14}\\)"
+            },
+            {
+              "explain": "Use the angle formula.",
               "work": "\\(\\cos\\theta=\\dfrac{1}{\\sqrt{84}}\\)"
             },
             {
-              "explain": "Angle.",
-              "work": "\\(\\theta=83.7^\\circ\\approx84^\\circ\\)"
+              "explain": "Take the inverse cosine.",
+              "work": "\\(\\theta\\approx83.7^{\\circ}\\approx84^{\\circ}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -24581,20 +24621,24 @@
           "hint": "The answer must be parallel to \\(\\overrightarrow{CD}\\).",
           "steps": [
             {
-              "explain": "The two vectors.",
+              "explain": "Find the vectors AB and CD.",
               "work": "\\(\\overrightarrow{AB}=(2,-14,2),\\quad\\overrightarrow{CD}=(2,-14,0)\\)"
             },
             {
-              "explain": "Dot product.",
+              "explain": "Find their scalar product.",
               "work": "\\(4+196+0=200\\)"
             },
             {
-              "explain": "Length squared of \\(CD\\).",
-              "work": "\\(4+196=200\\)"
+              "explain": "Find the squared length of CD.",
+              "work": "\\(|\\overrightarrow{CD}|^{2}=4+196=200\\)"
             },
             {
-              "explain": "Projection.",
-              "work": "\\(\\dfrac{200}{200}\\,\\overrightarrow{CD}=(2,-14,0)\\)"
+              "explain": "Use the projection formula.",
+              "work": "\\(\\dfrac{200}{200}\\overrightarrow{CD}\\)"
+            },
+            {
+              "explain": "Write the vector.",
+              "work": "\\(2\\underset{\\sim}{i}-14\\underset{\\sim}{j}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -24632,15 +24676,23 @@
           "hint": "Divide the dot product by the length of the vector you project onto.",
           "steps": [
             {
-              "explain": "Dot product.",
-              "work": "\\(4+8+7=19\\)"
+              "explain": "Find the scalar product.",
+              "work": "\\((1)(4)+(-2)(-4)+(1)(7)=19\\)"
             },
             {
-              "explain": "Length.",
+              "explain": "Find the length of the second vector.",
               "work": "\\(\\sqrt{16+16+49}=9\\)"
             },
             {
-              "explain": "Scalar projection.",
+              "explain": "The scalar projection divides by this length.",
+              "work": "\\(\\dfrac{\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}}{|\\underset{\\sim}{v}|}\\)"
+            },
+            {
+              "explain": "Substitute the values.",
+              "work": "\\(\\dfrac{19}{9}\\)"
+            },
+            {
+              "explain": "State the result.",
               "work": "\\(\\dfrac{19}{9}\\)"
             },
             {
@@ -24679,19 +24731,23 @@
           "hint": "Add the two vectors first.",
           "steps": [
             {
-              "explain": "The sum.",
+              "explain": "Add the two vectors first.",
               "work": "\\((1+\\lambda,\\ 2,\\ -\\lambda-1)\\)"
             },
             {
-              "explain": "Dot product.",
-              "work": "\\((1+\\lambda)-4\\lambda+(\\lambda+1)=6\\)"
+              "explain": "Multiply with the first vector.",
+              "work": "\\((1+\\lambda)(1)+(2)(-2\\lambda)+(-1)(-\\lambda-1)=6\\)"
             },
             {
-              "explain": "Simplify.",
+              "explain": "Expand each term.",
+              "work": "\\(1+\\lambda-4\\lambda+\\lambda+1=6\\)"
+            },
+            {
+              "explain": "Collect like terms.",
               "work": "\\(2-2\\lambda=6\\)"
             },
             {
-              "explain": "Solve.",
+              "explain": "Solve for lambda.",
               "work": "\\(\\lambda=-2\\)"
             },
             {
@@ -32198,16 +32254,24 @@
               "hint": "Expand the dot product.",
               "steps": [
                 {
-                  "explain": "Expand.",
-                  "work": "\\(a\\cdot a+2a\\cdot b+b\\cdot b\\)"
+                  "explain": "Expand the scalar product of the sum.",
+                  "work": "\\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{a}+2\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}+\\underset{\\sim}{b}\\cdot\\underset{\\sim}{b}\\)"
                 },
                 {
-                  "explain": "Perpendicular.",
-                  "work": "\\(a\\cdot b=0\\)"
+                  "explain": "Replace a self product by a squared length.",
+                  "work": "\\(|\\underset{\\sim}{a}|^{2}+2\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}+|\\underset{\\sim}{b}|^{2}\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(=|a|^2+|b|^2\\ \\blacksquare\\)"
+                  "explain": "Perpendicular vectors have zero product.",
+                  "work": "\\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=0\\)"
+                },
+                {
+                  "explain": "Remove the middle term.",
+                  "work": "\\(|\\underset{\\sim}{a}|^{2}+|\\underset{\\sim}{b}|^{2}\\)"
+                },
+                {
+                  "explain": "This proves the statement.",
+                  "work": "\\(\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -32236,23 +32300,27 @@
               "hint": "Add the two vectors head to tail.",
               "steps": [
                 {
-                  "explain": "Head to tail.",
+                  "explain": "Go from L to N through M.",
                   "work": "\\(\\overrightarrow{LN}=\\underset{\\sim}{a}+\\underset{\\sim}{b}\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 160\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,30.0 40.0,130.0 300.0,130.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polyline points=\"40.0,120.0 50.0,120.0 50.0,130.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"28.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><text x=\"28.0\" y=\"140.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><text x=\"312.0\" y=\"135.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">L</text><line x1=\"300.0\" y1=\"130.0\" x2=\"47.2\" y2=\"130.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"40.0,130.0 49.0,126.4 49.0,133.6\" fill=\"#2563eb\"/><line x1=\"40.0\" y1=\"130.0\" x2=\"40.0\" y2=\"37.2\" stroke=\"#16a34a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"40.0,30.0 43.6,39.0 36.4,39.0\" fill=\"#16a34a\"/><text x=\"170.0\" y=\"148.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"26.0\" y=\"82.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text><text x=\"184.0\" y=\"70.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a + b</text><line x1=\"300.0\" y1=\"130.0\" x2=\"46.7\" y2=\"32.6\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"40.0,30.0 49.7,29.9 47.1,36.6\" fill=\"#dc2626\"/></svg>"
                   }
                 },
                 {
-                  "explain": "Length squared.",
-                  "work": "\\(|LN|^2=(a+b)\\cdot(a+b)\\)"
+                  "explain": "Square the length with a scalar product.",
+                  "work": "\\(|LN|^{2}=(\\underset{\\sim}{a}+\\underset{\\sim}{b})\\cdot(\\underset{\\sim}{a}+\\underset{\\sim}{b})\\)"
                 },
                 {
-                  "explain": "The right angle at \\(M\\) means \\(a\\perp b\\), so part (i) applies.",
-                  "work": "\\(|LN|^2=|a|^2+|b|^2\\)"
+                  "explain": "The angle at M is a right angle.",
+                  "work": "\\(\\underset{\\sim}{a}\\perp\\underset{\\sim}{b}\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(|LN|^2=|LM|^2+|MN|^2\\ \\blacksquare\\)"
+                  "explain": "Apply part one.",
+                  "work": "\\(|LN|^{2}=|\\underset{\\sim}{a}|^{2}+|\\underset{\\sim}{b}|^{2}\\)"
+                },
+                {
+                  "explain": "Write in terms of the sides.",
+                  "work": "\\(|LN|^{2}=|LM|^{2}+|MN|^{2}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [

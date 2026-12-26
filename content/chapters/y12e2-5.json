@@ -2493,24 +2493,24 @@
           "hint": "Replace \\(d\\theta\\), \\(\\sin\\theta\\) and \\(\\cos\\theta\\) in terms of \\(t\\).",
           "steps": [
             {
-              "explain": "The formulae.",
-              "work": "\\(\\sin\\theta=\\dfrac{2t}{1+t^2},\\ \\cos\\theta=\\dfrac{1-t^2}{1+t^2},\\ d\\theta=\\dfrac{2\\,dt}{1+t^2}\\)"
+              "explain": "Use the half angle substitution.",
+              "work": "\\(\\sin\\theta=\\dfrac{2t}{1+t^{2}},\\ \\cos\\theta=\\dfrac{1-t^{2}}{1+t^{2}},\\ d\\theta=\\dfrac{2\\,dt}{1+t^{2}}\\)"
             },
             {
-              "explain": "The denominator.",
-              "work": "\\(1+\\sin\\theta+\\cos\\theta=\\dfrac{2+2t}{1+t^2}\\)"
+              "explain": "Add the denominator terms.",
+              "work": "\\(1+\\sin\\theta+\\cos\\theta=\\dfrac{2+2t}{1+t^{2}}\\)"
             },
             {
-              "explain": "Limits.",
+              "explain": "Change the limits of integration.",
               "work": "\\(\\theta=0\\to t=0,\\quad\\theta=\\dfrac{\\pi}{2}\\to t=1\\)"
             },
             {
-              "explain": "Rewrite.",
-              "work": "\\(\\int_0^1\\dfrac{dt}{1+t}\\)"
+              "explain": "The integrand simplifies.",
+              "work": "\\(\\int_{0}^{1}\\dfrac{dt}{1+t}\\)"
             },
             {
-              "explain": "Integrate.",
-              "work": "\\(\\left[\\ln(1+t)\\right]_0^1=\\ln2\\)"
+              "explain": "Integrate and evaluate.",
+              "work": "\\([\\ln(1+t)]_{0}^{1}=\\ln2\\)"
             },
             {
               "explain": "Why are the other options wrong?",

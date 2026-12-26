@@ -6296,20 +6296,24 @@
               "hint": "Use the symmetry of sine and cosine.",
               "steps": [
                 {
-                  "explain": "Substitute.",
-                  "work": "\\(u=\\pi-x,\\ du=-dx\\)"
+                  "explain": "Substitute u equals pi minus x.",
+                  "work": "\\(u=\\pi-x,\\quad dx=-du\\)"
                 },
                 {
-                  "explain": "Limits swap.",
-                  "work": "\\(I_1=\\int_{\\pi}^0\\dfrac{(\\pi-u)\\sin(\\pi-u)}{1+\\cos^2(\\pi-u)}(-du)\\)"
+                  "explain": "Change the limits of integration.",
+                  "work": "\\(x=0\\to u=\\pi,\\quad x=\\pi\\to u=0\\)"
                 },
                 {
-                  "explain": "Simplify.",
-                  "work": "\\(=\\int_0^{\\pi}\\dfrac{(\\pi-u)\\sin u}{1+\\cos^2u}\\,du\\)"
+                  "explain": "Use sine and cosine of a supplement.",
+                  "work": "\\(\\sin(\\pi-u)=\\sin u,\\quad\\cos^{2}(\\pi-u)=\\cos^{2}u\\)"
                 },
                 {
-                  "explain": "Rename \\(u\\).",
-                  "work": "\\(I_1=I_2\\ \\blacksquare\\)"
+                  "explain": "Swap limits to remove the minus sign.",
+                  "work": "\\(\\int_{0}^{\\pi}\\dfrac{(\\pi-u)\\sin u}{1+\\cos^{2}u}du\\)"
+                },
+                {
+                  "explain": "Rename the variable to finish.",
+                  "work": "\\(I_{1}=I_{2}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -6338,20 +6342,24 @@
               "hint": "Add \\(I_1\\) and \\(I_2\\).",
               "steps": [
                 {
-                  "explain": "Add.",
-                  "work": "\\(2I_1=\\pi\\int_0^{\\pi}\\dfrac{\\sin x}{1+\\cos^2x}\\,dx\\)"
+                  "explain": "Add the two equal integrals.",
+                  "work": "\\(2I_{1}=\\int_{0}^{\\pi}\\dfrac{\\pi\\sin x}{1+\\cos^{2}x}dx\\)"
                 },
                 {
-                  "explain": "Let \\(w=\\cos x\\).",
-                  "work": "\\(2I_1=\\pi\\int_{-1}^1\\dfrac{dw}{1+w^2}\\)"
+                  "explain": "Substitute w equals cosine x.",
+                  "work": "\\(dw=-\\sin x\\,dx\\)"
                 },
                 {
-                  "explain": "Evaluate.",
-                  "work": "\\(=\\pi\\cdot\\dfrac{\\pi}{2}\\)"
+                  "explain": "Change the limits.",
+                  "work": "\\(2I_{1}=\\pi\\int_{-1}^{1}\\dfrac{dw}{1+w^{2}}\\)"
                 },
                 {
-                  "explain": "Halve.",
-                  "work": "\\(I_1=\\dfrac{\\pi^2}{4}\\)"
+                  "explain": "Integrate with inverse tangent.",
+                  "work": "\\(\\pi[\\tan^{-1}w]_{-1}^{1}=\\dfrac{\\pi^{2}}{2}\\)"
+                },
+                {
+                  "explain": "Halve the result.",
+                  "work": "\\(I_{1}=\\dfrac{\\pi^{2}}{4}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -12776,32 +12784,32 @@
           "hint": "Find \\(a\\) with \\(x=-1\\), then compare coefficients.",
           "steps": [
             {
-              "explain": "Multiply through.",
-              "work": "\\(8-2x=a(4+x^2)+(bx+c)(1+x)\\)"
+              "explain": "Multiply by the common denominator.",
+              "work": "\\(8-2x=a(4+x^{2})+(bx+c)(1+x)\\)"
             },
             {
-              "explain": "Put \\(x=-1\\).",
-              "work": "\\(10=5a\\Rightarrow a=2\\)"
+              "explain": "Put x equal to negative one.",
+              "work": "\\(10=5a,\\quad a=2\\)"
             },
             {
-              "explain": "Coefficient of \\(x^2\\).",
-              "work": "\\(a+b=0\\Rightarrow b=-2\\)"
+              "explain": "Compare the x squared coefficient.",
+              "work": "\\(a+b=0,\\quad b=-2\\)"
             },
             {
-              "explain": "Constants.",
-              "work": "\\(4a+c=8\\Rightarrow c=0\\)"
+              "explain": "Compare the constant term.",
+              "work": "\\(4a+c=8,\\quad c=0\\)"
             },
             {
-              "explain": "Integrate.",
-              "work": "\\(\\left[2\\ln(1+x)-\\ln(4+x^2)\\right]_0^4\\)"
+              "explain": "Integrate each term.",
+              "work": "\\([2\\ln(1+x)-\\ln(4+x^{2})]_{0}^{4}\\)"
             },
             {
-              "explain": "Substitute.",
+              "explain": "Evaluate the limits.",
               "work": "\\(2\\ln5-\\ln20+\\ln4\\)"
             },
             {
-              "explain": "Simplify.",
-              "work": "\\(=\\ln5\\)"
+              "explain": "Simplify using log laws.",
+              "work": "\\(\\ln5\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -21344,20 +21352,24 @@
           "hint": "The integral of \\(3^x\\) is \\(\\dfrac{3^x}{\\ln3}\\).",
           "steps": [
             {
-              "explain": "Choose.",
-              "work": "\\(u=x,\\quad dv=3^x\\,dx\\)"
+              "explain": "Choose u and dv for parts.",
+              "work": "\\(u=x,\\quad dv=3^{x}dx\\)"
             },
             {
-              "explain": "Then",
-              "work": "\\(du=dx,\\quad v=\\dfrac{3^x}{\\ln3}\\)"
+              "explain": "Find du and v.",
+              "work": "\\(du=dx,\\quad v=\\dfrac{3^{x}}{\\ln3}\\)"
             },
             {
-              "explain": "Parts.",
-              "work": "\\(\\dfrac{x3^x}{\\ln3}-\\int\\dfrac{3^x}{\\ln3}\\,dx\\)"
+              "explain": "Apply the parts formula.",
+              "work": "\\(\\dfrac{x3^{x}}{\\ln3}-\\int\\dfrac{3^{x}}{\\ln3}dx\\)"
             },
             {
-              "explain": "Integrate again.",
-              "work": "\\(\\dfrac{x3^x}{\\ln3}-\\dfrac{3^x}{(\\ln3)^2}+C\\)"
+              "explain": "Integrate the exponential again.",
+              "work": "\\(\\int3^{x}dx=\\dfrac{3^{x}}{\\ln3}\\)"
+            },
+            {
+              "explain": "Write the final result.",
+              "work": "\\(\\dfrac{x3^{x}}{\\ln3}-\\dfrac{3^{x}}{(\\ln3)^{2}}+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -21395,16 +21407,24 @@
           "hint": "Apply parts to one of the two pieces only.",
           "steps": [
             {
-              "explain": "Split.",
-              "work": "\\(\\int e^{x^2}dx+\\int x\\cdot2xe^{x^2}dx\\)"
+              "explain": "Split the integral into two parts.",
+              "work": "\\(\\int e^{x^{2}}dx+\\int x\\cdot2xe^{x^{2}}dx\\)"
             },
             {
-              "explain": "Parts with \\(u=x\\), \\(dv=2xe^{x^2}dx\\).",
-              "work": "\\(xe^{x^2}-\\int e^{x^2}dx\\)"
+              "explain": "Use parts on the second with u equals x.",
+              "work": "\\(dv=2xe^{x^{2}}dx,\\quad v=e^{x^{2}}\\)"
             },
             {
-              "explain": "The hard integrals cancel.",
-              "work": "\\(xe^{x^2}+C\\)"
+              "explain": "Apply the parts formula.",
+              "work": "\\(xe^{x^{2}}-\\int e^{x^{2}}dx\\)"
+            },
+            {
+              "explain": "The remaining integrals cancel.",
+              "work": "\\(\\int e^{x^{2}}dx-\\int e^{x^{2}}dx=0\\)"
+            },
+            {
+              "explain": "Add the constant.",
+              "work": "\\(xe^{x^{2}}+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -24433,32 +24453,32 @@
           "hint": "Let \\(x=\\sin\\theta\\).",
           "steps": [
             {
-              "explain": "Substitute.",
-              "work": "\\(x=\\sin\\theta,\\quad dx=\\cos\\theta\\,d\\theta\\)"
+              "explain": "Substitute x equals sine theta.",
+              "work": "\\(dx=\\cos\\theta\\,d\\theta,\\quad\\sqrt{1-x^{2}}=\\cos\\theta\\)"
             },
             {
-              "explain": "Rewrite.",
-              "work": "\\(\\int\\sin^2\\theta\\cos^2\\theta\\,d\\theta\\)"
+              "explain": "Rewrite the integral.",
+              "work": "\\(\\int\\sin^{2}\\theta\\cos^{2}\\theta\\,d\\theta\\)"
             },
             {
-              "explain": "Double angle.",
-              "work": "\\(=\\dfrac{1}{4}\\int\\sin^22\\theta\\,d\\theta\\)"
+              "explain": "Use the double angle for sine.",
+              "work": "\\(\\dfrac14\\int\\sin^{2}2\\theta\\,d\\theta\\)"
             },
             {
-              "explain": "Again.",
-              "work": "\\(=\\dfrac{1}{8}\\int(1-\\cos4\\theta)\\,d\\theta\\)"
+              "explain": "Reduce the power with cosine.",
+              "work": "\\(\\dfrac18\\int(1-\\cos4\\theta)d\\theta\\)"
             },
             {
               "explain": "Integrate.",
-              "work": "\\(=\\dfrac{\\theta}{8}-\\dfrac{\\sin4\\theta}{32}+C\\)"
+              "work": "\\(\\dfrac{\\theta}{8}-\\dfrac{\\sin4\\theta}{32}+C\\)"
             },
             {
-              "explain": "Expand \\(\\sin4\\theta\\).",
-              "work": "\\(\\sin4\\theta=4\\sin\\theta\\cos\\theta(1-2\\sin^2\\theta)\\)"
+              "explain": "Expand sine of four theta.",
+              "work": "\\(\\sin4\\theta=4\\sin\\theta\\cos\\theta(1-2\\sin^{2}\\theta)\\)"
             },
             {
-              "explain": "Return to \\(x\\).",
-              "work": "\\(\\dfrac{1}{8}\\sin^{-1}x-\\dfrac{1}{8}x\\sqrt{1-x^2}(1-2x^2)+C\\)"
+              "explain": "Return to x.",
+              "work": "\\(\\dfrac18\\sin^{-1}x-\\dfrac18x\\sqrt{1-x^{2}}(1-2x^{2})+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -31761,16 +31781,24 @@
               "hint": "Split off one \\(x\\).",
               "steps": [
                 {
-                  "explain": "Split.",
-                  "work": "\\(I_{2n+1}=\\int_0^1x^{2n}\\cdot xe^{x^2}dx\\)"
+                  "explain": "Split off one factor of x.",
+                  "work": "\\(I_{2n+1}=\\int_{0}^{1}x^{2n}\\cdot xe^{x^{2}}dx\\)"
                 },
                 {
-                  "explain": "Parts.",
-                  "work": "\\(=\\left[x^{2n}\\cdot\\dfrac{e^{x^2}}{2}\\right]_0^1-\\int_0^12nx^{2n-1}\\cdot\\dfrac{e^{x^2}}{2}dx\\)"
+                  "explain": "Choose u and v for parts.",
+                  "work": "\\(u=x^{2n},\\quad v=\\dfrac12e^{x^{2}}\\)"
                 },
                 {
-                  "explain": "Simplify.",
-                  "work": "\\(=\\dfrac{e}{2}-nI_{2n-1}\\ \\blacksquare\\)"
+                  "explain": "Apply the parts formula.",
+                  "work": "\\(\\left[x^{2n}\\dfrac{e^{x^{2}}}{2}\\right]_{0}^{1}-\\int_{0}^{1}nx^{2n-1}e^{x^{2}}dx\\)"
+                },
+                {
+                  "explain": "Evaluate the boundary term.",
+                  "work": "\\(\\dfrac{e}{2}\\)"
+                },
+                {
+                  "explain": "Recognise the previous integral.",
+                  "work": "\\(I_{2n+1}=\\dfrac e2-nI_{2n-1}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -31799,20 +31827,24 @@
               "hint": "Write the integral using \\(I_{2n-1}\\) and \\(I_{2n+1}\\).",
               "steps": [
                 {
-                  "explain": "Expand.",
-                  "work": "\\(\\text{LHS}=2(I_{2n-1}+I_{2n+1})\\)"
+                  "explain": "Expand the integrand.",
+                  "work": "\\(2(I_{2n-1}+I_{2n+1})\\)"
                 },
                 {
-                  "explain": "Use (i).",
-                  "work": "\\(=2I_{2n-1}+e-2nI_{2n-1}\\)"
+                  "explain": "Substitute the recurrence.",
+                  "work": "\\(2I_{2n-1}+2\\left(\\dfrac e2-nI_{2n-1}\\right)\\)"
                 },
                 {
-                  "explain": "Collect.",
-                  "work": "\\(=e-2(n-1)I_{2n-1}\\)"
+                  "explain": "Simplify.",
+                  "work": "\\(e-2(n-1)I_{2n-1}\\)"
                 },
                 {
-                  "explain": "\\(I_{2n-1}>0\\) and \\(n\\ge1\\).",
-                  "work": "\\(\\text{LHS}\\le e\\ \\blacksquare\\)"
+                  "explain": "The integral is positive and n is at least one.",
+                  "work": "\\((n-1)I_{2n-1}\\ge0\\)"
+                },
+                {
+                  "explain": "So the expression is at most e.",
+                  "work": "\\(\\le e\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -37685,20 +37717,24 @@
           "hint": "Compare the integrands on the interval, without integrating.",
           "steps": [
             {
-              "explain": "On \\(\\left(0,\\dfrac{\\pi}{4}\\right)\\):",
-              "work": "\\(\\sin x<\\cos x,\\qquad\\sin x<\\tan x\\)"
+              "explain": "Compare sine with the other functions.",
+              "work": "\\(\\sin x<\\cos x,\\quad\\sin x<\\tan x\\)"
             },
             {
-              "explain": "Multiply by \\(\\sin x>0\\).",
-              "work": "\\(\\sin^2x<\\sin x\\cos x,\\qquad\\sin^2x<\\sin x\\tan x\\)"
+              "explain": "Both hold on the open interval.",
+              "work": "\\(0<x<\\dfrac{\\pi}{4}\\)"
             },
             {
-              "explain": "Also",
-              "work": "\\(\\sin^2x<\\cos^2x\\)"
+              "explain": "Multiply by the positive sine.",
+              "work": "\\(\\sin^{2}x<\\sin x\\cos x,\\quad\\sin^{2}x<\\sin x\\tan x\\)"
             },
             {
-              "explain": "So \\(\\sin^2x\\) is the smallest integrand everywhere.",
-              "work": "\\(\\text{smallest: A}\\)"
+              "explain": "Compare with cosine squared.",
+              "work": "\\(\\sin^{2}x<\\cos^{2}x\\)"
+            },
+            {
+              "explain": "So the smallest integrand gives the smallest integral.",
+              "work": "\\(\\int_{0}^{\\dfrac{\\pi}{4}}\\sin^{2}x\\,dx\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -37736,20 +37772,24 @@
           "hint": "Integrate first; the result is a quadratic in \\(a\\).",
           "steps": [
             {
-              "explain": "Expand.",
-              "work": "\\(\\int_0^1(x^4-2ax^2+a^2)\\,dx\\)"
+              "explain": "Expand the integrand.",
+              "work": "\\(\\int_{0}^{1}(x^{4}-2ax^{2}+a^{2})dx\\)"
             },
             {
-              "explain": "Integrate.",
-              "work": "\\(=\\dfrac{1}{5}-\\dfrac{2a}{3}+a^2\\)"
+              "explain": "Integrate each term.",
+              "work": "\\(\\dfrac15-\\dfrac{2a}{3}+a^{2}\\)"
             },
             {
-              "explain": "Differentiate with respect to \\(a\\).",
-              "work": "\\(2a-\\dfrac{2}{3}=0\\)"
+              "explain": "Differentiate with respect to a.",
+              "work": "\\(2a-\\dfrac23\\)"
             },
             {
-              "explain": "Solve.",
-              "work": "\\(a=\\dfrac{1}{3}\\)"
+              "explain": "Set the derivative to zero.",
+              "work": "\\(a=\\dfrac13\\)"
+            },
+            {
+              "explain": "The second derivative is positive.",
+              "work": "\\(2>0\\ \\text{minimum}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
