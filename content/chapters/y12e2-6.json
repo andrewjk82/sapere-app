@@ -1726,23 +1726,28 @@
           "type": "mc",
           "difficulty": "medium",
           "timeLimit": 60,
-          "stem": "When the substitution \\(x=5\\sin\\theta\\) is used, the integral equivalent to\n\\(\\int\\frac{x^2}{(25-x^2)\\sqrt{25-x^2}}\\,dx\\) is;",
+          "stem": "When the substitution \\(x=5\\sin\\theta\\) is used, the integral equivalent to\n\\(\\int\\dfrac{x^2}{(25-x^2)\\sqrt{25-x^2}}\\,dx\\) is;",
           "hint": "Replace x, dx and √(25 − x²) = 5cos θ, then cancel.",
           "steps": [
             {
-              "explain": "Substitute \\(x=5\\sin\\theta\\), \\(dx=5\\cos\\theta\\,d\\theta\\), and \\(25-x^2=25\\cos^2\\theta\\).",
-              "work": "\\(\\sqrt{25-x^2}=5\\cos\\theta\\)"
+              "explain": "Simplify the square root with the substitution.",
+              "work": "\\(\\sqrt{25-x^{2}}=5\\cos\\theta\\)"
             },
             {
-              "explain": "Replace every piece.",
-              "work": "\\(\\int\\frac{25\\sin^2\\theta\\cdot5\\cos\\theta\\,d\\theta}{25\\cos^2\\theta\\cdot5\\cos\\theta}\\)"
+              "explain": "Differentiate the substitution.",
+              "work": "\\(dx=5\\cos\\theta\\,d\\theta\\)"
             },
             {
-              "explain": "Cancel.",
-              "work": "\\(=\\int\\frac{125\\sin^2\\theta\\cos\\theta}{125\\cos^3\\theta}\\,d\\theta=\\int\\frac{\\sin^2\\theta}{\\cos^2\\theta}\\,d\\theta=\\int\\tan^2\\theta\\,d\\theta\\)"
+              "explain": "Substitute into the integral.",
+              "work": "\\(\\int\\dfrac{25\\sin^{2}\\theta\\times5\\cos\\theta}{25\\cos^{2}\\theta\\times5\\cos\\theta}d\\theta\\)"
             },
             {
-              "explain": "Option A forgets the \\(\\cos\\theta\\) from \\(dx\\)."
+              "explain": "Cancel the common factors.",
+              "work": "\\(\\int\\dfrac{\\sin^{2}\\theta}{\\cos^{2}\\theta}d\\theta\\)"
+            },
+            {
+              "explain": "Write as tangent squared.",
+              "work": "\\(\\int\\tan^{2}\\theta\\,d\\theta\\)"
             }
           ],
           "xp": 1,
@@ -1753,7 +1758,7 @@
             "number": "10"
           },
           "options": [
-            "\\(\\int\\frac{\\sin^2\\theta}{\\cos^3\\theta}\\,d\\theta\\)",
+            "\\(\\int\\dfrac{\\sin^2\\theta}{\\cos^3\\theta}\\,d\\theta\\)",
             "\\(\\int5\\tan^2\\theta\\,d\\theta\\)",
             "\\(\\int\\sqrt5\\tan^2\\theta\\,d\\theta\\)",
             "\\(\\int\\tan^2\\theta\\,d\\theta\\)"
@@ -1771,20 +1776,28 @@
           "type": "mc",
           "difficulty": "medium",
           "timeLimit": 60,
-          "stem": "Evaluate \\(\\int_0^{\\frac{2\\pi}{3}}\\frac{dx}{5+4\\cos x}\\)",
+          "stem": "Evaluate \\(\\int_0^{\\frac{2\\pi}{3}}\\dfrac{dx}{5+4\\cos x}\\)",
           "hint": "Use t = tan(x/2); the denominator becomes 9 + t².",
           "steps": [
             {
-              "explain": "Use \\(t=\\tan\\frac x2\\): \\(dx=\\frac{2\\,dt}{1+t^2}\\), \\(\\cos x=\\frac{1-t^2}{1+t^2}\\). Limits: \\(x=0\\Rightarrow t=0\\); \\(x=\\frac{2\\pi}{3}\\Rightarrow t=\\tan\\frac\\pi3=\\sqrt3\\).",
-              "work": "\\(t=\\tan\\tfrac{x}{2}\\)"
+              "explain": "Use the half angle substitution.",
+              "work": "\\(t=\\tan\\dfrac x2,\\quad dx=\\dfrac{2\\,dt}{1+t^{2}}\\)"
             },
             {
-              "explain": "Substitute and multiply top and bottom by \\(1+t^2\\).",
-              "work": "\\(\\int_0^{\\sqrt3}\\frac{2\\,dt}{5(1+t^2)+4(1-t^2)}=\\int_0^{\\sqrt3}\\frac{2\\,dt}{9+t^2}\\)"
+              "explain": "Change the upper limit of integration.",
+              "work": "\\(x=\\dfrac{2\\pi}{3}\\to t=\\sqrt3\\)"
             },
             {
-              "explain": "Inverse-tan with \\(a=3\\).",
-              "work": "\\(=\\frac{2}{3}\\left[\\tan^{-1}\\frac{t}{3}\\right]_0^{\\sqrt3}=\\frac23\\tan^{-1}\\frac{\\sqrt3}{3}=\\frac23\\cdot\\frac{\\pi}{6}=\\frac{\\pi}{9}\\)"
+              "explain": "Simplify the denominator.",
+              "work": "\\(5(1+t^{2})+4(1-t^{2})=9+t^{2}\\)"
+            },
+            {
+              "explain": "Integrate with inverse tangent.",
+              "work": "\\(\\dfrac23\\left[\\tan^{-1}\\dfrac t3\\right]_{0}^{\\sqrt3}\\)"
+            },
+            {
+              "explain": "Evaluate at the limits.",
+              "work": "\\(\\dfrac23\\times\\dfrac{\\pi}{6}=\\dfrac{\\pi}{9}\\)"
             }
           ],
           "xp": 1,
@@ -1795,15 +1808,15 @@
             "number": "13(b)"
           },
           "options": [
-            "\\(\\frac{2\\pi}{9}\\)",
-            "\\(\\frac{\\pi}{18}\\)",
-            "\\(\\frac{\\pi}{9}\\)",
-            "\\(\\frac{\\pi}{3}\\)"
+            "\\(\\dfrac{2\\pi}{9}\\)",
+            "\\(\\dfrac{\\pi}{18}\\)",
+            "\\(\\dfrac{\\pi}{9}\\)",
+            "\\(\\dfrac{\\pi}{3}\\)"
           ],
           "answer": 2,
           "keyPoints": [
             {
-              "text": "\\(\\int_0^{\\frac{2\\pi}{3}}\\frac{dx}{5+4\\cos x}\\)",
+              "text": "\\(\\int_0^{\\frac{2\\pi}{3}}\\dfrac{dx}{5+4\\cos x}\\)",
               "note": "t-substitution: 5(1 + t²) + 4(1 − t²) = 9 + t². Change the limits too."
             }
           ]
@@ -1813,20 +1826,28 @@
           "type": "mc",
           "difficulty": "medium",
           "timeLimit": 60,
-          "stem": "Use the substitution \\(u=x\\sin x+\\cos x\\) to find \\(\\int\\frac{x\\,dx}{x\\tan x+1}\\)",
+          "stem": "Use the substitution \\(u=x\\sin x+\\cos x\\) to find \\(\\int\\dfrac{x\\,dx}{x\\tan x+1}\\)",
           "hint": "Multiply top and bottom by cos x; du = x cos x dx.",
           "steps": [
             {
-              "explain": "Differentiate \\(u\\) with the product rule.",
-              "work": "\\(\\frac{du}{dx}=x\\cos x+\\sin x-\\sin x=x\\cos x\\ \\Rightarrow\\ du=x\\cos x\\,dx\\)"
+              "explain": "Differentiate the substitution.",
+              "work": "\\(du=(\\sin x+x\\cos x-\\sin x)dx=x\\cos x\\,dx\\)"
             },
             {
-              "explain": "Rewrite the integrand: multiply top and bottom by \\(\\cos x\\).",
-              "work": "\\(\\frac{x}{x\\tan x+1}=\\frac{x}{\\frac{x\\sin x}{\\cos x}+1}=\\frac{x\\cos x}{x\\sin x+\\cos x}\\)"
+              "explain": "Rewrite the integrand using cosine.",
+              "work": "\\(\\dfrac{x}{x\\tan x+1}=\\dfrac{x\\cos x}{x\\sin x+\\cos x}\\)"
             },
             {
-              "explain": "Now it is exactly \\(\\frac{du}{u}\\).",
-              "work": "\\(\\int\\frac{x\\cos x\\,dx}{x\\sin x+\\cos x}=\\int\\frac{du}{u}=\\ln|u|+c=\\ln\\left|x\\sin x+\\cos x\\right|+c\\)"
+              "explain": "Substitute u and du.",
+              "work": "\\(\\int\\dfrac{du}{u}\\)"
+            },
+            {
+              "explain": "Integrate to a logarithm.",
+              "work": "\\(\\ln|u|+c\\)"
+            },
+            {
+              "explain": "Return to x.",
+              "work": "\\(\\ln|x\\sin x+\\cos x|+c\\)"
             }
           ],
           "xp": 1,
@@ -1840,7 +1861,7 @@
             "\\(x\\ln\\left|x\\sin x+\\cos x\\right|+c\\)",
             "\\(\\ln\\left|x\\sin x+\\cos x\\right|+c\\)",
             "\\(\\ln\\left|x\\tan x+1\\right|+c\\)",
-            "\\(\\frac{1}{x\\sin x+\\cos x}+c\\)"
+            "\\(\\dfrac{1}{x\\sin x+\\cos x}+c\\)"
           ],
           "answer": 1,
           "keyPoints": [
@@ -9627,19 +9648,28 @@
           "type": "mc",
           "difficulty": "easy",
           "timeLimit": 60,
-          "stem": "The algebraic fraction \\(\\frac{x}{3(x+c)^2}\\), where \\(c\\) is a non-zero real number, can be written in partial fraction form, where \\(A\\) and \\(B\\) are real numbers, as;",
+          "stem": "The algebraic fraction \\(\\dfrac{x}{3(x+c)^2}\\), where \\(c\\) is a non-zero real number, can be written in partial fraction form, where \\(A\\) and \\(B\\) are real numbers, as;",
           "hint": "A repeated factor (x + c)² needs A/(x + c) + B/(x + c)².",
           "steps": [
             {
-              "explain": "The 3 is just a constant factor; take it out.",
-              "work": "\\(\\frac{x}{3(x+c)^2}=\\frac{\\tfrac{x}{3}}{(x+c)^2}\\)"
+              "explain": "Write the fraction with a repeated factor.",
+              "work": "\\(\\dfrac{x}{3(x+c)^{2}}=\\dfrac{\\dfrac x3}{(x+c)^{2}}\\)"
             },
             {
-              "explain": "A repeated linear factor \\((x+c)^2\\) needs one term for each power.",
-              "work": "\\(\\frac{A}{x+c}+\\frac{B}{(x+c)^2}\\)"
+              "explain": "A repeated linear factor needs two terms.",
+              "work": "\\((x+c),\\ (x+c)^{2}\\)"
             },
             {
-              "explain": "Check it works: \\(\\frac{x}{3}=A(x+c)+B\\) gives \\(A=\\frac13\\), \\(B=-\\frac c3\\). So option C. The \\(3x+c\\) options use a factor that isn't in the denominator."
+              "explain": "Each term has a constant numerator.",
+              "work": "\\(\\dfrac{A}{x+c}+\\dfrac{B}{(x+c)^{2}}\\)"
+            },
+            {
+              "explain": "Check the degree of the numerator.",
+              "work": "\\(\\deg1<\\deg2\\)"
+            },
+            {
+              "explain": "This matches one option.",
+              "work": "\\(\\dfrac{A}{x+c}+\\dfrac{B}{(x+c)^{2}}\\)"
             }
           ],
           "xp": 1,
@@ -9650,10 +9680,10 @@
             "number": "7"
           },
           "options": [
-            "\\(\\frac{A}{3x+c}+\\frac{B}{(x+c)^2}\\)",
-            "\\(\\frac{A}{3x+c}+\\frac{B}{x+c}\\)",
-            "\\(\\frac{A}{x+c}+\\frac{B}{(x+c)^2}\\)",
-            "\\(\\frac{A}{3(x+c)}+\\frac{B}{x+c}\\)"
+            "\\(\\dfrac{A}{3x+c}+\\dfrac{B}{(x+c)^2}\\)",
+            "\\(\\dfrac{A}{3x+c}+\\dfrac{B}{x+c}\\)",
+            "\\(\\dfrac{A}{x+c}+\\dfrac{B}{(x+c)^2}\\)",
+            "\\(\\dfrac{A}{3(x+c)}+\\dfrac{B}{x+c}\\)"
           ],
           "answer": 2,
           "keyPoints": [
@@ -9679,24 +9709,28 @@
               "type": "mc",
               "difficulty": "medium",
               "timeLimit": 60,
-              "stem": "Find \\(A\\), \\(B\\) and \\(C\\) such that; \\(\\frac{A}{(x-3)^2}+\\frac{B}{x-3}+\\frac{C}{x+2}\\equiv\\frac{16x-43}{(x-3)^2(x+2)}\\)",
+              "stem": "Find \\(A\\), \\(B\\) and \\(C\\) such that; \\(\\dfrac{A}{(x-3)^2}+\\dfrac{B}{x-3}+\\dfrac{C}{x+2}\\equiv\\dfrac{16x-43}{(x-3)^2(x+2)}\\)",
               "hint": "Substitute x = 3 and x = −2, then compare x² coefficients.",
               "steps": [
                 {
-                  "explain": "Multiply through by \\((x-3)^2(x+2)\\).",
-                  "work": "\\(16x-43=A(x+2)+B(x+2)(x-3)+C(x-3)^2\\)"
+                  "explain": "Multiply both sides by the denominator.",
+                  "work": "\\(16x-43=A(x+2)+B(x+2)(x-3)+C(x-3)^{2}\\)"
                 },
                 {
-                  "explain": "\\(x=3\\):",
-                  "work": "\\(48-43=5A\\ \\Rightarrow\\ A=1\\)"
+                  "explain": "Put x equal to three.",
+                  "work": "\\(5=5A,\\quad A=1\\)"
                 },
                 {
-                  "explain": "\\(x=-2\\):",
-                  "work": "\\(-32-43=25C\\ \\Rightarrow\\ C=-3\\)"
+                  "explain": "Put x equal to negative two.",
+                  "work": "\\(-75=25C,\\quad C=-3\\)"
                 },
                 {
-                  "explain": "Coefficient of \\(x^2\\): the left side has none.",
-                  "work": "\\(0=B+C\\ \\Rightarrow\\ B=3\\)"
+                  "explain": "Compare the squared terms.",
+                  "work": "\\(0=B+C\\)"
+                },
+                {
+                  "explain": "Solve for B.",
+                  "work": "\\(B=3\\)"
                 }
               ],
               "xp": 1,
@@ -9725,20 +9759,28 @@
               "type": "mc",
               "difficulty": "medium",
               "timeLimit": 60,
-              "stem": "Find \\(\\int\\frac{16x-43}{(x-3)^2(x+2)}\\,dx\\)",
+              "stem": "Find \\(\\int\\dfrac{16x-43}{(x-3)^2(x+2)}\\,dx\\)",
               "hint": "Integrate each partial fraction; ∫(x − 3)⁻² dx = −1/(x − 3).",
               "steps": [
                 {
-                  "explain": "Use (i).",
-                  "work": "\\(\\int\\left(\\frac{1}{(x-3)^2}+\\frac{3}{x-3}-\\frac{3}{x+2}\\right)dx\\)"
+                  "explain": "Use the partial fractions found.",
+                  "work": "\\(\\int\\left(\\dfrac{1}{(x-3)^{2}}+\\dfrac{3}{x-3}-\\dfrac{3}{x+2}\\right)dx\\)"
                 },
                 {
-                  "explain": "\\(\\int(x-3)^{-2}dx=-(x-3)^{-1}\\); the other two are logs.",
-                  "work": "\\(=-\\frac{1}{x-3}+3\\ln|x-3|-3\\ln|x+2|+c\\)"
+                  "explain": "Integrate the first power term.",
+                  "work": "\\(-\\dfrac{1}{x-3}\\)"
                 },
                 {
-                  "explain": "Combine the logs.",
-                  "work": "\\(=-\\frac{1}{x-3}+3\\ln\\left|\\frac{x-3}{x+2}\\right|+c\\)"
+                  "explain": "Integrate the two logarithm terms.",
+                  "work": "\\(3\\ln|x-3|-3\\ln|x+2|\\)"
+                },
+                {
+                  "explain": "Combine the logarithms.",
+                  "work": "\\(3\\ln\\left|\\dfrac{x-3}{x+2}\\right|\\)"
+                },
+                {
+                  "explain": "Add the constant of integration.",
+                  "work": "\\(-\\dfrac{1}{x-3}+3\\ln\\left|\\dfrac{x-3}{x+2}\\right|+c\\)"
                 }
               ],
               "xp": 1,
@@ -9749,10 +9791,10 @@
                 "number": "11(c)(ii)"
               },
               "options": [
-                "\\(\\ln(x-3)^2+3\\ln\\left|\\frac{x-3}{x+2}\\right|+c\\)",
-                "\\(-\\frac{1}{x-3}+3\\ln|(x-3)(x+2)|+c\\)",
-                "\\(-\\frac{1}{x-3}+3\\ln\\left|\\frac{x-3}{x+2}\\right|+c\\)",
-                "\\(\\frac{1}{x-3}+3\\ln\\left|\\frac{x-3}{x+2}\\right|+c\\)"
+                "\\(\\ln(x-3)^2+3\\ln\\left|\\dfrac{x-3}{x+2}\\right|+c\\)",
+                "\\(-\\dfrac{1}{x-3}+3\\ln|(x-3)(x+2)|+c\\)",
+                "\\(-\\dfrac{1}{x-3}+3\\ln\\left|\\dfrac{x-3}{x+2}\\right|+c\\)",
+                "\\(\\dfrac{1}{x-3}+3\\ln\\left|\\dfrac{x-3}{x+2}\\right|+c\\)"
               ],
               "answer": 2,
               "keyPoints": [
@@ -18633,16 +18675,24 @@
           "hint": "Integration by parts with u = ln x, v′ = x².",
           "steps": [
             {
-              "explain": "Integrate by parts with \\(u=\\ln x\\) (easy to differentiate) and \\(v'=x^2\\).",
-              "work": "\\(u=\\ln x,\\ u'=\\frac1x,\\qquad v'=x^2,\\ v=\\frac{x^3}{3}\\)"
+              "explain": "Choose the logarithm as u for parts.",
+              "work": "\\(u=\\ln x,\\quad v'=x^{2}\\)"
+            },
+            {
+              "explain": "Find du and v.",
+              "work": "\\(u'=\\dfrac{1}{x},\\quad v=\\dfrac{x^{3}}{3}\\)"
             },
             {
               "explain": "Apply the formula.",
-              "work": "\\(\\int x^2\\ln x\\,dx=\\frac{x^3}{3}\\ln x-\\int\\frac{x^3}{3}\\cdot\\frac1x\\,dx=\\frac{x^3}{3}\\ln x-\\frac13\\int x^2\\,dx\\)"
+              "work": "\\(\\dfrac{x^{3}}{3}\\ln x-\\int\\dfrac{x^{2}}{3}dx\\)"
             },
             {
-              "explain": "Finish.",
-              "work": "\\(=\\frac13x^3\\ln x-\\frac19x^3+c\\)"
+              "explain": "Integrate the remaining term.",
+              "work": "\\(\\dfrac{x^{3}}{3}\\ln x-\\dfrac{x^{3}}{9}\\)"
+            },
+            {
+              "explain": "Add the constant.",
+              "work": "\\(\\dfrac13x^{3}\\ln x-\\dfrac19x^{3}+c\\)"
             }
           ],
           "xp": 1,
@@ -18653,10 +18703,10 @@
             "number": "12(c)"
           },
           "options": [
-            "\\(\\frac13x^3\\ln x-\\frac13x^3+c\\)",
+            "\\(\\dfrac13x^3\\ln x-\\dfrac13x^3+c\\)",
             "\\(2x\\ln x+x+c\\)",
-            "\\(\\frac13x^3\\ln x-\\frac19x^3+c\\)",
-            "\\(\\frac13x^3\\ln x+\\frac19x^3+c\\)"
+            "\\(\\dfrac13x^3\\ln x-\\dfrac19x^3+c\\)",
+            "\\(\\dfrac13x^3\\ln x+\\dfrac19x^3+c\\)"
           ],
           "answer": 2,
           "keyPoints": [
@@ -26065,7 +26115,7 @@
         {
           "id": "bhhs2020-ext2-q14c",
           "type": "multipart",
-          "stem": "Let \\(I_n=\\int_0^1\\frac{x^n\\,dx}{\\sqrt{1+x^2}}\\), where \\(n\\in\\mathbb{Z}\\wedge n\\ge0\\)",
+          "stem": "Let \\(I_n=\\int_0^1\\dfrac{x^n\\,dx}{\\sqrt{1+x^2}}\\), where \\(n\\in\\mathbb{Z}\\wedge n\\ge0\\)",
           "meta": {
             "source": "Baulkham Hills 2020 4U Trials & Solutions",
             "school": "Baulkham Hills High School",
@@ -26082,12 +26132,24 @@
               "hint": "d/dx √(1 + x²) = x/√(1 + x²).",
               "steps": [
                 {
-                  "explain": "\\(x\\) is half the derivative of \\(1+x^2\\), and \\(\\frac{d}{dx}\\sqrt{1+x^2}=\\frac{x}{\\sqrt{1+x^2}}\\).",
-                  "work": "\\(I_1=\\int_0^1\\frac{x\\,dx}{\\sqrt{1+x^2}}=\\Bigl[\\sqrt{1+x^2}\\Bigr]_0^1\\)"
+                  "explain": "Write the integral for n equals one.",
+                  "work": "\\(I_{1}=\\int_{0}^{1}\\dfrac{x}{\\sqrt{1+x^{2}}}dx\\)"
                 },
                 {
-                  "explain": "Evaluate.",
-                  "work": "\\(=\\sqrt2-1\\)"
+                  "explain": "The top is half the derivative inside.",
+                  "work": "\\(\\left[\\sqrt{1+x^{2}}\\right]_{0}^{1}\\)"
+                },
+                {
+                  "explain": "Substitute the upper limit.",
+                  "work": "\\(\\sqrt2\\)"
+                },
+                {
+                  "explain": "Substitute the lower limit.",
+                  "work": "\\(1\\)"
+                },
+                {
+                  "explain": "Subtract to finish.",
+                  "work": "\\(\\sqrt2-1\\)"
                 }
               ],
               "xp": 1,
@@ -26100,7 +26162,7 @@
               "options": [
                 "\\(\\sqrt2\\)",
                 "\\(\\ln\\left(1+\\sqrt2\\right)\\)",
-                "\\(\\frac{\\sqrt2-1}{2}\\)",
+                "\\(\\dfrac{\\sqrt2-1}{2}\\)",
                 "\\(\\sqrt2-1\\)"
               ],
               "answer": 3,
@@ -26116,20 +26178,28 @@
               "type": "review",
               "difficulty": "hard",
               "timeLimit": 60,
-              "stem": "Show that \\(I_n=\\frac{\\sqrt2-(n-1)I_{n-2}}{n}\\ \\forall\\ n\\gt1\\)",
+              "stem": "Show that \\(I_n=\\dfrac{\\sqrt2-(n-1)I_{n-2}}{n}\\ \\forall\\ n\\gt1\\)",
               "hint": "Parts with u = x^(n−1), v′ = x/√(1 + x²); then write √(1 + x²) = (1 + x²)/√(1 + x²).",
               "steps": [
                 {
-                  "explain": "Integrate by parts with \\(u=x^{n-1}\\) and \\(v'=\\frac{x}{\\sqrt{1+x^2}}\\), so \\(v=\\sqrt{1+x^2}\\).",
-                  "work": "\\(I_n=\\Bigl[x^{n-1}\\sqrt{1+x^2}\\Bigr]_0^1-(n-1)\\int_0^1x^{n-2}\\sqrt{1+x^2}\\,dx\\)"
+                  "explain": "Split x to the n into two factors.",
+                  "work": "\\(I_{n}=\\int_{0}^{1}x^{n-1}\\times\\dfrac{x}{\\sqrt{1+x^{2}}}dx\\)"
                 },
                 {
-                  "explain": "The bracket is \\(\\sqrt2\\) (for \\(n\\gt1\\) it is 0 at \\(x=0\\)). Write \\(\\sqrt{1+x^2}=\\frac{1+x^2}{\\sqrt{1+x^2}}\\).",
-                  "work": "\\(\\int_0^1x^{n-2}\\sqrt{1+x^2}\\,dx=\\int_0^1\\frac{x^{n-2}+x^n}{\\sqrt{1+x^2}}\\,dx=I_{n-2}+I_n\\)"
+                  "explain": "Integrate by parts.",
+                  "work": "\\(I_{n}=\\left[x^{n-1}\\sqrt{1+x^{2}}\\right]_{0}^{1}-(n-1)\\int_{0}^{1}x^{n-2}\\sqrt{1+x^{2}}dx\\)"
                 },
                 {
-                  "explain": "Substitute and collect \\(I_n\\).",
-                  "work": "\\(I_n=\\sqrt2-(n-1)\\left(I_{n-2}+I_n\\right)\\ \\Rightarrow\\ nI_n=\\sqrt2-(n-1)I_{n-2}\\ \\Rightarrow\\ I_n=\\frac{\\sqrt2-(n-1)I_{n-2}}{n}\\)"
+                  "explain": "Rewrite the root as a fraction.",
+                  "work": "\\(\\int x^{n-2}\\sqrt{1+x^{2}}=I_{n-2}+I_{n}\\)"
+                },
+                {
+                  "explain": "Substitute into the line above.",
+                  "work": "\\(I_{n}=\\sqrt2-(n-1)(I_{n-2}+I_{n})\\)"
+                },
+                {
+                  "explain": "Collect the I n terms.",
+                  "work": "\\(I_{n}=\\dfrac{\\sqrt2-(n-1)I_{n-2}}{n}\\quad\\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -26139,7 +26209,7 @@
                 "year": 2020,
                 "number": "14(c)(ii)"
               },
-              "answer": "\\(I_n=\\Bigl[x^{n-1}\\sqrt{1+x^2}\\Bigr]_0^1-(n-1)\\int_0^1x^{n-2}\\sqrt{1+x^2}\\,dx\\)\n\\(\\int_0^1x^{n-2}\\sqrt{1+x^2}\\,dx=\\int_0^1\\frac{x^{n-2}+x^n}{\\sqrt{1+x^2}}\\,dx=I_{n-2}+I_n\\)\n\\(I_n=\\sqrt2-(n-1)\\left(I_{n-2}+I_n\\right)\\ \\Rightarrow\\ nI_n=\\sqrt2-(n-1)I_{n-2}\\ \\Rightarrow\\ I_n=\\frac{\\sqrt2-(n-1)I_{n-2}}{n}\\)",
+              "answer": "\\(I_n=\\Bigl[x^{n-1}\\sqrt{1+x^2}\\Bigr]_0^1-(n-1)\\int_0^1x^{n-2}\\sqrt{1+x^2}\\,dx\\)\n\\(\\int_0^1x^{n-2}\\sqrt{1+x^2}\\,dx=\\int_0^1\\dfrac{x^{n-2}+x^n}{\\sqrt{1+x^2}}\\,dx=I_{n-2}+I_n\\)\n\\(I_n=\\sqrt2-(n-1)\\left(I_{n-2}+I_n\\right)\\ \\Rightarrow\\ nI_n=\\sqrt2-(n-1)I_{n-2}\\ \\Rightarrow\\ I_n=\\dfrac{\\sqrt2-(n-1)I_{n-2}}{n}\\)",
               "manual": true,
               "keyPoints": [
                 {
@@ -26157,16 +26227,24 @@
               "hint": "Show 0 ≤ I_n ≤ √2/n and squeeze.",
               "steps": [
                 {
-                  "explain": "The integrand is non-negative on \\([0,1]\\), so every \\(I_n\\ge0\\).",
-                  "work": "\\(I_n\\ge0\\)"
+                  "explain": "The integrand is never negative.",
+                  "work": "\\(I_{n}\\ge0\\)"
                 },
                 {
-                  "explain": "From (ii), since \\((n-1)I_{n-2}\\ge0\\):",
-                  "work": "\\(nI_n=\\sqrt2-(n-1)I_{n-2}\\le\\sqrt2\\ \\Rightarrow\\ I_n\\le\\frac{\\sqrt2}{n}\\)"
+                  "explain": "Use the reduction formula from part two.",
+                  "work": "\\(nI_{n}=\\sqrt2-(n-1)I_{n-2}\\le\\sqrt2\\)"
                 },
                 {
-                  "explain": "Squeeze: \\(0\\le I_n\\le\\frac{\\sqrt2}{n}\\) and \\(\\frac{\\sqrt2}{n}\\to0\\) as \\(n\\to\\infty\\).",
-                  "work": "\\(\\lim_{n\\to\\infty}I_n=0\\)"
+                  "explain": "Divide both sides by n.",
+                  "work": "\\(0\\le I_{n}\\le\\dfrac{\\sqrt2}{n}\\)"
+                },
+                {
+                  "explain": "The upper bound tends to zero.",
+                  "work": "\\(\\dfrac{\\sqrt2}{n}\\to0\\)"
+                },
+                {
+                  "explain": "By the squeeze theorem, the limit is zero.",
+                  "work": "\\(\\lim I_{n}=0\\quad\\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -26176,7 +26254,7 @@
                 "year": 2020,
                 "number": "14(c)(iii)"
               },
-              "answer": "For 0 ≤ x ≤ 1 the integrand is ≥ 0, so \\(I_n\\ge0\\) for all n. From (ii), \\(nI_n=\\sqrt2-(n-1)I_{n-2}\\le\\sqrt2\\), so \\(0\\le I_n\\le\\frac{\\sqrt2}{n}\\). As n → ∞, √2/n → 0, so by the squeeze theorem \\(\\lim_{n\\to\\infty}I_n=0\\).",
+              "answer": "For 0 ≤ x ≤ 1 the integrand is ≥ 0, so \\(I_n\\ge0\\) for all n. From (ii), \\(nI_n=\\sqrt2-(n-1)I_{n-2}\\le\\sqrt2\\), so \\(0\\le I_n\\le\\dfrac{\\sqrt2}{n}\\). As n → ∞, √2/n → 0, so by the squeeze theorem \\(\\lim_{n\\to\\infty}I_n=0\\).",
               "manual": true,
               "keyPoints": [
                 {

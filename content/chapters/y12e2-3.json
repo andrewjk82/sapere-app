@@ -298,11 +298,24 @@
               "hint": "Expand: the z⁴ terms cancel.",
               "steps": [
                 {
-                  "explain": "Move everything to one side and expand.",
-                  "work": "\\(z^4-(z-1)^4=z^4-\\left(z^4-4z^3+6z^2-4z+1\\right)=4z^3-6z^2+4z-1\\)"
+                  "explain": "Expand the right side of the equation.",
+                  "work": "\\((z-1)^{4}=z^{4}-4z^{3}+6z^{2}-4z+1\\)"
                 },
                 {
-                  "explain": "The \\(z^4\\) terms cancel, leaving a polynomial of degree 3. A degree-3 polynomial has at most 3 roots."
+                  "explain": "Subtract this from the left side.",
+                  "work": "\\(z^{4}-(z-1)^{4}\\)"
+                },
+                {
+                  "explain": "The quartic terms cancel out.",
+                  "work": "\\(=4z^{3}-6z^{2}+4z-1\\)"
+                },
+                {
+                  "explain": "The equation is only a cubic.",
+                  "work": "\\(\\text{degree }3\\)"
+                },
+                {
+                  "explain": "So it has at most three roots.",
+                  "work": "\\(\\text{not four roots}\\)"
                 }
               ],
               "xp": 1,
@@ -335,20 +348,28 @@
               "hint": "Let x = z/(z − 1) so x⁴ = 1; solve each case for z.",
               "steps": [
                 {
-                  "explain": "\\(z=1\\) is not a solution, so divide by \\((z-1)^4\\) and let \\(x=\\frac{z}{z-1}\\).",
-                  "work": "\\(\\left(\\frac{z}{z-1}\\right)^4=1\\ \\Rightarrow\\ x^4=1\\ \\Rightarrow\\ x=1,\\ -1,\\ i,\\ -i\\)"
+                  "explain": "Divide both sides by the fourth power.",
+                  "work": "\\(\\left(\\dfrac{z}{z-1}\\right)^{4}=1\\)"
                 },
                 {
-                  "explain": "\\(x=1\\): \\(z=z-1\\) — impossible. \\(x=-1\\): \\(z=1-z\\Rightarrow z=\\frac12\\).",
-                  "work": "\\(\\frac{z}{z-1}=-1\\ \\Rightarrow\\ z=\\frac12\\)"
+                  "explain": "Take the fourth roots of unity.",
+                  "work": "\\(\\dfrac{z}{z-1}=1,-1,i,-i\\)"
                 },
                 {
-                  "explain": "\\(x=i\\): solve \\(z=i(z-1)\\).",
-                  "work": "\\(z(1-i)=-i\\ \\Rightarrow\\ z=\\frac{-i}{1-i}\\times\\frac{1+i}{1+i}=\\frac{-i+1}{2}=\\frac12-\\frac12i\\)"
+                  "explain": "The value one gives no solution.",
+                  "work": "\\(z=z-1\\ \\text{impossible}\\)"
                 },
                 {
-                  "explain": "The cubic has real coefficients, so the conjugate is also a root (it comes from \\(x=-i\\)).",
-                  "work": "\\(z=\\frac12,\\ \\frac12-\\frac12i,\\ \\frac12+\\frac12i\\)"
+                  "explain": "Solve with negative one.",
+                  "work": "\\(z=\\dfrac12\\)"
+                },
+                {
+                  "explain": "Solve with i and simplify.",
+                  "work": "\\(z=\\dfrac12-\\dfrac12i\\)"
+                },
+                {
+                  "explain": "Solve with negative i.",
+                  "work": "\\(z=\\dfrac12+\\dfrac12i\\)"
                 }
               ],
               "xp": 1,
@@ -359,10 +380,10 @@
                 "number": "14(a)(ii)"
               },
               "options": [
-                "\\(z=0,\\ 1,\\ \\frac12\\)",
-                "\\(z=\\frac12,\\ \\frac12\\pm\\frac{\\sqrt3}{2}i\\)",
-                "\\(z=\\frac12,\\ \\frac12+\\frac12i,\\ \\frac12-\\frac12i\\)",
-                "\\(z=\\frac12\\) only"
+                "\\(z=0,\\ 1,\\ \\dfrac12\\)",
+                "\\(z=\\dfrac12,\\ \\dfrac12\\pm\\dfrac{\\sqrt3}{2}i\\)",
+                "\\(z=\\dfrac12,\\ \\dfrac12+\\dfrac12i,\\ \\dfrac12-\\dfrac12i\\)",
+                "\\(z=\\dfrac12\\) only"
               ],
               "answer": 2,
               "keyPoints": [
@@ -8612,19 +8633,24 @@
           "hint": "e^(2iθ) − e^(−2iθ) = 2i sin 2θ; solve over 2θ ∈ (−2π, 2π].",
           "steps": [
             {
-              "explain": "Use Euler's formula: \\(e^{2i\\theta}-e^{-2i\\theta}=2i\\sin2\\theta\\).",
-              "work": "\\(2i\\sin2\\theta=i\\sqrt3\\ \\Rightarrow\\ \\sin2\\theta=\\frac{\\sqrt3}{2}\\)"
+              "explain": "The difference of exponentials is a sine.",
+              "work": "\\(2i\\sin2\\theta=i\\sqrt3\\)"
             },
             {
-              "explain": "With \\(-\\pi\\lt\\theta\\le\\pi\\), \\(2\\theta\\) runs over \\((-2\\pi,2\\pi]\\).",
-              "work": "\\(2\\theta=\\frac{\\pi}{3},\\ \\frac{2\\pi}{3},\\ -\\frac{5\\pi}{3},\\ -\\frac{4\\pi}{3}\\)"
+              "explain": "Solve for the sine value.",
+              "work": "\\(\\sin2\\theta=\\dfrac{\\sqrt3}{2}\\)"
             },
             {
-              "explain": "Halve.",
-              "work": "\\(\\theta=\\frac{\\pi}{6},\\ \\frac{\\pi}{3},\\ -\\frac{5\\pi}{6},\\ -\\frac{2\\pi}{3}\\)"
+              "explain": "Find the range for two theta.",
+              "work": "\\(-2\\pi<2\\theta\\le2\\pi\\)"
             },
             {
-              "explain": "Remember to double the interval for \\(2\\theta\\) — otherwise you miss the two negative solutions."
+              "explain": "List all angles in that range.",
+              "work": "\\(2\\theta=\\dfrac{\\pi}{3},\\ \\dfrac{2\\pi}{3},\\ -\\dfrac{5\\pi}{3},\\ -\\dfrac{4\\pi}{3}\\)"
+            },
+            {
+              "explain": "Halve each of these angles.",
+              "work": "\\(\\theta=\\dfrac{\\pi}{6},\\ \\dfrac{\\pi}{3},\\ -\\dfrac{5\\pi}{6},\\ -\\dfrac{2\\pi}{3}\\)"
             }
           ],
           "xp": 1,
@@ -8635,10 +8661,10 @@
             "number": "13(a)"
           },
           "options": [
-            "\\(\\theta=\\frac{\\pi}{6},\\ \\frac{\\pi}{3}\\)",
-            "\\(\\theta=-\\frac{5\\pi}{6},\\ \\frac{\\pi}{6}\\)",
-            "\\(\\theta=\\frac{\\pi}{3},\\ \\frac{2\\pi}{3}\\)",
-            "\\(\\theta=-\\frac{5\\pi}{6},\\ -\\frac{2\\pi}{3},\\ \\frac{\\pi}{6},\\ \\frac{\\pi}{3}\\)"
+            "\\(\\theta=\\dfrac{\\pi}{6},\\ \\dfrac{\\pi}{3}\\)",
+            "\\(\\theta=-\\dfrac{5\\pi}{6},\\ \\dfrac{\\pi}{6}\\)",
+            "\\(\\theta=\\dfrac{\\pi}{3},\\ \\dfrac{2\\pi}{3}\\)",
+            "\\(\\theta=-\\dfrac{5\\pi}{6},\\ -\\dfrac{2\\pi}{3},\\ \\dfrac{\\pi}{6},\\ \\dfrac{\\pi}{3}\\)"
           ],
           "answer": 3,
           "keyPoints": [
