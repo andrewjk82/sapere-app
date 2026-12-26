@@ -1115,26 +1115,30 @@
           "hint": "Take DOWN the plane as positive (the direction of the acceleration). Forces along the plane on \\(M_1\\): the weight component \\(M_1g\\sin30^{\\circ}\\) down the plane and the tension \\(T\\) up the plane (towards the pulley). The normal reaction is perpendicular and does not appear. Use \\(F=ma\\).",
           "steps": [
             {
-              "explain": "Forces on \\(M_1\\) ALONG the slope. Weight component down the slope (green): \\(M_1g\\sin30^{\\circ}=10M_1\\times\\dfrac12=5M_1\\). Tension up the slope towards the pulley (red): \\(T\\). The surface is smooth: no friction. The normal force acts at right angles to the slope, so it has no component along it.",
-              "work": "\\(M_1g\\sin30^{\\circ}=5M_1\\)",
+              "explain": "Resolve the weight of the first mass down the plane.",
+              "work": "\\(M_1g\\sin30^\\circ=5M_1\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 270\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"20.0\" y1=\"200.0\" x2=\"319.8\" y2=\"200.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"3 3\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"200.0\" x2=\"289.8\" y2=\"50.0\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"289.8\" y1=\"50.0\" x2=\"289.8\" y2=\"200.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\" stroke-linecap=\"round\"/><path d=\"M86.0,200.0 A56,56 0 0 0 78.5,172.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.2\"/><text x=\"96.0\" y=\"188.0\" font-size=\"13\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><circle cx=\"297.8\" cy=\"41.0\" r=\"14\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"173.8,117.0 208.4,97.0 196.4,76.2 161.8,96.2\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"174.6\" y=\"82.4\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M₁</text><line x1=\"202.4\" y1=\"86.6\" x2=\"290.8\" y2=\"28.9\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"311.8\" y1=\"41.0\" x2=\"311.8\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"297.8\" y=\"120.0\" width=\"28\" height=\"26\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"311.8\" y=\"138.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">M₂</text><line x1=\"167.8\" y1=\"106.6\" x2=\"129.1\" y2=\"128.9\" stroke=\"#047857\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"124.5,131.6 129.9,124.4 133.4,130.5\" fill=\"#047857\"/><text x=\"118.5\" y=\"147.6\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10M₁ sin30° = 5M₁</text><line x1=\"202.4\" y1=\"86.6\" x2=\"241.0\" y2=\"64.3\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"245.7,61.6 240.3,68.8 236.8,62.7\" fill=\"#dc2626\"/><text x=\"237.7\" y=\"51.8\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"185.1\" y1=\"96.6\" x2=\"185.1\" y2=\"139.2\" stroke=\"#d97706\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"185.1,144.6 181.6,136.3 188.6,136.3\" fill=\"#d97706\"/><text x=\"191.1\" y=\"154.6\" font-size=\"11.5\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M₁g = 10M₁</text><line x1=\"331.8\" y1=\"90.0\" x2=\"331.8\" y2=\"63.4\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"331.8,58.0 335.3,66.3 328.3,66.3\" fill=\"#dc2626\"/><text x=\"337.8\" y=\"80.0\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"311.8\" y1=\"148.0\" x2=\"311.8\" y2=\"172.6\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"311.8,178.0 308.3,169.7 315.3,169.7\" fill=\"#d97706\"/><text x=\"319.8\" y=\"170.0\" font-size=\"11.5\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10M₂</text></svg>"
               }
             },
             {
-              "explain": "Newton’s second law down the slope: net force \\(=M_1a\\) with \\(a=2\\).",
+              "explain": "The tension acts up the plane.",
+              "work": "\\(T\\)"
+            },
+            {
+              "explain": "Apply Newton's law down the plane.",
               "work": "\\(M_1\\times2=5M_1-T\\)"
             },
             {
-              "explain": "Solve for \\(T\\).",
-              "work": "\\(\\begin{aligned}T&=5M_1-2M_1\\\\ &=3M_1\\end{aligned}\\)"
+              "explain": "Rearrange to make the tension the subject.",
+              "work": "\\(T=5M_1-2M_1\\)"
+            },
+            {
+              "explain": "Simplify the result for this question.",
+              "work": "\\(T=3M_1\\)"
             },
             {
               "explain": "Why not the others: B puts the forces on the wrong sides (tension is UP the slope); C uses \\(\\cos30^{\\circ}\\) (the component along the slope is \\(\\sin30^{\\circ}\\)); D forgets the \\(\\sin30^{\\circ}\\) (uses the full weight).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -1171,24 +1175,27 @@
           "hint": "Write \\(F=ma\\) for the HANGING mass \\(M_2\\). Since \\(M_1\\) moves DOWN the plane, \\(M_2\\) moves UP with the same acceleration \\(2\\ \\text{ms}^{-2}\\) (inextensible string). Then equate the two expressions for \\(T\\).",
           "steps": [
             {
-              "explain": "\\(M_1\\) goes down the slope, so \\(M_2\\) goes UP at the same acceleration \\(2\\ \\text{ms}^{-2}\\). Forces on \\(M_2\\): tension \\(T\\) up, weight \\(10M_2\\) down. Up is positive.",
-              "work": "\\(T-10M_2=2M_2\\)"
+              "explain": "The second mass moves up with the same acceleration.",
+              "work": "\\(T-10M_2=2M_2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 270\" width=\"100%\" style=\"max-width:380px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"20.0\" y1=\"200.0\" x2=\"319.8\" y2=\"200.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"3 3\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"200.0\" x2=\"289.8\" y2=\"50.0\" stroke=\"#1e293b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"289.8\" y1=\"50.0\" x2=\"289.8\" y2=\"200.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\" stroke-linecap=\"round\"/><path d=\"M86.0,200.0 A56,56 0 0 0 78.5,172.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.2\"/><text x=\"96.0\" y=\"188.0\" font-size=\"13\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><circle cx=\"297.8\" cy=\"41.0\" r=\"14\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2\"/><polygon points=\"173.8,117.0 208.4,97.0 196.4,76.2 161.8,96.2\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"174.6\" y=\"82.4\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M₁</text><line x1=\"202.4\" y1=\"86.6\" x2=\"290.8\" y2=\"28.9\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"311.8\" y1=\"41.0\" x2=\"311.8\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><rect x=\"297.8\" y=\"120.0\" width=\"28\" height=\"26\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><text x=\"311.8\" y=\"138.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"middle\">M₂</text><line x1=\"167.8\" y1=\"106.6\" x2=\"129.1\" y2=\"128.9\" stroke=\"#047857\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"124.5,131.6 129.9,124.4 133.4,130.5\" fill=\"#047857\"/><text x=\"118.5\" y=\"147.6\" font-size=\"11.5\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10M₁ sin30° = 5M₁</text><line x1=\"202.4\" y1=\"86.6\" x2=\"241.0\" y2=\"64.3\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"245.7,61.6 240.3,68.8 236.8,62.7\" fill=\"#dc2626\"/><text x=\"237.7\" y=\"51.8\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"185.1\" y1=\"96.6\" x2=\"185.1\" y2=\"139.2\" stroke=\"#d97706\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"185.1,144.6 181.6,136.3 188.6,136.3\" fill=\"#d97706\"/><text x=\"191.1\" y=\"154.6\" font-size=\"11.5\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M₁g = 10M₁</text><line x1=\"331.8\" y1=\"90.0\" x2=\"331.8\" y2=\"63.4\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"331.8,58.0 335.3,66.3 328.3,66.3\" fill=\"#dc2626\"/><text x=\"337.8\" y=\"80.0\" font-size=\"13\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><line x1=\"311.8\" y1=\"148.0\" x2=\"311.8\" y2=\"172.6\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"311.8,178.0 308.3,169.7 315.3,169.7\" fill=\"#d97706\"/><text x=\"319.8\" y=\"170.0\" font-size=\"11.5\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10M₂</text></svg>"
+              }
             },
             {
-              "explain": "Solve for \\(T\\).",
+              "explain": "Add the weight to both sides.",
               "work": "\\(T=12M_2\\)"
             },
             {
-              "explain": "Equate the two expressions for the tension: \\(T=3M_1\\) (part (i)) and \\(T=12M_2\\).",
-              "work": "\\(\\begin{aligned}3M_1&=12M_2\\\\ \\dfrac{M_1}{M_2}&=\\dfrac{12}{3}=4\\end{aligned}\\)"
+              "explain": "Use the tension found for the first mass.",
+              "work": "\\(3M_1=12M_2\\)"
             },
             {
-              "explain": "Check with numbers: \\(M_2=1\\), \\(M_1=4\\): \\(T=12\\); \\(M_1\\): \\(5(4)-12=8=4\\times2\\) ✓; \\(M_2\\): \\(12-10=2=1\\times2\\) ✓. Why not the others: \\(\\dfrac14\\) is the inverse; \\(3\\) and \\(12\\) come from forgetting the weight of \\(M_2\\) or mishandling \\(T\\).",
-              "work": ""
+              "explain": "Divide to find the ratio for this question.",
+              "work": "\\(\\dfrac{M_1}{M_2}=\\dfrac{12}3\\)"
             },
             {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
+              "explain": "Simplify the ratio for this question.",
+              "work": "\\(4\\)"
             }
           ],
           "keyPoints": [
@@ -13591,23 +13598,27 @@
           "hint": "In SHM \\(\\ddot x=-n^{2}(x-c)\\), so the maximum acceleration is \\(a\\,n^{2}\\) (at the extremes). Find \\(n\\) from the period \\(T=\\dfrac{2\\pi}{n}\\).",
           "steps": [
             {
-              "explain": "Period \\(T=2\\) s, so \\(n=\\dfrac{2\\pi}{T}=\\dfrac{2\\pi}{2}=\\pi\\) rad/s.",
-              "work": "\\(n=\\pi\\)"
+              "explain": "The period gives the constant of the motion.",
+              "work": "\\(T=2\\Rightarrow n=\\pi\\)"
             },
             {
-              "explain": "SHM about \\(x=2\\): \\(x=2+3\\cos(\\pi t+\\varepsilon)\\), \\(\\ddot x=-n^{2}(x-2)\\). The acceleration is largest where \\(|x-2|\\) is largest, i.e. \\(|x-2|=a=3\\).",
-              "work": "\\(|\\ddot x|_{\\max}=n^{2}a\\)"
+              "explain": "In simple harmonic motion the acceleration is proportional to displacement.",
+              "work": "\\(\\ddot x=-n^2(x-2)\\)"
             },
             {
-              "explain": "Substitute \\(n=\\pi,\\ a=3\\).",
-              "work": "\\(|\\ddot x|_{\\max}=\\pi^{2}\\times3=3\\pi^{2}\\approx29.6\\ \\text{ms}^{-2}\\)"
+              "explain": "The greatest distance from the centre is the amplitude.",
+              "work": "\\(|x-2|=3\\)"
+            },
+            {
+              "explain": "Substitute into the formula for this question.",
+              "work": "\\(|\\ddot x|=\\pi^2\\times3\\)"
+            },
+            {
+              "explain": "Write the maximum acceleration for this question.",
+              "work": "\\(3\\pi^2\\)"
             },
             {
               "explain": "Why not the others: B uses \\(a^{2}\\); C uses \\(an\\) (that is the max SPEED \\(3\\pi\\)); D doubles it. The centre \\(x=2\\) does not change the maximum acceleration.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -22512,31 +22523,31 @@
           "hint": "‘Neutrally buoyant’ with 4 bricks means the UPWARD lift force on the balloon equals the weight of the 4 bricks: \\(4\\times1\\times10=40\\) N. After \\(n\\) bricks fall, the weight is smaller and the balloon rises; at TERMINAL velocity the net force is zero: lift \\(=\\) weight \\(+\\) air resistance.",
           "steps": [
             {
-              "explain": "Neutral buoyancy: with all 4 bricks attached (total weight \\(4\\times1\\times10=40\\) N) the balloon neither rises nor falls, so the net lift (buoyancy force) is \\(F=40\\) N upwards (green). The balloon and string have no mass.",
+              "explain": "Neutral buoyancy means the upward force equals the total weight.",
               "work": "\\(F=4\\times1\\times10=40\\ \\text{N}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 225\" width=\"100%\" style=\"max-width:320px;height:auto\" font-family=\"system-ui,sans-serif\"><ellipse cx=\"130\" cy=\"62\" rx=\"42\" ry=\"52\" fill=\"#d1d5db\" stroke=\"#9ca3af\" stroke-width=\"1.4\"/><polygon points=\"108,104 152,104 130,128\" fill=\"#d1d5db\" stroke=\"#9ca3af\" stroke-width=\"1.4\"/><line x1=\"130.0\" y1=\"128.0\" x2=\"130.0\" y2=\"150.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><rect x=\"116\" y=\"150\" width=\"28\" height=\"15\" rx=\"2\" fill=\"#f1f5f9\" stroke=\"#64748b\" stroke-width=\"1.2\"/><text x=\"130.0\" y=\"161.5\" font-size=\"9.5\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"middle\">(4−n) kg</text><line x1=\"70.0\" y1=\"60.0\" x2=\"70.0\" y2=\"19.4\" stroke=\"#047857\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"70.0,14.0 73.5,22.3 66.5,22.3\" fill=\"#047857\"/><text x=\"62.0\" y=\"40.0\" font-size=\"12.5\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F = 40 N</text><line x1=\"130.0\" y1=\"172.0\" x2=\"130.0\" y2=\"208.6\" stroke=\"#dc2626\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"130.0,214.0 126.5,205.7 133.5,205.7\" fill=\"#dc2626\"/><text x=\"138.0\" y=\"200.0\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">10(4−n) N</text><line x1=\"190.0\" y1=\"60.0\" x2=\"190.0\" y2=\"96.6\" stroke=\"#d97706\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><polygon points=\"190.0,102.0 186.5,93.7 193.5,93.7\" fill=\"#d97706\"/><text x=\"198.0\" y=\"86.0\" font-size=\"12.5\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0.5v²</text></svg>"
               }
             },
             {
-              "explain": "Let \\(n\\) bricks fall off. The remaining \\(4-n\\) bricks have weight \\(10(4-n)\\) N (red, down). The air resistance \\(0.5v^{2}\\) (orange) opposes the upward motion, so it acts DOWN.",
-              "work": "\\(\\text{down}:\\ 10(4-n)+0.5v^{2}\\)"
+              "explain": "After removing \\(n\\) bricks the weight is smaller.",
+              "work": "\\(10(4-n)\\)"
             },
             {
-              "explain": "At terminal velocity the acceleration is \\(0\\): net force \\(=0\\), with \\(v=2\\sqrt5\\), \\(v^{2}=4\\times5=20\\).",
-              "work": "\\(\\begin{aligned}40-10(4-n)-0.5v^{2}&=0\\\\ 10n&=0.5v^{2}=0.5(20)=10\\end{aligned}\\)"
+              "explain": "At terminal velocity the resistance adds to the weight.",
+              "work": "\\(40=10(4-n)+0.5v^2\\)"
             },
             {
-              "explain": "Solve: \\(n=1\\).",
+              "explain": "Rearrange the equation for this question.",
+              "work": "\\(10n=0.5v^2\\)"
+            },
+            {
+              "explain": "Use the value of the square of the speed.",
+              "work": "\\(10n=0.5(20)=10\\)"
+            },
+            {
+              "explain": "Solve for the number of bricks.",
               "work": "\\(n=1\\)"
-            },
-            {
-              "explain": "Check: after 1 brick falls, \\(F=40\\), weight \\(=30\\), net \\(=10-0.5v^{2}=0\\Rightarrow v^{2}=20\\Rightarrow v=2\\sqrt5\\) ✓. (With 2 bricks falling \\(v^{2}=40\\); 3 bricks \\(v^{2}=60\\); 4 bricks \\(v^{2}=80\\).)",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
             }
           ],
           "keyPoints": [
@@ -22563,16 +22574,24 @@
           "hint": "Choose a positive direction (UP). List the forces and their signs: gravity ALWAYS acts down; resistance ALWAYS opposes the motion, and while the mass is moving UP it acts DOWN. Then \\(F=ma\\) with \\(m=1\\).",
           "steps": [
             {
-              "explain": "Take UP as positive; unit mass \\(m=1\\) kg. Forces: weight \\(mg=1\\times10=10\\) N downwards \\((-)\\); resistance \\(0.1v^{2}\\) opposes the upward motion, so it also acts downwards \\((-)\\).",
-              "work": "\\(m\\ddot x=-mg-0.1v^{2}\\)"
+              "explain": "Take upward as positive for the motion.",
+              "work": "\\(m=1\\)"
             },
             {
-              "explain": "Substitute \\(m=1\\), \\(g=10\\).",
-              "work": "\\(\\ddot x=-10-0.1v^{2}\\)"
+              "explain": "Weight and resistance both act downward.",
+              "work": "\\(\\ddot x=-10-0.1v^2\\)"
             },
             {
-              "explain": "Put over a common denominator of \\(10\\): \\(10=\\dfrac{100}{10}\\) and \\(0.1v^{2}=\\dfrac{v^{2}}{10}\\).",
-              "work": "\\(\\ddot x=-\\dfrac{100}{10}-\\dfrac{v^{2}}{10}=-\\dfrac{100+v^{2}}{10}\\)"
+              "explain": "Write both terms over ten for this question.",
+              "work": "\\(-\\dfrac{100}{10}-\\dfrac{v^2}{10}\\)"
+            },
+            {
+              "explain": "Combine into one fraction for this question.",
+              "work": "\\(-\\dfrac{100+v^2}{10}\\)"
+            },
+            {
+              "explain": "This is the required equation for this question.",
+              "work": "\\(\\ddot x=-\\dfrac{100+v^2}{10}\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -22599,20 +22618,24 @@
           "hint": "TIME is wanted, so write the acceleration as \\(\\dfrac{dv}{dt}\\). Separate variables, integrate with \\(\\displaystyle\\int\\dfrac{dv}{a^{2}+v^{2}}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{v}{a}\\), using the limits \\(v=10\\) at \\(t=0\\) and \\(v=0\\) at \\(t=T\\) (maximum height: the velocity is zero).",
           "steps": [
             {
-              "explain": "TIME \\(\\Rightarrow\\) use \\(\\ddot x=\\dfrac{dv}{dt}\\). Separate variables.",
-              "work": "\\(\\dfrac{dv}{dt}=-\\dfrac{100+v^{2}}{10}\\ \\Rightarrow\\ \\dfrac{dv}{100+v^{2}}=-\\dfrac{dt}{10}\\)"
+              "explain": "Write acceleration as the rate of change of velocity.",
+              "work": "\\(\\dfrac{dv}{dt}=-\\dfrac{100+v^2}{10}\\)"
             },
             {
-              "explain": "Limits: at \\(t=0\\), \\(v=10\\) (launch); at \\(t=T\\), \\(v=0\\) (maximum height).",
-              "work": "\\(\\displaystyle\\int_{10}^{0}\\dfrac{dv}{100+v^{2}}=-\\dfrac{1}{10}\\int_{0}^{T}dt\\)"
+              "explain": "Separate the variables for this question.",
+              "work": "\\(\\dfrac{dv}{100+v^2}=-\\dfrac{dt}{10}\\)"
             },
             {
-              "explain": "Left side, with \\(a=10\\): \\(\\displaystyle\\int\\dfrac{dv}{10^{2}+v^{2}}=\\dfrac{1}{10}\\tan^{-1}\\dfrac{v}{10}\\).",
-              "work": "\\(\\dfrac{1}{10}\\left[\\tan^{-1}\\dfrac{v}{10}\\right]_{10}^{0}=\\dfrac{1}{10}\\left(0-\\tan^{-1}1\\right)=-\\dfrac{1}{10}\\cdot\\dfrac\\pi4\\)"
+              "explain": "Integrate from launch to the highest point.",
+              "work": "\\(\\int_{10}^0\\dfrac{dv}{100+v^2}=-\\dfrac T{10}\\)"
             },
             {
-              "explain": "Right side: \\(-\\dfrac{T}{10}\\). Equate.",
-              "work": "\\(\\begin{aligned}-\\dfrac{\\pi}{40}&=-\\dfrac{T}{10}\\\\ T&=\\dfrac{\\pi}{4}\\ \\text{seconds}\\end{aligned}\\)"
+              "explain": "Use the inverse tangent integral for this question.",
+              "work": "\\(\\dfrac1{10}(0-\\tan^{-1}1)=-\\dfrac\\pi{40}\\)"
+            },
+            {
+              "explain": "Solve for the time for this question.",
+              "work": "\\(T=\\dfrac\\pi4\\)"
             }
           ],
           "keyPoints": [
@@ -22639,16 +22662,24 @@
           "hint": "TERMINAL VELOCITY means the acceleration is ZERO (weight balances resistance). For \\(P_2\\) moving DOWN: weight is down, resistance is UP. Set \\(\\ddot x=0\\) (or substitute \\(v=10\\) and check the acceleration is \\(0\\)).",
           "steps": [
             {
-              "explain": "Take DOWN as positive for \\(P_2\\). Weight \\(mg=10\\) N acts down \\((+)\\); the resistance \\(0.1v^{2}\\) opposes the downward motion so it acts UP \\((-)\\). Unit mass \\(m=1\\).",
-              "work": "\\(\\ddot x=10-0.1v^{2}\\)"
+              "explain": "Take downward as positive for the second mass.",
+              "work": "\\(\\ddot x=10-0.1v^2\\)"
             },
             {
-              "explain": "Terminal velocity \\(v_T\\): the speed at which the acceleration is zero.",
-              "work": "\\(\\begin{aligned}10-0.1v_T^{2}&=0\\\\ v_T^{2}&=100\\Rightarrow v_T=10\\ \\text{ms}^{-1}\\end{aligned}\\)"
+              "explain": "Terminal velocity occurs when acceleration is zero.",
+              "work": "\\(10-0.1v_T^2=0\\)"
             },
             {
-              "explain": "Alternatively substitute \\(v=10\\) directly: \\(\\ddot x=10-0.1(10)^{2}=10-10=0\\). The acceleration is zero from the very start, so the speed stays \\(10\\) m/s: the projection speed is already the terminal velocity.",
-              "work": "\\(\\ddot x=0\\ \\text{at}\\ v=10\\)"
+              "explain": "Solve for the terminal speed for this question.",
+              "work": "\\(v_T=10\\ \\text{ms}^{-1}\\)"
+            },
+            {
+              "explain": "The mass is launched at this speed.",
+              "work": "\\(v=10\\)"
+            },
+            {
+              "explain": "So there is no acceleration and the speed stays ten.",
+              "work": "\\(\\ddot x=0\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -22684,34 +22715,34 @@
           "hint": "Find (1) how HIGH \\(P_1\\) rises: use \\(v\\dfrac{dv}{dx}\\) (distance), \\(v:10\\to0\\); (2) how FAR \\(P_2\\) falls in the time \\(T=\\dfrac\\pi4\\) from part (ii). Since \\(P_2\\) is at terminal velocity (part (iii)) its speed is constant, so distance \\(=10\\times\\dfrac\\pi4\\). Then \\(d=\\) (rise of \\(P_1\\)) \\(+\\) (fall of \\(P_2\\)).",
           "steps": [
             {
-              "explain": "Maximum height \\(H\\) of \\(P_1\\): we want DISTANCE, so use \\(\\ddot x=v\\dfrac{dv}{dx}\\) in the equation of motion.",
-              "work": "\\(v\\dfrac{dv}{dx}=-\\dfrac{100+v^{2}}{10}\\ \\Rightarrow\\ \\dfrac{dx}{dv}=-\\dfrac{10v}{100+v^{2}}\\)"
+              "explain": "Find the height that the first mass rises.",
+              "work": "\\(\\dfrac{dx}{dv}=-\\dfrac{10v}{100+v^2}\\)"
             },
             {
-              "explain": "Integrate from launch (\\(x=0\\), \\(v=10\\)) to the top (\\(x=H\\), \\(v=0\\)). \\(\\displaystyle\\int\\dfrac{2v}{100+v^{2}}dv=\\ln\\left(100+v^{2}\\right)\\), so \\(\\displaystyle\\int\\dfrac{10v}{100+v^{2}}dv=5\\ln\\left(100+v^{2}\\right)\\).",
-              "work": "\\(H=-5\\left[\\ln\\left(100+v^{2}\\right)\\right]_{10}^{0}\\)"
+              "explain": "Integrate from launch speed to zero.",
+              "work": "\\(H=-5\\big[\\ln(100+v^2)\\big]_{10}^0\\)"
             },
             {
-              "explain": "Substitute: \\(H=-5\\left(\\ln100-\\ln200\\right)=5\\ln\\dfrac{200}{100}\\).",
-              "work": "\\(H=5\\ln2\\ \\text{metres}\\)"
+              "explain": "Evaluate the logarithms for this question.",
+              "work": "\\(H=5\\ln2\\)"
             },
             {
-              "explain": "\\(P_2\\) is at terminal velocity (part (iii)), so its speed is CONSTANT at \\(10\\) m/s. It moves for the same time \\(T=\\dfrac{\\pi}{4}\\) s (until \\(P_1\\) reaches its top, part (ii)).",
-              "work": "\\(\\text{distance fallen}=10\\times\\dfrac{\\pi}{4}=\\dfrac{5\\pi}{2}\\ \\text{m}\\)",
+              "explain": "The second mass moves at a constant speed for the same time.",
+              "work": "\\(10\\times\\dfrac\\pi4=\\dfrac{5\\pi}2\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" width=\"100%\" style=\"max-width:360px;height:auto\" font-family=\"system-ui,sans-serif\"><line x1=\"150.0\" y1=\"262.0\" x2=\"150.0\" y2=\"28.0\" stroke=\"#cbd5e1\" stroke-width=\"2\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"262\" r=\"7\" fill=\"#047857\"/><circle cx=\"150\" cy=\"28\" r=\"7\" fill=\"#d97706\"/><circle cx=\"150\" cy=\"120\" r=\"7\" fill=\"#dc2626\"/><line x1=\"150.0\" y1=\"262.0\" x2=\"150.0\" y2=\"120.0\" stroke=\"#047857\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"120.0\" x2=\"150.0\" y2=\"28.0\" stroke=\"#d97706\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><text x=\"162.0\" y=\"266.0\" font-size=\"12\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P₁ starts</text><text x=\"162.0\" y=\"32.0\" font-size=\"12\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P₂ starts</text><text x=\"162.0\" y=\"124.0\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"700\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">meet when P₁ is at its highest</text><text x=\"138.0\" y=\"195.0\" font-size=\"13\" fill=\"#047857\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H = 5 ln 2</text><text x=\"122.0\" y=\"73.0\" font-size=\"13\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5π</text><line x1=\"113.9\" y1=\"76.0\" x2=\"130.1\" y2=\"76.0\" stroke=\"#d97706\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"122.0\" y=\"88.0\" font-size=\"13\" fill=\"#d97706\" font-weight=\"700\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"70.0\" y1=\"262.0\" x2=\"70.0\" y2=\"28.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"64.0\" y1=\"262.0\" x2=\"76.0\" y2=\"262.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"64.0\" y1=\"28.0\" x2=\"76.0\" y2=\"28.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"60.0\" y=\"149.0\" font-size=\"14\" fill=\"#1e293b\" font-weight=\"700\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">d</text></svg>"
               }
             },
             {
-              "explain": "They collide when \\(P_1\\) is at its highest point. Initially \\(P_1\\) is at the bottom and \\(P_2\\) at the top, \\(d\\) apart. \\(P_1\\) has risen \\(H\\) and \\(P_2\\) has fallen \\(\\dfrac{5\\pi}{2}\\), so these two distances add up to \\(d\\) (green + orange).",
-              "work": "\\(\\begin{aligned}d&=H+\\dfrac{5\\pi}{2}=5\\ln2+\\dfrac{5\\pi}{2}\\\\ &=5\\left(\\ln2+\\dfrac{\\pi}{2}\\right)\\ \\text{metres}\\end{aligned}\\)"
+              "explain": "Add the two distances for this question.",
+              "work": "\\(d=5\\ln2+\\dfrac{5\\pi}2\\)"
+            },
+            {
+              "explain": "Factorise the answer for this question.",
+              "work": "\\(d=5\\left(\\ln2+\\dfrac\\pi2\\right)\\)"
             },
             {
               "explain": "Why not the others: B treats \\(P_2\\) as accelerating (but \\(\\ddot x=0\\) at terminal velocity); C wrongly assumes they meet halfway; D drops the factor \\(\\dfrac12\\) in the integration.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],

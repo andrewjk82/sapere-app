@@ -10032,16 +10032,24 @@
           "hint": "Use Euler’s formula \\(e^{i\\phi}=\\cos\\phi+i\\sin\\phi\\) with \\(\\phi=n\\theta\\) and \\(\\phi=-n\\theta\\), then use \\(\\cos(-x)=\\cos x\\) and \\(\\sin(-x)=-\\sin x\\).",
           "steps": [
             {
-              "explain": "Euler’s formula (de Moivre): \\(e^{i\\phi}=\\cos\\phi+i\\sin\\phi\\). With \\(\\phi=n\\theta\\):",
+              "explain": "Write the first exponential using Euler's formula.",
               "work": "\\(e^{in\\theta}=\\cos n\\theta+i\\sin n\\theta\\)"
             },
             {
-              "explain": "With \\(\\phi=-n\\theta\\) and the parity of the trig functions (\\(\\cos\\) even, \\(\\sin\\) odd): \\(\\cos(-n\\theta)=\\cos n\\theta\\) and \\(\\sin(-n\\theta)=-\\sin n\\theta\\).",
+              "explain": "The negative exponent uses the negative angle.",
+              "work": "\\(e^{-in\\theta}=\\cos(-n\\theta)+i\\sin(-n\\theta)\\)"
+            },
+            {
+              "explain": "Cosine is even and sine is odd.",
               "work": "\\(e^{-in\\theta}=\\cos n\\theta-i\\sin n\\theta\\)"
             },
             {
-              "explain": "Subtract: the cosines cancel and the sines double.",
-              "work": "\\(\\begin{aligned}e^{in\\theta}-e^{-in\\theta}&=(\\cos n\\theta+i\\sin n\\theta)-(\\cos n\\theta-i\\sin n\\theta)\\\\ &=2i\\sin n\\theta\\end{aligned}\\)"
+              "explain": "Subtract the two expressions for this question.",
+              "work": "\\(e^{in\\theta}-e^{-in\\theta}=2i\\sin n\\theta\\)"
+            },
+            {
+              "explain": "This holds for any integer for this question.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -10128,32 +10136,24 @@
           "hint": "From part (ii): \\(4\\sin^{3}\\theta-3\\sin\\theta=-\\sin3\\theta\\). So the equation becomes \\(\\sin3\\theta=-\\dfrac{1}{\\sqrt2}\\). Solve for \\(3\\theta\\), divide by \\(3\\), then keep only the DISTINCT values of \\(\\sin\\theta\\).",
           "steps": [
             {
-              "explain": "Substitute \\(x=\\sin\\theta\\): \\(4x^{3}-3x=4\\sin^{3}\\theta-3\\sin\\theta\\). From part (ii), \\(\\sin3\\theta=3\\sin\\theta-4\\sin^{3}\\theta\\), so \\(4\\sin^{3}\\theta-3\\sin\\theta=-\\sin3\\theta\\).",
-              "work": "\\(-\\sin3\\theta=\\dfrac{1}{\\sqrt2}\\ \\Rightarrow\\ \\sin3\\theta=-\\dfrac{1}{\\sqrt2}\\)"
+              "explain": "The substitution turns the cubic into a triple angle expression.",
+              "work": "\\(4\\sin^3\\theta-3\\sin\\theta=-\\sin3\\theta\\)"
             },
             {
-              "explain": "Solve for \\(3\\theta\\) in one period \\([0,6\\pi)\\) (we need \\(\\theta\\in[0,2\\pi)\\)). \\(\\sin\\) is \\(-\\dfrac1{\\sqrt2}\\) in the 3rd and 4th quadrants: \\(\\dfrac{5\\pi}{4}\\) and \\(\\dfrac{7\\pi}{4}\\), plus multiples of \\(2\\pi\\).",
-              "work": "\\(3\\theta=\\dfrac{5\\pi}{4},\\ \\dfrac{7\\pi}{4},\\ \\dfrac{13\\pi}{4},\\ \\dfrac{15\\pi}{4},\\ \\dfrac{21\\pi}{4},\\ \\dfrac{23\\pi}{4}\\)"
+              "explain": "Set this equal to the given value.",
+              "work": "\\(\\sin3\\theta=-\\dfrac1{\\sqrt2}\\)"
             },
             {
-              "explain": "Divide by \\(3\\).",
-              "work": "\\(\\theta=\\dfrac{5\\pi}{12},\\ \\dfrac{7\\pi}{12},\\ \\dfrac{13\\pi}{12},\\ \\dfrac{15\\pi}{12},\\ \\dfrac{21\\pi}{12},\\ \\dfrac{23\\pi}{12}\\)"
+              "explain": "Find the angles for three theta.",
+              "work": "\\(3\\theta=\\dfrac{5\\pi}4,\\ \\dfrac{7\\pi}4,\\ \\dfrac{13\\pi}4,\\dots\\)"
             },
             {
-              "explain": "Six values of \\(\\theta\\) but a cubic has only 3 roots: find which \\(\\sin\\theta\\) coincide. \\(\\sin\\dfrac{7\\pi}{12}=\\sin\\left(\\pi-\\dfrac{7\\pi}{12}\\right)=\\sin\\dfrac{5\\pi}{12}\\). \\(\\sin\\dfrac{23\\pi}{12}=\\sin\\left(2\\pi-\\dfrac{\\pi}{12}\\right)=-\\sin\\dfrac{\\pi}{12}=\\sin\\dfrac{13\\pi}{12}\\). \\(\\sin\\dfrac{21\\pi}{12}=\\sin\\dfrac{7\\pi}{4}=-\\dfrac{1}{\\sqrt2}=\\sin\\dfrac{15\\pi}{12}\\).",
-              "work": "\\(\\begin{aligned}\\sin\\dfrac{7\\pi}{12}&=\\sin\\dfrac{5\\pi}{12}\\\\ \\sin\\dfrac{23\\pi}{12}&=\\sin\\dfrac{13\\pi}{12}\\\\ \\sin\\dfrac{21\\pi}{12}&=\\sin\\dfrac{15\\pi}{12}=\\sin\\dfrac{5\\pi}{4}\\end{aligned}\\)"
+              "explain": "Divide each angle by three for this question.",
+              "work": "\\(\\theta=\\dfrac{5\\pi}{12},\\ \\dfrac{7\\pi}{12},\\ \\dfrac{13\\pi}{12},\\dots\\)"
             },
             {
-              "explain": "The three distinct real roots:",
-              "work": "\\(x=\\sin\\dfrac{5\\pi}{12},\\quad\\sin\\dfrac{13\\pi}{12},\\quad\\sin\\dfrac{5\\pi}{4}\\)"
-            },
-            {
-              "explain": "Check numerically: \\(x=\\sin75^{\\circ}\\approx0.9659\\): \\(4(0.9012)-3(0.9659)=3.605-2.898=0.707\\) ✓. \\(x=\\sin\\dfrac{5\\pi}{4}=-\\dfrac{1}{\\sqrt2}\\): \\(4(-0.3536)+2.1213=0.7071\\) ✓. Why not the others: B and D use angles whose sine does not satisfy \\(\\sin3\\theta=-\\dfrac1{\\sqrt2}\\); C uses \\(\\dfrac{7\\pi}{4}\\) and \\(\\dfrac{9\\pi}{4}\\) (wrong, e.g. \\(\\sin\\dfrac{9\\pi}{4}=\\dfrac{1}{\\sqrt2}\\) gives \\(4x^3-3x=-\\dfrac{1}{\\sqrt{2}}\\)).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
+              "explain": "Keep only the values with different sines.",
+              "work": "\\(x=\\sin\\dfrac{5\\pi}{12},\\ \\sin\\dfrac{13\\pi}{12},\\ \\sin\\dfrac{5\\pi}4\\)"
             }
           ],
           "keyPoints": [

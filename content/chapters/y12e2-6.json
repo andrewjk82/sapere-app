@@ -3717,28 +3717,24 @@
           "hint": "\\(\\sec^{2}x\\) is the derivative of \\(\\tan x\\). Let \\(u=\\tan x\\): then \\(du=\\sec^{2}x\\,dx\\) and the integral becomes a simple power.",
           "steps": [
             {
-              "explain": "Substitution \\(u=\\tan x\\). Then \\(\\dfrac{du}{dx}=\\sec^{2}x\\), so \\(du=\\sec^{2}x\\,dx\\).",
-              "work": "\\(u=\\tan x,\\qquad du=\\sec^{2}x\\,dx\\)"
+              "explain": "The derivative of tangent is secant squared, so substitute.",
+              "work": "\\(u=\\tan x,\\ du=\\sec^2x\\,dx\\)"
             },
             {
-              "explain": "Rewrite the integral entirely in \\(u\\): \\(\\tan^{3}x=u^{3}\\) and \\(\\sec^{2}x\\,dx=du\\).",
-              "work": "\\(\\displaystyle\\int u^{3}\\,du\\)"
+              "explain": "Rewrite the integral in the new variable.",
+              "work": "\\(\\int u^3\\,du\\)"
             },
             {
-              "explain": "Integrate with the power rule \\(\\displaystyle\\int u^{n}du=\\dfrac{u^{n+1}}{n+1}\\).",
-              "work": "\\(=\\dfrac{u^{4}}{4}+c\\)"
+              "explain": "Integrate the power of the variable.",
+              "work": "\\(\\dfrac{u^4}4+c\\)"
             },
             {
-              "explain": "Substitute back \\(u=\\tan x\\).",
-              "work": "\\(=\\dfrac{\\tan^{4}x}{4}+c\\)"
+              "explain": "Return to the original variable for this question.",
+              "work": "\\(\\dfrac{\\tan^4x}4+c\\)"
             },
             {
-              "explain": "Check by differentiating: \\(\\dfrac{d}{dx}\\dfrac{\\tan^{4}x}{4}=\\tan^{3}x\\cdot\\sec^{2}x\\) ✓. Why not the others: B forgets the \\(\\dfrac14\\); C and D come from replacing \\(\\sec^{2}x\\) by \\(1+\\tan^{2}x\\) and integrating without the chain-rule step.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
+              "explain": "Check by differentiating the answer for this question.",
+              "work": "\\(\\tan^3x\\sec^2x\\)"
             }
           ],
           "keyPoints": [
@@ -3771,39 +3767,31 @@
           "hint": "Substitute everywhere: \\(x-2=2\\cos^{2}\\theta\\), \\(4-x=2-2\\cos^{2}\\theta=2\\sin^{2}\\theta\\), \\(dx=-4\\cos\\theta\\sin\\theta\\,d\\theta\\), and NEW limits. The square root becomes \\(\\dfrac{\\cos\\theta}{\\sin\\theta}\\). Use \\(\\cos^{2}\\theta=\\dfrac{1+\\cos2\\theta}{2}\\) to integrate.",
           "steps": [
             {
-              "explain": "Express each part in \\(\\theta\\): \\(x-2=2\\cos^{2}\\theta\\) and \\(4-x=4-2-2\\cos^{2}\\theta=2\\left(1-\\cos^{2}\\theta\\right)=2\\sin^{2}\\theta\\).",
-              "work": "\\(\\begin{aligned}x-2&=2\\cos^{2}\\theta\\\\ 4-x&=2\\sin^{2}\\theta\\end{aligned}\\)"
+              "explain": "Use the substitution to simplify both terms under the root.",
+              "work": "\\(x-2=2\\cos^2\\theta,\\ 4-x=2\\sin^2\\theta\\)"
             },
             {
-              "explain": "The root: \\(\\sqrt{\\dfrac{x-2}{4-x}}=\\sqrt{\\dfrac{2\\cos^{2}\\theta}{2\\sin^{2}\\theta}}=\\dfrac{\\cos\\theta}{\\sin\\theta}\\) (taking \\(\\theta\\) between \\(\\dfrac\\pi4\\) and \\(\\dfrac\\pi2\\) where both are positive).",
+              "explain": "Take the square root of the fraction.",
               "work": "\\(\\sqrt{\\dfrac{x-2}{4-x}}=\\dfrac{\\cos\\theta}{\\sin\\theta}\\)"
             },
             {
-              "explain": "Differentiate: \\(\\dfrac{dx}{d\\theta}=4\\cos\\theta\\cdot(-\\sin\\theta)=-4\\cos\\theta\\sin\\theta\\).",
+              "explain": "Differentiate to replace the differential for this question.",
               "work": "\\(dx=-4\\cos\\theta\\sin\\theta\\,d\\theta\\)"
             },
             {
-              "explain": "Limits: \\(x=2\\Rightarrow\\cos^{2}\\theta=0\\Rightarrow\\theta=\\dfrac\\pi2\\). \\(x=3\\Rightarrow\\cos^{2}\\theta=\\dfrac12\\Rightarrow\\theta=\\dfrac\\pi4\\).",
-              "work": "\\(x:2\\to3\\ \\Longrightarrow\\ \\theta:\\dfrac\\pi2\\to\\dfrac\\pi4\\)"
+              "explain": "Change the limits to the new variable.",
+              "work": "\\(x:2\\to3,\\ \\theta:\\dfrac\\pi2\\to\\dfrac\\pi4\\)"
             },
             {
-              "explain": "Substitute: \\(\\sin\\theta\\) cancels. Reverse the limits to remove the minus sign.",
-              "work": "\\(\\begin{aligned}I&=\\int_{\\frac{\\pi}{2}}^{\\frac{\\pi}{4}}\\dfrac{\\cos\\theta}{\\sin\\theta}\\cdot\\left(-4\\cos\\theta\\sin\\theta\\right)d\\theta\\\\ &=4\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{2}}\\cos^{2}\\theta\\,d\\theta\\end{aligned}\\)"
+              "explain": "Simplify and swap the limits for this question.",
+              "work": "\\(\\int_{\\frac\\pi4}^{\\frac\\pi2}4\\cos^2\\theta\\,d\\theta\\)"
             },
             {
-              "explain": "Use \\(\\cos^{2}\\theta=\\dfrac{1+\\cos2\\theta}{2}\\): \\(4\\cos^{2}\\theta=2(1+\\cos2\\theta)\\).",
-              "work": "\\(I=2\\displaystyle\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{2}}(1+\\cos2\\theta)\\,d\\theta=2\\left[\\theta+\\dfrac12\\sin2\\theta\\right]_{\\frac{\\pi}{4}}^{\\frac{\\pi}{2}}\\)"
-            },
-            {
-              "explain": "At \\(\\dfrac\\pi2\\): \\(\\dfrac\\pi2+\\dfrac12\\sin\\pi=\\dfrac\\pi2\\). At \\(\\dfrac\\pi4\\): \\(\\dfrac\\pi4+\\dfrac12\\sin\\dfrac\\pi2=\\dfrac\\pi4+\\dfrac12\\).",
-              "work": "\\(I=2\\left[\\dfrac\\pi2-\\dfrac\\pi4-\\dfrac12\\right]=\\dfrac\\pi2-1\\approx0.571\\)"
+              "explain": "Use the double angle formula and evaluate.",
+              "work": "\\(\\big[2\\theta+\\sin2\\theta\\big]_{\\frac\\pi4}^{\\frac\\pi2}=\\dfrac\\pi2-1\\)"
             },
             {
               "explain": "Why not the others: B has the wrong sign on \\(1\\); C forgets the factor \\(\\dfrac12\\) in \\(\\int\\cos2\\theta\\); D forgets the \\(\\sin\\theta\\) cancelling factor.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -10787,28 +10775,24 @@
           "hint": "Multiply both sides by \\(x(x^{2}+1)\\) and compare coefficients (or substitute \\(x=0\\) for \\(a\\)).",
           "steps": [
             {
-              "explain": "Multiply by \\(x(x^{2}+1)\\).",
-              "work": "\\(1=a\\left(x^{2}+1\\right)+x(bx+c)\\)"
+              "explain": "Multiply both sides by the common denominator.",
+              "work": "\\(1=a(x^2+1)+x(bx+c)\\)"
             },
             {
-              "explain": "Substitute \\(x=0\\): the term with \\(b,c\\) vanishes.",
-              "work": "\\(\\begin{aligned}1&=\\mathit{a}(1)\\\\ \\mathit{a}&=1\\end{aligned}\\)"
+              "explain": "Put \\(x=0\\) to find the first constant.",
+              "work": "\\(a=1\\)"
             },
             {
-              "explain": "Expand and collect powers of \\(x\\): \\(1=(a+b)x^{2}+cx+a\\).",
-              "work": "\\(1=(a+b)x^{2}+cx+a\\)"
+              "explain": "Collect the terms by power of \\(x\\).",
+              "work": "\\(1=(a+b)x^2+cx+a\\)"
             },
             {
-              "explain": "Compare coefficients. \\(x^{2}\\): \\(a+b=0\\). \\(x\\): \\(c=0\\). Constant: \\(a=1\\).",
-              "work": "\\(\\begin{aligned}\\mathit{a}+b&=0\\Rightarrow b=-1\\\\ c&=0\\end{aligned}\\)"
+              "explain": "Compare the coefficient of the squared term.",
+              "work": "\\(a+b=0\\Rightarrow b=-1\\)"
             },
             {
-              "explain": "Check: \\(\\dfrac1x-\\dfrac{x}{x^{2}+1}=\\dfrac{x^{2}+1-x^{2}}{x(x^{2}+1)}=\\dfrac{1}{x(x^{2}+1)}\\) ✓.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
+              "explain": "Compare the coefficient of the linear term.",
+              "work": "\\(c=0\\)"
             }
           ],
           "keyPoints": [
@@ -19171,31 +19155,31 @@
           "hint": "Integration by parts: \\(\\displaystyle\\int u\\,dv=uv-\\int v\\,du\\). Choose \\(u=x\\) (it differentiates to 1) and \\(dv=e^{2x}dx\\).",
           "steps": [
             {
-              "explain": "Choose \\(u=x\\) so \\(du=dx\\), and \\(dv=e^{2x}dx\\) so \\(v=\\dfrac12e^{2x}\\).",
-              "work": "\\(\\begin{aligned}u&=x,\\quad du=dx\\\\ dv&=e^{2x}dx,\\quad v=\\dfrac12e^{2x}\\end{aligned}\\)"
+              "explain": "Choose the parts for integration by parts.",
+              "work": "\\(u=x,\\ dv=e^{2x}dx\\)"
             },
             {
-              "explain": "Apply \\(\\displaystyle\\int_{1}^{2}u\\,dv=\\left[uv\\right]_{1}^{2}-\\int_{1}^{2}v\\,du\\).",
-              "work": "\\(\\displaystyle\\int_1^2xe^{2x}dx=\\left[\\dfrac{x}{2}e^{2x}\\right]_1^2-\\dfrac12\\int_1^2e^{2x}dx\\)"
+              "explain": "Differentiate and integrate the parts for this question.",
+              "work": "\\(du=dx,\\ v=\\dfrac12e^{2x}\\)"
             },
             {
-              "explain": "First part: at \\(2\\): \\(\\dfrac22e^{4}=e^{4}\\); at \\(1\\): \\(\\dfrac12e^{2}\\).",
-              "work": "\\(\\left[\\dfrac x2e^{2x}\\right]_1^2=e^{4}-\\dfrac{e^{2}}{2}\\)"
+              "explain": "Apply the parts formula for this question.",
+              "work": "\\(\\left[\\dfrac x2e^{2x}\\right]_1^2-\\dfrac12\\int_1^2e^{2x}dx\\)"
             },
             {
-              "explain": "Second part: \\(\\dfrac12\\displaystyle\\int_1^2e^{2x}dx=\\dfrac12\\cdot\\dfrac12\\left[e^{2x}\\right]_1^2=\\dfrac14\\left(e^{4}-e^{2}\\right)\\).",
-              "work": "\\(\\dfrac{e^{4}-e^{2}}{4}\\)"
+              "explain": "Evaluate the bracket for this question.",
+              "work": "\\(e^4-\\dfrac{e^2}2\\)"
             },
             {
-              "explain": "Subtract and collect terms: \\(e^{4}-\\dfrac{e^{4}}{4}=\\dfrac{3e^{4}}{4}\\) and \\(-\\dfrac{e^{2}}{2}+\\dfrac{e^{2}}{4}=-\\dfrac{e^{2}}{4}\\).",
-              "work": "\\(\\dfrac{3e^{4}}{4}-\\dfrac{e^{2}}{4}\\approx39.1\\)"
+              "explain": "Evaluate the remaining integral for this question.",
+              "work": "\\(\\dfrac{e^4-e^2}4\\)"
+            },
+            {
+              "explain": "Subtract to finish for this question.",
+              "work": "\\(\\dfrac{3e^4}4-\\dfrac{e^2}4\\)"
             },
             {
               "explain": "Why not the others: B has a sign error on the \\(e^{2}\\) term; C stops after the first part; D comes from integrating \\(x\\) and \\(e^{2x}\\) separately.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -34519,27 +34503,27 @@
           "hint": "Look at the shape: \\(u\\,v'+v\\,u'\\) with \\(u=x^{2}\\) and \\(v=x^{3}-1\\). That is exactly the PRODUCT RULE for \\((uv)'\\), so the integral just undoes the derivative: \\(uv+c\\).",
           "steps": [
             {
-              "explain": "Name the parts: \\(u=x^{2}\\) and \\(v=x^{3}-1\\). Then \\(x^{2}\\dfrac{d}{dx}(x^{3}-1)=u\\,v'\\) and \\((x^{3}-1)\\dfrac{d}{dx}(x^{2})=v\\,u'\\).",
-              "work": "\\(\\text{integrand}=u\\,v'+v\\,u'\\)"
+              "explain": "Recognise the product rule inside the integral.",
+              "work": "\\(u\\,v'+v\\,u'\\)"
             },
             {
-              "explain": "Product rule: \\(\\dfrac{d}{dx}(uv)=u\\,v'+u'\\,v\\). So the integrand is exactly \\(\\dfrac{d}{dx}(uv)\\).",
-              "work": "\\(\\displaystyle\\int\\dfrac{d}{dx}(uv)\\,dx=uv+c\\)"
+              "explain": "Name the two functions in this product.",
+              "work": "\\(u=x^2,\\ v=x^3-1\\)"
             },
             {
-              "explain": "Substitute \\(u\\) and \\(v\\).",
-              "work": "\\(x^{2}\\left(x^{3}-1\\right)+c\\)"
+              "explain": "The integrand is the derivative of their product.",
+              "work": "\\(\\dfrac{d}{dx}(uv)\\)"
             },
             {
-              "explain": "Check by expanding: \\(x^{2}(x^{3}-1)=x^{5}-x^{2}\\), derivative \\(5x^{4}-2x\\). Direct: \\(x^{2}\\cdot3x^{2}+(x^{3}-1)\\cdot2x=3x^{4}+2x^{4}-2x=5x^{4}-2x\\) ✓.",
-              "work": ""
+              "explain": "Integrating a derivative returns the function.",
+              "work": "\\(uv+c\\)"
+            },
+            {
+              "explain": "Write the result in terms of \\(x\\).",
+              "work": "\\(x^2(x^3-1)+c\\)"
             },
             {
               "explain": "Why not the others: B integrates the two factors separately (the integral of a product is NOT the product of the integrals); A and D are the result of other (wrong) rules.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
               "work": ""
             }
           ],

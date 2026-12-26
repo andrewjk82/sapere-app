@@ -9878,20 +9878,24 @@
           "hint": "Factorise the difference of squares: \\(4p^{2}-q^{2}=(2p+q)(2p-q)\\). Because \\(p,q\\) are positive integers, the two factors are integers whose product is \\(25\\): list the factor pairs and test each.",
           "steps": [
             {
-              "explain": "Factorise (difference of two squares).",
+              "explain": "Assume such positive integers exist and factorise.",
               "work": "\\((2p+q)(2p-q)=25\\)"
             },
             {
-              "explain": "The factors are integers with product \\(25>0\\). Since \\(2p+q>0\\), the other factor \\(2p-q\\) is positive too. Also \\(2p+q>2p-q\\) because \\(q>0\\).",
+              "explain": "Both factors are positive and the first is larger.",
               "work": "\\(2p+q>2p-q>0\\)"
             },
             {
-              "explain": "Positive factor pairs of \\(25\\): \\(1\\times25\\) and \\(5\\times5\\). Because the factors are different, only \\(1\\times25\\) works.",
-              "work": "\\(\\begin{aligned}2p+q&=25\\\\ 2p-q&=1\\end{aligned}\\)"
+              "explain": "The only such factor pair of 25 is this.",
+              "work": "\\(2p+q=25,\\ 2p-q=1\\)"
             },
             {
-              "explain": "Add the two equations: \\(4p=26\\), so \\(p=\\dfrac{13}{2}\\) — not an integer. (The pair \\(5\\times5\\) would need \\(q=0\\), but \\(q\\) is positive.) So no positive integers satisfy the equation.",
-              "work": "\\(p=\\dfrac{13}{2}\\notin\\mathbb{Z}\\ \\Rightarrow\\ \\text{contradiction}\\)"
+              "explain": "Add the equations to find \\(p\\).",
+              "work": "\\(4p=26\\)"
+            },
+            {
+              "explain": "This is not a whole number, giving a contradiction.",
+              "work": "\\(p=\\dfrac{13}2\\notin\\mathbb Z\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -15993,28 +15997,24 @@
           "hint": "You may ADD inequalities pointing the same way, but you may NOT subtract, multiply or divide them in general. Test each false option with a small counter-example (e.g. negative numbers).",
           "steps": [
             {
-              "explain": "(A) Add the two inequalities: \\(a>b\\) and \\(c>d\\). Adding the left sides and right sides keeps the direction. TRUE.",
-              "work": "\\(\\begin{aligned}\\mathit{a}-b&>0\\quad\\text{and}\\quad c-d>0\\\\ \\Rightarrow(\\mathit{a}+c)-(b+d)&=(\\mathit{a}-b)+(c-d)>0\\end{aligned}\\)"
+              "explain": "Adding two inequalities in the same direction keeps the direction.",
+              "work": "\\((a-b)+(c-d)>0\\Rightarrow a+c>b+d\\)"
             },
             {
-              "explain": "(B) Subtracting reverses the effect. Counter-example \\(a=5,b=1,c=4,d=0\\): \\(a-c=1\\) and \\(b-d=1\\): not \\(>\\). (Or \\(c=10,d=0\\): \\(a-c=-5<1=b-d\\).)",
-              "work": "\\(a=5,\\ b=1,\\ c=10,\\ d=0:\\ -5>1\\ \\text{is false}\\)"
+              "explain": "This is a proof, so the first statement is always true.",
+              "work": "\\(a+c>b+d\\)"
             },
             {
-              "explain": "(C) Multiplying needs positive numbers. Counter-example \\(a=-1,b=-2,c=-3,d=-4\\): \\(ac=3\\) and \\(bd=8\\), so \\(3>8\\) is false.",
-              "work": "\\(a=-1,\\ b=-2,\\ c=-3,\\ d=-4:\\ ac=3<8=bd\\)"
+              "explain": "Test the subtraction statement with numbers.",
+              "work": "\\(a=5,b=1,c=10,d=0:\\ -5>1\\ \\text{false}\\)"
             },
             {
-              "explain": "(D) Dividing also fails. Counter-example \\(a=2,b=1,c=3,d=1\\): \\(\\dfrac ac=\\dfrac23\\) and \\(\\dfrac bd=1\\), so \\(\\dfrac23>1\\) is false.",
-              "work": "\\(\\dfrac{2}{3}>1\\ \\text{is false}\\)"
+              "explain": "Test the product statement with negative numbers.",
+              "work": "\\(a=-1,b=-2,c=-3,d=-4:\\ 3<8\\)"
             },
             {
-              "explain": "Only (A) is always true.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
+              "explain": "The last statement also fails for this example.",
+              "work": "\\(\\dfrac23>1\\ \\text{false}\\)"
             }
           ],
           "keyPoints": [
@@ -16047,27 +16047,27 @@
           "hint": "To prove ‘\\(P\\ge Q\\)’ by contradiction, ASSUME the negation: \\(P<Q\\). Square both sides (legitimate because both sides are non-negative) and rearrange until you reach something impossible, like \\((x-y)^{2}<0\\).",
           "steps": [
             {
-              "explain": "The negation of ‘\\(\\dfrac{x+y}{2}\\ge\\sqrt{xy}\\)’ is ‘\\(\\dfrac{x+y}{2}<\\sqrt{xy}\\)’. ASSUME this is true for some non-negative \\(x,y\\).",
-              "work": "\\(\\dfrac{x+y}{2}<\\sqrt{xy}\\)"
+              "explain": "Assume the opposite of the inequality.",
+              "work": "\\(\\dfrac{x+y}2<\\sqrt{xy}\\)"
             },
             {
-              "explain": "Both sides are non-negative (\\(x,y\\ge0\\)), so squaring keeps the inequality.",
-              "work": "\\(\\dfrac{(x+y)^{2}}{4}<xy\\ \\Rightarrow\\ (x+y)^{2}<4xy\\)"
+              "explain": "Both sides are non-negative, so square them.",
+              "work": "\\((x+y)^2<4xy\\)"
             },
             {
-              "explain": "Expand and collect.",
-              "work": "\\(\\begin{aligned}x^{2}+2xy+y^{2}&<4xy\\\\ x^{2}-2xy+y^{2}&<0\\\\ (x-y)^{2}&<0\\end{aligned}\\)"
+              "explain": "Expand the square on the left.",
+              "work": "\\(x^2+2xy+y^2<4xy\\)"
             },
             {
-              "explain": "A square of a real number cannot be negative: CONTRADICTION. So the assumption is false and \\(\\dfrac{x+y}{2}\\ge\\sqrt{xy}\\) is true.",
-              "work": ""
+              "explain": "Move all terms to one side.",
+              "work": "\\((x-y)^2<0\\)"
+            },
+            {
+              "explain": "A square cannot be negative, so the assumption is false.",
+              "work": "\\(\\dfrac{x+y}2\\ge\\sqrt{xy}\\ \\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B assumes the wrong negation (\\(>\\) instead of \\(<\\)) and reaches no contradiction; C reaches \\(x^{2}+y^{2}<2xy\\) correctly but then claims a contradiction with \\(x^{2}+y^{2}\\ge0\\), which is not one (\\(2xy\\ge0\\) is not negative): the real contradiction is \\(x^{2}+y^{2}\\ge2xy\\), i.e. \\((x-y)^{2}\\ge0\\); D checks one case only.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
               "work": ""
             }
           ],
@@ -16101,28 +16101,24 @@
           "hint": "Write \\(P\\) and \\(A\\) in terms of \\(x\\) and \\(y\\): \\(P=2(x+y)\\), \\(A=xy\\). Then relate \\(\\dfrac{x+y}{2}\\) to \\(P\\): \\(\\dfrac{P}{4}=\\dfrac{x+y}{2}\\). Use the inequality and square both sides.",
           "steps": [
             {
-              "explain": "Perimeter and area of an \\(x\\) by \\(y\\) rectangle.",
-              "work": "\\(\\begin{aligned}P&=2(x+y)\\\\ \\mathit{A}&=xy\\end{aligned}\\)"
+              "explain": "Write the perimeter and the area of the rectangle.",
+              "work": "\\(P=2(x+y),\\ A=xy\\)"
             },
             {
-              "explain": "Express the left side of the inequality using \\(P\\): \\(\\dfrac{P}{4}=\\dfrac{2(x+y)}{4}=\\dfrac{x+y}{2}\\). And \\(\\sqrt{xy}=\\sqrt A\\).",
-              "work": "\\(\\dfrac{P}{4}=\\dfrac{x+y}{2}\\ge\\sqrt{xy}=\\sqrt{A}\\)"
+              "explain": "Divide the perimeter by four for this question.",
+              "work": "\\(\\dfrac P4=\\dfrac{x+y}2\\)"
             },
             {
-              "explain": "Both sides are non-negative (lengths), so square both sides.",
-              "work": "\\(\\dfrac{P^{2}}{16}\\ge A\\)"
+              "explain": "Apply the inequality for this question.",
+              "work": "\\(\\dfrac P4\\ge\\sqrt A\\)"
             },
             {
-              "explain": "Multiply by \\(16\\).",
-              "work": "\\(P^{2}\\ge16A\\)"
+              "explain": "Square both sides for this question.",
+              "work": "\\(\\dfrac{P^2}{16}\\ge A\\)"
             },
             {
-              "explain": "Check with a square \\(x=y=1\\): \\(P=4\\), \\(A=1\\): \\(16\\ge16\\) ✓ (equality). With \\(x=1,y=4\\): \\(P=10\\), \\(A=4\\): \\(100\\ge64\\) ✓. Why not the others: B and C mis-write the perimeter or square \\(4\\sqrt A\\) wrongly (\\((4\\sqrt A)^{2}=16A\\), not \\(4A\\)); D reverses the inequality.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
+              "explain": "Multiply by sixteen for this question.",
+              "work": "\\(P^2\\ge16A\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -22590,32 +22586,28 @@
           "hint": "Induction: BASE CASE \\(n=1\\); ASSUMPTION for \\(n=k\\); STEP for \\(n=k+1\\) using the recursion. In the step, write \\(4k^{2}-1=(2k-1)(2k+1)\\) (difference of squares) so the factor \\((2k-1)\\) CANCELS.",
           "steps": [
             {
-              "explain": "BASE CASE: \\(n=1\\). The formula gives \\(4(1)^{2}-1=3\\), which equals the given \\(T_{1}=3\\).",
-              "work": "\\(4(1)^{2}-1=3=T_{1}\\ \\checkmark\\)"
+              "explain": "Check the first term for this question.",
+              "work": "\\(4(1)^2-1=3=T_1\\)"
             },
             {
-              "explain": "ASSUMPTION: for some integer \\(k\\ge1\\), \\(T_{k}=4k^{2}-1\\).",
-              "work": "\\(T_{k}=4k^{2}-1\\)"
+              "explain": "Assume the formula for a general value.",
+              "work": "\\(T_k=4k^2-1\\)"
             },
             {
-              "explain": "STEP: prove \\(T_{k+1}=4(k+1)^{2}-1\\). By the recursion with \\(n=k+1\\): \\(\\dfrac{2(k+1)+1}{2(k+1)-3}=\\dfrac{2k+3}{2k-1}\\). Use the assumption.",
-              "work": "\\(T_{k+1}=\\dfrac{2k+3}{2k-1}\\times T_{k}=\\dfrac{2k+3}{2k-1}\\left(4k^{2}-1\\right)\\)"
+              "explain": "Use the recursive formula for the next term.",
+              "work": "\\(T_{k+1}=\\dfrac{2k+3}{2k-1}(4k^2-1)\\)"
             },
             {
-              "explain": "Factorise \\(4k^{2}-1=(2k-1)(2k+1)\\): the factor \\((2k-1)\\) cancels.",
-              "work": "\\(\\begin{aligned}T_{k+1}&=\\dfrac{2k+3}{2k-1}\\cdot(2k-1)(2k+1)\\\\ &=(2k+3)(2k+1)=4k^{2}+8k+3\\end{aligned}\\)"
+              "explain": "Factorise the difference of squares for this question.",
+              "work": "\\(4k^2-1=(2k-1)(2k+1)\\)"
             },
             {
-              "explain": "Compare with \\(4(k+1)^{2}-1=4k^{2}+8k+4-1=4k^{2}+8k+3\\) ✓ equal.",
-              "work": "\\(T_{k+1}=4(k+1)^{2}-1\\)"
+              "explain": "Cancel the common factor and expand.",
+              "work": "\\(T_{k+1}=4k^2+8k+3\\)"
             },
             {
-              "explain": "Conclusion: true for \\(n=1\\), and if true for \\(n=k\\) then true for \\(n=k+1\\); by mathematical induction \\(T_n=4n^{2}-1\\) for all \\(n\\ge1\\). Why not the others: B drops brackets (\\(\\dfrac{2k+3}{2k-1}\\times4k^{2}-1\\ne\\dfrac{2k+3}{2k-1}(4k^2-1)\\)); C assumes what has to be proved; D checks examples only.",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
+              "explain": "This equals the formula for the next value.",
+              "work": "\\(4(k+1)^2-1\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -22648,28 +22640,24 @@
           "hint": "\\(\\displaystyle S_n=\\sum_{r=1}^{n}\\left(4r^{2}-1\\right)=4\\sum r^{2}-\\sum1\\). The sum of a constant \\(1\\) added \\(n\\) times is \\(n\\). Then take out a common factor \\(n\\) and put over a common denominator.",
           "steps": [
             {
-              "explain": "Write the sum and split it using the linearity of \\(\\sum\\).",
-              "work": "\\(S_n=\\displaystyle\\sum_{r=1}^{n}\\left(4r^{2}-1\\right)=4\\sum_{r=1}^{n}r^{2}-\\sum_{r=1}^{n}1\\)"
+              "explain": "Write the sum of the terms.",
+              "work": "\\(S_n=\\sum_{r=1}^n(4r^2-1)\\)"
             },
             {
-              "explain": "Substitute the given formula, and \\(\\displaystyle\\sum_{r=1}^{n}1=n\\) (the number \\(1\\) added \\(n\\) times).",
-              "work": "\\(S_n=4\\cdot\\dfrac{n(n+1)(2n+1)}{6}-n=\\dfrac{2n(n+1)(2n+1)}{3}-n\\)"
+              "explain": "Split into two sums for this question.",
+              "work": "\\(4\\sum r^2-\\sum1\\)"
             },
             {
-              "explain": "Common denominator \\(3\\): write \\(n=\\dfrac{3n}{3}\\). Then factor out \\(n\\).",
-              "work": "\\(S_n=\\dfrac{2n(n+1)(2n+1)-3n}{3}=\\dfrac{n\\left[2(n+1)(2n+1)-3\\right]}{3}\\)"
+              "explain": "Use the given formula for the sum of squares.",
+              "work": "\\(\\dfrac{2n(n+1)(2n+1)}3-n\\)"
             },
             {
-              "explain": "Expand \\(2(n+1)(2n+1)=2\\left(2n^{2}+3n+1\\right)=4n^{2}+6n+2\\), then subtract \\(3\\).",
-              "work": "\\(\\begin{aligned}S_n&=\\dfrac{n\\left(4n^{2}+6n+2-3\\right)}{3}\\\\ &=\\dfrac{n\\left(4n^{2}+6n-1\\right)}{3}\\end{aligned}\\)"
+              "explain": "Write over one denominator for this question.",
+              "work": "\\(\\dfrac{n\\big[2(n+1)(2n+1)-3\\big]}3\\)"
             },
             {
-              "explain": "Check \\(n=2\\): \\(T_1+T_2=3+15=18\\). Formula: \\(\\dfrac{2(16+12-1)}{3}=\\dfrac{2\\times27}{3}=18\\) ✓. Why not the others: B is not simplified/factorised (and has the wrong coefficient \\(1\\) instead of \\(4\\)); C forgets to subtract the \\(-1\\) terms; D has \\(+1\\) instead of \\(-1\\).",
-              "work": ""
-            },
-            {
-              "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
-              "work": ""
+              "explain": "Expand the bracket to finish for this question.",
+              "work": "\\(\\dfrac{n(4n^2+6n-1)}3\\)"
             }
           ],
           "keyPoints": [
