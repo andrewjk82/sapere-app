@@ -479,19 +479,27 @@
           "hint": "Draw the forces and take horizontal components.",
           "steps": [
             {
-              "explain": "\\(F\\) acts up the slope, \\(N\\) is perpendicular to it.",
-              "work": "\\(F_x=-F\\cos\\theta,\\ N_x=N\\sin\\theta\\)",
+              "explain": "Friction acts up the slope and the normal acts outward.",
+              "work": "\\(F_{x}=-F\\cos\\theta,\\quad N_{x}=N\\sin\\theta\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,30.0 40.0,180.0 330.0,180.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polyline points=\"40.0,168.0 52.0,168.0 52.0,180.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"288.0\" y=\"174.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><polygon points=\"176.8,100.8 205.2,115.5 219.0,88.8 190.6,74.1\" fill=\"#f87171\" fill-opacity=\"1\" stroke=\"#7f1d1d\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><text x=\"243.0\" y=\"84.1\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">m kg</text><line x1=\"197.9\" y1=\"94.8\" x2=\"223.4\" y2=\"45.4\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"226.4,39.7 225.5,48.3 219.9,45.3\" fill=\"#dc2626\"/><text x=\"239.0\" y=\"30.8\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><line x1=\"197.9\" y1=\"94.8\" x2=\"148.5\" y2=\"69.2\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"142.8,66.3 151.4,67.1 148.5,72.8\" fill=\"#16a34a\"/><text x=\"133.9\" y=\"57.7\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><line x1=\"197.9\" y1=\"94.8\" x2=\"197.9\" y2=\"150.4\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"197.9,156.8 194.7,148.8 201.1,148.8\" fill=\"#1e293b\"/><text x=\"181.9\" y=\"156.8\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">mg</text></svg>"
               }
             },
             {
-              "explain": "\\(mg\\) has no horizontal part.",
+              "explain": "Gravity has no horizontal component.",
+              "work": "\\((mg)_{x}=0\\)"
+            },
+            {
+              "explain": "The mass rests, so horizontal forces cancel.",
               "work": "\\(N\\sin\\theta-F\\cos\\theta=0\\)"
             },
             {
-              "explain": "So",
+              "explain": "Rearrange to the form given.",
               "work": "\\(F\\cos\\theta-N\\sin\\theta=0\\)"
+            },
+            {
+              "explain": "This is the horizontal resolution.",
+              "work": "\\(\\text{correct option}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -1924,31 +1932,31 @@
           "hint": "Resolve both ways.",
           "steps": [
             {
-              "explain": "Forces on the mass.",
-              "work": "\\(T_1,\\ T_2,\\ Mg\\)",
+              "explain": "Mark the three forces acting on the mass.",
+              "work": "\\(T_{1},\\ T_{2},\\ Mg\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"30.0\" x2=\"330.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"230.0\" y1=\"115.0\" x2=\"136.6\" y2=\"75.3\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"130.0,72.5 139.7,72.7 136.9,79.3\" fill=\"#1e293b\"/><line x1=\"30.0\" y1=\"30.0\" x2=\"230.0\" y2=\"115.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"230.0\" y1=\"115.0\" x2=\"274.5\" y2=\"77.2\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"280.0,72.5 275.5,81.1 270.8,75.6\" fill=\"#1e293b\"/><line x1=\"230.0\" y1=\"115.0\" x2=\"330.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><rect x=\"220\" y=\"112\" width=\"20\" height=\"20\" fill=\"#60a5fa\" stroke=\"#1e293b\"/><text x=\"66.0\" y=\"42.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">α</text><text x=\"308.0\" y=\"42.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">β</text><text x=\"108.0\" y=\"88.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">l₁</text><text x=\"298.0\" y=\"86.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">l₂</text><text x=\"207.0\" y=\"135.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><line x1=\"230.0\" y1=\"132.0\" x2=\"230.0\" y2=\"178.6\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"230.0,185.0 226.8,177.0 233.2,177.0\" fill=\"#dc2626\"/><text x=\"248.0\" y=\"180.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Mg</text><text x=\"150.0\" y=\"62.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T₁</text><text x=\"250.0\" y=\"66.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T₂</text></svg>"
               }
             },
             {
-              "explain": "Horizontal.",
-              "work": "\\(T_1\\cos\\alpha=T_2\\cos\\beta\\)"
+              "explain": "Balance the horizontal components.",
+              "work": "\\(T_{1}\\cos\\alpha=T_{2}\\cos\\beta\\)"
             },
             {
-              "explain": "Vertical.",
-              "work": "\\(T_1\\sin\\alpha+T_2\\sin\\beta=Mg\\)"
+              "explain": "Balance the vertical components.",
+              "work": "\\(T_{1}\\sin\\alpha+T_{2}\\sin\\beta=Mg\\)"
             },
             {
-              "explain": "Substitute \\(T_2\\).",
-              "work": "\\(T_1\\sin\\alpha+T_1\\dfrac{\\cos\\alpha\\sin\\beta}{\\cos\\beta}=Mg\\)"
+              "explain": "Substitute the second tension from the first.",
+              "work": "\\(T_{1}\\sin\\alpha+T_{1}\\dfrac{\\cos\\alpha\\sin\\beta}{\\cos\\beta}=Mg\\)"
             },
             {
-              "explain": "Multiply by \\(\\cos\\beta\\).",
-              "work": "\\(T_1\\sin(\\alpha+\\beta)=Mg\\cos\\beta\\)"
+              "explain": "Combine with the addition formula.",
+              "work": "\\(T_{1}\\sin(\\alpha+\\beta)=Mg\\cos\\beta\\)"
             },
             {
-              "explain": "So",
-              "work": "\\(T_1=\\dfrac{Mg\\cos\\beta}{\\sin(\\alpha+\\beta)}\\ \\blacksquare\\)"
+              "explain": "Divide to finish the proof.",
+              "work": "\\(T_{1}=\\dfrac{Mg\\cos\\beta}{\\sin(\\alpha+\\beta)}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -9641,15 +9649,23 @@
           "hint": "Maximum speed happens twice each period.",
           "steps": [
             {
-              "explain": "10 s is half a period.",
-              "work": "\\(T=20,\\ n=\\dfrac{\\pi}{10}\\)"
+              "explain": "The time between maximum speeds is half a period.",
+              "work": "\\(\\dfrac T2=10,\\ T=20\\)"
             },
             {
-              "explain": "Maximum speed \\(an\\).",
-              "work": "\\(a\\cdot\\dfrac{\\pi}{10}=6\\pi\\Rightarrow a=60\\)"
+              "explain": "Find the angular frequency.",
+              "work": "\\(n=\\dfrac{2\\pi}{20}=\\dfrac{\\pi}{10}\\)"
             },
             {
-              "explain": "Centre is 4.",
+              "explain": "Maximum speed equals amplitude times frequency.",
+              "work": "\\(a\\times\\dfrac{\\pi}{10}=6\\pi,\\quad a=60\\)"
+            },
+            {
+              "explain": "The maximum speed occurs at the centre of motion.",
+              "work": "\\(c=4\\)"
+            },
+            {
+              "explain": "Write the displacement equation.",
               "work": "\\(x=60\\sin\\dfrac{\\pi t}{10}+4\\)"
             },
             {
@@ -16868,15 +16884,27 @@
           "hint": "\\(v^2=n^2(a^2-(x-c)^2)\\).",
           "steps": [
             {
-              "explain": "For SHM",
-              "work": "\\(v^2=n^2\\left(a^2-(x-c)^2\\right)\\)"
-            },
-            {
-              "explain": "This is a parabola opening downwards, with \\(v^2\\ge0\\).",
-              "work": "\\(\\text{graph C}\\)",
+              "explain": "The speed squared in harmonic motion is quadratic in x.",
+              "work": "\\(v^{2}=n^{2}(a^{2}-(x-c)^{2})\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 130\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"-2.0\" y1=\"90.0\" x2=\"183.6\" y2=\"90.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"190.0,90.0 182.0,93.2 182.0,86.8\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"111.0\" x2=\"130.0\" y2=\"18.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"130.0,11.6 133.2,19.6 126.8,19.6\" fill=\"#1e293b\"/><text x=\"204.0\" y=\"94.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"130.0\" y=\"3.6\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">v²</text><polyline points=\"34.0,90.0 36.4,84.5 38.8,79.4 41.2,74.5 43.6,69.8 46.0,65.5 48.4,61.4 50.8,57.7 53.2,54.2 55.6,50.9 58.0,48.0 60.4,45.3 62.8,43.0 65.2,40.9 67.6,39.0 70.0,37.5 72.4,36.2 74.8,35.3 77.2,34.6 79.6,34.1 82.0,34.0 84.4,34.1 86.8,34.6 89.2,35.3 91.6,36.2 94.0,37.5 96.4,39.0 98.8,40.9 101.2,43.0 103.6,45.3 106.0,48.0 108.4,50.9 110.8,54.2 113.2,57.7 115.6,61.4 118.0,65.5 120.4,69.8 122.8,74.5 125.2,79.4 127.6,84.5 130.0,90.0\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"34.0\" cy=\"90.0\" r=\"3.5\" fill=\"#dc2626\"/><circle cx=\"130.0\" cy=\"90.0\" r=\"3.5\" fill=\"#dc2626\"/><circle cx=\"82.0\" cy=\"34.0\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"34.0\" y=\"106.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−4</text><text x=\"140.0\" y=\"106.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><text x=\"56.0\" y=\"28.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−2, 4)</text></svg>"
               }
+            },
+            {
+              "explain": "The graph is a parabola opening downwards.",
+              "work": "\\(\\text{concave down}\\)"
+            },
+            {
+              "explain": "It is zero at the two ends of the motion.",
+              "work": "\\(v=0\\ \\text{at}\\ x=c\\pm a\\)"
+            },
+            {
+              "explain": "It is never negative between the ends.",
+              "work": "\\(v^{2}\\ge0\\)"
+            },
+            {
+              "explain": "So graph C matches these features.",
+              "work": "\\(\\text{graph C}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -16920,16 +16948,24 @@
               "hint": "Differentiate and use Pythagoras.",
               "steps": [
                 {
-                  "explain": "Differentiate.",
-                  "work": "\\(\\dot x_1=n\\cos nt\\)"
+                  "explain": "Differentiate the first displacement.",
+                  "work": "\\(\\dot x_{1}=n\\cos nt\\)"
                 },
                 {
-                  "explain": "Square.",
-                  "work": "\\(\\dot x_1^2=n^2(1-\\sin^2nt)\\)"
+                  "explain": "Square this velocity.",
+                  "work": "\\(\\dot x_{1}^{2}=n^{2}\\cos^{2}nt\\)"
                 },
                 {
-                  "explain": "Substitute.",
-                  "work": "\\(\\dot x_1^2=n^2\\left(1-(x_1-A)^2\\right)\\ \\blacksquare\\)"
+                  "explain": "Use the Pythagorean identity.",
+                  "work": "\\(\\dot x_{1}^{2}=n^{2}(1-\\sin^{2}nt)\\)"
+                },
+                {
+                  "explain": "Replace sine using the displacement.",
+                  "work": "\\(\\sin nt=x_{1}-A\\)"
+                },
+                {
+                  "explain": "This gives the required equation.",
+                  "work": "\\(\\dot x_{1}^{2}=n^{2}(1-(x_{1}-A)^{2})\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -16958,20 +16994,24 @@
               "hint": "Use \\(\\dfrac{d}{dx}\\left(\\dfrac12v^2\\right)\\).",
               "steps": [
                 {
-                  "explain": "Write",
-                  "work": "\\(\\dfrac{d}{dx_2}\\left(\\dfrac{1}{2}v_2^2\\right)=-n^2x_2\\)"
+                  "explain": "Write acceleration as a derivative in position.",
+                  "work": "\\(\\dfrac{d}{dx_{2}}\\left(\\dfrac12v_{2}^{2}\\right)=-n^{2}x_{2}\\)"
                 },
                 {
-                  "explain": "Integrate.",
-                  "work": "\\(\\dfrac{1}{2}v_2^2=-\\dfrac{n^2x_2^2}{2}+C\\)"
+                  "explain": "Integrate both sides with respect to position.",
+                  "work": "\\(\\dfrac12v_{2}^{2}=-\\dfrac{n^{2}x_{2}^{2}}{2}+C\\)"
                 },
                 {
-                  "explain": "\\(x_2=1\\), \\(v_2=0\\).",
-                  "work": "\\(C=\\dfrac{n^2}{2}\\)"
+                  "explain": "Use the initial data to find the constant.",
+                  "work": "\\(C=\\dfrac{n^{2}}{2}\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(\\dot x_2^2=n^2(1-x_2^2)\\ \\blacksquare\\)"
+                  "explain": "Multiply both sides by two.",
+                  "work": "\\(v_{2}^{2}=n^{2}-n^{2}x_{2}^{2}\\)"
+                },
+                {
+                  "explain": "Factorise to reach the result.",
+                  "work": "\\(\\dot x_{2}^{2}=n^{2}(1-x_{2}^{2})\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -17000,19 +17040,23 @@
               "hint": "Find \\(x_2\\) and study \\(x_1-x_2\\).",
               "steps": [
                 {
-                  "explain": "Second particle.",
-                  "work": "\\(x_2=\\cos nt\\)"
+                  "explain": "Solve the second motion with its starting data.",
+                  "work": "\\(x_{2}=\\cos nt\\)"
                 },
                 {
-                  "explain": "Distance.",
-                  "work": "\\(x_1-x_2=A+\\sin nt-\\cos nt\\)"
+                  "explain": "Subtract the two positions.",
+                  "work": "\\(x_{1}-x_{2}=A+\\sin nt-\\cos nt\\)"
                 },
                 {
-                  "explain": "Auxiliary angle.",
+                  "explain": "Combine sine and cosine into one wave.",
                   "work": "\\(=A+\\sqrt2\\sin\\left(nt-\\dfrac{\\pi}{4}\\right)\\)"
                 },
                 {
-                  "explain": "Minimum.",
+                  "explain": "The sine can be as low as negative one.",
+                  "work": "\\(\\sin=-1\\)"
+                },
+                {
+                  "explain": "So the smallest distance is this value.",
                   "work": "\\(A-\\sqrt2\\)"
                 },
                 {
@@ -29417,24 +29461,28 @@
           "hint": "Find the range on level ground.",
           "steps": [
             {
-              "explain": "Equations.",
-              "work": "\\(x=Vt\\cos\\theta,\\ y=Vt\\sin\\theta-\\dfrac{gt^2}{2}\\)"
+              "explain": "Write the two displacement equations.",
+              "work": "\\(x=Vt\\cos\\theta,\\quad y=Vt\\sin\\theta-\\dfrac{gt^{2}}{2}\\)"
             },
             {
-              "explain": "Lands when \\(y=0\\).",
+              "explain": "Find the time when the water returns to ground.",
               "work": "\\(t=\\dfrac{2V\\sin\\theta}{g}\\)"
             },
             {
-              "explain": "Range.",
-              "work": "\\(R=\\dfrac{V^2\\sin2\\theta}{g}\\)"
+              "explain": "Substitute into x to get the range.",
+              "work": "\\(R=\\dfrac{V^{2}\\sin2\\theta}{g}\\)"
             },
             {
-              "explain": "The wall is reached if \\(R>c\\) for some \\(\\theta\\). The largest value is at \\(45^\\circ\\).",
-              "work": "\\(\\dfrac{V^2}{g}>c\\)"
+              "explain": "The range is greatest at forty five degrees.",
+              "work": "\\(R_{\\max}=\\dfrac{V^{2}}{g}\\)"
             },
             {
-              "explain": "Conversely if no angle gives \\(R>c\\) then \\(\\dfrac{V^2}{g}\\le c\\). So",
-              "work": "\\(V>\\sqrt{gc}\\ \\blacksquare\\)"
+              "explain": "The wall is reached only if the range exceeds c.",
+              "work": "\\(\\dfrac{V^{2}}{g}>c\\)"
+            },
+            {
+              "explain": "Solve for the speed.",
+              "work": "\\(V>\\sqrt{gc}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [

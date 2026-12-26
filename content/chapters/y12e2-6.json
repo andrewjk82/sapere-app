@@ -6259,16 +6259,24 @@
               "hint": "Change variable and limits.",
               "steps": [
                 {
-                  "explain": "Substitute.",
-                  "work": "\\(u=a-x,\\ du=-dx\\)"
+                  "explain": "Differentiate the substitution.",
+                  "work": "\\(u=a-x,\\quad du=-dx\\)"
                 },
                 {
-                  "explain": "Limits.",
-                  "work": "\\(x=0\\to u=a,\\ x=a\\to u=0\\)"
+                  "explain": "Change the limits of integration.",
+                  "work": "\\(x=0\\to u=a,\\quad x=a\\to u=0\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(\\int_0^af(a-x)dx=\\int_a^0f(u)(-du)=\\int_0^af(u)du\\ \\blacksquare\\)"
+                  "explain": "Substitute into the right hand integral.",
+                  "work": "\\(\\int_{0}^{a}f(a-x)dx=\\int_{a}^{0}f(u)(-du)\\)"
+                },
+                {
+                  "explain": "Swap the limits to remove the minus sign.",
+                  "work": "\\(=\\int_{0}^{a}f(u)du\\)"
+                },
+                {
+                  "explain": "The variable name does not matter.",
+                  "work": "\\(=\\int_{0}^{a}f(x)dx\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -6297,16 +6305,24 @@
               "hint": "Replace \\(x\\) with \\(2-x\\).",
               "steps": [
                 {
-                  "explain": "Reflect.",
-                  "work": "\\(\\int_0^2(2-x)x^{10}dx\\)"
+                  "explain": "Replace x by two minus x using the property.",
+                  "work": "\\(\\int_{0}^{2}(2-x)x^{10}dx\\)"
                 },
                 {
-                  "explain": "Integrate.",
-                  "work": "\\(\\left[\\dfrac{2x^{11}}{11}-\\dfrac{x^{12}}{12}\\right]_0^2\\)"
+                  "explain": "Multiply out the bracket.",
+                  "work": "\\(\\int_{0}^{2}(2x^{10}-x^{11})dx\\)"
                 },
                 {
-                  "explain": "Evaluate.",
-                  "work": "\\(2^{12}\\left(\\dfrac{1}{11}-\\dfrac{1}{12}\\right)=\\dfrac{4096}{132}=\\dfrac{1024}{33}\\)"
+                  "explain": "Integrate each power.",
+                  "work": "\\(\\left[\\dfrac{2x^{11}}{11}-\\dfrac{x^{12}}{12}\\right]_{0}^{2}\\)"
+                },
+                {
+                  "explain": "Substitute two and take out the power of two.",
+                  "work": "\\(2^{12}\\left(\\dfrac{1}{11}-\\dfrac{1}{12}\\right)\\)"
+                },
+                {
+                  "explain": "Simplify the fraction to the answer.",
+                  "work": "\\(=\\dfrac{4096}{132}=\\dfrac{1024}{33}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -12737,20 +12753,24 @@
           "hint": "Partial fractions.",
           "steps": [
             {
-              "explain": "Decompose.",
-              "work": "\\(\\dfrac{1}{x(x+5)}=\\dfrac{1}{5}\\left(\\dfrac{1}{x}-\\dfrac{1}{x+5}\\right)\\)"
+              "explain": "Split the fraction into two simple parts.",
+              "work": "\\(\\dfrac{1}{x(x+5)}=\\dfrac15\\left(\\dfrac1x-\\dfrac{1}{x+5}\\right)\\)"
             },
             {
-              "explain": "Integrate.",
-              "work": "\\(\\dfrac{1}{5}\\left[\\ln\\dfrac{x}{x+5}\\right]_1^2\\)"
+              "explain": "Integrate each term with logarithms.",
+              "work": "\\(\\dfrac15\\left[\\ln\\dfrac{x}{x+5}\\right]_{1}^{2}\\)"
             },
             {
-              "explain": "Substitute.",
-              "work": "\\(\\dfrac{1}{5}\\left(\\ln\\dfrac{2}{7}-\\ln\\dfrac{1}{6}\\right)\\)"
+              "explain": "Evaluate at the upper limit.",
+              "work": "\\(\\dfrac15\\ln\\dfrac27\\)"
             },
             {
-              "explain": "Simplify.",
-              "work": "\\(\\dfrac{1}{5}\\ln\\dfrac{12}{7}\\)"
+              "explain": "Evaluate at the lower limit.",
+              "work": "\\(\\dfrac15\\ln\\dfrac16\\)"
+            },
+            {
+              "explain": "Subtract the two values.",
+              "work": "\\(\\dfrac15\\ln\\dfrac{12}{7}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -24159,20 +24179,24 @@
           "hint": "Use \\(\\tan^2x=\\sec^2x-1\\) repeatedly.",
           "steps": [
             {
-              "explain": "Step 1.",
-              "work": "\\(\\int\\tan^4x(\\sec^2x-1)dx=\\dfrac{\\tan^5x}{5}-\\int\\tan^4x\\,dx\\)"
+              "explain": "Separate a square of tangent and use an identity.",
+              "work": "\\(\\int\\tan^{4}x(\\sec^{2}x-1)dx\\)"
             },
             {
-              "explain": "Step 2.",
-              "work": "\\(\\int\\tan^4x\\,dx=\\dfrac{\\tan^3x}{3}-\\int\\tan^2x\\,dx\\)"
+              "explain": "Integrate the part with secant squared.",
+              "work": "\\(=\\dfrac{\\tan^{5}x}{5}-\\int\\tan^{4}x\\,dx\\)"
             },
             {
-              "explain": "Step 3.",
-              "work": "\\(\\int\\tan^2x\\,dx=\\tan x-x\\)"
+              "explain": "Repeat for the fourth power.",
+              "work": "\\(\\int\\tan^{4}x\\,dx=\\dfrac{\\tan^{3}x}{3}-\\int\\tan^{2}x\\,dx\\)"
             },
             {
-              "explain": "Combine.",
-              "work": "\\(\\dfrac{\\tan^5x}{5}-\\dfrac{\\tan^3x}{3}+\\tan x-x+C\\)"
+              "explain": "Repeat once more for the square.",
+              "work": "\\(\\int\\tan^{2}x\\,dx=\\tan x-x\\)"
+            },
+            {
+              "explain": "Combine the results with alternating signs.",
+              "work": "\\(\\dfrac{\\tan^{5}x}{5}-\\dfrac{\\tan^{3}x}{3}+\\tan x-x+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -31442,12 +31466,24 @@
               "hint": "Use one denominator.",
               "steps": [
                 {
-                  "explain": "Right side.",
-                  "work": "\\(\\int\\dfrac{(x^2+1)-x^2}{(x^2+1)^n}dx\\)"
+                  "explain": "Add and subtract x squared in the numerator.",
+                  "work": "\\(1=(x^{2}+1)-x^{2}\\)"
                 },
                 {
-                  "explain": "Simplify.",
-                  "work": "\\(\\int\\dfrac{dx}{(x^2+1)^n}\\ \\blacksquare\\)"
+                  "explain": "Write the integral with this numerator.",
+                  "work": "\\(\\int\\dfrac{(x^{2}+1)-x^{2}}{(x^{2}+1)^{n}}dx\\)"
+                },
+                {
+                  "explain": "Split the fraction into two terms.",
+                  "work": "\\(\\int\\dfrac{x^{2}+1}{(x^{2}+1)^{n}}dx-\\int\\dfrac{x^{2}}{(x^{2}+1)^{n}}dx\\)"
+                },
+                {
+                  "explain": "Cancel one power in the first term.",
+                  "work": "\\(\\int\\dfrac{dx}{(x^{2}+1)^{n-1}}\\)"
+                },
+                {
+                  "explain": "This is the identity required.",
+                  "work": "\\(\\text{shown}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -31476,20 +31512,28 @@
               "hint": "Integrate the second integral by parts with \\(u=x\\).",
               "steps": [
                 {
-                  "explain": "Parts.",
-                  "work": "\\(u=x,\\ dv=\\dfrac{x\\,dx}{(x^2+1)^n}\\)"
+                  "explain": "Integrate the second term by parts with x.",
+                  "work": "\\(u=x,\\quad dv=\\dfrac{x\\,dx}{(x^{2}+1)^{n}}\\)"
                 },
                 {
-                  "explain": "Then",
-                  "work": "\\(v=\\dfrac{-1}{2(n-1)(x^2+1)^{n-1}}\\)"
+                  "explain": "Find v by substitution.",
+                  "work": "\\(v=\\dfrac{-1}{2(n-1)(x^{2}+1)^{n-1}}\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(\\int\\dfrac{x^2dx}{(x^2+1)^n}=\\dfrac{-x}{2(n-1)(x^2+1)^{n-1}}+\\dfrac{I_{n-1}}{2(n-1)}\\)"
+                  "explain": "Apply the parts formula.",
+                  "work": "\\(\\int\\dfrac{x^{2}dx}{(x^{2}+1)^{n}}=\\dfrac{-x}{2(n-1)(x^{2}+1)^{n-1}}+\\dfrac{I_{n-1}}{2(n-1)}\\)"
                 },
                 {
-                  "explain": "Subtract from \\(I_{n-1}\\).",
-                  "work": "\\(I_n=\\dfrac{x}{(2n-2)(x^2+1)^{n-1}}+\\dfrac{2n-3}{2n-2}I_{n-1}\\)"
+                  "explain": "Substitute into the identity.",
+                  "work": "\\(I_{n}=I_{n-1}+\\dfrac{x}{2(n-1)(x^{2}+1)^{n-1}}-\\dfrac{I_{n-1}}{2(n-1)}\\)"
+                },
+                {
+                  "explain": "Collect the two copies of the earlier integral.",
+                  "work": "\\(I_{n}=\\dfrac{x}{(2n-2)(x^{2}+1)^{n-1}}+\\dfrac{2n-3}{2n-2}I_{n-1}\\)"
+                },
+                {
+                  "explain": "Read off the constants A and B.",
+                  "work": "\\(A=\\dfrac{1}{2n-2},\\ B=\\dfrac{2n-3}{2n-2}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -31527,16 +31571,24 @@
               "hint": "Use \\(n=2\\).",
               "steps": [
                 {
-                  "explain": "Formula with \\(n=2\\).",
-                  "work": "\\(I_2=\\dfrac{x}{2(x^2+1)}+\\dfrac{1}{2}\\tan^{-1}x\\)"
+                  "explain": "Use the reduction with n equal to two.",
+                  "work": "\\(I_{2}=\\dfrac{x}{2(x^{2}+1)}+\\dfrac12\\tan^{-1}x\\)"
                 },
                 {
-                  "explain": "First term tends to 0.",
-                  "work": "\\(\\dfrac{k}{2(k^2+1)}\\to0\\)"
+                  "explain": "The value at zero is zero.",
+                  "work": "\\(I_{2}(0)=0\\)"
                 },
                 {
-                  "explain": "Second.",
-                  "work": "\\(\\dfrac{1}{2}\\cdot\\dfrac{\\pi}{2}=\\dfrac{\\pi}{4}\\)"
+                  "explain": "The first term vanishes for large k.",
+                  "work": "\\(\\dfrac{k}{2(k^{2}+1)}\\to0\\)"
+                },
+                {
+                  "explain": "The inverse tangent approaches a half pi.",
+                  "work": "\\(\\tan^{-1}k\\to\\dfrac{\\pi}{2}\\)"
+                },
+                {
+                  "explain": "So the limit is a half of that.",
+                  "work": "\\(\\dfrac{\\pi}{4}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -37129,16 +37181,24 @@
           "hint": "Split the numerator.",
           "steps": [
             {
-              "explain": "Split.",
-              "work": "\\(\\int\\dfrac{x}{x^2+4}dx+\\int\\dfrac{1}{x^2+4}dx\\)"
+              "explain": "Split the integral into two parts.",
+              "work": "\\(\\int\\dfrac{x}{x^{2}+4}dx+\\int\\dfrac{1}{x^{2}+4}dx\\)"
             },
             {
-              "explain": "First.",
-              "work": "\\(\\dfrac{1}{2}\\ln(x^2+4)\\)"
+              "explain": "The first numerator is half the derivative.",
+              "work": "\\(\\dfrac12\\ln(x^{2}+4)\\)"
             },
             {
-              "explain": "Second, \\(a=2\\).",
-              "work": "\\(\\dfrac{1}{2}\\tan^{-1}\\dfrac{x}{2}\\)"
+              "explain": "The second is a standard inverse tangent.",
+              "work": "\\(\\dfrac12\\tan^{-1}\\dfrac x2\\)"
+            },
+            {
+              "explain": "Add the two results.",
+              "work": "\\(\\dfrac12\\ln(x^{2}+4)+\\dfrac12\\tan^{-1}\\dfrac x2\\)"
+            },
+            {
+              "explain": "Include the constant of integration.",
+              "work": "\\(+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -37182,16 +37242,24 @@
               "hint": "Multiply the sum by \\(r\\).",
               "steps": [
                 {
-                  "explain": "Let \\(S\\) be the sum.",
-                  "work": "\\(rS=r+r^2+\\cdots+r^n\\)"
+                  "explain": "Name the sum on the left side.",
+                  "work": "\\(S=1+r+\\dots+r^{n-1}\\)"
                 },
                 {
-                  "explain": "Subtract.",
-                  "work": "\\(S(1-r)=1-r^n\\)"
+                  "explain": "Multiply every term by r.",
+                  "work": "\\(rS=r+r^{2}+\\dots+r^{n}\\)"
                 },
                 {
-                  "explain": "Divide.",
-                  "work": "\\(S=\\dfrac{1-r^n}{1-r}\\ \\blacksquare\\)"
+                  "explain": "Subtract so the middle terms cancel.",
+                  "work": "\\(S-rS=1-r^{n}\\)"
+                },
+                {
+                  "explain": "Factorise the left side.",
+                  "work": "\\(S(1-r)=1-r^{n}\\)"
+                },
+                {
+                  "explain": "Divide, which is allowed since r is not one.",
+                  "work": "\\(S=\\dfrac{1-r^{n}}{1-r}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -37220,8 +37288,24 @@
               "hint": "\\(r^n\\to0\\).",
               "steps": [
                 {
-                  "explain": "Since \\(r^n\\to0\\),",
+                  "explain": "Use the finite sum formula.",
+                  "work": "\\(S_{n}=\\dfrac{1-r^{n}}{1-r}\\)"
+                },
+                {
+                  "explain": "The ratio is between zero and one.",
+                  "work": "\\(0<r<1\\)"
+                },
+                {
+                  "explain": "So high powers of r approach zero.",
+                  "work": "\\(r^{n}\\to0\\)"
+                },
+                {
+                  "explain": "Take the limit of the sum.",
                   "work": "\\(S\\to\\dfrac{1}{1-r}\\)"
+                },
+                {
+                  "explain": "This is the infinite geometric sum.",
+                  "work": "\\(\\dfrac{1}{1-r}\\)"
                 }
               ],
               "keyPoints": [
@@ -37255,16 +37339,24 @@
               "hint": "Integrate the series in (ii).",
               "steps": [
                 {
-                  "explain": "From (ii).",
-                  "work": "\\(1+r+r^2+\\cdots=\\dfrac{1}{1-r}\\)"
+                  "explain": "Start with the infinite geometric series.",
+                  "work": "\\(1+r+r^{2}+\\dots=\\dfrac{1}{1-r}\\)"
                 },
                 {
-                  "explain": "Integrate from 0 to \\(x\\).",
-                  "work": "\\(x+\\dfrac{x^2}{2}+\\dfrac{x^3}{3}+\\cdots=\\int_0^x\\dfrac{dr}{1-r}\\)"
+                  "explain": "Integrate both sides from zero to x.",
+                  "work": "\\(\\int_{0}^{x}(1+r+r^{2}+\\dots)dr\\)"
                 },
                 {
-                  "explain": "Evaluate.",
-                  "work": "\\(=-\\ln(1-x)\\ \\blacksquare\\)"
+                  "explain": "Integrate term by term on the left.",
+                  "work": "\\(x+\\dfrac{x^{2}}{2}+\\dfrac{x^{3}}{3}+\\dots\\)"
+                },
+                {
+                  "explain": "Integrate the right side with a logarithm.",
+                  "work": "\\(\\int_{0}^{x}\\dfrac{dr}{1-r}=-\\ln(1-x)\\)"
+                },
+                {
+                  "explain": "Equate both results to finish.",
+                  "work": "\\(\\sum\\dfrac{x^{n}}{n}=-\\ln(1-x)\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
