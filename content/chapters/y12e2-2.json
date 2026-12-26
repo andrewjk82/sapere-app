@@ -27826,11 +27826,11 @@
             },
             {
               "explain": "Use the log laws to combine the three terms into one log.",
-              "work": "\\(\\ln n!<\\ln\\left(\\dfrac{e\\,n^{n+\\frac{1}{2}}{e^n}\\right)\\)"
+              "work": "\\(\\ln n!<\\ln\\left(\\dfrac{e\\,n^{n+\\frac{1}{2}}}{e^n}\\right)\\)"
             },
             {
               "explain": "ln is an increasing function, so the numbers inside are in the same order.",
-              "work": "\\(n!<\\dfrac{e\\,n^{n+\\frac{1}{2}}{e^n}\\ \\blacksquare\\)"
+              "work": "\\(n!<\\dfrac{e\\,n^{n+\\frac{1}{2}}}{e^n}\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
