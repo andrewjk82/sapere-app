@@ -4352,16 +4352,24 @@
           "hint": "Divide by the length.",
           "steps": [
             {
-              "explain": "A unit vector is the vector divided by its length.",
+              "explain": "A unit vector is the vector over its length.",
               "work": "\\(\\hat{\\underset{\\sim}{u}}=\\dfrac{\\underset{\\sim}{u}}{|\\underset{\\sim}{u}|}\\)"
             },
             {
-              "explain": "Find the length.",
-              "work": "\\(\\sqrt{9+36+4}=7\\)"
+              "explain": "Find the length from the three components here.",
+              "work": "\\(\\sqrt{9+36+4}\\)"
             },
             {
-              "explain": "Divide.",
-              "work": "\\(\\dfrac17\\begin{pmatrix}3\\cr-6\\cr2\\end{pmatrix}\\)"
+              "explain": "Add the squares and take the square root.",
+              "work": "\\(\\sqrt{49}=7\\)"
+            },
+            {
+              "explain": "Divide the vector by its length to finish.",
+              "work": "\\(\\dfrac17(3,-6,2)\\)"
+            },
+            {
+              "explain": "Check the new vector has length equal one.",
+              "work": "\\(\\dfrac{9+36+4}{49}=1\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -4405,16 +4413,24 @@
               "hint": "End minus start.",
               "steps": [
                 {
-                  "explain": "Go from \\(A\\) to \\(B\\): end minus start.",
+                  "explain": "The vector between two points is a difference.",
                   "work": "\\(\\overrightarrow{AB}=\\overrightarrow{OB}-\\overrightarrow{OA}\\)"
                 },
                 {
-                  "explain": "Subtract the components.",
+                  "explain": "Subtract the components one at a time here.",
                   "work": "\\((4-(-1),\\ 1-0,\\ 3-4)\\)"
                 },
                 {
-                  "explain": "So",
+                  "explain": "Simplify each of the three components in turn.",
+                  "work": "\\((5,1,-1)\\)"
+                },
+                {
+                  "explain": "Write this using the unit vectors as asked.",
                   "work": "\\(5\\underset{\\sim}{i}+\\underset{\\sim}{j}-\\underset{\\sim}{k}\\)"
+                },
+                {
+                  "explain": "This is the required vector from A to B.",
+                  "work": "\\(\\overrightarrow{AB}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -4452,15 +4468,23 @@
               "hint": "Use your answer to (i).",
               "steps": [
                 {
-                  "explain": "Square each component of \\(\\overrightarrow{AB}\\) and add.",
-                  "work": "\\(5^2+1^2+(-1)^2=27\\)"
+                  "explain": "The length is the root of squared components.",
+                  "work": "\\(\\sqrt{5^{2}+1^{2}+(-1)^{2}}\\)"
                 },
                 {
-                  "explain": "Take the root.",
+                  "explain": "Square each of the components found before.",
+                  "work": "\\(\\sqrt{25+1+1}\\)"
+                },
+                {
+                  "explain": "Add these three numbers together under root.",
                   "work": "\\(\\sqrt{27}\\)"
                 },
                 {
-                  "explain": "Simplify.",
+                  "explain": "Take out the square factor nine from root.",
+                  "work": "\\(\\sqrt{9\\times3}\\)"
+                },
+                {
+                  "explain": "State the simplified length of the vector.",
                   "work": "\\(3\\sqrt3\\)"
                 },
                 {
@@ -4499,15 +4523,23 @@
               "hint": "\\(\\overrightarrow{OC}=\\overrightarrow{OA}+\\overrightarrow{AC}\\).",
               "steps": [
                 {
-                  "explain": "Rearrange to find the position vector of \\(C\\).",
+                  "explain": "Position of C is A plus the displacement.",
                   "work": "\\(\\overrightarrow{OC}=\\overrightarrow{OA}+\\overrightarrow{AC}\\)"
                 },
                 {
-                  "explain": "Add the components.",
-                  "work": "\\((-1-1,\\ 0+1,\\ 4-1)\\)"
+                  "explain": "Add the first components of the two vectors.",
+                  "work": "\\(-1+(-1)=-2\\)"
                 },
                 {
-                  "explain": "So",
+                  "explain": "Add the second components of the two vectors.",
+                  "work": "\\(0+1=1\\)"
+                },
+                {
+                  "explain": "Add the third components of the two vectors.",
+                  "work": "\\(4+(-1)=3\\)"
+                },
+                {
+                  "explain": "Write the coordinates of the new point C.",
                   "work": "\\(C(-2,1,3)\\)"
                 },
                 {
@@ -4557,16 +4589,24 @@
           "hint": "A segment needs a restriction on the parameter.",
           "steps": [
             {
-              "explain": "Find the direction from \\(A\\) to \\(B\\).",
-              "work": "\\(\\overrightarrow{AB}=(4-1,\\ 10-2,\\ -3-1)=(3,8,-4)\\)"
+              "explain": "Find the direction vector from A to B.",
+              "work": "\\(\\overrightarrow{AB}=(3,8,-4)\\)"
             },
             {
-              "explain": "Start at \\(A\\).",
+              "explain": "Use point A as the starting point here.",
+              "work": "\\(\\underset{\\sim}{a}=(1,2,1)\\)"
+            },
+            {
+              "explain": "Write the line using this point and direction.",
               "work": "\\(\\underset{\\sim}{r}=(1,2,1)+\\lambda(3,8,-4)\\)"
             },
             {
-              "explain": "At \\(\\lambda=0\\) we are at \\(A\\) and at \\(\\lambda=1\\) at \\(B\\), so restrict \\(\\lambda\\).",
+              "explain": "A segment restricts the parameter between two values.",
               "work": "\\(0\\le\\lambda\\le1\\)"
+            },
+            {
+              "explain": "Check that lambda equal one gives point B.",
+              "work": "\\((4,10,-3)\\ \\checkmark\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -4604,24 +4644,28 @@
           "hint": "Make \\(t\\) the subject from \\(x\\).",
           "steps": [
             {
-              "explain": "Read off the components.",
+              "explain": "Write x and y in terms of the parameter.",
               "work": "\\(x=\\sqrt t,\\quad y=\\dfrac{1}{t+1}\\)"
             },
             {
-              "explain": "Square the first.",
-              "work": "\\(t=x^2,\\ x\\ge0\\)"
+              "explain": "Make t the subject using the first equation.",
+              "work": "\\(t=x^{2},\\quad x\\ge0\\)"
             },
             {
-              "explain": "Substitute.",
-              "work": "\\(y=\\dfrac{1}{x^2+1}\\)"
+              "explain": "Substitute into the second equation to get y.",
+              "work": "\\(y=\\dfrac{1}{x^{2}+1}\\)"
             },
             {
-              "explain": "A fraction with fixed top is largest when the bottom is smallest.",
-              "work": "\\(x=0\\)"
+              "explain": "The fraction is largest when denominator smallest.",
+              "work": "\\(x^{2}+1\\ge1\\)"
             },
             {
-              "explain": "So the maximum is",
-              "work": "\\(y=1\\)"
+              "explain": "This happens at x zero with value one.",
+              "work": "\\(y(0)=1\\)"
+            },
+            {
+              "explain": "State the Cartesian equation and maximum value.",
+              "work": "\\(y=\\dfrac{1}{x^{2}+1},\\ \\max1\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -17326,16 +17370,24 @@
           "hint": "The radius is the distance to the point.",
           "steps": [
             {
-              "explain": "The radius is the distance from the centre to the given point.",
-              "work": "\\(r^2=(25-9)^2+(0-20)^2+(0-12)^2\\)"
+              "explain": "The radius is the distance to the given point.",
+              "work": "\\(r^{2}=(25-9)^{2}+(0-20)^{2}+(0-12)^{2}\\)"
             },
             {
-              "explain": "Evaluate.",
-              "work": "\\(256+400+144=800\\)"
+              "explain": "Square each of the differences inside the brackets.",
+              "work": "\\(256+400+144\\)"
             },
             {
-              "explain": "Use the sphere equation.",
-              "work": "\\((x-9)^2+(y-20)^2+(z-12)^2=800\\)"
+              "explain": "Add these numbers to find the radius squared.",
+              "work": "\\(800\\)"
+            },
+            {
+              "explain": "Use the standard equation of a sphere here.",
+              "work": "\\((x-a)^{2}+(y-b)^{2}+(z-c)^{2}=r^{2}\\)"
+            },
+            {
+              "explain": "Substitute the centre and radius into it.",
+              "work": "\\((x-9)^{2}+(y-20)^{2}+(z-12)^{2}=800\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -25638,28 +25690,28 @@
           "hint": "Use the dot product.",
           "steps": [
             {
-              "explain": "Use the dot product formula.",
+              "explain": "Use the cosine formula for two vectors here.",
               "work": "\\(\\cos\\theta=\\dfrac{\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}}{|\\underset{\\sim}{u}||\\underset{\\sim}{v}|}\\)"
             },
             {
-              "explain": "Dot product.",
+              "explain": "Calculate the scalar product of the vectors first.",
               "work": "\\(33+65+119=217\\)"
             },
             {
-              "explain": "Length of \\(u\\).",
+              "explain": "Find the length of the first vector.",
               "work": "\\(\\sqrt{9+25+49}=\\sqrt{83}\\)"
             },
             {
-              "explain": "Length of \\(v\\).",
+              "explain": "Find the length of the second vector.",
               "work": "\\(\\sqrt{121+169+289}=\\sqrt{579}\\)"
             },
             {
-              "explain": "Substitute.",
+              "explain": "Divide to find the cosine of the angle.",
               "work": "\\(\\cos\\theta\\approx0.990\\)"
             },
             {
-              "explain": "Inverse cosine.",
-              "work": "\\(\\theta\\approx8^\\circ\\)"
+              "explain": "Take the inverse cosine and round the answer.",
+              "work": "\\(\\theta\\approx8^{\\circ}\\)"
             },
             {
               "explain": "Why are the other options wrong?",

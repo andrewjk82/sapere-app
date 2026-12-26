@@ -4177,20 +4177,24 @@
           "hint": "Swap and negate.",
           "steps": [
             {
-              "explain": "Name the parts.",
-              "work": "\\(P:\\ \\text{Star Wars was released},\\quad Q:\\ \\text{I did not go to school}\\)"
+              "explain": "Name the two parts of the given implication here.",
+              "work": "\\(P:\\ \\text{released},\\ Q:\\ \\text{did not go}\\)"
             },
             {
-              "explain": "The contrapositive of \\(P\\Rightarrow Q\\) negates both and swaps them.",
+              "explain": "The contrapositive negates both and swaps the order.",
               "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
             },
             {
-              "explain": "Negate each.",
-              "work": "\\(\\neg Q:\\ \\text{I went to school},\\ \\neg P:\\ \\text{Star Wars was not released}\\)"
+              "explain": "Negate the statement that I did not go.",
+              "work": "\\(\\neg Q:\\ \\text{I went}\\)"
             },
             {
-              "explain": "So",
-              "work": "\\(\\text{If I went to school then Star Wars was not released.}\\)"
+              "explain": "Negate the statement that the film was released.",
+              "work": "\\(\\neg P:\\ \\text{not released}\\)"
+            },
+            {
+              "explain": "Put the two negations together into a sentence.",
+              "work": "\\(\\text{If I went then it was not released}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -4228,19 +4232,23 @@
           "hint": "Which real numbers are never squares?",
           "steps": [
             {
-              "explain": "To disprove a 'for all' statement, find one \\(x\\) that fails.",
+              "explain": "Choose a real value of x that fails.",
               "work": "\\(x=-1\\)"
             },
             {
-              "explain": "We would need a real \\(y\\) with this property.",
-              "work": "\\(y^2=-1\\)"
+              "explain": "We would need a real number with this square.",
+              "work": "\\(y^{2}=-1\\)"
             },
             {
-              "explain": "But the square of a real number is never negative.",
-              "work": "\\(y^2\\ge0\\)"
+              "explain": "The square of any real number is never negative.",
+              "work": "\\(y^{2}\\ge0\\)"
             },
             {
-              "explain": "So no such \\(y\\) exists and the proposition is false.",
+              "explain": "So no real number y can satisfy the equation.",
+              "work": "\\(\\text{no }y\\in\\mathbb{R}\\)"
+            },
+            {
+              "explain": "Therefore the given statement is false for all.",
               "work": "\\(\\blacksquare\\)"
             }
           ],
@@ -4270,24 +4278,24 @@
           "hint": "Negate the conclusion.",
           "steps": [
             {
-              "explain": "Assume the conclusion is false: both numbers are bigger than \\(\\sqrt c\\).",
+              "explain": "Assume both numbers are bigger than the root.",
               "work": "\\(a>\\sqrt c\\ \\text{and}\\ b>\\sqrt c\\)"
             },
             {
-              "explain": "All quantities are positive, so the inequalities can be multiplied.",
+              "explain": "Multiply the two positive inequalities side by side.",
               "work": "\\(ab>\\sqrt c\\times\\sqrt c\\)"
             },
             {
-              "explain": "So",
+              "explain": "Simplify the product of the two square roots.",
               "work": "\\(ab>c\\)"
             },
             {
-              "explain": "This contradicts \\(ab=c\\).",
-              "work": "\\(\\text{contradiction}\\)"
+              "explain": "This contradicts the given fact that product equals c.",
+              "work": "\\(ab=c\\)"
             },
             {
-              "explain": "So the assumption is wrong.",
-              "work": "\\(a\\le\\sqrt c\\ \\text{or}\\ b\\le\\sqrt c\\ \\blacksquare\\)"
+              "explain": "So at least one of them must be small.",
+              "work": "\\(a\\le\\sqrt c\\ \\text{or}\\ b\\le\\sqrt c\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -19739,20 +19747,24 @@
           "hint": "Try a negative value.",
           "steps": [
             {
-              "explain": "Test each statement with a positive and a negative number.",
+              "explain": "Test the options with one positive and negative value.",
               "work": "\\(a=1,\\ b=-1\\)"
             },
             {
-              "explain": "Work out the left side of the option.",
+              "explain": "Work out the left side of the statement.",
               "work": "\\(|a-b|=|2|=2\\)"
             },
             {
-              "explain": "Work out the right side.",
+              "explain": "Work out the right side of the statement.",
               "work": "\\(|a|-|b|=1-1=0\\)"
             },
             {
-              "explain": "The statement would say this, which is false, so it is not always true.",
-              "work": "\\(2\\le0\\)"
+              "explain": "The left side is bigger than the right side.",
+              "work": "\\(2>0\\)"
+            },
+            {
+              "explain": "So this statement is not always true at all.",
+              "work": "\\(|a-b|\\le|a|-|b|\\ \\text{false}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -19790,28 +19802,28 @@
           "hint": "Use the inequality twice.",
           "steps": [
             {
-              "explain": "The angles of a triangle add to \\(\\pi\\) and are all positive.",
+              "explain": "The angles of any triangle add to pi radians.",
               "work": "\\(x+y+z=\\pi\\)"
             },
             {
-              "explain": "Use the given result on \\(x,y,z\\).",
+              "explain": "Apply the given inequality to the three angles.",
               "work": "\\(\\sqrt[3]{xyz}\\le\\dfrac{\\pi}{3}\\)"
             },
             {
-              "explain": "Use the given result again on the reciprocals.",
-              "work": "\\(\\dfrac13\\left(\\dfrac1x+\\dfrac1y+\\dfrac1z\\right)\\ge\\dfrac{1}{\\sqrt[3]{xyz}}\\)"
+              "explain": "Apply it again to the reciprocals of angles.",
+              "work": "\\(\\dfrac13\\left(\\dfrac{1}{x}+\\dfrac{1}{y}+\\dfrac{1}{z}\\right)\\ge\\dfrac{1}{\\sqrt[3]{xyz}}\\)"
             },
             {
-              "explain": "Multiply by 3.",
-              "work": "\\(\\dfrac1x+\\dfrac1y+\\dfrac1z\\ge\\dfrac{3}{\\sqrt[3]{xyz}}\\)"
+              "explain": "Multiply both sides of this by three.",
+              "work": "\\(\\dfrac{1}{x}+\\dfrac{1}{y}+\\dfrac{1}{z}\\ge\\dfrac{3}{\\sqrt[3]{xyz}}\\)"
             },
             {
-              "explain": "The first result shows how small the reciprocal of the root can be.",
+              "explain": "Use the first bound to estimate the right side.",
               "work": "\\(\\dfrac{1}{\\sqrt[3]{xyz}}\\ge\\dfrac{3}{\\pi}\\)"
             },
             {
-              "explain": "Combine.",
-              "work": "\\(\\dfrac1x+\\dfrac1y+\\dfrac1z\\ge\\dfrac{9}{\\pi}\\ \\blacksquare\\)"
+              "explain": "Combine the two results to finish the proof.",
+              "work": "\\(\\dfrac{1}{x}+\\dfrac{1}{y}+\\dfrac{1}{z}\\ge\\dfrac{9}{\\pi}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -19846,28 +19858,28 @@
               "hint": "Use Pythagoras once.",
               "steps": [
                 {
-                  "explain": "Start with the first expression and replace \\(\\sin^2x\\).",
-                  "work": "\\(\\sin^2x+\\cos^4x=1-\\cos^2x+\\cos^4x\\)"
+                  "explain": "Replace sine squared using the Pythagorean identity first.",
+                  "work": "\\(1-\\cos^{2}x+\\cos^{4}x\\)"
                 },
                 {
-                  "explain": "Factorise.",
-                  "work": "\\(1-\\cos^2x(1-\\cos^2x)=1-\\sin^2x\\cos^2x\\)"
+                  "explain": "Factorise to get a product of the two squares.",
+                  "work": "\\(1-\\sin^{2}x\\cos^{2}x\\)"
                 },
                 {
-                  "explain": "For the second, replace \\(\\cos^2x\\).",
-                  "work": "\\(\\sin^4x+\\cos^2x=\\sin^4x+1-\\sin^2x\\)"
+                  "explain": "Do the same with the second given expression.",
+                  "work": "\\(\\sin^{4}x+1-\\sin^{2}x\\)"
                 },
                 {
-                  "explain": "Factorise.",
-                  "work": "\\(1-\\sin^2x(1-\\sin^2x)=1-\\sin^2x\\cos^2x\\)"
+                  "explain": "Factorise it in the same way to match.",
+                  "work": "\\(1-\\sin^{2}x\\cos^{2}x\\)"
                 },
                 {
-                  "explain": "Use the double angle identity.",
+                  "explain": "Use the double angle formula for sine here.",
                   "work": "\\(\\sin x\\cos x=\\dfrac12\\sin2x\\)"
                 },
                 {
-                  "explain": "So both equal this.",
-                  "work": "\\(1-\\dfrac14\\sin^22x\\ \\blacksquare\\)"
+                  "explain": "Square this and substitute into the expression found.",
+                  "work": "\\(1-\\dfrac14\\sin^{2}2x\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -19896,16 +19908,24 @@
               "hint": "Use (i).",
               "steps": [
                 {
-                  "explain": "By part (i), the two denominators are the same.",
-                  "work": "\\(1-\\dfrac14\\sin^22x=\\dfrac{4-\\sin^22x}{4}\\)"
+                  "explain": "Both denominators equal the same expression from before.",
+                  "work": "\\(1-\\dfrac14\\sin^{2}2x\\)"
                 },
                 {
-                  "explain": "So each fraction is the reciprocal.",
-                  "work": "\\(\\dfrac{4}{4-\\sin^22x}\\)"
+                  "explain": "Write it over a common denominator of four.",
+                  "work": "\\(\\dfrac{4-\\sin^{2}2x}{4}\\)"
                 },
                 {
-                  "explain": "Add the two equal fractions.",
-                  "work": "\\(\\dfrac{8}{4-\\sin^22x}\\ \\blacksquare\\)"
+                  "explain": "Take the reciprocal of this to get each term.",
+                  "work": "\\(\\dfrac{4}{4-\\sin^{2}2x}\\)"
+                },
+                {
+                  "explain": "Add the two identical terms of the sum together.",
+                  "work": "\\(\\dfrac{8}{4-\\sin^{2}2x}\\)"
+                },
+                {
+                  "explain": "This is the required right hand side expression.",
+                  "work": "\\(\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -19934,23 +19954,23 @@
               "hint": "What values can \\(\\sin^22x\\) take?",
               "steps": [
                 {
-                  "explain": "A sine squared lies between 0 and 1.",
-                  "work": "\\(0\\le\\sin^22x\\le1\\)"
+                  "explain": "The square of a sine lies between these values.",
+                  "work": "\\(0\\le\\sin^{2}2x\\le1\\)"
                 },
                 {
-                  "explain": "So the denominator lies between these values.",
-                  "work": "\\(3\\le4-\\sin^22x\\le4\\)"
+                  "explain": "So the denominator lies between three and four.",
+                  "work": "\\(3\\le4-\\sin^{2}2x\\le4\\)"
                 },
                 {
-                  "explain": "All are positive, so taking reciprocals reverses the order.",
-                  "work": "\\(\\dfrac14\\le\\dfrac{1}{4-\\sin^22x}\\le\\dfrac13\\)"
+                  "explain": "Take reciprocals which reverses the order of them.",
+                  "work": "\\(\\dfrac14\\le\\dfrac{1}{4-\\sin^{2}2x}\\le\\dfrac13\\)"
                 },
                 {
-                  "explain": "Multiply by 8.",
-                  "work": "\\(2\\le\\dfrac{8}{4-\\sin^22x}\\le\\dfrac83\\)"
+                  "explain": "Multiply each part of the inequality by eight.",
+                  "work": "\\(2\\le\\dfrac{8}{4-\\sin^{2}2x}\\le\\dfrac83\\)"
                 },
                 {
-                  "explain": "By part (ii) the middle is the required sum.",
+                  "explain": "Replace the middle expression using the previous part.",
                   "work": "\\(\\blacksquare\\)"
                 }
               ],
@@ -26455,31 +26475,31 @@
           "hint": "Look at the difference of two terms.",
           "steps": [
             {
-              "explain": "Check \\(n=1\\).",
-              "work": "\\(T_2=\\dfrac15\\left(\\dfrac{25}{4}+6\\right)=\\dfrac{49}{20}<\\dfrac52\\)"
+              "explain": "Check that the second term is below the first.",
+              "work": "\\(T_{2}=\\dfrac{49}{20}<\\dfrac52\\)"
             },
             {
-              "explain": "Assume it is true for \\(n=k\\).",
-              "work": "\\(T_{k+1}<T_k\\)"
+              "explain": "Assume the statement holds for some value k.",
+              "work": "\\(T_{k+1}<T_{k}\\)"
             },
             {
-              "explain": "Every term is positive, because it is a square plus 6 divided by 5.",
-              "work": "\\(T_n>0\\)"
+              "explain": "Every term of the sequence is positive throughout.",
+              "work": "\\(T_{n}>0\\)"
             },
             {
-              "explain": "Look at the next difference.",
-              "work": "\\(T_{k+2}-T_{k+1}=\\dfrac15\\left(T_{k+1}^2-T_k^2\\right)\\)"
+              "explain": "Write the difference of the next two terms.",
+              "work": "\\(T_{k+2}-T_{k+1}=\\dfrac15(T_{k+1}^{2}-T_{k}^{2})\\)"
             },
             {
-              "explain": "Factorise.",
-              "work": "\\(\\dfrac15(T_{k+1}-T_k)(T_{k+1}+T_k)\\)"
+              "explain": "Factorise this as a difference of two squares.",
+              "work": "\\(\\dfrac15(T_{k+1}-T_{k})(T_{k+1}+T_{k})\\)"
             },
             {
-              "explain": "The first factor is negative and the second positive.",
+              "explain": "The first factor is negative and second positive.",
               "work": "\\(T_{k+2}-T_{k+1}<0\\)"
             },
             {
-              "explain": "So it holds for \\(k+1\\), and by induction for all \\(n\\).",
+              "explain": "So the sequence decreases by mathematical induction.",
               "work": "\\(\\blacksquare\\)"
             }
           ],
@@ -26509,31 +26529,31 @@
           "hint": "Start at \\(n=1\\).",
           "steps": [
             {
-              "explain": "Check \\(n=1\\).",
-              "work": "\\(1+\\dfrac13=\\dfrac43=\\dfrac32\\left(1-\\dfrac19\\right)\\)"
+              "explain": "Check that the formula is correct when n equals one.",
+              "work": "\\(1+\\dfrac13=\\dfrac43\\)"
             },
             {
-              "explain": "Assume it is true for \\(n=m\\).",
-              "work": "\\(S_m=\\dfrac32\\left(1-\\dfrac{1}{3^{m+1}}\\right)\\)"
+              "explain": "Compare with the right side at this value.",
+              "work": "\\(\\dfrac32\\left(1-\\dfrac19\\right)=\\dfrac43\\)"
             },
             {
-              "explain": "Add the next term to both sides.",
-              "work": "\\(S_{m+1}=\\dfrac32\\left(1-\\dfrac{1}{3^{m+1}}\\right)+\\dfrac{1}{3^{m+1}}\\)"
+              "explain": "Assume the result holds for some integer m.",
+              "work": "\\(S_{m}=\\dfrac32\\left(1-\\dfrac{1}{3^{m+1}}\\right)\\)"
             },
             {
-              "explain": "Expand.",
-              "work": "\\(\\dfrac32-\\dfrac{3}{2\\times3^{m+1}}+\\dfrac{2}{2\\times3^{m+1}}\\)"
+              "explain": "Add the next term of the sum to this.",
+              "work": "\\(S_{m+1}=S_{m}+\\dfrac{1}{3^{m+1}}\\)"
             },
             {
-              "explain": "Combine the last two terms.",
+              "explain": "Combine the two fractions with a common denominator.",
               "work": "\\(\\dfrac32-\\dfrac{1}{2\\times3^{m+1}}\\)"
             },
             {
-              "explain": "Factor out \\(\\dfrac32\\).",
+              "explain": "Rewrite in the form required for next case.",
               "work": "\\(\\dfrac32\\left(1-\\dfrac{1}{3^{m+2}}\\right)\\)"
             },
             {
-              "explain": "This is the formula for \\(m+1\\), so by induction it is true.",
+              "explain": "So the formula holds for all positive integers.",
               "work": "\\(\\blacksquare\\)"
             }
           ],
@@ -26563,32 +26583,32 @@
           "hint": "Differentiate the assumed result.",
           "steps": [
             {
-              "explain": "Check \\(n=1\\) with the product rule.",
-              "work": "\\(\\dfrac{d}{dx}\\left(x^2e^x\\right)=2xe^x+x^2e^x\\)"
+              "explain": "Differentiate once using the product rule to check.",
+              "work": "\\(\\dfrac{d}{dx}(x^{2}e^{x})=2xe^{x}+x^{2}e^{x}\\)"
             },
             {
-              "explain": "The formula with \\(n=1\\) gives the same.",
-              "work": "\\((0+2x+x^2)e^x\\)"
+              "explain": "Compare this with the formula at n one.",
+              "work": "\\((0+2x+x^{2})e^{x}\\)"
             },
             {
-              "explain": "Assume it for \\(n=k\\).",
-              "work": "\\(y^{(k)}=(k(k-1)+2kx+x^2)e^x\\)"
+              "explain": "Assume the formula holds for the kth derivative.",
+              "work": "\\(y^{(k)}=(k(k-1)+2kx+x^{2})e^{x}\\)"
             },
             {
-              "explain": "Differentiate once more with the product rule.",
-              "work": "\\(y^{(k+1)}=(2k+2x)e^x+(k(k-1)+2kx+x^2)e^x\\)"
+              "explain": "Differentiate once more with the product rule again.",
+              "work": "\\(y^{(k+1)}=(2k+2x)e^{x}+y^{(k)}\\)"
             },
             {
-              "explain": "Collect the constants.",
+              "explain": "Collect the constant terms of the expression found.",
               "work": "\\(2k+k(k-1)=k(k+1)\\)"
             },
             {
-              "explain": "Collect the terms in \\(x\\).",
+              "explain": "Collect the terms that multiply the variable x.",
               "work": "\\(2x+2kx=2(k+1)x\\)"
             },
             {
-              "explain": "So it holds for \\(k+1\\).",
-              "work": "\\(y^{(k+1)}=(k(k+1)+2(k+1)x+x^2)e^x\\ \\blacksquare\\)"
+              "explain": "This is the formula for the next value.",
+              "work": "\\((k(k+1)+2(k+1)x+x^{2})e^{x}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -26617,32 +26637,32 @@
           "hint": "Look at \\(f(k+1)-f(k)\\).",
           "steps": [
             {
-              "explain": "Check \\(a=1\\).",
+              "explain": "Check the statement is true when a equals one.",
               "work": "\\(1+3+2=6\\)"
             },
             {
-              "explain": "Notice that the expression factorises.",
-              "work": "\\(a^3+3a^2+2a=a(a+1)(a+2)\\)"
+              "explain": "Factorise the expression into consecutive whole numbers.",
+              "work": "\\(a(a+1)(a+2)\\)"
             },
             {
-              "explain": "Assume it for \\(a=k\\).",
+              "explain": "Assume it is divisible by six for k.",
               "work": "\\(k(k+1)(k+2)=6m\\)"
             },
             {
-              "explain": "Write the next case.",
+              "explain": "Write the expression for the next value here.",
               "work": "\\((k+1)(k+2)(k+3)\\)"
             },
             {
-              "explain": "Split the last factor.",
+              "explain": "Split off the assumed part from this product.",
               "work": "\\(k(k+1)(k+2)+3(k+1)(k+2)\\)"
             },
             {
-              "explain": "One of two consecutive integers is even.",
+              "explain": "One of two consecutive numbers is even here.",
               "work": "\\((k+1)(k+2)=2p\\)"
             },
             {
-              "explain": "So the next case is a multiple of 6.",
-              "work": "\\(6m+6p=6(m+p)\\ \\blacksquare\\)"
+              "explain": "So the whole expression divides by six.",
+              "work": "\\(6(m+p)\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [

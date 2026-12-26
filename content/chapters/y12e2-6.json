@@ -6666,24 +6666,24 @@
               "hint": "Choose \\(u\\) to remove the logarithm.",
               "steps": [
                 {
-                  "explain": "Choose the substitution from the logarithm.",
-                  "work": "\\(u=\\ln x,\\quad x=e^u\\)"
+                  "explain": "Use the logarithm as the new variable here.",
+                  "work": "\\(u=\\ln x,\\quad x=e^{u}\\)"
                 },
                 {
-                  "explain": "Differentiate.",
+                  "explain": "Differentiate to replace dx in the integral.",
                   "work": "\\(du=\\dfrac{dx}{x}\\)"
                 },
                 {
-                  "explain": "Separate one factor of \\(\\dfrac1x\\) to make \\(du\\).",
-                  "work": "\\(\\int(2+\\ln x)\\times\\dfrac1x\\times\\dfrac{dx}{x}\\)"
+                  "explain": "Split one factor of x from the denominator.",
+                  "work": "\\(\\int(2+\\ln x)\\times\\dfrac{1}{x}\\times\\dfrac{dx}{x}\\)"
                 },
                 {
-                  "explain": "The other factor becomes an exponential.",
-                  "work": "\\(\\dfrac1x=e^{-u}\\)"
+                  "explain": "Write the remaining reciprocal as an exponential.",
+                  "work": "\\(\\dfrac{1}{x}=e^{-u}\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(\\int(2+u)e^{-u}\\,du\\ \\blacksquare\\)"
+                  "explain": "Substitute everything to obtain the required form.",
+                  "work": "\\(\\int(2+u)e^{-u}\\,du\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -6712,24 +6712,28 @@
               "hint": "Change the limits, then integrate by parts.",
               "steps": [
                 {
-                  "explain": "Change the limits.",
-                  "work": "\\(x=1\\Rightarrow u=0,\\quad x=e\\Rightarrow u=1\\)"
+                  "explain": "Change the limits to match the new variable.",
+                  "work": "\\(x=1\\to u=0,\\ x=e\\to u=1\\)"
                 },
                 {
-                  "explain": "Use parts, differentiating \\(2+u\\).",
-                  "work": "\\(\\left[-(2+u)e^{-u}\\right]_0^1+\\int_0^1e^{-u}\\,du\\)"
+                  "explain": "Integrate by parts with u plus two.",
+                  "work": "\\(\\left[-(2+u)e^{-u}\\right]_{0}^{1}+\\int_{0}^{1}e^{-u}du\\)"
                 },
                 {
-                  "explain": "Evaluate the bracket.",
-                  "work": "\\(-\\dfrac3e+2\\)"
+                  "explain": "Evaluate the boundary term at both limits.",
+                  "work": "\\(-\\dfrac{3}{e}+2\\)"
                 },
                 {
-                  "explain": "Evaluate the integral.",
-                  "work": "\\(\\left[-e^{-u}\\right]_0^1=1-\\dfrac1e\\)"
+                  "explain": "Evaluate the remaining exponential integral separately.",
+                  "work": "\\(\\left[-e^{-u}\\right]_{0}^{1}=1-\\dfrac{1}{e}\\)"
                 },
                 {
-                  "explain": "Add.",
-                  "work": "\\(3-\\dfrac4e\\)"
+                  "explain": "Add the two results to get value.",
+                  "work": "\\(3-\\dfrac{4}{e}\\)"
+                },
+                {
+                  "explain": "Check the value is positive as expected.",
+                  "work": "\\(\\approx1.53\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -13447,24 +13451,24 @@
               "hint": "Clear the denominators.",
               "steps": [
                 {
-                  "explain": "Multiply through by the whole denominator.",
-                  "work": "\\(2x=A(x^2+1)+(Bx+C)(x+1)\\)"
+                  "explain": "Multiply through by the whole denominator first.",
+                  "work": "\\(2x=A(x^{2}+1)+(Bx+C)(x+1)\\)"
                 },
                 {
-                  "explain": "Put \\(x=-1\\).",
-                  "work": "\\(-2=2A\\ \\Rightarrow\\ A=-1\\)"
+                  "explain": "Substitute x equals negative one to find A.",
+                  "work": "\\(-2=2A,\\quad A=-1\\)"
                 },
                 {
-                  "explain": "Compare the coefficients of \\(x^2\\).",
-                  "work": "\\(A+B=0\\ \\Rightarrow\\ B=1\\)"
+                  "explain": "Compare coefficients of x squared on both sides.",
+                  "work": "\\(A+B=0,\\quad B=1\\)"
                 },
                 {
-                  "explain": "Compare the constants.",
-                  "work": "\\(A+C=0\\ \\Rightarrow\\ C=1\\)"
+                  "explain": "Compare the constant terms on both of sides.",
+                  "work": "\\(A+C=0,\\quad C=1\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(\\dfrac{-1}{x+1}+\\dfrac{x+1}{x^2+1}\\)"
+                  "explain": "Write the fractions using these three constants.",
+                  "work": "\\(\\dfrac{-1}{x+1}+\\dfrac{x+1}{x^{2}+1}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -13502,23 +13506,23 @@
               "hint": "Split the second fraction.",
               "steps": [
                 {
-                  "explain": "Split the second fraction into two standard parts.",
-                  "work": "\\(\\int_0^1\\left(-\\dfrac{1}{x+1}+\\dfrac{x}{x^2+1}+\\dfrac{1}{x^2+1}\\right)dx\\)"
+                  "explain": "Split the second fraction into two parts.",
+                  "work": "\\(\\int_{0}^{1}\\left(-\\dfrac{1}{x+1}+\\dfrac{x}{x^{2}+1}+\\dfrac{1}{x^{2}+1}\\right)dx\\)"
                 },
                 {
-                  "explain": "Integrate each.",
-                  "work": "\\(\\left[-\\ln(x+1)+\\dfrac12\\ln(x^2+1)+\\tan^{-1}x\\right]_0^1\\)"
+                  "explain": "Integrate each of the three terms separately now.",
+                  "work": "\\(\\left[-\\ln(x+1)+\\dfrac12\\ln(x^{2}+1)+\\tan^{-1}x\\right]_{0}^{1}\\)"
                 },
                 {
-                  "explain": "Substitute 1.",
+                  "explain": "Substitute the upper limit into the expression.",
                   "work": "\\(-\\ln2+\\dfrac12\\ln2+\\dfrac{\\pi}{4}\\)"
                 },
                 {
-                  "explain": "At 0 every term is zero.",
+                  "explain": "The lower limit gives zero for each term.",
                   "work": "\\(0\\)"
                 },
                 {
-                  "explain": "So",
+                  "explain": "Simplify the logarithm terms to finish off.",
                   "work": "\\(\\dfrac{\\pi}{4}-\\dfrac12\\ln2\\)"
                 },
                 {
@@ -21703,23 +21707,23 @@
           "hint": "Integrate by parts.",
           "steps": [
             {
-              "explain": "Use parts, differentiating the inverse tangent.",
+              "explain": "Integrate by parts with inverse tangent as u.",
               "work": "\\(u=\\tan^{-1}x,\\quad dv=dx\\)"
             },
             {
-              "explain": "Apply the formula.",
-              "work": "\\(\\left[x\\tan^{-1}x\\right]_0^1-\\int_0^1\\dfrac{x}{1+x^2}\\,dx\\)"
+              "explain": "Apply the parts formula with these choices.",
+              "work": "\\(\\left[x\\tan^{-1}x\\right]_{0}^{1}-\\int_{0}^{1}\\dfrac{x}{1+x^{2}}dx\\)"
             },
             {
-              "explain": "Evaluate the bracket.",
+              "explain": "Evaluate the boundary term at both limits.",
               "work": "\\(\\dfrac{\\pi}{4}\\)"
             },
             {
-              "explain": "The integral is a log.",
-              "work": "\\(\\dfrac12\\left[\\ln(1+x^2)\\right]_0^1=\\dfrac12\\ln2\\)"
+              "explain": "Integrate the fraction as a logarithm here.",
+              "work": "\\(\\dfrac12\\left[\\ln(1+x^{2})\\right]_{0}^{1}=\\dfrac12\\ln2\\)"
             },
             {
-              "explain": "Subtract, and rewrite the log.",
+              "explain": "Subtract and write using a single logarithm.",
               "work": "\\(\\dfrac{\\pi}{4}-\\ln\\sqrt2\\)"
             },
             {
@@ -24775,19 +24779,23 @@
               "hint": "Use the double-angle formula.",
               "steps": [
                 {
-                  "explain": "Use the double angle identity.",
-                  "work": "\\(\\sin^2x=\\dfrac{1-\\cos2x}{2}\\)"
+                  "explain": "Use the double angle identity to rewrite integrand.",
+                  "work": "\\(\\sin^{2}x=\\dfrac{1-\\cos2x}{2}\\)"
                 },
                 {
-                  "explain": "Integrate the constant.",
-                  "work": "\\(\\int\\dfrac12\\,dx=\\dfrac x2\\)"
+                  "explain": "Integrate the constant half with respect to x.",
+                  "work": "\\(\\int\\dfrac12\\,dx=\\dfrac{x}{2}\\)"
                 },
                 {
-                  "explain": "Integrate the cosine.",
-                  "work": "\\(\\int\\dfrac{\\cos2x}{2}\\,dx=\\dfrac{\\sin2x}{4}\\)"
+                  "explain": "Integrate the cosine term with chain rule.",
+                  "work": "\\(\\int\\dfrac{\\cos2x}{2}dx=\\dfrac{\\sin2x}{4}\\)"
                 },
                 {
-                  "explain": "So",
+                  "explain": "Subtract the second from the first result.",
+                  "work": "\\(\\dfrac x2-\\dfrac{\\sin2x}{4}\\)"
+                },
+                {
+                  "explain": "Add the constant of integration to finish.",
                   "work": "\\(\\dfrac x2-\\dfrac{\\sin2x}{4}+C\\)"
                 },
                 {
@@ -24826,28 +24834,28 @@
               "hint": "Integrate by parts with (i).",
               "steps": [
                 {
-                  "explain": "Use parts with these choices.",
-                  "work": "\\(u=x,\\quad dv=\\sin^2x\\,dx\\)"
+                  "explain": "Choose x as u for integration by parts.",
+                  "work": "\\(u=x,\\quad dv=\\sin^{2}x\\,dx\\)"
                 },
                 {
-                  "explain": "From (i).",
+                  "explain": "Use the previous result to find v here.",
                   "work": "\\(v=\\dfrac x2-\\dfrac{\\sin2x}{4}\\)"
                 },
                 {
-                  "explain": "Apply the formula.",
+                  "explain": "Apply the integration by parts formula to it.",
                   "work": "\\(x\\left(\\dfrac x2-\\dfrac{\\sin2x}{4}\\right)-\\int\\left(\\dfrac x2-\\dfrac{\\sin2x}{4}\\right)dx\\)"
                 },
                 {
-                  "explain": "Integrate.",
-                  "work": "\\(\\int\\left(\\dfrac x2-\\dfrac{\\sin2x}{4}\\right)dx=\\dfrac{x^2}{4}+\\dfrac{\\cos2x}{8}\\)"
+                  "explain": "Integrate the remaining expression term by term.",
+                  "work": "\\(\\dfrac{x^{2}}{4}+\\dfrac{\\cos2x}{8}\\)"
                 },
                 {
-                  "explain": "Subtract.",
-                  "work": "\\(\\dfrac{x^2}{4}-\\dfrac{x\\sin2x}{4}-\\dfrac{\\cos2x}{8}+C\\)"
+                  "explain": "Subtract to combine the two parts of result.",
+                  "work": "\\(\\dfrac{x^{2}}{4}-\\dfrac{x\\sin2x}{4}-\\dfrac{\\cos2x}{8}+C\\)"
                 },
                 {
-                  "explain": "Take out \\(\\dfrac18\\).",
-                  "work": "\\(\\dfrac18\\left(2x^2-2x\\sin2x-\\cos2x\\right)+C\\ \\blacksquare\\)"
+                  "explain": "Take out one eighth to match given form.",
+                  "work": "\\(\\dfrac18(2x^{2}-2x\\sin2x-\\cos2x)+C\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -24879,31 +24887,31 @@
               "hint": "\\(V=\\pi\\int y^2\\,dx\\).",
               "steps": [
                 {
-                  "explain": "A solid of revolution about the \\(x\\) axis uses \\(\\pi y^2\\).",
-                  "work": "\\(V=\\pi\\int_0^\\pi y^2\\,dx\\)",
+                  "explain": "The volume of revolution uses y squared.",
+                  "work": "\\(V=\\pi\\int_{0}^{\\pi}y^{2}dx\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 275\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"60.0,230.0 63.7,229.3 67.5,228.1 71.2,226.6 74.9,224.7 78.7,222.7 82.4,220.4 86.1,217.9 89.8,215.3 93.6,212.5 97.3,209.6 101.0,206.6 104.8,203.5 108.5,200.3 112.2,197.1 116.0,193.8 119.7,190.4 123.4,187.0 127.2,183.6 130.9,180.2 134.6,176.7 138.3,173.3 142.1,169.9 145.8,166.6 149.5,163.2 153.3,160.0 157.0,156.8 160.7,153.6 164.5,150.6 168.2,147.6 171.9,144.8 175.6,142.0 179.4,139.4 183.1,136.9 186.8,134.5 190.6,132.3 194.3,130.2 198.0,128.3 201.8,126.5 205.5,124.9 209.2,123.5 213.0,122.2 216.7,121.2 220.4,120.3 224.1,119.6 227.9,119.2 231.6,118.9 235.3,118.9 239.1,119.0 242.8,119.4 246.5,120.0 250.3,120.8 254.0,121.8 257.7,123.0 261.5,124.5 265.2,126.1 268.9,128.0 272.6,130.1 276.4,132.5 280.1,135.0 283.8,137.7 287.6,140.7 291.3,143.9 295.0,147.2 298.8,150.8 302.5,154.6 306.2,158.5 310.0,162.6 313.7,166.9 317.4,171.4 321.1,176.1 324.9,180.9 328.6,185.8 332.3,190.9 336.1,196.2 339.8,201.5 343.5,207.0 347.3,212.6 351.0,218.3 354.7,224.1 358.5,230.0\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polyline points=\"60.0,230.0 63.7,229.3 67.5,228.1 71.2,226.6 74.9,224.7 78.7,222.7 82.4,220.4 86.1,217.9 89.8,215.3 93.6,212.5 97.3,209.6 101.0,206.6 104.8,203.5 108.5,200.3 112.2,197.1 116.0,193.8 119.7,190.4 123.4,187.0 127.2,183.6 130.9,180.2 134.6,176.7 138.3,173.3 142.1,169.9 145.8,166.6 149.5,163.2 153.3,160.0 157.0,156.8 160.7,153.6 164.5,150.6 168.2,147.6 171.9,144.8 175.6,142.0 179.4,139.4 183.1,136.9 186.8,134.5 190.6,132.3 194.3,130.2 198.0,128.3 201.8,126.5 205.5,124.9 209.2,123.5 213.0,122.2 216.7,121.2 220.4,120.3 224.1,119.6 227.9,119.2 231.6,118.9 235.3,118.9 239.1,119.0 242.8,119.4 246.5,120.0 250.3,120.8 254.0,121.8 257.7,123.0 261.5,124.5 265.2,126.1 268.9,128.0 272.6,130.1 276.4,132.5 280.1,135.0 283.8,137.7 287.6,140.7 291.3,143.9 295.0,147.2 298.8,150.8 302.5,154.6 306.2,158.5 310.0,162.6 313.7,166.9 317.4,171.4 321.1,176.1 324.9,180.9 328.6,185.8 332.3,190.9 336.1,196.2 339.8,201.5 343.5,207.0 347.3,212.6 351.0,218.3 354.7,224.1 358.5,230.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"230.0\" x2=\"393.6\" y2=\"230.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"400.0,230.0 392.0,233.2 392.0,226.8\" fill=\"#1e293b\"/><line x1=\"60.0\" y1=\"265.0\" x2=\"60.0\" y2=\"26.4\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><polygon points=\"60.0,20.0 63.2,28.0 56.8,28.0\" fill=\"#1e293b\"/><text x=\"392.0\" y=\"248.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"70.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"330.0\" y=\"80.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = √x sin x</text><text x=\"358.5\" y=\"248.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><text x=\"48.0\" y=\"246.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text></svg>"
                   }
                 },
                 {
-                  "explain": "Square the curve.",
-                  "work": "\\(V=\\pi\\int_0^\\pi x\\sin^2x\\,dx\\)"
+                  "explain": "Square the given curve to get integrand.",
+                  "work": "\\(V=\\pi\\int_{0}^{\\pi}x\\sin^{2}x\\,dx\\)"
                 },
                 {
-                  "explain": "Use part (ii).",
-                  "work": "\\(V=\\dfrac{\\pi}{8}\\left[2x^2-2x\\sin2x-\\cos2x\\right]_0^\\pi\\)"
+                  "explain": "Use the result from the previous part.",
+                  "work": "\\(V=\\dfrac{\\pi}{8}\\left[2x^{2}-2x\\sin2x-\\cos2x\\right]_{0}^{\\pi}\\)"
                 },
                 {
-                  "explain": "At \\(x=\\pi\\).",
-                  "work": "\\(2\\pi^2-1\\)"
+                  "explain": "Evaluate the bracket at the upper limit.",
+                  "work": "\\(2\\pi^{2}-1\\)"
                 },
                 {
-                  "explain": "At \\(x=0\\).",
+                  "explain": "Evaluate the bracket at the lower limit.",
                   "work": "\\(-1\\)"
                 },
                 {
-                  "explain": "Subtract and multiply.",
-                  "work": "\\(V=\\dfrac{\\pi^3}{4}\\)"
+                  "explain": "Subtract and simplify to get the volume.",
+                  "work": "\\(V=\\dfrac{\\pi^{3}}{4}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -32930,24 +32938,24 @@
               "hint": "Integrate by parts.",
               "steps": [
                 {
-                  "explain": "Use parts.",
-                  "work": "\\(u=(2-x)^n,\\quad dv=e^x\\,dx\\)"
+                  "explain": "Choose the power as u for parts here.",
+                  "work": "\\(u=(2-x)^{n},\\quad dv=e^{x}dx\\)"
                 },
                 {
-                  "explain": "Then",
-                  "work": "\\(du=-n(2-x)^{n-1}dx,\\quad v=e^x\\)"
+                  "explain": "Differentiate u and integrate the other part.",
+                  "work": "\\(du=-n(2-x)^{n-1}dx,\\quad v=e^{x}\\)"
                 },
                 {
-                  "explain": "Apply the formula.",
-                  "work": "\\(I_n=\\left[e^x(2-x)^n\\right]_0^1+n\\int_0^1e^x(2-x)^{n-1}\\,dx\\)"
+                  "explain": "Apply the parts formula with these choices.",
+                  "work": "\\(\\left[e^{x}(2-x)^{n}\\right]_{0}^{1}+n\\int_{0}^{1}e^{x}(2-x)^{n-1}dx\\)"
                 },
                 {
-                  "explain": "Evaluate the bracket.",
-                  "work": "\\(e-2^n\\)"
+                  "explain": "Evaluate the boundary term at both limits.",
+                  "work": "\\(e-2^{n}\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(I_n=e-2^n+nI_{n-1}\\ \\blacksquare\\)"
+                  "explain": "Recognise the remaining integral as the same type.",
+                  "work": "\\(I_{n}=e-2^{n}+nI_{n-1}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -32976,27 +32984,27 @@
               "hint": "Start at \\(I_0\\).",
               "steps": [
                 {
-                  "explain": "Find the starting integral.",
-                  "work": "\\(I_0=\\int_0^1e^x\\,dx=e-1\\)"
+                  "explain": "Start with the integral of order zero here.",
+                  "work": "\\(I_{0}=\\int_{0}^{1}e^{x}dx=e-1\\)"
                 },
                 {
-                  "explain": "Use the formula with \\(n=1\\).",
-                  "work": "\\(I_1=e-2+I_0=2e-3\\)"
+                  "explain": "Apply the formula with n equal to one.",
+                  "work": "\\(I_{1}=e-2+I_{0}=2e-3\\)"
                 },
                 {
-                  "explain": "With \\(n=2\\).",
-                  "work": "\\(I_2=e-4+2I_1=5e-10\\)"
+                  "explain": "Apply it again with n equal to two.",
+                  "work": "\\(I_{2}=e-4+2I_{1}=5e-10\\)"
                 },
                 {
-                  "explain": "With \\(n=3\\).",
-                  "work": "\\(I_3=e-8+3I_2=16e-38\\)"
+                  "explain": "Apply it again with n equal to three.",
+                  "work": "\\(I_{3}=e-8+3I_{2}=16e-38\\)"
                 },
                 {
-                  "explain": "With \\(n=4\\).",
-                  "work": "\\(I_4=e-16+4I_3\\)"
+                  "explain": "Apply it once more with n four.",
+                  "work": "\\(I_{4}=e-16+4I_{3}\\)"
                 },
                 {
-                  "explain": "Simplify.",
+                  "explain": "Substitute and simplify to get final value.",
                   "work": "\\(65e-168\\)"
                 },
                 {

@@ -4391,28 +4391,28 @@
           "hint": "The conjugate is also a zero.",
           "steps": [
             {
-              "explain": "The coefficients are real, so the conjugate is also a zero.",
-              "work": "\\(3+i,\\quad3-i\\)"
+              "explain": "Real coefficients mean the conjugate is also a zero.",
+              "work": "\\(3+i,\\ 3-i\\)"
             },
             {
-              "explain": "Form their quadratic factor.",
-              "work": "\\(z^2-6z+10\\)"
+              "explain": "Multiply the two linear factors into a quadratic.",
+              "work": "\\(z^{2}-6z+10\\)"
             },
             {
-              "explain": "Write the other factor as follows.",
-              "work": "\\((z^2-6z+10)(z^2+pz+q)\\)"
+              "explain": "Write the other quadratic factor with unknowns.",
+              "work": "\\((z^{2}-6z+10)(z^{2}+pz+q)\\)"
             },
             {
-              "explain": "Compare the constants.",
-              "work": "\\(10q=20\\ \\Rightarrow\\ q=2\\)"
+              "explain": "Compare the constant terms of both sides here.",
+              "work": "\\(10q=20,\\quad q=2\\)"
             },
             {
-              "explain": "Compare the coefficients of \\(z^3\\).",
-              "work": "\\(p-6=-4\\ \\Rightarrow\\ p=2\\)"
+              "explain": "Compare the coefficients of the cubic terms next.",
+              "work": "\\(p-6=-4,\\quad p=2\\)"
             },
             {
-              "explain": "So the other factor is",
-              "work": "\\(z^2+2z+2\\)"
+              "explain": "So the other factor is this quadratic expression.",
+              "work": "\\(z^{2}+2z+2\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -4456,28 +4456,28 @@
               "hint": "Write the right side in exponential form.",
               "steps": [
                 {
-                  "explain": "Find the modulus of the right side.",
-                  "work": "\\(|-4+4\\sqrt3i|=\\sqrt{16+48}=8\\)"
+                  "explain": "Find the modulus of the number on right side.",
+                  "work": "\\(\\sqrt{16+48}=8\\)"
                 },
                 {
-                  "explain": "It is in the second quadrant.",
-                  "work": "\\(\\arg=\\dfrac{2\\pi}{3}\\)"
+                  "explain": "Find the argument of this number in the plane.",
+                  "work": "\\(\\dfrac{2\\pi}{3}\\)"
                 },
                 {
-                  "explain": "Add all the turns, then take the cube root.",
-                  "work": "\\(z=2e^{i\\frac{2\\pi+6k\\pi}{9}}\\)"
+                  "explain": "Take the cube root and divide the argument.",
+                  "work": "\\(z=2e^{\\dfrac{2\\pi+6k\\pi}{9}i}\\)"
                 },
                 {
-                  "explain": "Put \\(k=0\\).",
-                  "work": "\\(2e^{\\frac{2\\pi}{9}i}\\)"
+                  "explain": "Use k equal to zero for first root.",
+                  "work": "\\(2e^{\\dfrac{2\\pi}{9}i}\\)"
                 },
                 {
-                  "explain": "Put \\(k=1\\).",
-                  "work": "\\(2e^{\\frac{8\\pi}{9}i}\\)"
+                  "explain": "Use k equal to one for second root.",
+                  "work": "\\(2e^{\\dfrac{8\\pi}{9}i}\\)"
                 },
                 {
-                  "explain": "Put \\(k=-1\\), which keeps the argument in range.",
-                  "work": "\\(2e^{-\\frac{4\\pi}{9}i}\\)"
+                  "explain": "Use k equal to negative one for third.",
+                  "work": "\\(2e^{-\\dfrac{4\\pi}{9}i}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -4515,20 +4515,24 @@
               "hint": "What is the sum of the roots?",
               "steps": [
                 {
-                  "explain": "The equation \\(z^3+4-4\\sqrt3i=0\\) has no \\(z^2\\) term.",
-                  "work": "\\(z_1+z_2+z_3=0\\)"
+                  "explain": "The sum of the cube roots is zero here.",
+                  "work": "\\(z_{1}+z_{2}+z_{3}=0\\)"
                 },
                 {
-                  "explain": "The real part of the sum must also be zero.",
+                  "explain": "Take the real part of each of the roots.",
                   "work": "\\(2\\cos\\dfrac{2\\pi}{9}+2\\cos\\dfrac{8\\pi}{9}+2\\cos\\left(-\\dfrac{4\\pi}{9}\\right)=0\\)"
                 },
                 {
-                  "explain": "Cosine is even.",
+                  "explain": "Cosine is an even function so sign drops.",
                   "work": "\\(\\cos\\left(-\\dfrac{4\\pi}{9}\\right)=\\cos\\dfrac{4\\pi}{9}\\)"
                 },
                 {
-                  "explain": "Divide by 2.",
-                  "work": "\\(\\cos\\dfrac{2\\pi}{9}+\\cos\\dfrac{4\\pi}{9}+\\cos\\dfrac{8\\pi}{9}=0\\ \\blacksquare\\)"
+                  "explain": "Divide every term by two to simplify it.",
+                  "work": "\\(\\cos\\dfrac{2\\pi}{9}+\\cos\\dfrac{4\\pi}{9}+\\cos\\dfrac{8\\pi}{9}=0\\)"
+                },
+                {
+                  "explain": "This is exactly the required result to show.",
+                  "work": "\\(\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
