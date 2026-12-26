@@ -12425,7 +12425,7 @@
             "\\(\\ddot{x}=1+x\\)"
           ],
           "answer": 0,
-          "hint": "Use \\(\\ddot{x}=\\dfrac{d}{dx}\\left(\\tfrac{1}{2}v^{2}\\right)\\). Differentiate HALF of \\(v^{2}\\) with respect to \\(x\\).",
+          "hint": "Use \\(\\ddot{x}=\\dfrac{d}{dx}\\left(\\dfrac{1}{2}v^{2}\\right)\\). Differentiate HALF of \\(v^{2}\\) with respect to \\(x\\).",
           "steps": [
             {
               "explain": "Acceleration is the derivative of half v squared with respect to x.",
