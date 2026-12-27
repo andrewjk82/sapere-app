@@ -4759,15 +4759,15 @@
               "work": "\\(\\underset{\\sim}{c}-\\underset{\\sim}{b}=\\dfrac{1}{2}(\\underset{\\sim}{b}-\\underset{\\sim}{a})\\)"
             },
             {
-              "explain": "Add \\(\\underset{\\sim}{b}\\) to both sides.",
+              "explain": "Add \\(\\underset{\\sim}{b}\\) to both sides to isolate \\(\\underset{\\sim}{c}\\).",
               "work": "\\(\\underset{\\sim}{c}=\\underset{\\sim}{b}+\\dfrac{1}{2}\\underset{\\sim}{b}-\\dfrac{1}{2}\\underset{\\sim}{a}\\)"
             },
             {
-              "explain": "Collect the \\(\\underset{\\sim}{b}\\) terms.",
+              "explain": "Collect the terms in \\(\\underset{\\sim}{b}\\) together.",
               "work": "\\(\\underset{\\sim}{c}=\\dfrac{3}{2}\\underset{\\sim}{b}-\\dfrac{1}{2}\\underset{\\sim}{a}\\)"
             },
             {
-              "explain": "Take out the factor \\(\\dfrac{1}{2}\\).",
+              "explain": "Take out the common factor of one half from the expression.",
               "work": "\\(\\underset{\\sim}{c}=\\dfrac{1}{2}(3\\underset{\\sim}{b}-\\underset{\\sim}{a})\\)"
             },
             {
@@ -11058,7 +11058,7 @@
                   "work": "\\(-1+\\lambda=-2,\\quad0-\\mu=-2\\ \\checkmark\\)"
                 },
                 {
-                  "explain": "Put \\(\\lambda=-1\\) into \\(L_1\\).",
+                  "explain": "Substitute \\(\\lambda=-1\\) into the line \\(L_1\\) to find the point.",
                   "work": "\\((3-2,\\ 2+1,\\ -1-1)=(1,3,-2)\\)"
                 },
                 {
@@ -11066,7 +11066,7 @@
                   "work": "\\((2,-1,1)\\cdot(1,1,-1)=2(1)+(-1)(1)+1(-1)\\)"
                 },
                 {
-                  "explain": "Evaluate.",
+                  "explain": "Evaluate the expression, and it equals zero as required.",
                   "work": "\\(2-1-1=0\\quad\\blacksquare\\)"
                 }
               ],
@@ -11100,11 +11100,11 @@
                   "work": "\\(\\begin{bmatrix}x\\cr y\\cr z\\end{bmatrix}=\\begin{bmatrix}1\\cr 3\\cr -2\\end{bmatrix}+a\\begin{bmatrix}2\\cr -1\\cr 1\\end{bmatrix}+b\\begin{bmatrix}1\\cr 1\\cr -1\\end{bmatrix}\\quad\\blacksquare\\)"
                 },
                 {
-                  "explain": "Read off the \\(y\\) component.",
+                  "explain": "Read off the \\(y\\)-component from the general point.",
                   "work": "\\(y=3-a+b\\)"
                 },
                 {
-                  "explain": "Read off the \\(z\\) component.",
+                  "explain": "Read off the \\(z\\)-component in the same way.",
                   "work": "\\(z=-2+a-b\\)"
                 },
                 {
@@ -11112,7 +11112,7 @@
                   "work": "\\(y+z=(3-2)+(-a+a)+(b-b)\\)"
                 },
                 {
-                  "explain": "Simplify to the Cartesian equation.",
+                  "explain": "Add the two components to get the Cartesian equation.",
                   "work": "\\(y+z=1\\quad\\blacksquare\\)"
                 }
               ],
@@ -11154,7 +11154,7 @@
                   "work": "\\(d=\\dfrac{|0+0+0-1|}{\\sqrt{0^2+1^2+1^2}}\\)"
                 },
                 {
-                  "explain": "Simplify.",
+                  "explain": "Simplify this expression to give the shortest distance.",
                   "work": "\\(d=\\dfrac{1}{\\sqrt2}\\)"
                 },
                 {
@@ -17717,7 +17717,7 @@
               "work": "\\((x-2)^2+y^2+(z+5)^2=9\\)"
             },
             {
-              "explain": "Compare with \\((x-a)^2+(y-b)^2+(z-c)^2=r^2\\).",
+              "explain": "Compare with the standard equation of a sphere to read the centre.",
               "work": "\\(\\text{centre }(2,0,-5),\\quad r=\\sqrt9=3\\)"
             },
             {
@@ -17774,11 +17774,11 @@
                   "work": "\\((\\lambda-1)^2+(\\lambda+1)^2+(2\\lambda+3)^2=29\\)"
                 },
                 {
-                  "explain": "Expand each square.",
+                  "explain": "Expand each square so the terms can be collected.",
                   "work": "\\((\\lambda^2-2\\lambda+1)+(\\lambda^2+2\\lambda+1)+(4\\lambda^2+12\\lambda+9)=29\\)"
                 },
                 {
-                  "explain": "Collect like terms.",
+                  "explain": "Collect the like terms on the left-hand side.",
                   "work": "\\(6\\lambda^2+12\\lambda+11=29\\)"
                 },
                 {
@@ -17786,7 +17786,7 @@
                   "work": "\\(\\lambda^2+2\\lambda-3=0\\)"
                 },
                 {
-                  "explain": "Factorise and solve.",
+                  "explain": "Factorise the quadratic and solve each factor for \\(\\lambda\\).",
                   "work": "\\((\\lambda+3)(\\lambda-1)=0\\ \\Rightarrow\\ \\lambda=1\\ \\text{or}\\ -3\\)"
                 },
                 {
@@ -17853,7 +17853,7 @@
                   "work": "\\(\\overrightarrow{CR}=\\pm\\dfrac{\\sqrt{29}}{\\sqrt5}(-2,0,1)\\)"
                 },
                 {
-                  "explain": "Add the position of \\(C=(2,-1,0)\\).",
+                  "explain": "Add the position of \\(C\\) to the vector to get \\(R\\).",
                   "work": "\\(R=\\left(2\\mp2\\sqrt{\\dfrac{29}{5}},\\ -1,\\ \\pm\\sqrt{\\dfrac{29}{5}}\\right)\\)"
                 }
               ],
@@ -26149,7 +26149,7 @@
               "work": "\\(\\cos\\beta=\\dfrac{-3}{\\sqrt{43}}\\approx-0.4575\\)"
             },
             {
-              "explain": "For \\(z\\):",
+              "explain": "For the \\(z\\)-axis, divide the \\(z\\)-component by the length.",
               "work": "\\(\\cos\\gamma=\\dfrac{3}{\\sqrt{43}}\\approx0.4575\\)"
             },
             {
@@ -26200,7 +26200,7 @@
               "work": "\\(|\\underset{\\sim}{a}+\\underset{\\sim}{b}|^2=(|\\underset{\\sim}{a}|+|\\underset{\\sim}{b}|)^2\\)"
             },
             {
-              "explain": "Expand the left with \\(|\\underset{\\sim}{v}|^2=\\underset{\\sim}{v}\\cdot\\underset{\\sim}{v}\\).",
+              "explain": "Expand the left side using \\(|\\underset{\\sim}{v}|^2=\\underset{\\sim}{v}\\cdot\\underset{\\sim}{v}\\).",
               "work": "\\(|\\underset{\\sim}{a}|^2+2\\,\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}+|\\underset{\\sim}{b}|^2\\)"
             },
             {

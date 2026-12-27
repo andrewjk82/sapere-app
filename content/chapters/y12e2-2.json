@@ -4488,11 +4488,11 @@
               "work": "\\(Q\\Rightarrow P\\)"
             },
             {
-              "explain": "Write the new \"if\" part.",
+              "explain": "Write the new \"if\" part by negating the old conclusion.",
               "work": "\\(\\text{If anyone has isolated for 7 days,}\\)"
             },
             {
-              "explain": "Add the new \"then\" part.",
+              "explain": "Then write the new \"then\" part by negating the old condition.",
               "work": "\\(\\text{then they are tested positive for COVID 19.}\\)"
             },
             {
@@ -4539,7 +4539,7 @@
               "work": "\\(\\neg(p\\wedge q)=\\neg p\\vee\\neg q\\)"
             },
             {
-              "explain": "Negate the first condition.",
+              "explain": "Negate the first condition, which turns \"equals\" into \"not equals\".",
               "work": "\\(\\neg(\\ln x=1):\\ \\ln x\\ne1\\)"
             },
             {
@@ -4547,7 +4547,7 @@
               "work": "\\(\\neg(x>2):\\ x\\le2\\)"
             },
             {
-              "explain": "Put the pieces together.",
+              "explain": "Combine the negations to write the full negated statement.",
               "work": "\\(\\forall x\\in R,\\ \\ln x\\ne1\\ \\text{or}\\ x\\le2\\)"
             },
             {
@@ -20413,7 +20413,7 @@
                   "work": "\\((x-y)^2\\ge0\\)"
                 },
                 {
-                  "explain": "Expand the square.",
+                  "explain": "Expand the square, which is never negative for real numbers.",
                   "work": "\\(x^2-2xy+y^2\\ge0\\)"
                 },
                 {
@@ -20463,11 +20463,11 @@
                   "work": "\\(\\dfrac{b^4+c^4}{2}\\ge b^2c^2\\)"
                 },
                 {
-                  "explain": "And with \\(x=a^2\\), \\(y=c^2\\).",
+                  "explain": "Apply the same result with \\(x=a^2\\) and \\(y=c^2\\).",
                   "work": "\\(\\dfrac{a^4+c^4}{2}\\ge a^2c^2\\)"
                 },
                 {
-                  "explain": "Add the three inequalities.",
+                  "explain": "Add the three inequalities together, side by side.",
                   "work": "\\(\\dfrac{2a^4+2b^4+2c^4}{2}\\ge a^2b^2+b^2c^2+a^2c^2\\)"
                 },
                 {
@@ -20521,7 +20521,7 @@
                   "work": "\\(2(a^2b^2+a^2c^2+b^2c^2)\\ge2(a^2bc+b^2ac+c^2ab)\\)"
                 },
                 {
-                  "explain": "Divide both sides by 2.",
+                  "explain": "Dividing both sides by 2 gives the inequality we want.",
                   "work": "\\(a^2b^2+a^2c^2+b^2c^2\\ge a^2bc+b^2ac+c^2ab\\quad\\blacksquare\\)"
                 }
               ],
@@ -20559,15 +20559,15 @@
                   "work": "\\(a^2bc+b^2ac+c^2ab=abc(a+b+c)\\)"
                 },
                 {
-                  "explain": "We are told \\(a+b+c=d\\).",
+                  "explain": "We are told that \\(a+b+c=d\\), so substitute it.",
                   "work": "\\(abc(a+b+c)=abcd\\)"
                 },
                 {
-                  "explain": "Therefore the required result follows.",
+                  "explain": "Therefore the required result follows from the previous two lines.",
                   "work": "\\(a^4+b^4+c^4\\ge abcd\\quad\\blacksquare\\)"
                 },
                 {
-                  "explain": "Check with \\(a=b=c=1\\), so \\(d=3\\).",
+                  "explain": "Test the result with \\(a=b=c=1\\), so that \\(d=3\\).",
                   "work": "\\(3\\ge1\\times1\\times1\\times3\\ \\checkmark\\)"
                 }
               ],
@@ -27223,11 +27223,11 @@
               "work": "\\(3+6k=(2k+3)+4k\\)"
             },
             {
-              "explain": "\\(k>1\\), so \\(4k\\) is positive.",
+              "explain": "Since \\(k>1\\), the value \\(4k\\) is positive, which gives this.",
               "work": "\\(3+6k>2k+3=1+2(k+1)\\)"
             },
             {
-              "explain": "Combine the two inequalities.",
+              "explain": "Combine the two inequalities to reach the next case.",
               "work": "\\(3^{k+1}>1+2(k+1)\\)"
             },
             {
@@ -31211,11 +31211,11 @@
                   "work": "\\((x-2)^2\\ge0\\)"
                 },
                 {
-                  "explain": "Expand.",
+                  "explain": "Expand the square, which is never negative for real \\(x\\).",
                   "work": "\\(x^2-4x+4\\ge0\\)"
                 },
                 {
-                  "explain": "Add \\(4x\\) to both sides.",
+                  "explain": "Add \\(4x\\) to both sides of this inequality.",
                   "work": "\\(x^2+4\\ge4x\\)"
                 },
                 {
@@ -31223,7 +31223,7 @@
                   "work": "\\(\\dfrac{x^2+4}{4(x^2+4)}\\ge\\dfrac{4x}{4(x^2+4)}\\)"
                 },
                 {
-                  "explain": "Cancel on both sides.",
+                  "explain": "Cancel the common factor from both sides to finish.",
                   "work": "\\(\\dfrac{1}{4}\\ge\\dfrac{x}{x^2+4}\\quad\\blacksquare\\)"
                 }
               ],
@@ -31261,7 +31261,7 @@
                   "work": "\\(\\dfrac{1}{2}\\left[\\ln(x^2+4)\\right]_0^\\alpha\\le\\left[\\dfrac{x}{4}\\right]_0^\\alpha\\)"
                 },
                 {
-                  "explain": "Substitute the limits.",
+                  "explain": "Substitute the limits of integration into both sides of the inequality.",
                   "work": "\\(\\dfrac{1}{2}\\ln(\\alpha^2+4)-\\dfrac{1}{2}\\ln4\\le\\dfrac{\\alpha}{4}\\)"
                 },
                 {

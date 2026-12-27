@@ -17586,7 +17586,7 @@
               "work": "\\(\\dfrac{64}{-4}=-16+0i\\)"
             },
             {
-              "explain": "Check the bottom without trigonometry.",
+              "explain": "Check the denominator by squaring twice, without using trigonometry.",
               "work": "\\((1+i)^2=2i,\\quad(2i)^2=-4\\ \\checkmark\\)"
             },
             {
@@ -17694,7 +17694,7 @@
                   "work": "\\(\\arg z_1=\\pi-\\dfrac{\\pi}{4}=\\dfrac{3\\pi}{4}\\)"
                 },
                 {
-                  "explain": "Find the modulus of \\(z_2\\).",
+                  "explain": "Find the modulus of \\(z_2\\) using its real and imaginary parts.",
                   "work": "\\(|z_2|=\\sqrt{(\\sqrt3)^2+1^2}=\\sqrt{3+1}=2\\)"
                 },
                 {
@@ -17794,7 +17794,7 @@
                   "work": "\\(\\arg\\dfrac{z_1}{z_2}=\\arg z_1-\\arg z_2=\\dfrac{3\\pi}{4}-\\dfrac{\\pi}{6}\\)"
                 },
                 {
-                  "explain": "Use the common denominator 12.",
+                  "explain": "Write both angles over the common denominator 12 and subtract.",
                   "work": "\\(=\\dfrac{9\\pi}{12}-\\dfrac{2\\pi}{12}=\\dfrac{7\\pi}{12}\\)"
                 },
                 {
@@ -17879,7 +17879,7 @@
               "work": "\\(1+\\omega=-\\omega^2\\)"
             },
             {
-              "explain": "Substitute into the second bracket.",
+              "explain": "Put this into the second bracket, using \\(1+\\omega=-\\omega^2\\).",
               "work": "\\(1+\\omega-8\\omega^2=-\\omega^2-8\\omega^2=-9\\omega^2\\)"
             },
             {
@@ -17887,7 +17887,7 @@
               "work": "\\((-4\\omega)(-9\\omega^2)=36\\omega^3\\)"
             },
             {
-              "explain": "Use \\(\\omega^3=1\\).",
+              "explain": "Now use \\(\\omega^3=1\\) to reduce the power to a number.",
               "work": "\\(36\\omega^3=36\\)"
             },
             {
@@ -25937,19 +25937,19 @@
                   }
                 },
                 {
-                  "explain": "Substitute into the subtraction.",
+                  "explain": "Substitute the two complex numbers into the subtraction \\(B-A\\).",
                   "work": "\\(\\overrightarrow{AB}=(-2+4i)-(-6+2i)\\)"
                 },
                 {
-                  "explain": "Subtract the real parts.",
+                  "explain": "Subtract the real parts of the two numbers first.",
                   "work": "\\(-2-(-6)=4\\)"
                 },
                 {
-                  "explain": "Subtract the imaginary parts.",
+                  "explain": "Now subtract the imaginary parts in the same way.",
                   "work": "\\(4-2=2\\)"
                 },
                 {
-                  "explain": "Combine the two parts.",
+                  "explain": "Putting the two parts together proves the required result.",
                   "work": "\\(\\overrightarrow{AB}=4+2i\\quad\\blacksquare\\)"
                 }
               ],
@@ -26002,7 +26002,7 @@
                   "work": "\\(C=(-6+2i)+(4\\sqrt3+2)+(2\\sqrt3-4)i\\)"
                 },
                 {
-                  "explain": "Simplify.",
+                  "explain": "Simplify the result to find the complex number for \\(C\\).",
                   "work": "\\(C=(4\\sqrt3-4)+(2\\sqrt3-2)i\\)"
                 },
                 {
@@ -26048,7 +26048,7 @@
                   }
                 },
                 {
-                  "explain": "Evaluate the rotation factor.",
+                  "explain": "Work out the exact value of each rotation factor.",
                   "work": "\\(\\mathrm{cis}(\\pm60^\\circ)=\\dfrac{1}{2}\\pm\\dfrac{\\sqrt3}{2}i\\)"
                 },
                 {
@@ -26056,11 +26056,11 @@
                   "work": "\\((4+2i)\\left(\\dfrac{1}{2}\\pm\\dfrac{\\sqrt3}{2}i\\right)=2\\pm2\\sqrt3i+i\\pm\\sqrt3i^2\\)"
                 },
                 {
-                  "explain": "Use \\(i^2=-1\\) and group.",
+                  "explain": "Expand using \\(i^2=-1\\) and group the real and imaginary parts.",
                   "work": "\\(\\overrightarrow{AD}=(2\\mp\\sqrt3)+(1\\pm2\\sqrt3)i\\)"
                 },
                 {
-                  "explain": "Add \\(A=-6+2i\\) to reach \\(D\\).",
+                  "explain": "Add the position of \\(A\\) to the vector to reach \\(D\\).",
                   "work": "\\(D=(-4\\mp\\sqrt3)+(3\\pm2\\sqrt3)i\\)"
                 },
                 {
@@ -33974,7 +33974,7 @@
               }
             },
             {
-              "explain": "Read off the shape.",
+              "explain": "Read the shape from the equation, remembering to exclude the origin.",
               "work": "\\(\\text{circle, centre }(1,0),\\ r=1,\\ \\text{excluding }O\\)"
             },
             {

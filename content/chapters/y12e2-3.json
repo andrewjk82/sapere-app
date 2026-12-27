@@ -4628,7 +4628,7 @@
               "work": "\\(P(z)=z^3+6z-4\\sqrt2i,\\quad P'(z)=3z^2+6\\)"
             },
             {
-              "explain": "Solve \\(P'(\\alpha)=0\\).",
+              "explain": "Solve \\(P'(\\alpha)=0\\) to find the possible double roots.",
               "work": "\\(3\\alpha^2+6=0\\ \\Rightarrow\\ \\alpha^2=-2\\ \\Rightarrow\\ \\alpha=\\pm\\sqrt2i\\)"
             },
             {
@@ -4644,7 +4644,7 @@
               "work": "\\(2\\alpha+\\beta=0\\)"
             },
             {
-              "explain": "Solve for \\(\\beta\\).",
+              "explain": "Now use the sum of roots to solve for \\(\\beta\\).",
               "work": "\\(\\beta=-2\\sqrt2i\\)"
             },
             {
@@ -4695,7 +4695,7 @@
               "work": "\\(x^2+\\dfrac{1}{x^2}=u^2-2\\)"
             },
             {
-              "explain": "Substitute into the bracket: \\(3(u^2-2)-11u+14\\).",
+              "explain": "Substitute \\(u^2-2\\) into the bracket and simplify the expression.",
               "work": "\\(P(x)=x^2\\left(3u^2-11u+8\\right)\\quad\\blacksquare\\)"
             },
             {
@@ -13633,7 +13633,7 @@
                   "work": "\\(=c^5+5ic^4s-10c^3s^2-10ic^2s^3+5cs^4+is^5\\)"
                 },
                 {
-                  "explain": "Equate the real parts.",
+                  "explain": "Equate the real parts of both sides of the expansion.",
                   "work": "\\(\\cos5\\theta=c^5-10c^3s^2+5cs^4\\)"
                 },
                 {
@@ -13641,11 +13641,11 @@
                   "work": "\\(=c^5-10c^3(1-c^2)+5c(1-c^2)^2\\)"
                 },
                 {
-                  "explain": "Expand both brackets.",
+                  "explain": "Expand both brackets using \\(s^2=1-c^2\\) and simplify.",
                   "work": "\\(=c^5-10c^3+10c^5+5c-10c^3+5c^5\\)"
                 },
                 {
-                  "explain": "Collect like terms.",
+                  "explain": "Collect the like terms in \\(\\cos\\theta\\) to finish.",
                   "work": "\\(\\cos5\\theta=16\\cos^5\\theta-20\\cos^3\\theta+5\\cos\\theta\\quad\\blacksquare\\)"
                 }
               ],
@@ -13679,7 +13679,7 @@
                   "work": "\\(5\\theta=\\pi,3\\pi,5\\pi,7\\pi,9\\pi\\)"
                 },
                 {
-                  "explain": "Divide each by 5.",
+                  "explain": "Divide each angle by 5 to solve for \\(\\theta\\).",
                   "work": "\\(\\theta=\\dfrac{\\pi}{5},\\dfrac{3\\pi}{5},\\pi,\\dfrac{7\\pi}{5},\\dfrac{9\\pi}{5}\\)"
                 },
                 {
@@ -13703,7 +13703,7 @@
                   "work": "\\(\\cos\\dfrac{\\pi}{5}\\cos\\dfrac{3\\pi}{5}=\\dfrac{-1}{4}=-\\dfrac{1}{4}\\)"
                 },
                 {
-                  "explain": "Check with decimals.",
+                  "explain": "Check the results numerically using their decimal values.",
                   "work": "\\(0.809+(-0.309)=0.5,\\quad0.809\\times(-0.309)=-0.25\\ \\checkmark\\)"
                 }
               ],
@@ -13762,11 +13762,11 @@
                   "work": "\\(z^n-\\dfrac{1}{z^n}=(\\cos n\\theta+i\\sin n\\theta)-(\\cos n\\theta-i\\sin n\\theta)\\)"
                 },
                 {
-                  "explain": "The cosines cancel.",
+                  "explain": "The cosine terms cancel when the two expressions are subtracted.",
                   "work": "\\(=i\\sin n\\theta+i\\sin n\\theta\\)"
                 },
                 {
-                  "explain": "Add the two sine terms.",
+                  "explain": "Add the two sine terms to obtain the required result.",
                   "work": "\\(z^n-\\dfrac{1}{z^n}=2i\\sin n\\theta\\quad\\blacksquare\\)"
                 }
               ],
@@ -13812,11 +13812,11 @@
                   "work": "\\(\\left(z-\\dfrac{1}{z}\\right)^5=(2i\\sin\\theta)^5=32i^5\\sin^5\\theta=32i\\sin^5\\theta\\)"
                 },
                 {
-                  "explain": "Set the two sides equal.",
+                  "explain": "Set the two expressions for \\(\\left(z-\\dfrac1z\\right)^5\\) equal to each other.",
                   "work": "\\(32i\\sin^5\\theta=2i(\\sin5\\theta-5\\sin3\\theta+10\\sin\\theta)\\)"
                 },
                 {
-                  "explain": "Divide both sides by \\(32i\\).",
+                  "explain": "Divide both sides by \\(32i\\) to make \\(\\sin^5\\theta\\) the subject.",
                   "work": "\\(\\sin^5\\theta=\\dfrac{1}{16}(\\sin5\\theta-5\\sin3\\theta+10\\sin\\theta)\\quad\\blacksquare\\)"
                 }
               ],
@@ -13858,7 +13858,7 @@
                   "work": "\\(\\int-5\\sin3\\theta\\,d\\theta=-5\\times\\left(-\\dfrac{\\cos3\\theta}{3}\\right)=\\dfrac{5\\cos3\\theta}{3}\\)"
                 },
                 {
-                  "explain": "The third term.",
+                  "explain": "Integrate the third term, remembering the sign for sine.",
                   "work": "\\(\\int10\\sin\\theta\\,d\\theta=-10\\cos\\theta\\)"
                 },
                 {
