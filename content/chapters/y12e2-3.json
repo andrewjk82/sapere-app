@@ -15391,12 +15391,12 @@
           "difficulty": "medium",
           "timeLimit": 60,
           "stem": "Given \\(P_n=2n\\sin(\\dfrac{\\pi}{n})\\) and \\(\\lim_{x\\to 0}\\dfrac{\\sin x}{x}=1\\), find \\(\\lim_{n\\to \\infty}P_n\\).",
-          "hint": "Rewrite the perimeter as \\(2\\pi\\,\\dfrac{\\sin(\\dfrac{\\pi}{n})}{\\pi/n}\\).",
+          "hint": "Rewrite the perimeter as \\(2\\pi\\,\\left(\\sin\\dfrac{\\pi}{n}\\div\\dfrac{\\pi}{n}\\right)\\).",
           "solution": "\\(2\\pi\\)",
           "steps": [
             {
               "explain": "Rewrite the perimeter so it contains the standard limit.",
-              "work": "\\(P_n=2\\pi\\times\\dfrac{\\sin(\\dfrac{\\pi}{n})}{\\pi/n}\\)"
+              "work": "\\(P_n=2\\pi\\times\\sin\\left(\\dfrac{\\pi}{n}\\right)\\div\\dfrac{\\pi}{n}\\)"
             },
             {
               "explain": "As \\(n\\) increases, the angle tends to zero.",
@@ -15404,7 +15404,7 @@
             },
             {
               "explain": "So the fraction tends to 1.",
-              "work": "\\(\\dfrac{\\sin(\\dfrac{\\pi}{n})}{\\pi/n}\\to1\\)"
+              "work": "\\(\\sin\\left(\\dfrac{\\pi}{n}\\right)\\div\\dfrac{\\pi}{n}\\to1\\)"
             },
             {
               "explain": "Therefore the perimeter tends to the circumference of the circle.",
