@@ -5996,24 +5996,24 @@
               "hint": "Look at the coefficients.",
               "steps": [
                 {
-                  "explain": "Coefficients are real so zeroes pair up.",
-                  "work": "\\(\\text{conjugate pairs}\\)"
+                  "explain": "All coefficients of \\(P\\) are real.",
+                  "work": "\\(P(z)\\in R[z]\\)"
                 },
                 {
-                  "explain": "One given zero is two i here.",
-                  "work": "\\(\\overline{2i}=-2i\\)"
+                  "explain": "So non-real zeroes come in conjugate pairs.",
+                  "work": "\\(a+bi\\ \\Rightarrow\\ a-bi\\)"
                 },
                 {
-                  "explain": "The other given zero is three minus i.",
-                  "work": "\\(\\overline{3-i}=3+i\\)"
+                  "explain": "Take the conjugate of \\(2i\\).",
+                  "work": "\\(-2i\\)"
                 },
                 {
-                  "explain": "These give the other two zeroes required.",
+                  "explain": "Take the conjugate of \\(3-i\\).",
+                  "work": "\\(3+i\\)"
+                },
+                {
+                  "explain": "A quartic has four zeroes, so these are all.",
                   "work": "\\(-2i,\\ 3+i\\)"
-                },
-                {
-                  "explain": "A quartic has exactly four zeroes in total.",
-                  "work": "\\(2i,-2i,3-i,3+i\\)"
                 }
               ],
               "keyPoints": [
@@ -6042,24 +6042,24 @@
               "hint": "Pair each zero with its conjugate.",
               "steps": [
                 {
-                  "explain": "Multiply the factors from the first pair.",
-                  "work": "\\((z-2i)(z+2i)=z^{2}+4\\)"
+                  "explain": "Multiply the factors of the first conjugate pair.",
+                  "work": "\\((z-2i)(z+2i)=z^2+4\\)"
                 },
                 {
-                  "explain": "Multiply the factors from the second pair.",
-                  "work": "\\((z-3+i)(z-3-i)=z^{2}-6z+10\\)"
+                  "explain": "Multiply the second pair.",
+                  "work": "\\((z-3+i)(z-3-i)=(z-3)^2+1\\)"
                 },
                 {
-                  "explain": "Write P as the product of quadratics.",
-                  "work": "\\((z^{2}+4)(z^{2}-6z+10)\\)"
+                  "explain": "Expand.",
+                  "work": "\\(z^2-6z+10\\)"
                 },
                 {
-                  "explain": "Check the constant term of the product.",
-                  "work": "\\(4\\times10=40\\)"
+                  "explain": "Write the product.",
+                  "work": "\\(P(z)=(z^2+4)(z^2-6z+10)\\)"
                 },
                 {
-                  "explain": "The leading coefficient also matches the original.",
-                  "work": "\\(z^{4}\\)"
+                  "explain": "Check the constant term.",
+                  "work": "\\(4\\times10=40\\ \\checkmark\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -15078,24 +15078,24 @@
               "hint": "Expand and take real parts.",
               "steps": [
                 {
-                  "explain": "Expand the cube using the binomial theorem.",
-                  "work": "\\(c^{3}+3ic^{2}s-3cs^{2}-is^{3}\\)"
+                  "explain": "Write \\(c=\\cos\\theta\\), \\(s=\\sin\\theta\\) and expand with 1, 3, 3, 1.",
+                  "work": "\\((c+is)^3=c^3+3c^2(is)+3c(is)^2+(is)^3\\)"
                 },
                 {
-                  "explain": "De Moivre gives the left side here.",
+                  "explain": "Simplify the powers of \\(i\\).",
+                  "work": "\\(c^3+3ic^2s-3cs^2-is^3\\)"
+                },
+                {
+                  "explain": "By de Moivre the left side is this.",
                   "work": "\\(\\cos3\\theta+i\\sin3\\theta\\)"
                 },
                 {
-                  "explain": "Here c means cosine and s sine.",
-                  "work": "\\(c=\\cos\\theta,\\ s=\\sin\\theta\\)"
+                  "explain": "Equate the real parts.",
+                  "work": "\\(\\cos3\\theta=c^3-3cs^2\\)"
                 },
                 {
-                  "explain": "Equate the real parts of both sides.",
-                  "work": "\\(\\cos3\\theta=c^{3}-3cs^{2}\\)"
-                },
-                {
-                  "explain": "This is the required identity to show.",
-                  "work": "\\(\\cos^{3}\\theta-3\\cos\\theta\\sin^{2}\\theta\\quad\\blacksquare\\)"
+                  "explain": "Write it in full.",
+                  "work": "\\(\\cos3\\theta=\\cos^3\\theta-3\\cos\\theta\\sin^2\\theta\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -15124,24 +15124,24 @@
               "hint": "Divide sine by cosine.",
               "steps": [
                 {
-                  "explain": "Equate the imaginary parts of the expansion.",
-                  "work": "\\(\\sin3\\theta=3c^{2}s-s^{3}\\)"
+                  "explain": "Equate the imaginary parts from the same expansion.",
+                  "work": "\\(\\sin3\\theta=3c^2s-s^3\\)"
                 },
                 {
-                  "explain": "Divide sine by cosine to get tangent.",
-                  "work": "\\(\\tan3\\theta=\\dfrac{3c^{2}s-s^{3}}{c^{3}-3cs^{2}}\\)"
+                  "explain": "Divide by the cosine expression.",
+                  "work": "\\(\\tan3\\theta=\\dfrac{3c^2s-s^3}{c^3-3cs^2}\\)"
                 },
                 {
-                  "explain": "Divide top and bottom by cosine cubed.",
-                  "work": "\\(\\dfrac{3t-t^{3}}{1-3t^{2}}\\)"
+                  "explain": "Divide top and bottom by \\(c^3\\).",
+                  "work": "\\(\\dfrac{3\\dfrac sc-\\dfrac{s^3}{c^3}}{1-3\\dfrac{s^2}{c^2}}\\)"
                 },
                 {
-                  "explain": "Here t stands for tangent of theta.",
-                  "work": "\\(t=\\tan\\theta\\)"
+                  "explain": "Use \\(\\tan\\theta=\\dfrac{s}{c}\\).",
+                  "work": "\\(\\tan3\\theta=\\dfrac{3\\tan\\theta-\\tan^3\\theta}{1-3\\tan^2\\theta}\\)"
                 },
                 {
-                  "explain": "State the final expression in tangent.",
-                  "work": "\\(\\dfrac{3\\tan\\theta-\\tan^{3}\\theta}{1-3\\tan^{2}\\theta}\\)"
+                  "explain": "Check with \\(\\theta=0\\).",
+                  "work": "\\(0=0\\ \\checkmark\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -15179,24 +15179,28 @@
               "hint": "Set tan 3θ equal to one.",
               "steps": [
                 {
-                  "explain": "Set tan three theta equal to one.",
-                  "work": "\\(\\dfrac{3x-x^{3}}{1-3x^{2}}=1\\)"
+                  "explain": "From part (ii), put \\(\\tan3\\theta=1\\) with \\(x=\\tan\\theta\\).",
+                  "work": "\\(\\dfrac{3x-x^3}{1-3x^2}=1\\)"
                 },
                 {
-                  "explain": "Multiply out to form a cubic equation.",
-                  "work": "\\(3x-x^{3}=1-3x^{2}\\)"
+                  "explain": "Cross-multiply.",
+                  "work": "\\(3x-x^3=1-3x^2\\)"
                 },
                 {
-                  "explain": "Rearrange all terms to one side.",
-                  "work": "\\(x^{3}-3x^{2}-3x+1=0\\)"
+                  "explain": "Move everything to one side. This is the given cubic.",
+                  "work": "\\(x^3-3x^2-3x+1=0\\)"
                 },
                 {
-                  "explain": "Solve three theta for the possible angles.",
+                  "explain": "So its roots are \\(\\tan\\theta\\) where \\(\\tan3\\theta=1\\).",
                   "work": "\\(3\\theta=\\dfrac{\\pi}{4},\\ \\dfrac{5\\pi}{4},\\ \\dfrac{9\\pi}{4}\\)"
                 },
                 {
-                  "explain": "Divide each angle by three for theta.",
+                  "explain": "Divide by 3. The first value shows \\(\\tan\\dfrac{\\pi}{12}\\) is a root.",
                   "work": "\\(\\theta=\\dfrac{\\pi}{12},\\ \\dfrac{5\\pi}{12},\\ \\dfrac{3\\pi}{4}\\)"
+                },
+                {
+                  "explain": "The other two values are these.",
+                  "work": "\\(\\theta=\\dfrac{5\\pi}{12},\\ \\dfrac{3\\pi}{4}\\)"
                 }
               ],
               "keyPoints": [
@@ -15225,24 +15229,24 @@
               "hint": "Sum of roots.",
               "steps": [
                 {
-                  "explain": "The sum of roots of cubic is three.",
+                  "explain": "The sum of the roots of \\(x^3-3x^2-3x+1\\) is \\(-\\dfrac{b}{a}\\).",
+                  "work": "\\(-\\dfrac{-3}{1}=3\\)"
+                },
+                {
+                  "explain": "The roots are the three tangents from part (iii).",
                   "work": "\\(\\tan\\dfrac{\\pi}{12}+\\tan\\dfrac{5\\pi}{12}+\\tan\\dfrac{3\\pi}{4}=3\\)"
                 },
                 {
-                  "explain": "The third tangent value is negative one.",
+                  "explain": "\\(\\dfrac{3\\pi}{4}\\) is in the second quadrant with reference angle \\(\\dfrac{\\pi}{4}\\).",
                   "work": "\\(\\tan\\dfrac{3\\pi}{4}=-1\\)"
                 },
                 {
-                  "explain": "Substitute this into the sum of roots.",
+                  "explain": "Substitute.",
                   "work": "\\(\\tan\\dfrac{\\pi}{12}+\\tan\\dfrac{5\\pi}{12}-1=3\\)"
                 },
                 {
-                  "explain": "Add one to both sides of equation.",
-                  "work": "\\(\\tan\\dfrac{\\pi}{12}+\\tan\\dfrac{5\\pi}{12}=4\\)"
-                },
-                {
-                  "explain": "This proves the required result stated.",
-                  "work": "\\(\\blacksquare\\)"
+                  "explain": "Add 1.",
+                  "work": "\\(\\tan\\dfrac{\\pi}{12}+\\tan\\dfrac{5\\pi}{12}=4\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [

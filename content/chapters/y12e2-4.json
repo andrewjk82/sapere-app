@@ -12643,24 +12643,24 @@
               "hint": "Put t equal to zero.",
               "steps": [
                 {
-                  "explain": "Substitute time zero into the first helicopter.",
-                  "work": "\\(P\\left(-2,\\ 5,\\ \\dfrac32\\right)\\)"
+                  "explain": "Midday is \\(t=0\\). Substitute into \\(P\\).",
+                  "work": "\\(P\\left(-2,\\ 5,\\ \\dfrac{3}{2}\\right)\\)"
                 },
                 {
-                  "explain": "The first coordinate is east so negative is west.",
+                  "explain": "The axes are east, north and up.",
+                  "work": "\\(x\\ \\text{east},\\ y\\ \\text{north},\\ z\\ \\text{up}\\)"
+                },
+                {
+                  "explain": "A negative \\(x\\) means west.",
                   "work": "\\(2\\ \\text{km west}\\)"
                 },
                 {
-                  "explain": "The second coordinate measures distance north here.",
+                  "explain": "\\(y\\) is positive.",
                   "work": "\\(5\\ \\text{km north}\\)"
                 },
                 {
-                  "explain": "The third coordinate is the altitude above ground.",
-                  "work": "\\(1.5\\ \\text{km up}\\)"
-                },
-                {
-                  "explain": "Combine these to describe the position.",
-                  "work": "\\(\\text{2 west, 5 north, 1.5 up}\\)"
+                  "explain": "The height is \\(z\\).",
+                  "work": "\\(1.5\\ \\text{km altitude}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -12698,24 +12698,24 @@
               "hint": "Take the coefficients of t.",
               "steps": [
                 {
-                  "explain": "Read the coefficients of t for P.",
-                  "work": "\\(\\left(3,\\ -1,\\ \\dfrac14\\right)\\)"
+                  "explain": "Each path is a starting point plus \\(t\\) times a direction.",
+                  "work": "\\(\\underset{\\sim}{r}=\\underset{\\sim}{a}+t\\,\\underset{\\sim}{d}\\)"
                 },
                 {
-                  "explain": "Read the coefficients of t for Q.",
-                  "work": "\\(\\left(1,\\ 2,\\ \\dfrac15\\right)\\)"
+                  "explain": "So the direction is made of the coefficients of \\(t\\). For \\(P\\).",
+                  "work": "\\(\\underset{\\sim}{d_P}=\\left(3,-1,\\dfrac{1}{4}\\right)\\)"
                 },
                 {
-                  "explain": "Read the coefficients of t for R.",
-                  "work": "\\(\\left(-2,\\ 1,\\ -\\dfrac12\\right)\\)"
+                  "explain": "For \\(Q\\).",
+                  "work": "\\(\\underset{\\sim}{d_Q}=\\left(1,2,\\dfrac{1}{5}\\right)\\)"
                 },
                 {
-                  "explain": "These are the direction vectors of paths.",
-                  "work": "\\(\\text{velocity vectors}\\)"
+                  "explain": "For \\(R\\).",
+                  "work": "\\(\\underset{\\sim}{d_R}=\\left(-2,1,-\\dfrac{1}{2}\\right)\\)"
                 },
                 {
-                  "explain": "State all three vectors together here.",
-                  "work": "\\(P,\\ Q,\\ R\\)"
+                  "explain": "These are the three direction vectors.",
+                  "work": "\\(\\underset{\\sim}{d_P},\\ \\underset{\\sim}{d_Q},\\ \\underset{\\sim}{d_R}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -12753,24 +12753,24 @@
               "hint": "Use a different parameter for each helicopter.",
               "steps": [
                 {
-                  "explain": "Use different times for the two helicopters.",
+                  "explain": "The times can differ, so use \\(\\lambda\\) for \\(P\\) and \\(\\mu\\) for \\(Q\\) and match the first two coordinates.",
                   "work": "\\(3\\lambda-2=\\mu-1,\\quad5-\\lambda=2\\mu-7\\)"
                 },
                 {
-                  "explain": "Solve these two equations simultaneously here.",
-                  "work": "\\(\\lambda=2,\\ \\mu=5\\)"
+                  "explain": "From the first, \\(\\mu=3\\lambda-1\\). Substitute into the second.",
+                  "work": "\\(5-\\lambda=6\\lambda-9\\ \\Rightarrow\\ \\lambda=2,\\ \\mu=5\\)"
                 },
                 {
-                  "explain": "Check the heights agree at these times.",
-                  "work": "\\(\\dfrac32+\\dfrac24=2=1+\\dfrac55\\)"
+                  "explain": "Check the heights agree.",
+                  "work": "\\(\\dfrac{3}{2}+\\dfrac{2}{4}=2=1+\\dfrac{5}{5}\\ \\checkmark\\)"
                 },
                 {
-                  "explain": "Substitute the time into the first helicopter.",
+                  "explain": "Substitute \\(\\lambda=2\\).",
                   "work": "\\(A(4,3,2)\\)"
                 },
                 {
-                  "explain": "State the times that each one passes.",
-                  "work": "\\(P:\\ 12{:}02,\\ Q:\\ 12{:}05\\)"
+                  "explain": "The values are minutes after midday.",
+                  "work": "\\(P\\ \\text{at 12:02 pm},\\quad Q\\ \\text{at 12:05 pm}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -12808,24 +12808,24 @@
               "hint": "Find the time R reaches A.",
               "steps": [
                 {
-                  "explain": "Set the first coordinate of R to four.",
-                  "work": "\\(8-2t=4,\\quad t=2\\)"
+                  "explain": "Find when \\(R\\) has \\(x=4\\).",
+                  "work": "\\(8-2t=4\\ \\Rightarrow\\ t=2\\)"
                 },
                 {
-                  "explain": "Check the second coordinate at this time.",
-                  "work": "\\(t+1=3\\)"
+                  "explain": "Check \\(y\\).",
+                  "work": "\\(t+1=3\\ \\checkmark\\)"
                 },
                 {
-                  "explain": "Check the third coordinate at this time.",
-                  "work": "\\(3-\\dfrac{t}{2}=2\\)"
+                  "explain": "Check \\(z\\).",
+                  "work": "\\(3-\\dfrac{t}{2}=2\\ \\checkmark\\)"
                 },
                 {
-                  "explain": "So R passes through point A also.",
-                  "work": "\\((4,3,2)\\)"
+                  "explain": "So \\(R\\) passes through \\(A\\) at 12:02 pm.",
+                  "work": "\\(R(2)=(4,3,2)=A\\)"
                 },
                 {
-                  "explain": "P is there at the same time too.",
-                  "work": "\\(t=2\\ \\text{collision}\\)"
+                  "explain": "\\(P\\) is also at \\(A\\) at that time, so these two would collide.",
+                  "work": "\\(R\\ \\text{meets}\\ P\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -28450,24 +28450,24 @@
           "hint": "Only the direction vectors matter.",
           "steps": [
             {
-              "explain": "Take the scalar product of the direction vectors.",
+              "explain": "The angle between lines is the angle between their direction vectors.",
+              "work": "\\((-1,-2,2)\\ \\text{and}\\ (-2,1,2)\\)"
+            },
+            {
+              "explain": "Dot product.",
               "work": "\\((-1)(-2)+(-2)(1)+(2)(2)=4\\)"
             },
             {
-              "explain": "Find the length of the first direction.",
-              "work": "\\(\\sqrt{1+4+4}=3\\)"
+              "explain": "Lengths.",
+              "work": "\\(\\sqrt{1+4+4}=3,\\quad\\sqrt{4+1+4}=3\\)"
             },
             {
-              "explain": "Find the length of the second direction.",
-              "work": "\\(\\sqrt{4+1+4}=3\\)"
+              "explain": "Use the angle formula.",
+              "work": "\\(\\cos\\theta=\\dfrac{4}{3\\times3}=\\dfrac{4}{9}\\)"
             },
             {
-              "explain": "Substitute into the cosine angle formula.",
-              "work": "\\(\\cos\\theta=\\dfrac49\\)"
-            },
-            {
-              "explain": "Take the inverse cosine for the angle.",
-              "work": "\\(\\theta=\\cos^{-1}\\dfrac49\\)"
+              "explain": "The value is positive, so this is the acute angle.",
+              "work": "\\(\\theta=\\cos^{-1}\\dfrac{4}{9}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -28505,24 +28505,24 @@
           "hint": "Square the length and expand with dot products.",
           "steps": [
             {
-              "explain": "Write the squared length as scalar product.",
-              "work": "\\(|p-q|^{2}=(p-q)\\cdot(p-q)\\)"
+              "explain": "Write the squared length as a dot product.",
+              "work": "\\(|\\underset{\\sim}{p}-\\underset{\\sim}{q}|^2=(\\underset{\\sim}{p}-\\underset{\\sim}{q})\\cdot(\\underset{\\sim}{p}-\\underset{\\sim}{q})\\)"
             },
             {
-              "explain": "Expand this scalar product into terms.",
-              "work": "\\(|p|^{2}+|q|^{2}-2p\\cdot q\\)"
+              "explain": "Expand.",
+              "work": "\\(|\\underset{\\sim}{p}|^2+|\\underset{\\sim}{q}|^2-2\\,\\underset{\\sim}{p}\\cdot\\underset{\\sim}{q}\\)"
             },
             {
-              "explain": "Substitute the known values into this.",
+              "explain": "Substitute the given values.",
               "work": "\\(16+25-14\\)"
             },
             {
-              "explain": "Add these numbers to get the square.",
+              "explain": "Add.",
               "work": "\\(27\\)"
             },
             {
-              "explain": "Take the positive square root for length.",
-              "work": "\\(3\\sqrt3\\)"
+              "explain": "Take the positive square root.",
+              "work": "\\(\\sqrt{27}=3\\sqrt3\\)"
             },
             {
               "explain": "Why are the other options wrong?",

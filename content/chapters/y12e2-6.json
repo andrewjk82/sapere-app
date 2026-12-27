@@ -9274,24 +9274,24 @@
           "hint": "The top is the derivative of a fourth power.",
           "steps": [
             {
-              "explain": "Let u equal x to the fourth.",
-              "work": "\\(u=x^{4},\\quad du=4x^{3}dx\\)"
+              "explain": "The top is the derivative of \\(x^4\\).",
+              "work": "\\(u=x^4,\\quad du=4x^3\\,dx\\)"
             },
             {
-              "explain": "Rewrite the integral in terms of u.",
-              "work": "\\(\\int\\dfrac{du}{1+u^{2}}\\)"
+              "explain": "The bottom is \\(1+u^2\\).",
+              "work": "\\(x^8=u^2\\)"
             },
             {
-              "explain": "Recognise the standard inverse tangent integral.",
+              "explain": "Rewrite the integral.",
+              "work": "\\(\\int\\dfrac{du}{1+u^2}\\)"
+            },
+            {
+              "explain": "This is the standard inverse tangent form.",
               "work": "\\(\\tan^{-1}u+C\\)"
             },
             {
-              "explain": "Return to x to write the answer.",
-              "work": "\\(\\tan^{-1}(x^{4})+C\\)"
-            },
-            {
-              "explain": "Check by differentiating with the chain rule.",
-              "work": "\\(\\dfrac{4x^{3}}{1+x^{8}}\\)"
+              "explain": "Replace \\(u\\).",
+              "work": "\\(\\tan^{-1}(x^4)+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -9329,23 +9329,23 @@
           "hint": "Substitute for the square root.",
           "steps": [
             {
-              "explain": "Let u equal the root of x.",
-              "work": "\\(u=\\sqrt x,\\quad2\\,du=\\dfrac{dx}{\\sqrt x}\\)"
+              "explain": "Let \\(u=\\sqrt x\\), since its derivative appears.",
+              "work": "\\(du=\\dfrac{dx}{2\\sqrt x}\\ \\Rightarrow\\ \\dfrac{dx}{\\sqrt x}=2\\,du\\)"
             },
             {
-              "explain": "Change the limits to match new variable.",
-              "work": "\\(x:1\\to4,\\ u:1\\to2\\)"
+              "explain": "Change the limits.",
+              "work": "\\(x=1\\Rightarrow u=1,\\quad x=4\\Rightarrow u=2\\)"
             },
             {
-              "explain": "Rewrite the integral in terms of u.",
-              "work": "\\(\\int_{1}^{2}2e^{u}du\\)"
+              "explain": "Rewrite the integral.",
+              "work": "\\(\\int_1^22e^u\\,du\\)"
             },
             {
-              "explain": "Integrate and substitute both of limits.",
-              "work": "\\(2e^{2}-2e\\)"
+              "explain": "Integrate.",
+              "work": "\\(\\left[2e^u\\right]_1^2=2e^2-2e\\)"
             },
             {
-              "explain": "Factorise the result to the given form.",
+              "explain": "Factorise.",
               "work": "\\(2e(e-1)\\)"
             },
             {
@@ -15069,24 +15069,24 @@
               "hint": "Change limits and dx.",
               "steps": [
                 {
-                  "explain": "Make x the reciprocal of u here.",
-                  "work": "\\(x=\\dfrac{1}{u},\\quad dx=-\\dfrac{du}{u^{2}}\\)"
+                  "explain": "Let \\(x=\\dfrac{1}{u}\\).",
+                  "work": "\\(dx=-\\dfrac{du}{u^2}\\)"
                 },
                 {
-                  "explain": "Change the limits to match the variable.",
-                  "work": "\\(x:1\\to\\infty,\\ u:1\\to0\\)"
+                  "explain": "Change the limits.",
+                  "work": "\\(x=1\\Rightarrow u=1,\\quad x\\to\\infty\\Rightarrow u\\to0\\)"
                 },
                 {
-                  "explain": "Rewrite the fraction in terms of u.",
-                  "work": "\\(\\dfrac{1}{1+x^{3}}=\\dfrac{u^{3}}{u^{3}+1}\\)"
+                  "explain": "Rewrite the integrand.",
+                  "work": "\\(\\dfrac{1}{1+\\dfrac{1}{u^3}}=\\dfrac{u^3}{u^3+1}\\)"
                 },
                 {
-                  "explain": "Multiply by dx and cancel powers.",
-                  "work": "\\(\\dfrac{u}{1+u^{3}}du\\)"
+                  "explain": "Multiply by \\(dx\\).",
+                  "work": "\\(\\dfrac{u^3}{u^3+1}\\times\\dfrac{1}{u^2}=\\dfrac{u}{1+u^3}\\)"
                 },
                 {
-                  "explain": "Swap limits to remove the negative sign.",
-                  "work": "\\(I=\\int_{0}^{1}\\dfrac{u}{1+u^{3}}du\\quad\\blacksquare\\)"
+                  "explain": "The minus sign swaps the limits back.",
+                  "work": "\\(I=\\int_0^1\\dfrac{u}{1+u^3}\\,du\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -15115,27 +15115,27 @@
               "hint": "Split at 1 and add the integrands.",
               "steps": [
                 {
-                  "explain": "Split the integral at x equal one.",
-                  "work": "\\(\\int_{0}^{1}\\dfrac{dx}{1+x^{3}}+I\\)"
+                  "explain": "Split the range at 1; the second part is \\(I\\) from part (i).",
+                  "work": "\\(\\int_0^1\\dfrac{dx}{1+x^3}+\\int_0^1\\dfrac{u\\,du}{1+u^3}\\)"
                 },
                 {
-                  "explain": "Use the result from part one for I.",
-                  "work": "\\(\\int_{0}^{1}\\dfrac{1+x}{1+x^{3}}dx\\)"
+                  "explain": "The variable name does not matter, so add the integrands.",
+                  "work": "\\(\\int_0^1\\dfrac{1+x}{1+x^3}\\,dx\\)"
                 },
                 {
-                  "explain": "Cancel the common factor from this fraction.",
-                  "work": "\\(\\int_{0}^{1}\\dfrac{dx}{x^{2}-x+1}\\)"
+                  "explain": "Factorise \\(1+x^3=(1+x)(x^2-x+1)\\) and cancel.",
+                  "work": "\\(\\int_0^1\\dfrac{dx}{x^2-x+1}\\)"
                 },
                 {
-                  "explain": "Complete the square in the denominator here.",
-                  "work": "\\(\\left(x-\\dfrac12\\right)^{2}+\\dfrac34\\)"
+                  "explain": "Complete the square.",
+                  "work": "\\(\\int_0^1\\dfrac{dx}{\\left(x-\\dfrac12\\right)^2+\\dfrac34}\\)"
                 },
                 {
-                  "explain": "Integrate using inverse tangent standard form.",
-                  "work": "\\(\\dfrac{2}{\\sqrt3}\\left[\\tan^{-1}\\dfrac{2x-1}{\\sqrt3}\\right]_{0}^{1}\\)"
+                  "explain": "Use the inverse tangent form.",
+                  "work": "\\(\\dfrac{2}{\\sqrt3}\\left[\\tan^{-1}\\dfrac{2x-1}{\\sqrt3}\\right]_0^1\\)"
                 },
                 {
-                  "explain": "Substitute the limits to get final value.",
+                  "explain": "Substitute: the angles are \\(\\dfrac{\\pi}{6}\\) and \\(-\\dfrac{\\pi}{6}\\).",
                   "work": "\\(\\dfrac{2}{\\sqrt3}\\times\\dfrac{\\pi}{3}=\\dfrac{2\\pi}{3\\sqrt3}\\)"
                 },
                 {
@@ -23362,24 +23362,24 @@
           "hint": "Differentiate the inverse sine and integrate the two.",
           "steps": [
             {
-              "explain": "Choose u as inverse sine and dv.",
-              "work": "\\(u=\\sin^{-1}x,\\ dv=2\\,dx\\)"
+              "explain": "There is one function, so use parts with \\(u=\\sin^{-1}x\\) and \\(dv=2\\,dx\\).",
+              "work": "\\(\\int2\\sin^{-1}x\\,dx\\)"
             },
             {
-              "explain": "Differentiate u and integrate dv here.",
-              "work": "\\(du=\\dfrac{dx}{\\sqrt{1-x^{2}}},\\ v=2x\\)"
+              "explain": "Differentiate \\(u\\).",
+              "work": "\\(du=\\dfrac{dx}{\\sqrt{1-x^2}}\\)"
             },
             {
-              "explain": "Apply the integration by parts formula.",
-              "work": "\\(uv-\\int v\\,du\\)"
+              "explain": "Integrate \\(dv\\).",
+              "work": "\\(v=2x\\)"
             },
             {
-              "explain": "Substitute all parts into the formula.",
-              "work": "\\(2x\\sin^{-1}x-\\int\\dfrac{2x}{\\sqrt{1-x^{2}}}dx\\)"
+              "explain": "Apply \\(uv-\\int v\\,du\\).",
+              "work": "\\(2x\\sin^{-1}x-\\int\\dfrac{2x}{\\sqrt{1-x^2}}\\,dx\\)"
             },
             {
-              "explain": "This matches one of the given options.",
-              "work": "\\(\\text{option}\\)"
+              "explain": "This matches the option in that form.",
+              "work": "\\(\\text{no further integration needed}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -26333,24 +26333,28 @@
           "hint": "Look for positivity and symmetry.",
           "steps": [
             {
-              "explain": "The first integrand is positive everywhere here.",
-              "work": "\\(e^{-\\dfrac12x^{2}}>0\\)"
+              "explain": "Statement I: \\(e^{-\\frac12x^2}\\) is always positive, so its integral is positive.",
+              "work": "\\(\\int_{-1}^1e^{-\\frac12x^2}\\,dx>0:\\ \\text{false}\\)"
             },
             {
-              "explain": "So statement one must be false.",
-              "work": "\\(\\text{I false}\\)"
+              "explain": "Statement II: the integrand is odd.",
+              "work": "\\(\\tan^3(-x)\\sec^3(-x)=-\\tan^3x\\sec^3x\\)"
             },
             {
-              "explain": "The second integrand is an odd function.",
-              "work": "\\(\\tan^{3}x\\sec^{3}x\\ \\text{odd}\\)"
+              "explain": "An odd function over a symmetric interval integrates to zero.",
+              "work": "\\(\\text{II true}\\)"
             },
             {
-              "explain": "The third changes sign about half pi.",
-              "work": "\\(\\cos^{3}(\\pi-x)=-\\cos^{3}x\\)"
+              "explain": "Statement III: the integrand is antisymmetric about \\(\\dfrac{\\pi}{2}\\).",
+              "work": "\\(\\cos^3(\\pi-x)=-\\cos^3x\\)"
             },
             {
-              "explain": "So statements two and three are true.",
-              "work": "\\(\\text{II, III true}\\)"
+              "explain": "So the two halves cancel.",
+              "work": "\\(\\text{III true}\\)"
+            },
+            {
+              "explain": "So I is false but II and III are true.",
+              "work": "\\(\\text{I false; II, III true}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -35534,28 +35538,28 @@
               "hint": "Split off two powers of secant.",
               "steps": [
                 {
-                  "explain": "Choose u and dv for integration by parts.",
-                  "work": "\\(u=\\sec^{n-2}x,\\ dv=\\sec^{2}x\\,dx\\)"
+                  "explain": "Use parts with \\(u=\\sec^{n-2}x\\) and \\(dv=\\sec^2x\\,dx\\).",
+                  "work": "\\(du=(n-2)\\sec^{n-2}x\\tan x\\,dx,\\quad v=\\tan x\\)"
                 },
                 {
-                  "explain": "Differentiate u and integrate the other part.",
-                  "work": "\\(du=(n-2)\\sec^{n-2}x\\tan x\\,dx,\\ v=\\tan x\\)"
+                  "explain": "Apply the formula.",
+                  "work": "\\(I_n=\\left[\\sec^{n-2}x\\tan x\\right]_0^{\\frac{\\pi}{4}}-(n-2)\\int_0^{\\frac{\\pi}{4}}\\sec^{n-2}x\\tan^2x\\,dx\\)"
                 },
                 {
-                  "explain": "Apply the parts formula with these choices.",
-                  "work": "\\(\\left[\\sec^{n-2}x\\tan x\\right]_{0}^{\\dfrac{\\pi}{4}}-(n-2)\\int\\sec^{n-2}x\\tan^{2}x\\,dx\\)"
+                  "explain": "At \\(\\dfrac{\\pi}{4}\\), \\(\\sec x=\\sqrt2\\) and \\(\\tan x=1\\); at 0 it is zero.",
+                  "work": "\\((\\sqrt2)^{n-2}\\)"
                 },
                 {
-                  "explain": "Replace tangent squared using the identity.",
-                  "work": "\\((\\sqrt2)^{n-2}-(n-2)(I_{n}-I_{n-2})\\)"
+                  "explain": "Use \\(\\tan^2x=\\sec^2x-1\\).",
+                  "work": "\\(I_n=(\\sqrt2)^{n-2}-(n-2)(I_n-I_{n-2})\\)"
                 },
                 {
-                  "explain": "Collect the terms in I n together.",
-                  "work": "\\((n-1)I_{n}=(\\sqrt2)^{n-2}+(n-2)I_{n-2}\\)"
+                  "explain": "Collect the \\(I_n\\) terms.",
+                  "work": "\\((n-1)I_n=(\\sqrt2)^{n-2}+(n-2)I_{n-2}\\)"
                 },
                 {
-                  "explain": "Divide to make I n the subject.",
-                  "work": "\\(\\blacksquare\\)"
+                  "explain": "Divide.",
+                  "work": "\\(I_n=\\dfrac{1}{n-1}\\left((\\sqrt2)^{n-2}+(n-2)I_{n-2}\\right)\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -35584,24 +35588,24 @@
               "hint": "Chain rule.",
               "steps": [
                 {
-                  "explain": "Differentiate the logarithm using chain rule.",
-                  "work": "\\(\\dfrac{\\sec x\\tan x+\\sec^{2}x}{\\sec x+\\tan x}\\)"
+                  "explain": "Use \\(\\dfrac{d}{dx}\\ln f=\\dfrac{f'}{f}\\).",
+                  "work": "\\(f=\\sec x+\\tan x\\)"
                 },
                 {
-                  "explain": "Take out the common factor on top.",
+                  "explain": "Differentiate \\(f\\).",
+                  "work": "\\(f'=\\sec x\\tan x+\\sec^2x\\)"
+                },
+                {
+                  "explain": "Form the fraction.",
+                  "work": "\\(\\dfrac{\\sec x\\tan x+\\sec^2x}{\\sec x+\\tan x}\\)"
+                },
+                {
+                  "explain": "Take out \\(\\sec x\\).",
                   "work": "\\(\\dfrac{\\sec x(\\tan x+\\sec x)}{\\sec x+\\tan x}\\)"
                 },
                 {
-                  "explain": "Cancel the matching bracket from fraction.",
-                  "work": "\\(\\sec x\\)"
-                },
-                {
-                  "explain": "So the derivative equals secant of x.",
-                  "work": "\\(\\dfrac{d}{dx}\\ln(\\sec x+\\tan x)=\\sec x\\)"
-                },
-                {
-                  "explain": "This proves the required derivative result.",
-                  "work": "\\(\\blacksquare\\)"
+                  "explain": "Cancel.",
+                  "work": "\\(\\sec x\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -35630,24 +35634,28 @@
               "hint": "Step from one to three to five.",
               "steps": [
                 {
-                  "explain": "Integrate secant using the previous part.",
-                  "work": "\\(I_{1}=\\left[\\ln(\\sec x+\\tan x)\\right]_{0}^{\\dfrac{\\pi}{4}}\\)"
+                  "explain": "By part (ii), integrate \\(\\sec x\\).",
+                  "work": "\\(I_1=\\left[\\ln(\\sec x+\\tan x)\\right]_0^{\\frac{\\pi}{4}}\\)"
                 },
                 {
-                  "explain": "Substitute both limits into the logarithm.",
-                  "work": "\\(I_{1}=\\ln(\\sqrt2+1)\\)"
+                  "explain": "Evaluate: at 0 the logarithm is \\(\\ln1=0\\).",
+                  "work": "\\(I_1=\\ln(\\sqrt2+1)\\)"
                 },
                 {
-                  "explain": "Use the reduction formula with n three.",
-                  "work": "\\(I_{3}=\\dfrac12(\\sqrt2+I_{1})\\)"
+                  "explain": "Use the reduction formula with \\(n=3\\).",
+                  "work": "\\(I_3=\\dfrac{1}{2}\\left(\\sqrt2+I_1\\right)\\)"
                 },
                 {
-                  "explain": "Use the reduction formula with n five.",
-                  "work": "\\(I_{5}=\\dfrac14(2\\sqrt2+3I_{3})\\)"
+                  "explain": "Now with \\(n=5\\).",
+                  "work": "\\(I_5=\\dfrac{1}{4}\\left((\\sqrt2)^3+3I_3\\right)\\)"
                 },
                 {
-                  "explain": "Substitute I three and simplify expression.",
-                  "work": "\\(\\dfrac18\\left(7\\sqrt2+3\\ln(\\sqrt2+1)\\right)\\)"
+                  "explain": "Substitute \\(I_3\\).",
+                  "work": "\\(I_5=\\dfrac{1}{4}\\left(2\\sqrt2+\\dfrac{3\\sqrt2}{2}+\\dfrac{3}{2}I_1\\right)\\)"
+                },
+                {
+                  "explain": "Simplify.",
+                  "work": "\\(I_5=\\dfrac{1}{8}\\left(7\\sqrt2+3\\ln(\\sqrt2+1)\\right)\\)"
                 }
               ],
               "keyPoints": [

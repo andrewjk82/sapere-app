@@ -6335,24 +6335,24 @@
           "hint": "Separate the variables.",
           "steps": [
             {
-              "explain": "Write acceleration as the rate of velocity.",
+              "explain": "Write acceleration as \\(\\dfrac{dv}{dt}\\).",
               "work": "\\(\\dfrac{dv}{dt}=2v+1\\)"
             },
             {
-              "explain": "Separate variables and integrate both sides.",
-              "work": "\\(t=\\dfrac12\\ln(2v+1)+C\\)"
+              "explain": "Turn it over and integrate.",
+              "work": "\\(t=\\int\\dfrac{dv}{2v+1}=\\dfrac{1}{2}\\ln(2v+1)+C\\)"
             },
             {
-              "explain": "Use the initial condition of rest.",
-              "work": "\\(0=\\dfrac12\\ln1+C,\\ C=0\\)"
+              "explain": "At rest at the start: \\(v=0\\) when \\(t=0\\).",
+              "work": "\\(C=0\\)"
             },
             {
-              "explain": "Rearrange to make the logarithm exponential.",
+              "explain": "Multiply by 2 and take exponentials.",
               "work": "\\(2v+1=e^{2t}\\)"
             },
             {
-              "explain": "Make velocity the subject of equation.",
-              "work": "\\(v=\\dfrac12(e^{2t}-1)\\)"
+              "explain": "Solve for \\(v\\).",
+              "work": "\\(v=\\dfrac{1}{2}\\left(e^{2t}-1\\right)\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -6396,23 +6396,23 @@
               "hint": "Use the cover-up method.",
               "steps": [
                 {
-                  "explain": "Multiply through by the whole denominator.",
+                  "explain": "Multiply through by the denominator.",
                   "work": "\\(5=A(3x+2)+B(x-1)\\)"
                 },
                 {
-                  "explain": "Substitute x equals one to find A.",
-                  "work": "\\(5=5A,\\ A=1\\)"
+                  "explain": "Put \\(x=1\\).",
+                  "work": "\\(5=5A\\ \\Rightarrow\\ A=1\\)"
                 },
                 {
-                  "explain": "Substitute x equals negative two thirds.",
-                  "work": "\\(5=B\\left(-\\dfrac53\\right)\\)"
+                  "explain": "Put \\(x=-\\dfrac{2}{3}\\).",
+                  "work": "\\(5=-\\dfrac{5}{3}B\\)"
                 },
                 {
-                  "explain": "Solve for the value of constant B.",
+                  "explain": "Solve.",
                   "work": "\\(B=-3\\)"
                 },
                 {
-                  "explain": "State both of the constants found.",
+                  "explain": "State the values.",
                   "work": "\\(A=1,\\ B=-3\\)"
                 },
                 {
@@ -6451,23 +6451,27 @@
               "hint": "Cancel one v and separate.",
               "steps": [
                 {
-                  "explain": "Separate the variables in the equation given.",
-                  "work": "\\(\\dfrac{dv}{v}=\\left(\\dfrac{1}{x-1}-\\dfrac{3}{3x+2}\\right)dx\\)"
+                  "explain": "Cancel a factor of \\(v\\) (\\(v\\ne0\\)) and separate.",
+                  "work": "\\(\\dfrac{dv}{v}=\\dfrac{5\\,dx}{(x-1)(3x+2)}\\)"
                 },
                 {
-                  "explain": "Integrate both sides to get logarithms.",
+                  "explain": "Use the partial fractions from part (i).",
+                  "work": "\\(\\int\\dfrac{dv}{v}=\\int\\left(\\dfrac{1}{x-1}-\\dfrac{3}{3x+2}\\right)dx\\)"
+                },
+                {
+                  "explain": "Integrate, noting \\(3x+2\\) has derivative 3.",
                   "work": "\\(\\ln v=\\ln(x-1)-\\ln(3x+2)+C\\)"
                 },
                 {
-                  "explain": "Combine logarithms and take exponentials.",
+                  "explain": "Combine the logarithms.",
                   "work": "\\(v=\\dfrac{K(x-1)}{3x+2}\\)"
                 },
                 {
-                  "explain": "Use the condition v equals eight.",
-                  "work": "\\(8=\\dfrac{K}{8},\\quad K=64\\)"
+                  "explain": "Use \\(v(2)=8\\).",
+                  "work": "\\(8=\\dfrac{K}{8}\\ \\Rightarrow\\ K=64\\)"
                 },
                 {
-                  "explain": "Substitute the constant into solution.",
+                  "explain": "State the solution.",
                   "work": "\\(v=\\dfrac{64(x-1)}{3x+2}\\)"
                 },
                 {
@@ -11553,24 +11557,24 @@
           "hint": "Write acceleration in terms of displacement.",
           "steps": [
             {
-              "explain": "Read the angular frequency and centre.",
-              "work": "\\(n=\\pi,\\ c=2\\)"
+              "explain": "Read \\(n\\) and the centre from the equation.",
+              "work": "\\(n=\\pi,\\quad\\text{centre }2\\)"
             },
             {
-              "explain": "Write the acceleration for this motion.",
-              "work": "\\(\\ddot x=-\\pi^{2}(x-2)\\)"
+              "explain": "SHM satisfies \\(\\ddot x=-n^2(x-c)\\).",
+              "work": "\\(\\ddot x=-\\pi^2(x-2)\\)"
             },
             {
-              "explain": "The particle passes through origin at zero.",
-              "work": "\\(x=0\\)"
+              "explain": "At the origin \\(x=0\\).",
+              "work": "\\(\\ddot x=-\\pi^2(0-2)\\)"
             },
             {
-              "explain": "Substitute this position into the formula.",
-              "work": "\\(\\ddot x=-\\pi^{2}(-2)\\)"
+              "explain": "Simplify.",
+              "work": "\\(\\ddot x=2\\pi^2\\)"
             },
             {
-              "explain": "Simplify to get the acceleration value.",
-              "work": "\\(2\\pi^{2}\\)"
+              "explain": "The positive sign points towards the centre at \\(x=2\\).",
+              "work": "\\(2\\pi^2\\ \\text{m s}^{-2}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -11614,23 +11618,23 @@
               "hint": "Differentiate twice.",
               "steps": [
                 {
-                  "explain": "Differentiate the displacement once with time.",
+                  "explain": "Differentiate once with the chain rule.",
                   "work": "\\(\\dot x=-3\\sin3t+6\\cos3t\\)"
                 },
                 {
-                  "explain": "Differentiate again to get the acceleration.",
+                  "explain": "Differentiate again.",
                   "work": "\\(\\ddot x=-9\\cos3t-18\\sin3t\\)"
                 },
                 {
-                  "explain": "Take out a factor of negative nine.",
-                  "work": "\\(-9(\\cos3t+2\\sin3t)\\)"
+                  "explain": "Take out \\(-9\\).",
+                  "work": "\\(\\ddot x=-9(\\cos3t+2\\sin3t)\\)"
                 },
                 {
-                  "explain": "The bracket is the displacement x again.",
+                  "explain": "The bracket is \\(x\\).",
                   "work": "\\(\\ddot x=-9x\\)"
                 },
                 {
-                  "explain": "So it is simple harmonic with n.",
+                  "explain": "This has the form \\(\\ddot x=-n^2x\\) with \\(n=3\\), so the motion is simple harmonic.",
                   "work": "\\(n=3\\quad\\blacksquare\\)"
                 }
               ],
@@ -11660,24 +11664,24 @@
               "hint": "Expand the sine and match coefficients.",
               "steps": [
                 {
-                  "explain": "Expand the required form with compound formula.",
+                  "explain": "Expand \\(R\\sin(3t+\\alpha)\\).",
                   "work": "\\(R\\sin3t\\cos\\alpha+R\\cos3t\\sin\\alpha\\)"
                 },
                 {
-                  "explain": "Compare coefficients with the given expression.",
-                  "work": "\\(R\\cos\\alpha=2,\\ R\\sin\\alpha=1\\)"
+                  "explain": "Match with \\(2\\sin3t+\\cos3t\\).",
+                  "work": "\\(R\\cos\\alpha=2,\\quad R\\sin\\alpha=1\\)"
                 },
                 {
-                  "explain": "Square and add to find R.",
-                  "work": "\\(R^{2}=4+1,\\ R=\\sqrt5\\)"
+                  "explain": "Square and add.",
+                  "work": "\\(R=\\sqrt{4+1}=\\sqrt5\\)"
                 },
                 {
-                  "explain": "Divide to find the tangent value.",
-                  "work": "\\(\\tan\\alpha=\\dfrac12\\)"
+                  "explain": "Divide the two equations.",
+                  "work": "\\(\\tan\\alpha=\\dfrac{1}{2}\\)"
                 },
                 {
-                  "explain": "Write the expression in required form.",
-                  "work": "\\(\\sqrt5\\sin\\left(3t+\\tan^{-1}\\dfrac12\\right)\\)"
+                  "explain": "Write the form.",
+                  "work": "\\(x=\\sqrt5\\sin\\left(3t+\\tan^{-1}\\dfrac{1}{2}\\right)\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -11715,24 +11719,24 @@
               "hint": "Solve for the whole angle first.",
               "steps": [
                 {
-                  "explain": "Set the combined form equal to two.",
+                  "explain": "Set \\(x=2\\).",
                   "work": "\\(\\sqrt5\\sin(3t+\\alpha)=2\\)"
                 },
                 {
-                  "explain": "Divide both sides by root five.",
+                  "explain": "Divide.",
                   "work": "\\(\\sin(3t+\\alpha)=\\dfrac{2}{\\sqrt5}\\)"
                 },
                 {
-                  "explain": "Take the inverse sine of both sides.",
-                  "work": "\\(3t+\\alpha=1.1071\\)"
+                  "explain": "The first solution, in radians.",
+                  "work": "\\(3t+\\alpha\\approx1.1071\\)"
                 },
                 {
-                  "explain": "Subtract the value of alpha from it.",
-                  "work": "\\(3t=1.1071-0.4636=0.6435\\)"
+                  "explain": "Subtract \\(\\alpha\\approx0.4636\\).",
+                  "work": "\\(3t\\approx0.6435\\)"
                 },
                 {
-                  "explain": "Divide by three to find the time.",
-                  "work": "\\(t\\approx0.21\\)"
+                  "explain": "Divide by 3.",
+                  "work": "\\(t\\approx0.21\\ \\text{s}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -19731,32 +19735,32 @@
           "hint": "Model the depth with a negative cosine from low tide.",
           "steps": [
             {
-              "explain": "Find the centre and amplitude of motion.",
-              "work": "\\(c=13,\\ a=5\\)"
+              "explain": "Low water is 8 m and high water 18 m, so find centre and amplitude.",
+              "work": "\\(c=\\dfrac{18+8}{2}=13,\\quad a=5\\)"
             },
             {
-              "explain": "Low to high tide is half period.",
-              "work": "\\(\\dfrac T2=12.5,\\ n=\\dfrac{2\\pi}{25}\\)"
+              "explain": "Low to high takes 12.5 hours, which is half a period.",
+              "work": "\\(T=25,\\quad n=\\dfrac{2\\pi}{25}\\)"
             },
             {
-              "explain": "Start at low tide with negative cosine.",
+              "explain": "With \\(t\\) hours after 1500 (low tide), use a negative cosine.",
               "work": "\\(x=13-5\\cos\\dfrac{2\\pi t}{25}\\)"
             },
             {
-              "explain": "Set the depth condition to be twelve.",
-              "work": "\\(\\cos\\dfrac{2\\pi t}{25}\\le\\dfrac15\\)"
+              "explain": "The ship needs at least 12 m.",
+              "work": "\\(13-5\\cos\\dfrac{2\\pi t}{25}\\ge12\\ \\Rightarrow\\ \\cos\\dfrac{2\\pi t}{25}\\le\\dfrac{1}{5}\\)"
             },
             {
-              "explain": "Find the angle with inverse cosine.",
-              "work": "\\(\\cos^{-1}\\dfrac15=1.3694\\)"
+              "explain": "Find the boundary angle.",
+              "work": "\\(\\cos^{-1}\\dfrac{1}{5}\\approx1.3694\\)"
             },
             {
-              "explain": "Solve for the range of times.",
+              "explain": "Solve both ends of the interval.",
               "work": "\\(5.449\\le t\\le19.551\\)"
             },
             {
-              "explain": "Convert to clock times from three pm.",
-              "work": "\\(20{:}27\\ \\text{to}\\ 10{:}33\\)"
+              "explain": "Convert to clock times.",
+              "work": "\\(\\text{enter }20{:}27,\\ \\text{leave by }10{:}33\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -29418,23 +29422,23 @@
               "hint": "Use dv/dt.",
               "steps": [
                 {
-                  "explain": "Write the equation of motion upwards.",
-                  "work": "\\(\\dfrac{dv}{dt}=-(g+kv)\\)"
+                  "explain": "Upwards, \\(\\dfrac{dv}{dt}=-(g+kv)\\). Separate.",
+                  "work": "\\(dt=-\\dfrac{dv}{g+kv}\\)"
                 },
                 {
-                  "explain": "Separate and integrate from start to top.",
-                  "work": "\\(T=\\int_{0}^{u}\\dfrac{dv}{g+kv}\\)"
+                  "explain": "From \\(v=u\\) down to \\(v=0\\) at maximum height.",
+                  "work": "\\(T=\\int_0^u\\dfrac{dv}{g+kv}\\)"
                 },
                 {
-                  "explain": "Integrate to obtain a logarithm form.",
-                  "work": "\\(\\dfrac{1}{k}\\left[\\ln(g+kv)\\right]_{0}^{u}\\)"
+                  "explain": "Integrate.",
+                  "work": "\\(\\dfrac{1}{k}\\left[\\ln(g+kv)\\right]_0^u\\)"
                 },
                 {
-                  "explain": "Substitute the two limits into it.",
-                  "work": "\\(\\dfrac{1}{k}(\\ln(g+ku)-\\ln g)\\)"
+                  "explain": "Substitute the limits.",
+                  "work": "\\(\\dfrac{1}{k}\\left[\\ln(g+ku)-\\ln g\\right]\\)"
                 },
                 {
-                  "explain": "Combine the logarithms to finish proof.",
+                  "explain": "Combine.",
                   "work": "\\(T=\\dfrac{1}{k}\\ln\\dfrac{g+ku}{g}\\quad\\blacksquare\\)"
                 }
               ],
@@ -29464,23 +29468,23 @@
               "hint": "Use v dv/dy.",
               "steps": [
                 {
-                  "explain": "Write acceleration as velocity times derivative.",
-                  "work": "\\(v\\dfrac{dv}{dy}=-(g+kv)\\)"
+                  "explain": "Use \\(v\\dfrac{dv}{dy}=-(g+kv)\\) and separate.",
+                  "work": "\\(H=\\int_0^u\\dfrac{v\\,dv}{g+kv}\\)"
                 },
                 {
-                  "explain": "Separate and integrate to find height.",
-                  "work": "\\(H=\\int_{0}^{u}\\dfrac{v\\,dv}{g+kv}\\)"
-                },
-                {
-                  "explain": "Split the fraction into simpler terms.",
+                  "explain": "Split the fraction.",
                   "work": "\\(\\dfrac{v}{g+kv}=\\dfrac{1}{k}\\left(1-\\dfrac{g}{g+kv}\\right)\\)"
                 },
                 {
-                  "explain": "Integrate and substitute the limits here.",
+                  "explain": "Integrate.",
+                  "work": "\\(H=\\dfrac{1}{k}\\left[v-\\dfrac{g}{k}\\ln(g+kv)\\right]_0^u\\)"
+                },
+                {
+                  "explain": "Substitute the limits.",
                   "work": "\\(H=\\dfrac{1}{k}\\left(u-\\dfrac{g}{k}\\ln\\dfrac{g+ku}{g}\\right)\\)"
                 },
                 {
-                  "explain": "Replace the logarithm using time T.",
+                  "explain": "From part (i), \\(\\dfrac{1}{k}\\ln\\dfrac{g+ku}{g}=T\\).",
                   "work": "\\(H=\\dfrac{u-gT}{k}\\quad\\blacksquare\\)"
                 }
               ],
@@ -29510,23 +29514,23 @@
               "hint": "Mark the direction of each force.",
               "steps": [
                 {
-                  "explain": "On the way down, take downward positive.",
-                  "work": "\\(\\text{downward positive}\\)"
+                  "explain": "Downwards is now positive, so gravity is positive.",
+                  "work": "\\(\\text{gravity: }+mg\\)"
                 },
                 {
-                  "explain": "Gravity now acts in the positive direction.",
-                  "work": "\\(mg\\)"
+                  "explain": "The particle moves downward, so resistance acts upward.",
+                  "work": "\\(\\text{resistance: }-mkv\\)"
                 },
                 {
-                  "explain": "Resistance acts upward, opposing the motion.",
-                  "work": "\\(-mkv\\)"
-                },
-                {
-                  "explain": "Write Newton law for the particle.",
+                  "explain": "Apply Newton's second law.",
                   "work": "\\(m\\ddot y=mg-mkv\\)"
                 },
                 {
-                  "explain": "Divide by the mass to finish.",
+                  "explain": "Divide by \\(m\\).",
+                  "work": "\\(\\ddot y=g-kv\\)"
+                },
+                {
+                  "explain": "This is the new equation.",
                   "work": "\\(\\ddot y=g-kv\\)"
                 },
                 {
@@ -32224,31 +32228,35 @@
           "hint": "Write the second ball's components, then set positions equal.",
           "steps": [
             {
-              "explain": "Resolve the velocity of the first ball.",
-              "work": "\\(\\cos\\theta=\\dfrac45,\\ \\sin\\theta=\\dfrac35\\)",
+              "explain": "The second ball has angle \\(\\tan^{-1}\\dfrac{4}{3}\\): a 3-4-5 triangle gives its cosine and sine.",
+              "work": "\\(\\tan\\theta=\\dfrac{4}{3}\\ \\Rightarrow\\ \\cos\\theta=\\dfrac{3}{5},\\quad\\sin\\theta=\\dfrac{4}{5}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 545 215\" width=\"100%\" height=\"auto\" style=\"max-width:540px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><rect x=\"20\" y=\"190\" width=\"490\" height=\"18\" fill=\"#9ca3af\"/><rect x=\"455\" y=\"120\" width=\"55\" height=\"70\" fill=\"#9ca3af\"/><line x1=\"15.0\" y1=\"190.0\" x2=\"523.6\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"530.0,190.0 522.0,193.2 522.0,186.8\" fill=\"#1e293b\"/><line x1=\"75.0\" y1=\"192.0\" x2=\"75.0\" y2=\"21.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"75.0,15.0 78.2,23.0 71.8,23.0\" fill=\"#1e293b\"/><path d=\"M75 190 Q205 75 345 152\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"4 4\"/><path d=\"M455 120 Q400 45 345 152\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-dasharray=\"4 4\"/><circle cx=\"345.0\" cy=\"152.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"48.0\" cy=\"152.0\" r=\"6\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"48.0\" y1=\"158.0\" x2=\"44.0\" y2=\"174.0\" stroke=\"#1e293b\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"44.0\" y1=\"174.0\" x2=\"57.0\" y2=\"180.0\" stroke=\"#1e293b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"57.0\" y1=\"180.0\" x2=\"57.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"44.0\" y1=\"174.0\" x2=\"35.0\" y2=\"190.0\" stroke=\"#1e293b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"47.0\" y1=\"162.0\" x2=\"60.0\" y2=\"166.0\" stroke=\"#1e293b\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"59.0\" y1=\"166.0\" x2=\"76.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><circle cx=\"482.0\" cy=\"82.0\" r=\"6\" fill=\"#1e293b\" stroke=\"#1e293b\" stroke-width=\"1\"/><line x1=\"482.0\" y1=\"88.0\" x2=\"486.0\" y2=\"104.0\" stroke=\"#1e293b\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"486.0\" y1=\"104.0\" x2=\"473.0\" y2=\"110.0\" stroke=\"#1e293b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"473.0\" y1=\"110.0\" x2=\"473.0\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"486.0\" y1=\"104.0\" x2=\"495.0\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"483.0\" y1=\"92.0\" x2=\"470.0\" y2=\"96.0\" stroke=\"#1e293b\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"471.0\" y1=\"96.0\" x2=\"454.0\" y2=\"84.0\" stroke=\"#1e293b\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"75.0\" y1=\"190.0\" x2=\"116.3\" y2=\"157.5\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"122.0,153.0 117.2,161.4 112.7,155.7\" fill=\"#1e293b\"/><line x1=\"455.0\" y1=\"120.0\" x2=\"437.9\" y2=\"101.3\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"433.0,96.0 441.7,100.2 436.4,105.1\" fill=\"#1e293b\"/><text x=\"105.0\" y=\"140.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">40 m/s</text><text x=\"402.0\" y=\"88.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">20 m/s</text><line x1=\"264.0\" y1=\"199.0\" x2=\"81.4\" y2=\"199.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"75.0,199.0 83.0,195.8 83.0,202.2\" fill=\"#1e293b\"/><line x1=\"264.0\" y1=\"199.0\" x2=\"448.6\" y2=\"199.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"455.0,199.0 447.0,202.2 447.0,195.8\" fill=\"#1e293b\"/><rect x=\"255\" y=\"191\" width=\"18\" height=\"16\" fill=\"white\"/><text x=\"264.0\" y=\"204.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">d</text><line x1=\"464.0\" y1=\"155.0\" x2=\"464.0\" y2=\"126.6\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"464.0,121.0 466.8,128.0 461.2,128.0\" fill=\"#1e293b\"/><line x1=\"464.0\" y1=\"155.0\" x2=\"464.0\" y2=\"183.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"464.0,189.0 461.2,182.0 466.8,182.0\" fill=\"#1e293b\"/><text x=\"478.0\" y=\"160.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h</text><text x=\"447.0\" y=\"136.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"66.0\" y=\"206.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"525.0\" y=\"208.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"62.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"75.0\" y1=\"190.0\" x2=\"345.0\" y2=\"152.0\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"455.0\" y1=\"120.0\" x2=\"345.0\" y2=\"152.0\" stroke=\"#2563eb\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"345.0\" y=\"175.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">collision</text></svg>"
               }
             },
             {
-              "explain": "Write the equations for the second ball.",
-              "work": "\\(x=d-12t,\\ y=h+16t-\\dfrac12gt^{2}\\)"
+              "explain": "Resolve the speed of 20 m/s. It moves left, so the horizontal velocity is negative.",
+              "work": "\\(\\dot x(0)=-20\\times\\dfrac{3}{5}=-12,\\quad\\dot y(0)=20\\times\\dfrac{4}{5}=16\\)"
             },
             {
-              "explain": "Write the equations for the first ball.",
-              "work": "\\(x=32t,\\ y=24t-\\dfrac12gt^{2}\\)"
+              "explain": "Horizontal: no acceleration, and it starts at \\(x=d\\).",
+              "work": "\\(\\ddot x=0,\\quad\\dot x=-12,\\quad x=d-12t\\)"
             },
             {
-              "explain": "Equate the horizontal positions for collision.",
-              "work": "\\(32t=d-12t,\\ d=44t\\)"
+              "explain": "Vertical: gravity only, and it starts at \\(y=h\\).",
+              "work": "\\(\\ddot y=-g,\\quad\\dot y=16-gt,\\quad y=h+16t-\\dfrac{1}{2}gt^2\\)"
             },
             {
-              "explain": "Equate the vertical positions for collision.",
-              "work": "\\(24t=h+16t,\\ h=8t\\)"
+              "explain": "At the collision both balls have the same \\(x\\); the first ball has \\(x=32t\\).",
+              "work": "\\(32t=d-12t\\ \\Rightarrow\\ d=44t\\)"
             },
             {
-              "explain": "Take the ratio of these two distances.",
-              "work": "\\(d:h=44:8=11:2\\)"
+              "explain": "They also have the same \\(y\\). The \\(\\dfrac{1}{2}gt^2\\) terms cancel.",
+              "work": "\\(24t-\\dfrac{1}{2}gt^2=h+16t-\\dfrac{1}{2}gt^2\\ \\Rightarrow\\ h=8t\\)"
+            },
+            {
+              "explain": "Divide; the time \\(t\\) cancels.",
+              "work": "\\(d:h=44t:8t=11:2\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -35580,24 +35588,28 @@
           "hint": "Think about each statement at the top of a resisted path.",
           "steps": [
             {
-              "explain": "Air resistance makes the path not symmetric.",
-              "work": "\\(\\text{I false}\\)"
+              "explain": "With air resistance the path is not symmetrical.",
+              "work": "\\(\\text{I false: top is not halfway}\\)"
             },
             {
-              "explain": "Horizontal velocity remains at the top point.",
+              "explain": "At the top only the vertical velocity is zero.",
+              "work": "\\(\\dot x\\ne0\\)"
+            },
+            {
+              "explain": "So the speed is not zero.",
               "work": "\\(\\text{II false}\\)"
             },
             {
-              "explain": "Gravity still acts on the projectile there.",
+              "explain": "Gravity and air resistance still act at the top.",
+              "work": "\\(\\ddot x\\ne0\\ \\text{or}\\ \\ddot y\\ne0\\)"
+            },
+            {
+              "explain": "So the acceleration is not zero.",
               "work": "\\(\\text{III false}\\)"
             },
             {
-              "explain": "So none of the three statements hold.",
-              "work": "\\(\\text{none true}\\)"
-            },
-            {
-              "explain": "This matches one of the listed options.",
-              "work": "\\(\\text{None are true}\\)"
+              "explain": "None of the three is true.",
+              "work": "\\(\\text{none are true}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
