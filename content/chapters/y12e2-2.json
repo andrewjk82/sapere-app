@@ -5989,11 +5989,11 @@
               "work": "\\(\\neg Q:\\ n\\ \\text{is even}\\)"
             },
             {
-              "explain": "Negate \\(P\\).",
+              "explain": "Negate the statement \\(P\\) to get its opposite.",
               "work": "\\(\\neg P:\\ n^2+4n\\ \\text{is even}\\)"
             },
             {
-              "explain": "Put them in order.",
+              "explain": "Put the two negations in the reversed order for the contrapositive.",
               "work": "\\(\\text{if }n\\text{ is even, then }n^2+4n\\text{ is even}\\)"
             },
             {
@@ -14350,11 +14350,11 @@
               "work": "\\(2s+1=\\dfrac{p}{q},\\quad p,q\\in Z,\\ q\\ne0\\)"
             },
             {
-              "explain": "Subtract 1 from both sides.",
+              "explain": "Subtract 1 from both sides to isolate the term in \\(s\\).",
               "work": "\\(2s=\\dfrac{p}{q}-1=\\dfrac{p-q}{q}\\)"
             },
             {
-              "explain": "Divide by 2.",
+              "explain": "Divide both sides by 2 to make \\(s\\) the subject.",
               "work": "\\(s=\\dfrac{p-q}{2q}\\)"
             },
             {
@@ -14362,7 +14362,7 @@
               "work": "\\(s\\in Q\\)"
             },
             {
-              "explain": "This contradicts \\(s\\) being irrational.",
+              "explain": "This says \\(s\\) is rational, which contradicts our assumption.",
               "work": "\\(\\text{contradiction}\\)"
             },
             {
@@ -22293,11 +22293,11 @@
               "work": "\\((a-b)^2\\ge0,\\quad(b-c)^2\\ge0,\\quad(c-a)^2\\ge0\\)"
             },
             {
-              "explain": "Expand and add the three.",
+              "explain": "Expand each square and then add the three results together.",
               "work": "\\(2a^2+2b^2+2c^2-2ab-2bc-2ca\\ge0\\)"
             },
             {
-              "explain": "Divide by 2 and rearrange.",
+              "explain": "Divide by 2 and rearrange to reach the required inequality.",
               "work": "\\(a^2+b^2+c^2\\ge ab+bc+ca\\)"
             },
             {
@@ -22309,7 +22309,7 @@
               "work": "\\((a+b+c)^2\\ge(ab+bc+ca)+2(ab+bc+ca)\\)"
             },
             {
-              "explain": "Add the like terms.",
+              "explain": "Add the like terms to finish the proof of the inequality.",
               "work": "\\((a+b+c)^2\\ge3(ab+ac+bc)\\quad\\blacksquare\\)"
             }
           ],
@@ -28718,7 +28718,7 @@
           "hint": "Use the given inequality in the step.",
           "steps": [
             {
-              "explain": "Base case \\(n=2\\).",
+              "explain": "Test the base case \\(n=2\\) by computing both sides.",
               "work": "\\(\\text{LHS}=1+\\dfrac{1}{4}=\\dfrac{5}{4},\\quad\\text{RHS}=2-\\dfrac{1}{2}=\\dfrac{3}{2},\\quad\\dfrac{5}{4}<\\dfrac{3}{2}\\)"
             },
             {
@@ -28734,7 +28734,7 @@
               "work": "\\(-\\dfrac{1}{k}+\\dfrac{1}{(k+1)^2}<-\\dfrac{1}{k+1}\\)"
             },
             {
-              "explain": "Substitute this bound.",
+              "explain": "Use the induction assumption to replace the first \\(k\\) terms.",
               "work": "\\(S_{k+1}<2-\\dfrac{1}{k+1}\\)"
             },
             {
@@ -32136,11 +32136,11 @@
               "work": "\\(\\dfrac{-n}{n-1}<-n\\ln\\dfrac{n}{n-1}<-1\\)"
             },
             {
-              "explain": "Use \\(-\\ln\\dfrac{n}{n-1}=\\ln\\left(1-\\dfrac{1}{n}\\right)\\).",
+              "explain": "Use the log law \\(-\\ln\\dfrac{n}{n-1}=\\ln\\left(1-\\dfrac1n\\right)\\) here.",
               "work": "\\(\\dfrac{-n}{n-1}<n\\ln\\left(1-\\dfrac{1}{n}\\right)<-1\\)"
             },
             {
-              "explain": "Take exponentials; \\(e^x\\) is increasing.",
+              "explain": "Take exponentials, which keeps the order since \\(e^x\\) is increasing.",
               "work": "\\(e^{\\frac{-n}{n-1}}<\\left(1-\\dfrac{1}{n}\\right)^n<e^{-1}\\quad\\blacksquare\\)"
             }
           ],

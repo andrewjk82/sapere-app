@@ -6124,15 +6124,15 @@
               "work": "\\((a^2+b^2)(a^2+4b^2)=10\\)"
             },
             {
-              "explain": "Substitute \\(a=1\\) and expand.",
+              "explain": "Substitute \\(a=1\\) and expand to get an equation in \\(b^2\\).",
               "work": "\\((1+b^2)(1+4b^2)=10\\ \\Rightarrow\\ 4b^4+5b^2-9=0\\)"
             },
             {
-              "explain": "Factorise; \\(b^2\\) is positive.",
+              "explain": "Factorise the quadratic and keep only the positive value of \\(b^2\\).",
               "work": "\\((b^2-1)(4b^2+9)=0\\ \\Rightarrow\\ b^2=1\\)"
             },
             {
-              "explain": "List the zeros.",
+              "explain": "List all the zeros found from the two quadratic factors.",
               "work": "\\(1\\pm i,\\quad1\\pm2i\\)"
             },
             {
@@ -15270,7 +15270,7 @@
           "hint": "The first seven terms form a geometric series.",
           "steps": [
             {
-              "explain": "Factorise \\(w^7-1\\).",
+              "explain": "Factorise \\(w^7-1\\) using the geometric series identity.",
               "work": "\\(w^7-1=(w-1)(1+w+w^2+\\dots+w^6)=0\\)"
             },
             {
@@ -15282,11 +15282,11 @@
               "work": "\\(w^7=1\\)"
             },
             {
-              "explain": "Add.",
+              "explain": "Add the last term to the sum of the first seven powers.",
               "work": "\\(1+w+\\dots+w^7=0+1\\)"
             },
             {
-              "explain": "State the value.",
+              "explain": "State the value of the expression found above.",
               "work": "\\(1\\)"
             },
             {

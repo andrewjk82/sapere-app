@@ -9444,19 +9444,19 @@
               "work": "\\(u=\\ln x,\\quad du=\\dfrac{dx}{x}\\)"
             },
             {
-              "explain": "Rewrite the integral.",
+              "explain": "Rewrite the integral so it has the form \\(\\dfrac{du}{u}\\).",
               "work": "\\(\\int\\dfrac{1}{\\ln x}\\times\\dfrac{dx}{x}=\\int\\dfrac{du}{u}\\)"
             },
             {
-              "explain": "Integrate.",
+              "explain": "Integrate to get the natural logarithm of \\(u\\).",
               "work": "\\(\\ln|u|+C\\)"
             },
             {
-              "explain": "Replace \\(u\\).",
+              "explain": "Replace \\(u\\) with \\(\\ln x\\) to return to \\(x\\).",
               "work": "\\(\\ln|\\ln x|+C\\)"
             },
             {
-              "explain": "Check by the chain rule.",
+              "explain": "Differentiate by the chain rule to check the answer.",
               "work": "\\(\\dfrac{d}{dx}\\ln|\\ln x|=\\dfrac{1}{x\\ln x}\\ \\checkmark\\)"
             },
             {
@@ -9495,7 +9495,7 @@
           "hint": "Express everything with u.",
           "steps": [
             {
-              "explain": "Differentiate \\(u=\\sqrt{x^2-4}\\).",
+              "explain": "Differentiate \\(u=\\sqrt{x^2-4}\\) to find \\(du\\) in terms of \\(x\\).",
               "work": "\\(du=\\dfrac{x\\,dx}{\\sqrt{x^2-4}}\\)"
             },
             {
@@ -9503,15 +9503,15 @@
               "work": "\\(\\int\\dfrac{x\\,dx}{x^2\\sqrt{x^2-4}}=\\int\\dfrac{du}{x^2}\\)"
             },
             {
-              "explain": "Express \\(x^2\\) with \\(u\\).",
+              "explain": "Square the substitution to express \\(x^2\\) using \\(u\\).",
               "work": "\\(u^2=x^2-4\\ \\Rightarrow\\ x^2=u^2+4\\)"
             },
             {
-              "explain": "The integral becomes standard.",
+              "explain": "The integral now has the standard inverse tangent form.",
               "work": "\\(\\int\\dfrac{du}{u^2+4}=\\dfrac{1}{2}\\tan^{-1}\\dfrac{u}{2}+C\\)"
             },
             {
-              "explain": "Replace \\(u\\).",
+              "explain": "Replace \\(u\\) with \\(\\sqrt{x^2-4}\\) to return to \\(x\\).",
               "work": "\\(\\dfrac{1}{2}\\tan^{-1}\\dfrac{\\sqrt{x^2-4}}{2}+C\\)"
             },
             {
@@ -15255,23 +15255,23 @@
               "hint": "Substitute special values.",
               "steps": [
                 {
-                  "explain": "Multiply both sides by \\(x^2(x-1)\\).",
+                  "explain": "Multiply both sides by \\(x^2(x-1)\\) to clear fractions.",
                   "work": "\\(1=ax(x-1)+b(x-1)+cx^2\\)"
                 },
                 {
-                  "explain": "Put \\(x=0\\).",
+                  "explain": "Put \\(x=0\\) so that only one unknown remains.",
                   "work": "\\(1=-b\\ \\Rightarrow\\ b=-1\\)"
                 },
                 {
-                  "explain": "Put \\(x=1\\).",
+                  "explain": "Put \\(x=1\\) to find the third unknown directly.",
                   "work": "\\(1=c\\)"
                 },
                 {
-                  "explain": "Compare the coefficients of \\(x^2\\).",
+                  "explain": "Compare the coefficients of \\(x^2\\) to find \\(a\\).",
                   "work": "\\(a+c=0\\ \\Rightarrow\\ a=-1\\)"
                 },
                 {
-                  "explain": "State the values.",
+                  "explain": "State the values of all three constants together.",
                   "work": "\\(a=-1,\\ b=-1,\\ c=1\\)"
                 },
                 {
@@ -15314,7 +15314,7 @@
                   "work": "\\(\\int\\left(-\\dfrac{1}{x}-\\dfrac{1}{x^2}+\\dfrac{1}{x-1}\\right)dx\\)"
                 },
                 {
-                  "explain": "Integrate the first term.",
+                  "explain": "Integrate the first term, which gives a logarithm.",
                   "work": "\\(-\\ln|x|\\)"
                 },
                 {
@@ -15322,11 +15322,11 @@
                   "work": "\\(\\int-\\dfrac{dx}{x^2}=\\dfrac{1}{x}\\)"
                 },
                 {
-                  "explain": "The third term.",
+                  "explain": "Integrate the third term, which also gives a logarithm.",
                   "work": "\\(\\ln|x-1|\\)"
                 },
                 {
-                  "explain": "Combine the logarithms.",
+                  "explain": "Combine the two logarithms into one using log laws.",
                   "work": "\\(\\ln\\left|\\dfrac{x-1}{x}\\right|+\\dfrac{1}{x}+C\\)"
                 },
                 {
@@ -18787,23 +18787,23 @@
           "hint": "Complete the square.",
           "steps": [
             {
-              "explain": "Complete the square.",
+              "explain": "Complete the square in the denominator of the fraction.",
               "work": "\\(x^2+6x+13=(x+3)^2+4\\)"
             },
             {
-              "explain": "Write 4 as a square.",
+              "explain": "Write the number 4 as \\(2^2\\) to match the rule.",
               "work": "\\((x+3)^2+2^2\\)"
             },
             {
-              "explain": "Use \\(\\int\\dfrac{du}{u^2+a^2}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{u}{a}\\).",
+              "explain": "Use the rule with \\(u=x+3\\) and \\(a=2\\) here.",
               "work": "\\(u=x+3,\\quad a=2\\)"
             },
             {
-              "explain": "Substitute.",
+              "explain": "Substitute these values into the inverse tangent rule.",
               "work": "\\(\\dfrac{1}{2}\\tan^{-1}\\dfrac{x+3}{2}+C\\)"
             },
             {
-              "explain": "Check by differentiating.",
+              "explain": "Differentiate the answer to check that it is correct.",
               "work": "\\(\\dfrac{1}{2}\\times\\dfrac{\\dfrac12}{1+\\dfrac{(x+3)^2}{4}}=\\dfrac{1}{(x+3)^2+4}\\ \\checkmark\\)"
             },
             {
@@ -23501,11 +23501,11 @@
               "work": "\\(\\int2x\\cos x\\,dx=2x\\sin x-\\int2\\sin x\\,dx\\)"
             },
             {
-              "explain": "Integrate the last part.",
+              "explain": "Integrate the remaining part using integration by parts again.",
               "work": "\\(=2x\\sin x+2\\cos x\\)"
             },
             {
-              "explain": "Combine.",
+              "explain": "Combine all the parts and add the constant of integration.",
               "work": "\\(I=-x^2\\cos x+2x\\sin x+2\\cos x+C\\)"
             },
             {
@@ -26484,7 +26484,7 @@
               "work": "\\(\\int_0^\\pi\\sin4\\theta\\,d\\theta=0\\quad\\text{true}\\)"
             },
             {
-              "explain": "The fourth: evaluate both.",
+              "explain": "Evaluate both integrals to compare the fourth choice.",
               "work": "\\(\\int_0^1x^4\\,dx=\\dfrac{1}{5},\\quad\\int_0^1x^5\\,dx=\\dfrac{1}{6}\\)"
             },
             {
@@ -26537,11 +26537,11 @@
                   "work": "\\(x=a-u,\\quad dx=-du\\)"
                 },
                 {
-                  "explain": "Change the limits.",
+                  "explain": "Change the limits from values of \\(x\\) to values of \\(u\\).",
                   "work": "\\(x=0\\Rightarrow u=a,\\quad x=a\\Rightarrow u=0\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute \\(u=a-x\\) into the right-hand integral.",
                   "work": "\\(\\int_0^af(a-x)\\,dx=\\int_a^0f(u)(-du)\\)"
                 },
                 {
@@ -26583,19 +26583,19 @@
                   "work": "\\(I=\\int_0^af(a-x)\\,dx\\)"
                 },
                 {
-                  "explain": "Add the two forms.",
+                  "explain": "Add the two forms of the integral together.",
                   "work": "\\(2I=\\int_0^a\\left[f(x)+f(a-x)\\right]dx\\)"
                 },
                 {
-                  "explain": "Use the given property.",
+                  "explain": "Use the given property to simplify the sum inside.",
                   "work": "\\(2I=\\int_0^af(a)\\,dx\\)"
                 },
                 {
-                  "explain": "\\(f(a)\\) is a constant.",
+                  "explain": "Since \\(f(a)\\) is a constant, take it outside the integral.",
                   "work": "\\(2I=a\\,f(a)\\)"
                 },
                 {
-                  "explain": "Halve.",
+                  "explain": "Divide both sides by 2 to find the integral.",
                   "work": "\\(I=\\dfrac{a}{2}f(a)\\quad\\blacksquare\\)"
                 }
               ],
@@ -35809,7 +35809,7 @@
               "hint": "Split off sec squared.",
               "steps": [
                 {
-                  "explain": "Split \\(\\sec^n\\theta=\\sec^{n-2}\\theta\\sec^2\\theta\\) and use parts.",
+                  "explain": "Split \\(\\sec^n\\theta\\) into two factors so parts can be applied.",
                   "work": "\\(u=\\sec^{n-2}\\theta,\\quad dv=\\sec^2\\theta\\,d\\theta,\\quad v=\\tan\\theta\\)"
                 },
                 {
@@ -35817,7 +35817,7 @@
                   "work": "\\(du=(n-2)\\sec^{n-2}\\theta\\tan\\theta\\,d\\theta\\)"
                 },
                 {
-                  "explain": "Apply the formula.",
+                  "explain": "Apply the integration by parts formula with these choices.",
                   "work": "\\(I_n=\\left[\\sec^{n-2}\\theta\\tan\\theta\\right]_0^{\\frac{\\pi}{4}}-(n-2)\\int_0^{\\frac{\\pi}{4}}\\sec^{n-2}\\theta\\tan^2\\theta\\,d\\theta\\)"
                 },
                 {
@@ -35825,15 +35825,15 @@
                   "work": "\\(\\left[\\ \\right]=(\\sqrt2)^{n-2}\\)"
                 },
                 {
-                  "explain": "Use \\(\\tan^2\\theta=\\sec^2\\theta-1\\).",
+                  "explain": "Use the identity \\(\\tan^2\\theta=\\sec^2\\theta-1\\) inside the integral.",
                   "work": "\\(I_n=(\\sqrt2)^{n-2}-(n-2)(I_n-I_{n-2})\\)"
                 },
                 {
-                  "explain": "Collect the \\(I_n\\) terms.",
+                  "explain": "Collect the terms containing \\(I_n\\) on one side.",
                   "work": "\\((n-1)I_n=(n-2)I_{n-2}+(\\sqrt2)^{n-2}\\)"
                 },
                 {
-                  "explain": "Divide by \\(n-1\\).",
+                  "explain": "Divide by \\(n-1\\) to make \\(I_n\\) the subject.",
                   "work": "\\(I_n=\\dfrac{1}{n-1}\\left[(n-2)I_{n-2}+(\\sqrt2)^{n-2}\\right]\\quad\\blacksquare\\)"
                 }
               ],
@@ -35871,15 +35871,15 @@
                   "work": "\\(I_4=\\dfrac{1}{3}\\left[2I_2+(\\sqrt2)^2\\right]\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute \\(n=4\\) into the reduction formula just proved.",
                   "work": "\\(I_4=\\dfrac{1}{3}(2+2)\\)"
                 },
                 {
-                  "explain": "Simplify.",
+                  "explain": "Simplify the fraction to get the value of \\(I_4\\).",
                   "work": "\\(I_4=\\dfrac{4}{3}\\)"
                 },
                 {
-                  "explain": "State the value.",
+                  "explain": "State the value of the required definite integral.",
                   "work": "\\(\\int_0^{\\frac{\\pi}{4}}\\sec^4\\theta\\,d\\theta=\\dfrac{4}{3}\\)"
                 },
                 {

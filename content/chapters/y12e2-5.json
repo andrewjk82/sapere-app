@@ -1004,23 +1004,23 @@
           "hint": "Replace cos x and dx.",
           "steps": [
             {
-              "explain": "Use the t-formulae with \\(t=\\tan\\dfrac{x}{2}\\).",
+              "explain": "Use the half-angle substitution \\(t=\\tan\\dfrac x2\\) here.",
               "work": "\\(\\cos x=\\dfrac{1-t^2}{1+t^2},\\quad dx=\\dfrac{2\\,dt}{1+t^2}\\)"
             },
             {
-              "explain": "Simplify the denominator.",
+              "explain": "Simplify the denominator using the substitution formulas.",
               "work": "\\(1+\\cos x=\\dfrac{1+t^2+1-t^2}{1+t^2}=\\dfrac{2}{1+t^2}\\)"
             },
             {
-              "explain": "Change the limits.",
+              "explain": "Change the limits from values of \\(x\\) to values of \\(t\\).",
               "work": "\\(x=0\\Rightarrow t=0,\\quad x=\\dfrac{\\pi}{2}\\Rightarrow t=\\tan\\dfrac{\\pi}{4}=1\\)"
             },
             {
-              "explain": "Substitute into the integral.",
+              "explain": "Substitute the new expressions into the integral.",
               "work": "\\(\\int_0^1\\dfrac{1+t^2}{2}\\times\\dfrac{2}{1+t^2}\\,dt\\)"
             },
             {
-              "explain": "The factors cancel.",
+              "explain": "The factors cancel, leaving a very simple integrand.",
               "work": "\\(\\int_0^1dt\\)"
             },
             {
@@ -3199,7 +3199,7 @@
                   "work": "\\(\\sin(a+nt)\\sin b=(\\sin a\\cos nt+\\cos a\\sin nt)\\sin b\\)"
                 },
                 {
-                  "explain": "Expand the second with \\(\\sin(A-B)\\).",
+                  "explain": "Expand the second term using the formula for \\(\\sin(A-B)\\).",
                   "work": "\\(\\sin a\\sin(b-nt)=\\sin a(\\sin b\\cos nt-\\cos b\\sin nt)\\)"
                 },
                 {
@@ -3207,11 +3207,11 @@
                   "work": "\\(f(t)=\\cos a\\sin b\\sin nt+\\sin a\\cos b\\sin nt\\)"
                 },
                 {
-                  "explain": "Take out \\(\\sin nt\\).",
+                  "explain": "Take out the common factor \\(\\sin nt\\) from both terms.",
                   "work": "\\(f(t)=\\sin nt(\\sin a\\cos b+\\cos a\\sin b)\\)"
                 },
                 {
-                  "explain": "The bracket is \\(\\sin(a+b)\\).",
+                  "explain": "The bracket is the expansion of \\(\\sin(a+b)\\).",
                   "work": "\\(f(t)=\\sin(a+b)\\sin nt\\quad\\blacksquare\\)"
                 }
               ],
@@ -3241,7 +3241,7 @@
               "hint": "Cross multiply and use part (i).",
               "steps": [
                 {
-                  "explain": "Cross-multiply the equation.",
+                  "explain": "Cross-multiply to remove the fractions from the equation.",
                   "work": "\\(\\sin(a+nt)\\sin b=\\sin a\\sin(b-nt)\\)"
                 },
                 {
@@ -3249,19 +3249,19 @@
                   "work": "\\(f(t)=0\\)"
                 },
                 {
-                  "explain": "Use part (i).",
+                  "explain": "Use the result from part (i) to simplify the equation.",
                   "work": "\\(\\sin(a+b)\\sin nt=0\\)"
                 },
                 {
-                  "explain": "\\(0<a+b<\\pi\\), so \\(\\sin(a+b)\\ne0\\).",
+                  "explain": "Since \\(0<a+b<\\pi\\), the factor \\(\\sin(a+b)\\) is not zero.",
                   "work": "\\(\\sin nt=0\\)"
                 },
                 {
-                  "explain": "Solve.",
+                  "explain": "Solve \\(\\sin nt=0\\) to find all the times.",
                   "work": "\\(nt=k\\pi\\ \\Rightarrow\\ t=\\dfrac{k\\pi}{n},\\ k\\in Z\\)"
                 },
                 {
-                  "explain": "Check the denominator: \\(\\sin(b-k\\pi)=\\pm\\sin b\\ne0\\).",
+                  "explain": "Check the denominator, since \\(\\sin(b-k\\pi)=\\pm\\sin b\\ne0\\).",
                   "work": "\\(\\text{valid for every }k\\)"
                 },
                 {

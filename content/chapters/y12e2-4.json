@@ -7153,11 +7153,11 @@
               "work": "\\(\\overrightarrow{AC}=2\\,\\overrightarrow{AB}\\)"
             },
             {
-              "explain": "Compare the second components.",
+              "explain": "Compare the second components of the two vectors.",
               "work": "\\(a-1=-4\\ \\Rightarrow\\ a=-3\\)"
             },
             {
-              "explain": "Compare the third components.",
+              "explain": "Compare the third components to find the value of \\(b\\).",
               "work": "\\(b=2\\)"
             },
             {
@@ -7214,11 +7214,11 @@
                   "work": "\\(\\underset{\\sim}{r}=\\begin{pmatrix}1\\cr 3\\cr -2\\end{pmatrix}+\\lambda\\begin{pmatrix}1\\cr -4\\cr 4\\end{pmatrix}\\)"
                 },
                 {
-                  "explain": "Check \\(\\lambda=0\\): the first point.",
+                  "explain": "Check that \\(\\lambda=0\\) gives the first point on the line.",
                   "work": "\\((1,3,-2)\\ \\checkmark\\)"
                 },
                 {
-                  "explain": "Check \\(\\lambda=1\\): the second point.",
+                  "explain": "Check that \\(\\lambda=1\\) gives the second point on the line.",
                   "work": "\\((2,-1,2)\\ \\checkmark\\)"
                 },
                 {
@@ -7261,15 +7261,15 @@
                   "work": "\\((1+\\lambda,\\ 3-4\\lambda,\\ -2+4\\lambda)=(4,-9,10)\\)"
                 },
                 {
-                  "explain": "Solve the first coordinate.",
+                  "explain": "Solve the first coordinate equation to find \\(\\lambda\\).",
                   "work": "\\(1+\\lambda=4\\ \\Rightarrow\\ \\lambda=3\\)"
                 },
                 {
-                  "explain": "Check the second.",
+                  "explain": "Check that this value also satisfies the second coordinate.",
                   "work": "\\(3-4(3)=-9\\ \\checkmark\\)"
                 },
                 {
-                  "explain": "Check the third.",
+                  "explain": "Check that it satisfies the third coordinate as well.",
                   "work": "\\(-2+4(3)=10\\ \\checkmark\\)"
                 },
                 {
@@ -7331,15 +7331,15 @@
               "work": "\\(\\overrightarrow{PQ}=\\dfrac{2}{5}\\overrightarrow{PR}\\)"
             },
             {
-              "explain": "Multiply.",
+              "explain": "Multiply the direction vector by the value just found.",
               "work": "\\(\\overrightarrow{PQ}=\\left(\\dfrac{16}{5},\\dfrac{4}{5},\\dfrac{14}{5}\\right)\\)"
             },
             {
-              "explain": "Add to \\(P\\).",
+              "explain": "Add this vector to the position of \\(P\\) to reach \\(Q\\).",
               "work": "\\(Q=(1,1,1)+\\left(\\dfrac{16}{5},\\dfrac{4}{5},\\dfrac{14}{5}\\right)\\)"
             },
             {
-              "explain": "Simplify.",
+              "explain": "Simplify the coordinates of the point \\(Q\\).",
               "work": "\\(Q=\\left(\\dfrac{21}{5},\\dfrac{9}{5},\\dfrac{19}{5}\\right)\\)"
             },
             {
@@ -19090,15 +19090,15 @@
               "work": "\\(t^2+(2t)^2+(2t)^2=81\\)"
             },
             {
-              "explain": "Collect.",
+              "explain": "Collect the terms to form a simple equation in \\(t\\).",
               "work": "\\(9t^2=81\\)"
             },
             {
-              "explain": "Solve.",
+              "explain": "Solve the equation, giving two possible values of \\(t\\).",
               "work": "\\(t=\\pm3\\)"
             },
             {
-              "explain": "Take \\(t=3\\).",
+              "explain": "Take the positive value \\(t=3\\) and find the point.",
               "work": "\\((4,9,2)\\)"
             },
             {
@@ -28580,15 +28580,15 @@
               "work": "\\((12,-8,16)=2(6,-4,8),\\quad(-6,4,-8)=-(6,-4,8)\\)"
             },
             {
-              "explain": "Test the third choice.",
+              "explain": "Test the third choice by taking its dot product.",
               "work": "\\(6(6)+(-4)(12)+8(2)=36-48+16=4\\ne0\\)"
             },
             {
-              "explain": "Test the fourth choice.",
+              "explain": "Test the fourth choice in the same way.",
               "work": "\\(6(4)+(-4)(10)+8(2)=24-40+16\\)"
             },
             {
-              "explain": "It is zero.",
+              "explain": "The result is zero, so this choice is perpendicular.",
               "work": "\\(24-40+16=0\\ \\checkmark\\)"
             },
             {
@@ -28631,19 +28631,19 @@
               "work": "\\(\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}=1(1)+1(2)+0(2)=3\\)"
             },
             {
-              "explain": "Find the two lengths.",
+              "explain": "Find the length of each of the two vectors.",
               "work": "\\(|\\underset{\\sim}{u}|=\\sqrt2,\\quad|\\underset{\\sim}{v}|=\\sqrt{1+4+4}=3\\)"
             },
             {
-              "explain": "Substitute.",
+              "explain": "Substitute the dot product and lengths into the cosine formula.",
               "work": "\\(\\cos\\theta=\\dfrac{3}{3\\sqrt2}\\)"
             },
             {
-              "explain": "Cancel 3.",
+              "explain": "Cancel the common factor of 3 from the fraction.",
               "work": "\\(\\cos\\theta=\\dfrac{1}{\\sqrt2}\\)"
             },
             {
-              "explain": "Take the inverse cosine.",
+              "explain": "Take the inverse cosine to find the angle between them.",
               "work": "\\(\\theta=45^\\circ\\)"
             },
             {
@@ -28690,7 +28690,7 @@
               "work": "\\(p=q+r\\)"
             },
             {
-              "explain": "Substitute into the first.",
+              "explain": "Substitute into the first equation to find the other unknowns.",
               "work": "\\(5q+5r=0\\ \\Rightarrow\\ r=-q,\\ p=0\\)"
             },
             {
@@ -28698,7 +28698,7 @@
               "work": "\\(0+q^2+(-q)^2=1\\ \\Rightarrow\\ q=\\pm\\dfrac{1}{\\sqrt2}\\)"
             },
             {
-              "explain": "Write both vectors.",
+              "explain": "Write out both possible vectors with the signs shown.",
               "work": "\\(\\pm\\dfrac{1}{\\sqrt2}\\left(\\underset{\\sim}{j}-\\underset{\\sim}{k}\\right)\\)"
             },
             {
@@ -28747,19 +28747,19 @@
                   "work": "\\(\\overrightarrow{QP}=P-Q\\)"
                 },
                 {
-                  "explain": "Substitute \\(P=(1,2,-1)\\) and \\(Q=(1,2,0)\\).",
+                  "explain": "Substitute the coordinates of \\(P\\) and \\(Q\\) into \\(\\overrightarrow{QP}\\).",
                   "work": "\\(\\overrightarrow{QP}=(1-1,\\,2-2,\\,-1-0)=(0,0,-1)\\)"
                 },
                 {
-                  "explain": "Do the same for \\(R=(2,-3,-2)\\).",
+                  "explain": "Do the same subtraction for the point \\(R\\).",
                   "work": "\\(\\overrightarrow{QR}=R-Q=(2-1,\\,-3-2,\\,-2-0)\\)"
                 },
                 {
-                  "explain": "Simplify.",
+                  "explain": "Simplify the components of the vector \\(\\overrightarrow{QR}\\).",
                   "work": "\\(\\overrightarrow{QR}=(1,-5,-2)\\)"
                 },
                 {
-                  "explain": "Write with the unit vectors.",
+                  "explain": "Write both vectors using the unit vector notation.",
                   "work": "\\(\\overrightarrow{QP}=-\\underset{\\sim}{k},\\quad\\overrightarrow{QR}=\\underset{\\sim}{i}-5\\underset{\\sim}{j}-2\\underset{\\sim}{k}\\)"
                 },
                 {
@@ -28802,15 +28802,15 @@
                   "work": "\\(\\cos\\theta=\\dfrac{\\overrightarrow{QP}\\cdot\\overrightarrow{QR}}{|\\overrightarrow{QP}||\\overrightarrow{QR}|}\\)"
                 },
                 {
-                  "explain": "Find the dot product.",
+                  "explain": "Find the dot product of the two vectors.",
                   "work": "\\((0)(1)+(0)(-5)+(-1)(-2)=2\\)"
                 },
                 {
-                  "explain": "Find the lengths.",
+                  "explain": "Find the length of each of the two vectors.",
                   "work": "\\(|\\overrightarrow{QP}|=1,\\quad|\\overrightarrow{QR}|=\\sqrt{1+25+4}=\\sqrt{30}\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute these values into the formula for cosine.",
                   "work": "\\(\\cos\\theta=\\dfrac{2}{\\sqrt{30}}\\approx0.3651\\)"
                 },
                 {
@@ -28874,7 +28874,7 @@
                   "work": "\\(\\mathrm{proj}_{\\underset{\\sim}{b}}\\underset{\\sim}{p}=\\dfrac{\\underset{\\sim}{p}\\cdot\\underset{\\sim}{b}}{|\\underset{\\sim}{b}|^2}\\,\\underset{\\sim}{b}\\)"
                 },
                 {
-                  "explain": "Find the dot product.",
+                  "explain": "Find the dot product of the vector \\(p\\) with \\(b\\).",
                   "work": "\\(\\underset{\\sim}{p}\\cdot\\underset{\\sim}{b}=(-1)(-2)+(6)(5)+(-1)(-7)=2+30+7=39\\)"
                 },
                 {
@@ -28882,11 +28882,11 @@
                   "work": "\\(|\\underset{\\sim}{b}|^2=4+25+49=78\\)"
                 },
                 {
-                  "explain": "Divide.",
+                  "explain": "Divide this product by the squared length of \\(b\\).",
                   "work": "\\(\\dfrac{39}{78}=\\dfrac{1}{2}\\)"
                 },
                 {
-                  "explain": "Multiply \\(\\underset{\\sim}{b}\\) by it.",
+                  "explain": "Multiply the vector \\(\\underset{\\sim}{b}\\) by this scalar.",
                   "work": "\\(\\dfrac{1}{2}\\begin{bmatrix}-2\\cr 5\\cr -7\\end{bmatrix}=\\begin{bmatrix}-1\\cr \\dfrac{5}{2}\\cr -\\dfrac{7}{2}\\end{bmatrix}\\)"
                 },
                 {
@@ -28933,15 +28933,15 @@
                   "work": "\\((-1,6,-1)-\\left(-1,\\dfrac{5}{2},-\\dfrac{7}{2}\\right)\\)"
                 },
                 {
-                  "explain": "Work out each component.",
+                  "explain": "Work out each component of the difference separately.",
                   "work": "\\(=\\left(0,\\ \\dfrac{7}{2},\\ \\dfrac{5}{2}\\right)\\)"
                 },
                 {
-                  "explain": "Find the length.",
+                  "explain": "Find the length of this vector using Pythagoras.",
                   "work": "\\(d=\\sqrt{\\dfrac{49}{4}+\\dfrac{25}{4}}=\\sqrt{\\dfrac{74}{4}}\\)"
                 },
                 {
-                  "explain": "Simplify.",
+                  "explain": "Simplify the surd to give the required distance.",
                   "work": "\\(d=\\dfrac{\\sqrt{74}}{2}\\)"
                 },
                 {
