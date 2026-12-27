@@ -25,6 +25,10 @@
               }
             },
             {
+              "explain": "Here the point is \\((1,-2,4)\\) and the direction is \\((5,2,-1)\\).",
+              "work": "(x,y,z)=(1,-2,4)+t(5,2,-1)"
+            },
+            {
               "explain": "Make \\(t\\) the subject of each equation.",
               "work": "\\(t=\\dfrac{x-1}{5},\\ t=\\dfrac{y+2}{2},\\ t=\\dfrac{z-4}{-1}\\)"
             },
@@ -4077,6 +4081,10 @@
               }
             },
             {
+              "explain": "So the vector from \\(A\\) to \\(O\\) is equal and parallel to side \\(BC\\).",
+              "work": "\\overrightarrow{AB}=\\mathbf a,\\quad\\overrightarrow{BA}=-\\mathbf a,\\quad\\overrightarrow{AO}=\\mathbf b"
+            },
+            {
               "explain": "In a regular hexagon opposite sides of the small rhombus are parallel.",
               "work": "\\(\\overrightarrow{CD}=\\overrightarrow{BO}\\)"
             },
@@ -4139,6 +4147,10 @@
                 {
                   "explain": "The first part reverses the direction of \\(\\overrightarrow{OA}\\).",
                   "work": "\\(\\overrightarrow{AO}=-3\\underset{\\sim}{a}\\)"
+                },
+                {
+                  "explain": "The second part is the given vector \\(\\overrightarrow{OB}\\) itself.",
+                  "work": "\\overrightarrow{OB}=6\\underset{\\sim}{b}"
                 },
                 {
                   "explain": "Substitute both vectors into the expression for \\(\\overrightarrow{AB}\\).",
@@ -9821,6 +9833,10 @@
               "hint": "Parallel lines share a direction.",
               "steps": [
                 {
+                  "explain": "Part of the question tells us that line \\(\\ell_1\\) joins \\(A\\) and \\(B\\), so subtract them.",
+                  "work": "\\overrightarrow{AB}=(-1,3,8)-(-2,4,7)=(1,-1,1)"
+                },
+                {
                   "explain": "Parallel lines share a direction, so copy it from \\(\\ell_1\\).",
                   "work": "\\(d=(1,-1,1)\\)"
                 },
@@ -15136,6 +15152,10 @@
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100%\" viewBox=\"0 0 480 250\"><polygon points=\"85,170 390,135 320,55\" fill=\"#dbeafe\" stroke=\"#334155\" stroke-width=\"3\"/><line x1=\"170\" y1=\"150\" x2=\"300\" y2=\"120\" stroke=\"#dc2626\" stroke-width=\"5\"/><text x=\"70\" y=\"185\">Q</text><text x=\"305\" y=\"132\">R</text><text x=\"160\" y=\"140\">P</text><text x=\"220\" y=\"195\">perpendicular bisector plane</text></svg>"
               }
+            },
+            {
+              "explain": "Squaring both distances removes the square roots, and the squared terms then cancel.",
+              "work": "PQ^2=PR^2"
             },
             {
               "explain": "In three dimensions, the algebra gives a linear equation, so the set is a plane.",
@@ -25607,6 +25627,10 @@
               "work": "\\(|a|^2+|b|^2+|c|^2+2(a\\cdot b+b\\cdot c+c\\cdot a)\\)"
             },
             {
+              "explain": "Write down the values of the dot products for these unit vectors.",
+              "work": "a\\cdot b=b\\cdot c=c\\cdot a=0,\\quad|a|=|b|=|c|=1"
+            },
+            {
               "explain": "Perpendicular vectors have zero dot product and unit vectors have length 1.",
               "work": "\\(1+1+1+0=3\\)"
             },
@@ -29141,6 +29165,10 @@
                 {
                   "explain": "Write down the two vectors found in part (i).",
                   "work": "\\(\\overrightarrow{ON}=\\dfrac{1}{3}(2\\mathbf a+\\mathbf c),\\quad\\overrightarrow{NM}=\\dfrac{1}{6}(2\\mathbf a+\\mathbf c)\\)"
+                },
+                {
+                  "explain": "Take half of \\(\\overrightarrow{ON}\\) and compare it with \\(\\overrightarrow{NM}\\).",
+                  "work": "\\dfrac{1}{2}\\times\\dfrac{1}{3}(2\\mathbf a+\\mathbf c)=\\dfrac{1}{6}(2\\mathbf a+\\mathbf c)"
                 },
                 {
                   "explain": "The second is half of the first.",
@@ -37442,6 +37470,10 @@
               }
             },
             {
+              "explain": "Use the index law for a power of a power to simplify.",
+              "work": "(t^2)^3=t^6,\\quad\\text{and }x=t^2"
+            },
+            {
               "explain": "So the equation of the curve is this.",
               "work": "\\(z=x^3\\)"
             },
@@ -37500,6 +37532,10 @@
             {
               "explain": "Work out the three averages for the coordinates of \\(M\\).",
               "work": "\\(M=(5,\\ 8.5,\\ 10)\\)"
+            },
+            {
+              "explain": "Check that \\(M\\) is the same distance from \\(A\\) as from \\(B\\).",
+              "work": "M-A=(5,\\ 3.5,\\ -10)=B-M\\ \\checkmark"
             },
             {
               "explain": "Write this as a position vector, keeping the order of the coordinates.",

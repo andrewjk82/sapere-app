@@ -122,6 +122,10 @@
           "solution": "\\(\\\\forall x\\in\\mathbb R^+,\\exists y\\in\\mathbb R^+:xy \\neq 1\\)",
           "steps": [
             {
+              "explain": "Write the original statement as a list: two quantifiers followed by a condition.",
+              "work": "\\exists x\\ \\forall y\\ (xy=1)"
+            },
+            {
               "explain": "Negating \"there exists\" gives \"for all\".",
               "work": "\\(\\neg(\\exists x)\\ \\to\\ \\forall x\\)"
             },
@@ -4121,6 +4125,10 @@
             {
               "explain": "The diagram shows that every case of \\(B\\) is inside \\(A\\), which is \\(B\\Rightarrow A\\).",
               "work": "\\(B\\subset A\\)"
+            },
+            {
+              "explain": "Read the implication: whenever \\(B\\) happens, \\(A\\) must also happen.",
+              "work": "B\\Rightarrow A"
             },
             {
               "explain": "The contrapositive of an implication swaps and negates both parts.",
@@ -12262,6 +12270,10 @@
               "work": "\\(\\neg Q:\\ \\text{you get hurt},\\ \\neg P:\\ \\text{did not use the overbridge}\\)"
             },
             {
+              "explain": "This order matters: the negated conclusion now becomes the \"if\" part.",
+              "work": "\\text{not hurt}\\to\\text{hurt},\\quad\\text{uses}\\to\\text{did not use}"
+            },
+            {
               "explain": "Put them together in this order to get the answer.",
               "work": "\\(\\text{If you get hurt, you did not use the overbridge}\\)"
             },
@@ -19591,6 +19603,10 @@
                   "work": "\\(a^2+b^2\\ge2ab\\quad\\blacksquare\\)"
                 },
                 {
+                  "explain": "Check with the values \\(a=3\\) and \\(b=1\\) to make sure it holds.",
+                  "work": "3^2+1^2=10\\ge2\\times3\\times1=6\\ \\checkmark"
+                },
+                {
                   "explain": "Equality holds only when the two numbers are the same.",
                   "work": "\\(a=b\\)"
                 }
@@ -19635,6 +19651,10 @@
                 {
                   "explain": "Divide both sides by 2 to finish the proof.",
                   "work": "\\(a^2+b^2+c^2\\ge ab+bc+ca\\quad\\blacksquare\\)"
+                },
+                {
+                  "explain": "Check with \\(a=1\\), \\(b=2\\), \\(c=3\\) to make sure it holds.",
+                  "work": "1+4+9=14\\ge2+6+3=11\\ \\checkmark"
                 }
               ],
               "keyPoints": [
@@ -19732,6 +19752,10 @@
                 {
                   "explain": "Expand the square and rearrange to isolate the terms.",
                   "work": "\\(a^2+b^2\\ge2ab\\)"
+                },
+                {
+                  "explain": "The condition \\(a,b\\in\\mathbb R^+\\) means the product \\(ab\\) is positive.",
+                  "work": "a>0,\\ b>0\\ \\Rightarrow\\ ab>0"
                 },
                 {
                   "explain": "Both numbers are positive, so divide by \\(ab\\) without changing the sign.",

@@ -4421,6 +4421,10 @@
                   "work": "\\(\\dfrac{d}{dx}\\left(\\dfrac{1}{2}v^2\\right)=2x-3x^2\\)"
                 },
                 {
+                  "explain": "Expand the acceleration so that each term can be integrated.",
+                  "work": "a=x(2-3x)=2x-3x^2"
+                },
+                {
                   "explain": "Integrate both sides of the equation with respect to \\(x\\).",
                   "work": "\\(\\dfrac{1}{2}v^2=x^2-x^3+C\\)"
                 },
@@ -9587,6 +9591,10 @@
               "stem": "(ii) What is the period of the motion?",
               "hint": "Read \\(n\\) from the formula.",
               "steps": [
+                {
+                  "explain": "Differentiate twice to show that the motion is simple harmonic.",
+                  "work": "\\ddot x=-8\\cos\\left(2t-\\dfrac{2\\pi}{3}\\right)=-4(x-3)"
+                },
                 {
                   "explain": "Read the value of \\(n\\) from the equation.",
                   "work": "\\(\\ddot x=-n^2(x-c),\\quad n=2\\)"
@@ -23486,6 +23494,10 @@
               "work": "\\(\\ddot x=g-\\dfrac{v^2}{100}\\)"
             },
             {
+              "explain": "The two forces act in opposite directions, so subtract the resistance from gravity.",
+              "work": "m\\ddot x=F_g+F_r,\\quad1\\times\\ddot x=g-\\dfrac{v^2}{100}"
+            },
+            {
               "explain": "This matches the equation in the chosen answer.",
               "work": "\\(\\ddot x=g-\\dfrac{v^2}{100}\\)"
             }
@@ -23533,6 +23545,10 @@
             {
               "explain": "Take the square root to state the terminal speed.",
               "work": "\\(10\\sqrt g\\)"
+            },
+            {
+              "explain": "Check by substituting the speed back into the equation of motion.",
+              "work": "g-\\dfrac{(10\\sqrt g)^2}{100}=g-g=0\\ \\checkmark"
             }
           ],
           "xp": 1,
@@ -26541,6 +26557,10 @@
                   "work": "\\(v^2=1000\\)"
                 },
                 {
+                  "explain": "Multiply both sides by 100 to remove the fraction.",
+                  "work": "1000-v^2=0"
+                },
+                {
                   "explain": "Speed is positive, so take the positive root.",
                   "work": "\\(v=10\\sqrt{10}\\)"
                 },
@@ -27439,6 +27459,10 @@
                 {
                   "explain": "At terminal speed the factor \\(g-ku\\) is zero.",
                   "work": "\\(u=\\dfrac{g}{k}\\Rightarrow g-ku=0\\)"
+                },
+                {
+                  "explain": "The acceleration \\(g-kv\\) is then zero at the start of the motion.",
+                  "work": "a=g-kv=g-k\\times\\dfrac{g}{k}=0"
                 },
                 {
                   "explain": "So the speed stays constant for this object.",

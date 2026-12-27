@@ -9736,6 +9736,10 @@
                   "work": "\\(1=B\\times\\dfrac{\\pi}{2}\\)"
                 },
                 {
+                  "explain": "At \\(x=\\dfrac{\\pi}{2}\\) the factor \\(\\pi-2x\\) becomes zero, so only \\(B\\) remains.",
+                  "work": "1=A(0)+B\\left(\\dfrac{\\pi}{2}\\right)"
+                },
+                {
                   "explain": "Solve this equation for the unknown constant \\(B\\).",
                   "work": "\\(B=\\dfrac{2}{\\pi}\\)"
                 },
@@ -19054,6 +19058,10 @@
               "work": "\\(\\cos^{-1}x=\\dfrac{d}{dx}(x\\cos^{-1}x)+\\dfrac{x}{\\sqrt{1-x^2}}\\)"
             },
             {
+              "explain": "Integrate the two terms on the right-hand side separately.",
+              "work": "\\int\\cos^{-1}x\\,dx=\\int\\dfrac{d}{dx}(x\\cos^{-1}x)\\,dx+\\int\\dfrac{x}{\\sqrt{1-x^2}}\\,dx"
+            },
+            {
               "explain": "Integrate both sides; integrating a derivative returns the function.",
               "work": "\\(\\int\\cos^{-1}x\\,dx=x\\cos^{-1}x+\\int\\dfrac{x}{\\sqrt{1-x^2}}\\,dx+C\\)"
             },
@@ -28146,6 +28154,10 @@
           "hint": "Both integrals have the same denominator \\(2+\\sin x\\), so ADD the numerators. Factor \\(\\sin^{n}x\\) out: \\(\\sin^{n+1}x+2\\sin^{n}x=\\sin^{n}x(\\sin x+2)\\) — it cancels the denominator.",
           "steps": [
             {
+              "explain": "Write both integrals from the definition, using \\(n+1\\) and then \\(n\\).",
+              "work": "I_{n+1}=\\int_0^{\\frac{\\pi}{2}}\\dfrac{\\sin^{n+1}x}{2+\\sin x}\\,dx,\\quad I_n=\\int_0^{\\frac{\\pi}{2}}\\dfrac{\\sin^nx}{2+\\sin x}\\,dx"
+            },
+            {
               "explain": "Add the two integrals over the same denominator.",
               "work": "\\(I_{n+1}+2I_n=\\int_0^{\\frac{\\pi}{2}}\\dfrac{\\sin^{n+1}x+2\\sin^nx}{2+\\sin x}\\,dx\\)"
             },
@@ -32153,6 +32165,10 @@
                 {
                   "explain": "Substitute the formula into the bounds.",
                   "work": "\\(0\\le n!\\left[1-e^{-1}\\left(1+\\dots+\\dfrac{1}{n!}\\right)\\right]\\le\\dfrac{1}{n+1}\\)"
+                },
+                {
+                  "explain": "Factorials are positive, so dividing keeps the direction of both inequalities.",
+                  "work": "n!>0,\\quad(n+1)\\times n!=(n+1)!"
                 },
                 {
                   "explain": "Divide by the positive number \\(n!\\).",

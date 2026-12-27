@@ -32,6 +32,10 @@
             {
               "explain": "Replace \\(i^4\\) with 1 to get the value.",
               "work": "\\(1^{506}\\times i=i\\)"
+            },
+            {
+              "explain": "Check with the four-term cycle: a remainder of 1 gives the first power, \\(i\\).",
+              "work": "i^{2025}=i^1=i\\ \\checkmark"
             }
           ],
           "xp": 1,
@@ -77,6 +81,10 @@
             {
               "explain": "Replace \\(i^2\\) with \\(-1\\) and write the real part first.",
               "work": "\\(=4-3i\\)"
+            },
+            {
+              "explain": "Check by multiplying \\(i\\) into each original number first, then subtracting.",
+              "work": "iz_1-iz_2=(5-i)-(1+2i)=4-3i\\ \\checkmark"
             }
           ],
           "xp": 1,
@@ -274,6 +282,10 @@
                 {
                   "explain": "Use the value of \\(z\\) from part (i) in \\(|x+iy|=\\sqrt{x^2+y^2}\\).",
                   "work": "\\(|z|=\\sqrt{\\left(-\\dfrac{1}{2}\\right)^2+\\left(-\\dfrac{5}{2}\\right)^2}\\)"
+                },
+                {
+                  "explain": "From part (i), name the real part \\(x\\) and the imaginary part \\(y\\).",
+                  "work": "x=-\\dfrac{1}{2},\\quad y=-\\dfrac{5}{2}"
                 },
                 {
                   "explain": "Square each part; the minus signs disappear.",
@@ -3839,6 +3851,10 @@
               "work": "\\(\\sqrt{\\dfrac{20}{5}}=\\sqrt4=2\\)"
             },
             {
+              "explain": "Check by first writing the quotient in the form \\(a+ib\\).",
+              "work": "\\dfrac{(4+2i)(1+2i)}{(1-2i)(1+2i)}=\\dfrac{10i}{5}=2i,\\quad|2i|=2\\ \\checkmark"
+            },
+            {
               "explain": "Why are the other options wrong?",
               "work": "They do not equal the quotient of the moduli."
             }
@@ -3894,6 +3910,10 @@
                 {
                   "explain": "Replace \\(i^2\\) with \\(-1\\) and collect terms.",
                   "work": "\\(6-2+7i=4+7i\\)"
+                },
+                {
+                  "explain": "Check the size: the modulus of the answer equals the product of the moduli.",
+                  "work": "|4+7i|=\\sqrt{65}=\\sqrt{13}\\times\\sqrt5=|z|\\,|\\bar w|\\ \\checkmark"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -6471,6 +6491,10 @@
             {
               "explain": "So the quadratic factorises with these numbers.",
               "work": "\\((z+3)(z+2+5i)=0\\)"
+            },
+            {
+              "explain": "Check the root \\(z=-3\\) by substituting it into the original equation.",
+              "work": "9-3(5+5i)+6+15i=9-15-15i+6+15i=0\\ \\checkmark"
             },
             {
               "explain": "Set each factor to zero and solve.",
@@ -22128,6 +22152,10 @@
                   "work": "\\(e^{i\\theta}-e^{-i\\theta}=2i\\sin\\theta\\)"
                 },
                 {
+                  "explain": "The left side now holds \\(\\sin\\theta\\) multiplied by the number \\(2i\\).",
+                  "work": "2i\\sin\\theta=e^{i\\theta}-e^{-i\\theta}"
+                },
+                {
                   "explain": "Divide both sides by \\(2i\\) to make \\(\\sin\\theta\\) the subject.",
                   "work": "\\(\\sin\\theta=\\dfrac{1}{2i}\\left(e^{i\\theta}-e^{-i\\theta}\\right)\\quad\\blacksquare\\)"
                 }
@@ -27040,6 +27068,10 @@
                   "work": "\\(x^2+y^2=4\\)"
                 },
                 {
+                  "explain": "Draw the two axes and label them as the real and imaginary axes.",
+                  "work": "x=\\mathrm{Re}(z),\\quad y=\\mathrm{Im}(z)"
+                },
+                {
                   "explain": "The circle crosses the axes at these points, which should be labelled.",
                   "work": "\\(\\pm2,\\ \\pm2i\\)"
                 },
@@ -27086,6 +27118,10 @@
                 {
                   "explain": "De Moivre's theorem squares the modulus and doubles the argument.",
                   "work": "\\(z^2=4\\,\\mathrm{cis}\\,2\\theta\\)"
+                },
+                {
+                  "explain": "Work out the new modulus to see where the point \\(z^2\\) lies.",
+                  "work": "|z^2|=2^2=4"
                 },
                 {
                   "explain": "Check the range: the doubled angle is still a principal argument.",
@@ -33341,6 +33377,10 @@
                   "work": "\\(z\\bar z=|z|^2\\)"
                 },
                 {
+                  "explain": "Write \\(z=x+iy\\) and multiply it by its conjugate to confirm this.",
+                  "work": "z\\bar z=(x+iy)(x-iy)=x^2+y^2"
+                },
+                {
                   "explain": "So the condition fixes the distance from the origin.",
                   "work": "\\(|z|^2=4\\)"
                 },
@@ -33437,6 +33477,10 @@
                 {
                   "explain": "The second condition is the side of the line away from \\(O\\).",
                   "work": "\\(x+y\\ge\\sqrt2\\)"
+                },
+                {
+                  "explain": "Find where the line meets the circle, which gives the ends of the region.",
+                  "work": "x^2+(\\sqrt2-x)^2=4\\ \\Rightarrow\\ x=\\dfrac{\\sqrt2\\pm\\sqrt6}{2}"
                 },
                 {
                   "explain": "Test the origin, which does not satisfy the line condition.",

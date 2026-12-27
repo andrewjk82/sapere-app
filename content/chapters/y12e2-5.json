@@ -1229,6 +1229,10 @@
           "hint": "Make \\(x\\) the subject first: \\(x=2\\tan^{-1}t\\). Then differentiate using \\(\\dfrac{d}{dt}\\tan^{-1}t=\\dfrac{1}{1+t^{2}}\\).",
           "steps": [
             {
+              "explain": "Start from the definition of \\(t\\) given in the question.",
+              "work": "t=\\tan\\dfrac{x}{2}"
+            },
+            {
               "explain": "Undo the tangent to make \\(x\\) the subject.",
               "work": "\\(\\dfrac{x}{2}=\\tan^{-1}t\\)"
             },
