@@ -1091,27 +1091,23 @@
           "hint": "Three points are collinear exactly when \\(\\overrightarrow{AC}\\) is a SCALAR MULTIPLE of \\(\\overrightarrow{AB}\\) (parallel vectors sharing the point \\(A\\)). Compute both vectors as (end \\(-\\) start) and compare their components.",
           "steps": [
             {
-              "explain": "Find the vector from A to point B.",
-              "work": "\\(\\overrightarrow{AB}=(8,16,32)\\)"
+              "explain": "Find \\(\\overrightarrow{AB}\\) as end minus start.",
+              "work": "\\(\\overrightarrow{AB}=(8-0,\\ 20-4,\\ 36-4)=(8,16,32)\\)"
             },
             {
-              "explain": "Find the vector from A to point C.",
-              "work": "\\(\\overrightarrow{AC}=(12,24,48)\\)"
+              "explain": "Find \\(\\overrightarrow{AC}\\) the same way.",
+              "work": "\\(\\overrightarrow{AC}=(12-0,\\ 28-4,\\ 52-4)=(12,24,48)\\)"
             },
             {
-              "explain": "Compare the ratio of first components here.",
-              "work": "\\(\\dfrac{12}{8}=\\dfrac32\\)"
+              "explain": "Compare matching components.",
+              "work": "\\(\\dfrac{12}{8}=\\dfrac{24}{16}=\\dfrac{48}{32}=\\dfrac{3}{2}\\)"
             },
             {
-              "explain": "Check the other two ratios agree too.",
-              "work": "\\(\\dfrac{24}{16}=\\dfrac{48}{32}=\\dfrac32\\)"
+              "explain": "So one vector is a multiple of the other.",
+              "work": "\\(\\overrightarrow{AC}=\\dfrac{3}{2}\\overrightarrow{AB}\\)"
             },
             {
-              "explain": "One vector is a multiple of the other.",
-              "work": "\\(\\overrightarrow{AC}=\\dfrac32\\overrightarrow{AB}\\)"
-            },
-            {
-              "explain": "They share point A so are collinear.",
+              "explain": "They are parallel and share the point \\(A\\), so the points are collinear.",
               "work": "\\(A,B,C\\ \\text{collinear}\\)"
             },
             {
@@ -1153,27 +1149,23 @@
           "hint": "A line needs a POINT on it and a DIRECTION vector. Use \\(A\\) as the point and \\(\\overrightarrow{AB}=B-A\\) as the direction.",
           "steps": [
             {
-              "explain": "Find the direction vector between the two points.",
-              "work": "\\(\\overrightarrow{AB}=(10,2,-9)\\)",
+              "explain": "A line needs a direction: subtract the two points.",
+              "work": "\\(\\overrightarrow{AB}=(7-(-3),\\ 4-2,\\ -3-6)\\)"
+            },
+            {
+              "explain": "Simplify.",
+              "work": "\\(\\overrightarrow{AB}=(10,\\ 2,\\ -9)\\)"
+            },
+            {
+              "explain": "Use \\(A\\) as the known point.",
+              "work": "\\(\\underset{\\sim}{a}=\\begin{pmatrix}-3\\cr 2\\cr 6\\end{pmatrix}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 230\" width=\"100%\" height=\"auto\" style=\"max-width:360px;display:block;margin:0 auto\"><line x1=\"10.0\" y1=\"205.0\" x2=\"320.0\" y2=\"60.0\" stroke=\"#3b4ea8\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"60\" cy=\"170\" r=\"5\" fill=\"#3b4ea8\"/><circle cx=\"250\" cy=\"90\" r=\"5\" fill=\"#3b4ea8\"/><text x=\"14.0\" y=\"148.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">A(−3, 2, 6)</text><text x=\"240.0\" y=\"78.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">B(7, 4, −3)</text><line x1=\"60.0\" y1=\"170.0\" x2=\"250.0\" y2=\"90.0\" stroke=\"#d97706\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><polygon points=\"250,90 237,92 243,99\" fill=\"#d97706\"/><text x=\"167.0\" y=\"152.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">direction AB</text><text x=\"352.0\" y=\"222.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#64748b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">(NOT TO SCALE)</text></svg>"
               }
             },
             {
-              "explain": "Use point A as the fixed point here.",
-              "work": "\\(\\underset{\\sim}{a}=(-3,2,6)\\)"
-            },
-            {
-              "explain": "Write the line with point and direction.",
-              "work": "\\(\\underset{\\sim}{r}=\\underset{\\sim}{a}+\\lambda\\underset{\\sim}{d}\\)"
-            },
-            {
-              "explain": "Substitute both vectors into this form here.",
-              "work": "\\(\\underset{\\sim}{r}=(-3,2,6)+\\lambda(10,2,-9)\\)"
-            },
-            {
-              "explain": "Check lambda one gives the point B.",
-              "work": "\\((7,4,-3)\\ \\checkmark\\)"
+              "explain": "Substitute into \\(\\underset{\\sim}{r}=\\underset{\\sim}{a}+\\lambda\\underset{\\sim}{d}\\).",
+              "work": "\\(\\underset{\\sim}{r}=\\begin{pmatrix}-3\\cr 2\\cr 6\\end{pmatrix}+\\lambda\\begin{pmatrix}10\\cr 2\\cr -9\\end{pmatrix}\\)"
             },
             {
               "explain": "Why not the others: B adds the coordinates \\(A+B\\) instead of subtracting; C has a sign error in the \\(z\\)-component (\\(-3-6=-9\\), not \\(+9\\)); D uses \\(B\\) as the point but the position vector of \\(A\\) as the direction, which is wrong.",
@@ -1214,24 +1206,20 @@
           "hint": "Parametric equations are just the vector equation \\(\\underset{\\sim}{r}=\\underset{\\sim}{a}+\\lambda\\underset{\\sim}{d}\\) written one component at a time: \\(x=a_{1}+\\lambda d_{1}\\), \\(y=a_{2}+\\lambda d_{2}\\), \\(z=a_{3}+\\lambda d_{3}\\).",
           "steps": [
             {
-              "explain": "Start with the vector form of the line.",
-              "work": "\\(\\underset{\\sim}{r}=(-3,2,6)+\\lambda(10,2,-9)\\)"
+              "explain": "Start from the vector equation of part (i).",
+              "work": "\\(\\begin{pmatrix}x\\cr y\\cr z\\end{pmatrix}=\\begin{pmatrix}-3\\cr 2\\cr 6\\end{pmatrix}+\\lambda\\begin{pmatrix}10\\cr 2\\cr -9\\end{pmatrix}\\)"
             },
             {
-              "explain": "Equate the first component to x coordinate.",
+              "explain": "The top row gives \\(x\\).",
               "work": "\\(x=-3+10\\lambda\\)"
             },
             {
-              "explain": "Equate the second component to y coordinate.",
+              "explain": "The middle row gives \\(y\\).",
               "work": "\\(y=2+2\\lambda\\)"
             },
             {
-              "explain": "Equate the third component to z coordinate.",
+              "explain": "The bottom row gives \\(z\\).",
               "work": "\\(z=6-9\\lambda\\)"
-            },
-            {
-              "explain": "State all three parametric equations together here.",
-              "work": "\\(x=-3+10\\lambda,\\ y=2+2\\lambda,\\ z=6-9\\lambda\\)"
             },
             {
               "explain": "Why not the others: B swaps the point and the direction; C uses \\(A+B\\) as the direction; D has the wrong sign in \\(z\\) (\\(+9\\lambda\\) instead of \\(-9\\lambda\\)).",
@@ -1272,27 +1260,27 @@
           "hint": "Put the coordinates of \\(C\\) into the parametric equations \\(x=-3+10\\lambda\\), \\(y=2+2\\lambda\\), \\(z=6-9\\lambda\\). \\(C\\) is on the line only if ONE value of \\(\\lambda\\) works for ALL THREE equations.",
           "steps": [
             {
-              "explain": "Substitute the x coordinate of point C first.",
-              "work": "\\(-13=-3+10\\lambda,\\quad\\lambda=-1\\)",
+              "explain": "A point is on the line only if one value of \\(\\lambda\\) fits all three equations.",
+              "work": "\\(C=(-13,0,15)\\)"
+            },
+            {
+              "explain": "Solve the \\(x\\) equation.",
+              "work": "\\(-13=-3+10\\lambda\\ \\Rightarrow\\ \\lambda=-1\\)"
+            },
+            {
+              "explain": "Solve the \\(y\\) equation.",
+              "work": "\\(0=2+2\\lambda\\ \\Rightarrow\\ \\lambda=-1\\)"
+            },
+            {
+              "explain": "Solve the \\(z\\) equation.",
+              "work": "\\(15=6-9\\lambda\\ \\Rightarrow\\ \\lambda=-1\\)"
+            },
+            {
+              "explain": "All three agree, so \\(C\\) is on the line.",
+              "work": "\\(\\lambda=-1\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"100%\" height=\"auto\" style=\"max-width:360px;display:block;margin:0 auto\"><line x1=\"20.0\" y1=\"170.0\" x2=\"340.0\" y2=\"40.0\" stroke=\"#3b4ea8\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"190.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">C  (λ = −1)</text><circle cx=\"40\" cy=\"162\" r=\"6\" fill=\"#dc2626\"/><circle cx=\"110\" cy=\"133\" r=\"5\" fill=\"#3b4ea8\"/><circle cx=\"250\" cy=\"75\" r=\"5\" fill=\"#3b4ea8\"/><text x=\"110.0\" y=\"122.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">A  (λ = 0)</text><text x=\"250.0\" y=\"64.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">B  (λ = 1)</text></svg>"
               }
-            },
-            {
-              "explain": "Substitute the y coordinate of point C next.",
-              "work": "\\(0=2+2\\lambda,\\quad\\lambda=-1\\)"
-            },
-            {
-              "explain": "Substitute the z coordinate of point C too.",
-              "work": "\\(15=6-9\\lambda,\\quad\\lambda=-1\\)"
-            },
-            {
-              "explain": "All three equations give the same parameter.",
-              "work": "\\(\\lambda=-1\\)"
-            },
-            {
-              "explain": "So the point C lies on the line.",
-              "work": "\\(C=A-\\overrightarrow{AB}\\)"
             },
             {
               "explain": "Why not the others: B and C each contain an arithmetic slip (a \\(\\lambda\\) value of \\(+1\\)); D checks only one coordinate, but a point must satisfy ALL three equations.",
@@ -15875,28 +15863,28 @@
           "hint": "Complete the square separately in \\(x\\), \\(y\\) and \\(z\\). The centre is \\((-\\dfrac{\\text{coeff of }x}{2},\\ldots)\\): HALVE each linear coefficient and change its sign.",
           "steps": [
             {
-              "explain": "Group the terms of each variable together first.",
-              "work": "\\((x^{2}+x)+(y^{2}-3y)+(z^{2}+2z)=-2\\)"
+              "explain": "Group the terms in \\(x\\), \\(y\\), \\(z\\) and move the constant across.",
+              "work": "\\((x^2+x)+(y^2-3y)+(z^2+2z)=-2\\)"
             },
             {
-              "explain": "Complete the square for each of the variables.",
-              "work": "\\(\\left(x+\\dfrac12\\right)^{2}+\\left(y-\\dfrac32\\right)^{2}+(z+1)^{2}\\)"
+              "explain": "To complete each square, add the square of half the coefficient to both sides.",
+              "work": "\\(\\left(\\dfrac{1}{2}\\right)^2=\\dfrac{1}{4},\\quad\\left(-\\dfrac{3}{2}\\right)^2=\\dfrac{9}{4},\\quad1^2=1\\)"
             },
             {
-              "explain": "Add the same constants to the right side.",
-              "work": "\\(-2+\\dfrac14+\\dfrac94+1\\)"
+              "explain": "Write the squares.",
+              "work": "\\(\\left(x+\\dfrac{1}{2}\\right)^2+\\left(y-\\dfrac{3}{2}\\right)^2+(z+1)^2=-2+\\dfrac{1}{4}+\\dfrac{9}{4}+1\\)"
             },
             {
-              "explain": "Simplify to find the radius squared here.",
-              "work": "\\(=\\dfrac32\\)"
+              "explain": "Add the right side.",
+              "work": "\\(-1+\\dfrac{10}{4}=\\dfrac{3}{2}\\)"
             },
             {
-              "explain": "Read off the centre from the squares.",
-              "work": "\\(\\left(-\\dfrac12,\\dfrac32,-1\\right)\\)"
+              "explain": "The centre has the opposite signs to the numbers in the brackets.",
+              "work": "\\(\\left(-\\dfrac{1}{2},\\ \\dfrac{3}{2},\\ -1\\right)\\)"
             },
             {
-              "explain": "Take the square root to get the radius.",
-              "work": "\\(r=\\dfrac{\\sqrt6}{2}\\)"
+              "explain": "The right side is \\(r^2\\).",
+              "work": "\\(r=\\sqrt{\\dfrac{3}{2}}=\\dfrac{\\sqrt6}{2}\\)"
             },
             {
               "explain": "Why not the others: A has the wrong signs on the centre; B and D divide the coefficients by the wrong numbers instead of halving them, so the centre and radius are wrong.",
@@ -21479,31 +21467,31 @@
           "hint": "Angle \\(ABC\\) is the angle AT \\(B\\), between the vectors \\(\\overrightarrow{BA}\\) and \\(\\overrightarrow{BC}\\) (both starting at \\(B\\)). Use \\(\\cos\\theta=\\dfrac{\\overrightarrow{BA}\\cdot\\overrightarrow{BC}}{|\\overrightarrow{BA}||\\overrightarrow{BC}|}\\).",
           "steps": [
             {
-              "explain": "Find the vectors from B to other points.",
-              "work": "\\(\\overrightarrow{BA}=(-1,2,-2),\\ \\overrightarrow{BC}=(-1,-3,-1)\\)",
+              "explain": "\\(B\\) is the middle letter, so use the two vectors starting at \\(B\\).",
+              "work": "\\(\\overrightarrow{BA}=\\underset{\\sim}{a}-\\underset{\\sim}{b},\\quad\\overrightarrow{BC}=\\underset{\\sim}{c}-\\underset{\\sim}{b}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 230\" width=\"100%\" height=\"auto\" style=\"max-width:360px;display:block;margin:0 auto\"><polygon points=\"70,60 200,170 320,90\" fill=\"#e0e7ff\" fill-opacity=\"0.5\" stroke=\"#334155\" stroke-width=\"2\"/><line x1=\"200.0\" y1=\"170.0\" x2=\"70.0\" y2=\"60.0\" stroke=\"#d97706\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"170.0\" x2=\"320.0\" y2=\"90.0\" stroke=\"#047857\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><circle cx=\"70\" cy=\"60\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"58.0\" y=\"54.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">A</text><circle cx=\"200\" cy=\"170\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"200.0\" y=\"192.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">B</text><circle cx=\"320\" cy=\"90\" r=\"4.5\" fill=\"#1e293b\"/><text x=\"332.0\" y=\"86.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">C</text><polyline points=\"177.1,150.6 178.3,149.2 179.7,147.9 181.1,146.7 182.5,145.6 184.1,144.6 185.7,143.6 187.3,142.8 189.0,142.1 190.8,141.5 192.5,140.9 194.3,140.5 196.2,140.2 198.0,140.1 199.9,140.0 201.7,140.0 203.6,140.2 205.4,140.5 207.2,140.9 209.0,141.4 210.7,142.0 212.4,142.7 214.1,143.5 215.7,144.4 217.2,145.5 218.7,146.6 220.1,147.8 221.5,149.0 222.7,150.4 223.9,151.9 225.0,153.4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><text x=\"202.0\" y=\"130.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#dc2626\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">θ</text><text x=\"112.0\" y=\"128.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">BA</text><text x=\"278.0\" y=\"142.0\" text-anchor=\"start\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">BC</text><text x=\"354.0\" y=\"224.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#64748b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">(NOT TO SCALE)</text></svg>"
               }
             },
             {
-              "explain": "Take the scalar product of these two vectors.",
-              "work": "\\(1-6+2=-3\\)"
+              "explain": "Subtract the components.",
+              "work": "\\(\\overrightarrow{BA}=(-1,2,-2),\\quad\\overrightarrow{BC}=(-1,-3,-1)\\)"
             },
             {
-              "explain": "Find the length of both of the vectors.",
-              "work": "\\(|BA|=3,\\ |BC|=\\sqrt{11}\\)"
+              "explain": "Find the dot product.",
+              "work": "\\((-1)(-1)+(2)(-3)+(-2)(-1)=1-6+2=-3\\)"
             },
             {
-              "explain": "Substitute into the cosine formula for angle.",
-              "work": "\\(\\cos\\theta=-\\dfrac{1}{\\sqrt{11}}\\)"
+              "explain": "Find the lengths.",
+              "work": "\\(|\\overrightarrow{BA}|=\\sqrt{1+4+4}=3,\\quad|\\overrightarrow{BC}|=\\sqrt{1+9+1}=\\sqrt{11}\\)"
             },
             {
-              "explain": "Evaluate this as a decimal value here.",
-              "work": "\\(\\approx-0.3015\\)"
+              "explain": "Use \\(\\cos\\theta=\\dfrac{\\overrightarrow{BA}\\cdot\\overrightarrow{BC}}{|\\overrightarrow{BA}||\\overrightarrow{BC}|}\\).",
+              "work": "\\(\\cos\\theta=\\dfrac{-3}{3\\sqrt{11}}\\approx-0.3015\\)"
             },
             {
-              "explain": "Take the inverse cosine to find angle.",
-              "work": "\\(\\theta\\approx107.5^{\\circ}\\)"
+              "explain": "A negative cosine gives an obtuse angle.",
+              "work": "\\(\\theta\\approx107.5^\\circ\\)"
             },
             {
               "explain": "Why not the others: B (\\(72.5^{\\circ}\\)) is \\(180^{\\circ}-107.5^{\\circ}\\) — the sign of the dot product was ignored; C and D come from using \\(\\overrightarrow{AB}\\) with \\(\\overrightarrow{BC}\\) or the position vectors \\(\\underset{\\sim}{a},\\underset{\\sim}{c}\\) directly instead of vectors from \\(B\\).",
@@ -21544,28 +21532,28 @@
           "hint": "Write \\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}\\) in TWO ways: components \\(a_{1}b_{1}+a_{2}b_{2}+a_{3}b_{3}\\) and geometrically \\(|\\underset{\\sim}{a}||\\underset{\\sim}{b}|\\cos\\theta\\). Square it and use \\(\\cos^{2}\\theta\\le1\\).",
           "steps": [
             {
-              "explain": "Write the scalar product using the components.",
-              "work": "\\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=a_{1}b_{1}+a_{2}b_{2}+a_{3}b_{3}\\)"
+              "explain": "The dot product in components multiplies matching parts and adds.",
+              "work": "\\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=a_1b_1+a_2b_2+a_3b_3\\)"
             },
             {
-              "explain": "Write it also using the angle between vectors.",
-              "work": "\\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=|a||b|\\cos\\theta\\)"
+              "explain": "It also has a geometric form, with \\(\\theta\\) the angle between the vectors.",
+              "work": "\\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=|\\underset{\\sim}{a}||\\underset{\\sim}{b}|\\cos\\theta\\)"
             },
             {
-              "explain": "Square both sides of this second form here.",
-              "work": "\\((a\\cdot b)^{2}=|a|^{2}|b|^{2}\\cos^{2}\\theta\\)"
+              "explain": "Square both sides.",
+              "work": "\\((\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b})^2=|\\underset{\\sim}{a}|^2|\\underset{\\sim}{b}|^2\\cos^2\\theta\\)"
             },
             {
-              "explain": "The square of a cosine is at most one.",
-              "work": "\\((a\\cdot b)^{2}\\le|a|^{2}|b|^{2}\\)"
+              "explain": "Since \\(\\cos^2\\theta\\le1\\), the right side is at most the product of the squared lengths.",
+              "work": "\\((\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b})^2\\le|\\underset{\\sim}{a}|^2|\\underset{\\sim}{b}|^2\\)"
             },
             {
-              "explain": "Replace the lengths with their component squares.",
-              "work": "\\(|a|^{2}=a_{1}^{2}+a_{2}^{2}+a_{3}^{2}\\)"
+              "explain": "Write the squared lengths in components.",
+              "work": "\\(|\\underset{\\sim}{a}|^2=a_1^2+a_2^2+a_3^2,\\quad|\\underset{\\sim}{b}|^2=b_1^2+b_2^2+b_3^2\\)"
             },
             {
-              "explain": "Substitute to obtain the required inequality here.",
-              "work": "\\((a_{1}b_{1}+a_{2}b_{2}+a_{3}b_{3})^{2}\\le(a_{1}^{2}+a_{2}^{2}+a_{3}^{2})(b_{1}^{2}+b_{2}^{2}+b_{3}^{2})\\quad\\blacksquare\\)"
+              "explain": "Substitute.",
+              "work": "\\((a_1b_1+a_2b_2+a_3b_3)^2\\le(a_1^2+a_2^2+a_3^2)(b_1^2+b_2^2+b_3^2)\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B reverses the inequality (\\(\\cos^{2}\\theta\\le1\\), not \\(\\ge1\\)); C uses \\(\\sin\\theta\\) (the dot product has \\(\\cos\\theta\\)); D forgets to square the magnitudes (and \\(|\\underset{\\sim}{a}|\\) is a square ROOT, not the sum of squares).",
@@ -29975,34 +29963,42 @@
           "hint": "Show \\(\\overrightarrow{OP}\\) is a SCALAR MULTIPLE of \\(\\overrightarrow{OC}\\). In a parallelogram \\(\\overrightarrow{OC}=\\overrightarrow{OA}+\\overrightarrow{OB}=\\underset{\\sim}{a}+\\underset{\\sim}{b}\\). Build \\(\\overrightarrow{OP}\\) by going \\(O\\to M\\) then \\(\\dfrac{1}{6}\\) of the way along \\(MB\\).",
           "steps": [
             {
-              "explain": "M divides the side OA in the given ratio.",
-              "work": "\\(\\overrightarrow{OM}=\\dfrac15\\underset{\\sim}{a}\\)",
+              "explain": "\\(M\\) is one fifth of the way from \\(O\\) to \\(A\\).",
+              "work": "\\(\\overrightarrow{OM}=\\dfrac{1}{5}\\underset{\\sim}{a}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 230\" width=\"100%\" height=\"auto\" style=\"max-width:380px;display:block;margin:0 auto\"><polygon points=\"40,190 260,190 330,50 110,50\" fill=\"#e0e7ff\" fill-opacity=\"0.35\" stroke=\"#64748b\" stroke-width=\"1.8\"/><line x1=\"40.0\" y1=\"190.0\" x2=\"330.0\" y2=\"50.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"84.0\" y1=\"190.0\" x2=\"110.0\" y2=\"50.0\" stroke=\"#94a3b8\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"190.0\" x2=\"260.0\" y2=\"190.0\" stroke=\"#3b4ea8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"190.0\" x2=\"110.0\" y2=\"50.0\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"190.0\" x2=\"182.2\" y2=\"185.5\" stroke=\"#3b4ea8\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"190.0\" x2=\"182.2\" y2=\"194.5\" stroke=\"#3b4ea8\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"71.5\" y1=\"127.0\" x2=\"64.0\" y2=\"132.0\" stroke=\"#d97706\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"71.5\" y1=\"127.0\" x2=\"72.0\" y2=\"136.0\" stroke=\"#d97706\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"40.0\" cy=\"190.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"28.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">O</text><circle cx=\"260.0\" cy=\"190.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"272.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">A</text><circle cx=\"110.0\" cy=\"50.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"106.0\" y=\"40.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">B</text><circle cx=\"330.0\" cy=\"50.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"340.0\" y=\"42.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">C</text><circle cx=\"84.0\" cy=\"190.0\" r=\"4.4\" fill=\"#1e293b\"/><text x=\"84.0\" y=\"208.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">M</text><circle cx=\"88.3\" cy=\"166.7\" r=\"4.4\" fill=\"#1e293b\"/><text x=\"76.3\" y=\"162.7\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">P</text><text x=\"150.0\" y=\"208.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">a</text><text x=\"56.0\" y=\"120.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">b</text><line x1=\"40.0\" y1=\"190.0\" x2=\"84.0\" y2=\"190.0\" stroke=\"#047857\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"62.0\" y=\"226.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#047857\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">OM</text></svg>"
               }
             },
             {
-              "explain": "Write the vector from M to vertex B.",
-              "work": "\\(\\overrightarrow{MB}=\\underset{\\sim}{b}-\\dfrac15\\underset{\\sim}{a}\\)"
+              "explain": "Go from \\(M\\) to \\(B\\) as end minus start.",
+              "work": "\\(\\overrightarrow{MB}=\\underset{\\sim}{b}-\\dfrac{1}{5}\\underset{\\sim}{a}\\)"
             },
             {
-              "explain": "P is one sixth along this vector here.",
-              "work": "\\(\\overrightarrow{MP}=\\dfrac16\\underset{\\sim}{b}-\\dfrac1{30}\\underset{\\sim}{a}\\)"
+              "explain": "\\(P\\) is one sixth of the way along \\(MB\\).",
+              "work": "\\(\\overrightarrow{MP}=\\dfrac{1}{6}\\overrightarrow{MB}=\\dfrac{1}{6}\\underset{\\sim}{b}-\\dfrac{1}{30}\\underset{\\sim}{a}\\)"
             },
             {
-              "explain": "Add to get the position of point P.",
-              "work": "\\(\\overrightarrow{OP}=\\dfrac16\\underset{\\sim}{a}+\\dfrac16\\underset{\\sim}{b}\\)",
+              "explain": "Travel from \\(O\\) to \\(M\\) and then to \\(P\\).",
+              "work": "\\(\\overrightarrow{OP}=\\dfrac{1}{5}\\underset{\\sim}{a}+\\dfrac{1}{6}\\underset{\\sim}{b}-\\dfrac{1}{30}\\underset{\\sim}{a}\\)"
+            },
+            {
+              "explain": "Combine the \\(\\underset{\\sim}{a}\\) terms.",
+              "work": "\\(\\dfrac{1}{5}-\\dfrac{1}{30}=\\dfrac{6}{30}-\\dfrac{1}{30}=\\dfrac{1}{6}\\)"
+            },
+            {
+              "explain": "So \\(\\overrightarrow{OP}\\) is this.",
+              "work": "\\(\\overrightarrow{OP}=\\dfrac{1}{6}(\\underset{\\sim}{a}+\\underset{\\sim}{b})\\)"
+            },
+            {
+              "explain": "In the parallelogram \\(\\overrightarrow{OC}=\\underset{\\sim}{a}+\\underset{\\sim}{b}\\).",
+              "work": "\\(\\overrightarrow{OP}=\\dfrac{1}{6}\\overrightarrow{OC}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 230\" width=\"100%\" height=\"auto\" style=\"max-width:380px;display:block;margin:0 auto\"><polygon points=\"40,190 260,190 330,50 110,50\" fill=\"#e0e7ff\" fill-opacity=\"0.35\" stroke=\"#64748b\" stroke-width=\"1.8\"/><line x1=\"40.0\" y1=\"190.0\" x2=\"330.0\" y2=\"50.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"84.0\" y1=\"190.0\" x2=\"110.0\" y2=\"50.0\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"190.0\" x2=\"260.0\" y2=\"190.0\" stroke=\"#3b4ea8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"190.0\" x2=\"110.0\" y2=\"50.0\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"190.0\" x2=\"182.2\" y2=\"185.5\" stroke=\"#3b4ea8\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"190.0\" x2=\"182.2\" y2=\"194.5\" stroke=\"#3b4ea8\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"71.5\" y1=\"127.0\" x2=\"64.0\" y2=\"132.0\" stroke=\"#d97706\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"71.5\" y1=\"127.0\" x2=\"72.0\" y2=\"136.0\" stroke=\"#d97706\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"40.0\" cy=\"190.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"28.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">O</text><circle cx=\"260.0\" cy=\"190.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"272.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">A</text><circle cx=\"110.0\" cy=\"50.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"106.0\" y=\"40.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">B</text><circle cx=\"330.0\" cy=\"50.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"340.0\" y=\"42.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">C</text><circle cx=\"84.0\" cy=\"190.0\" r=\"4.4\" fill=\"#1e293b\"/><text x=\"84.0\" y=\"208.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">M</text><circle cx=\"88.3\" cy=\"166.7\" r=\"4.4\" fill=\"#1e293b\"/><text x=\"76.3\" y=\"162.7\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">P</text><text x=\"150.0\" y=\"208.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">a</text><text x=\"56.0\" y=\"120.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">b</text></svg>"
               }
             },
             {
-              "explain": "Compare this with the diagonal of parallelogram.",
-              "work": "\\(\\overrightarrow{OC}=\\underset{\\sim}{a}+\\underset{\\sim}{b}\\)"
-            },
-            {
-              "explain": "So P is a multiple of that diagonal.",
-              "work": "\\(\\overrightarrow{OP}=\\dfrac16\\overrightarrow{OC}\\quad\\blacksquare\\)"
+              "explain": "The vectors are parallel and share \\(O\\), so \\(P\\) lies on \\(OC\\).",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -30035,24 +30031,24 @@
           "hint": "If \\(OP\\) is \\(\\dfrac{1}{6}\\) of \\(OC\\), then \\(PC\\) is the REMAINING \\(\\dfrac{5}{6}\\). Compare the two parts, not part to whole.",
           "steps": [
             {
-              "explain": "Read the fraction of the diagonal from part one.",
-              "work": "\\(OP=\\dfrac16OC\\)"
+              "explain": "From part (i), \\(P\\) is one sixth of the way along \\(OC\\).",
+              "work": "\\(OP=\\dfrac{1}{6}OC\\)"
             },
             {
-              "explain": "The remaining part of the diagonal is this.",
-              "work": "\\(PC=\\dfrac56OC\\)"
+              "explain": "The rest of the diagonal is \\(PC\\).",
+              "work": "\\(PC=OC-\\dfrac{1}{6}OC\\)"
             },
             {
-              "explain": "Write the two lengths as a ratio.",
-              "work": "\\(\\dfrac16:\\dfrac56\\)"
+              "explain": "Simplify.",
+              "work": "\\(PC=\\dfrac{5}{6}OC\\)"
             },
             {
-              "explain": "Multiply both parts by six to simplify.",
+              "explain": "Write the ratio.",
+              "work": "\\(OP:PC=\\dfrac{1}{6}:\\dfrac{5}{6}\\)"
+            },
+            {
+              "explain": "Multiply both parts by 6.",
               "work": "\\(1:5\\)"
-            },
-            {
-              "explain": "So the required ratio of lengths is this.",
-              "work": "\\(OP:PC=1:5\\)"
             },
             {
               "explain": "Why not the others: B compares OP with the whole diagonal (\\(1:6\\)); C is upside down; D mistakes \\(OC\\) for 5 parts.",

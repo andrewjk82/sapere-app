@@ -2999,24 +2999,24 @@
           "hint": "Notice \\(2x\\,dx\\) is exactly the derivative of \\(x^{2}\\), and \\(x^{4}=(x^{2})^{2}\\). Substitute \\(u=x^{2}\\) and you get a standard \\(\\sin^{-1}\\) integral.",
           "steps": [
             {
-              "explain": "Let u equal x squared for this integral.",
-              "work": "\\(u=x^{2},\\quad du=2x\\,dx\\)"
+              "explain": "Notice \\(x^4=(x^2)^2\\) and that \\(2x\\) is the derivative of \\(x^2\\).",
+              "work": "\\(u=x^2,\\quad du=2x\\,dx\\)"
             },
             {
-              "explain": "Rewrite the integral in terms of u.",
-              "work": "\\(\\int\\dfrac{du}{\\sqrt{1-u^{2}}}\\)"
+              "explain": "Replace everything with \\(u\\).",
+              "work": "\\(\\int\\dfrac{du}{\\sqrt{1-u^2}}\\)"
             },
             {
-              "explain": "Use the standard inverse sine integral here.",
+              "explain": "This is the standard inverse sine integral.",
               "work": "\\(\\sin^{-1}u+c\\)"
             },
             {
-              "explain": "Return to x to write the answer.",
-              "work": "\\(\\sin^{-1}x^{2}+c\\)"
+              "explain": "Replace \\(u\\).",
+              "work": "\\(\\sin^{-1}(x^2)+c\\)"
             },
             {
-              "explain": "Check the derivative matches the original integrand.",
-              "work": "\\(\\dfrac{2x}{\\sqrt{1-x^{4}}}\\)"
+              "explain": "Check by differentiating.",
+              "work": "\\(\\dfrac{2x}{\\sqrt{1-x^4}}\\ \\checkmark\\)"
             },
             {
               "explain": "Why not the others: A treats \\(x^{4}\\) as \\(x^{2}\\) (gives \\(2x\\) in the wrong place); B has the wrong sign (\\(\\cos^{-1}\\) differentiates to a NEGATIVE); D has an extra \\(\\dfrac{1}{2}\\) — the factor 2 in \\(2x\\) is already used by \\(du\\).",
@@ -3057,24 +3057,28 @@
           "hint": "\\(\\cos x\\,dx=d(\\sin x)\\). Let \\(u=\\sin x\\), then divide: \\(\\dfrac{u}{4+u}=1-\\dfrac{4}{4+u}\\).",
           "steps": [
             {
-              "explain": "Let u equal the sine of x here.",
-              "work": "\\(u=\\sin x,\\quad du=\\cos x\\,dx\\)"
+              "explain": "Let \\(u=\\sin x\\), since \\(\\cos x\\,dx\\) is its differential.",
+              "work": "\\(du=\\cos x\\,dx\\)"
             },
             {
-              "explain": "Rewrite the integral using this new variable.",
-              "work": "\\(\\int\\dfrac{u}{4+u}du\\)"
+              "explain": "Rewrite the integral.",
+              "work": "\\(\\int\\dfrac{u}{4+u}\\,du\\)"
             },
             {
-              "explain": "Split the fraction by adding and subtracting four.",
-              "work": "\\(1-\\dfrac{4}{4+u}\\)"
+              "explain": "Write the top as \\((4+u)-4\\) so it can be divided.",
+              "work": "\\(\\dfrac{u}{4+u}=1-\\dfrac{4}{4+u}\\)"
             },
             {
-              "explain": "Integrate each term with respect to u.",
+              "explain": "Integrate each term.",
               "work": "\\(u-4\\ln|4+u|+C\\)"
             },
             {
-              "explain": "Return to x to give the answer.",
+              "explain": "Replace \\(u\\).",
               "work": "\\(\\sin x-4\\ln|4+\\sin x|+C\\)"
+            },
+            {
+              "explain": "Check by differentiating.",
+              "work": "\\(\\cos x-\\dfrac{4\\cos x}{4+\\sin x}=\\dfrac{\\sin x\\cos x}{4+\\sin x}\\ \\checkmark\\)"
             },
             {
               "explain": "Why not the others: A has the wrong sign on \\(\\sin x\\); B and D drop the \\(\\sin x\\) term (they integrate only the \\(\\dfrac{4}{4+u}\\) part).",
@@ -3115,28 +3119,32 @@
           "hint": "Let \\(u=1-x\\) so that \\(x=1-u\\); the bracket power becomes a simple \\(u^{2021}\\) and you get two easy power integrals.",
           "steps": [
             {
-              "explain": "Substitute u equal to one minus x here.",
-              "work": "\\(\\int_{0}^{1}(1-u)u^{2021}du\\)"
+              "explain": "Let \\(u=1-x\\) so that the high power is on a single letter.",
+              "work": "\\(x=1-u,\\quad dx=-du\\)"
             },
             {
-              "explain": "Expand the bracket into two separate powers.",
-              "work": "\\(\\int_{0}^{1}(u^{2021}-u^{2022})du\\)"
+              "explain": "Change the limits.",
+              "work": "\\(x:0\\to1\\ \\text{gives}\\ u:1\\to0\\)"
             },
             {
-              "explain": "Integrate each power using the usual rule.",
-              "work": "\\(\\left[\\dfrac{u^{2022}}{2022}-\\dfrac{u^{2023}}{2023}\\right]_{0}^{1}\\)"
+              "explain": "The minus sign reverses the limits.",
+              "work": "\\(\\int_0^1(1-u)u^{2021}\\,du\\)"
             },
             {
-              "explain": "Substitute the limits into the expression found.",
+              "explain": "Expand.",
+              "work": "\\(\\int_0^1(u^{2021}-u^{2022})\\,du\\)"
+            },
+            {
+              "explain": "Integrate each power.",
+              "work": "\\(\\left[\\dfrac{u^{2022}}{2022}-\\dfrac{u^{2023}}{2023}\\right]_0^1\\)"
+            },
+            {
+              "explain": "Substitute the limits.",
               "work": "\\(\\dfrac{1}{2022}-\\dfrac{1}{2023}\\)"
             },
             {
-              "explain": "Combine over a common denominator to simplify.",
-              "work": "\\(\\dfrac{1}{2022\\times2023}\\)"
-            },
-            {
-              "explain": "Multiply out the denominator for final value.",
-              "work": "\\(\\dfrac{1}{4090506}\\)"
+              "explain": "Use a common denominator.",
+              "work": "\\(\\dfrac{2023-2022}{2022\\times2023}=\\dfrac{1}{4090506}\\)"
             },
             {
               "explain": "Why not the others: the integrand is between 0 and \\(\\dfrac{1}{2022}\\) on \\([0,1]\\), so the value must be tiny — B, C and D are far too big.",
@@ -3177,24 +3185,24 @@
           "hint": "Multiply top and bottom by \\(e^{x}\\) to clear the negative power. The bottom becomes \\(e^{2x}+1=(e^{x})^{2}+1\\) and the top \\(e^{x}dx=d(e^{x})\\): a \\(\\tan^{-1}\\) integral.",
           "steps": [
             {
-              "explain": "Multiply top and bottom by the exponential.",
-              "work": "\\(\\dfrac{e^{x}}{e^{2x}+1}\\)"
+              "explain": "Multiply top and bottom by \\(e^x\\) to remove the negative power.",
+              "work": "\\(\\dfrac{e^x}{e^{2x}+1}\\)"
             },
             {
-              "explain": "Let u equal the exponential of x here.",
-              "work": "\\(u=e^{x},\\quad du=e^{x}dx\\)"
+              "explain": "Let \\(u=e^x\\).",
+              "work": "\\(du=e^x\\,dx\\)"
             },
             {
-              "explain": "Rewrite the integral in terms of u.",
-              "work": "\\(\\int\\dfrac{du}{u^{2}+1}\\)"
+              "explain": "Rewrite.",
+              "work": "\\(\\int\\dfrac{du}{u^2+1}\\)"
             },
             {
-              "explain": "Use the standard inverse tangent integral.",
+              "explain": "This is the inverse tangent integral.",
               "work": "\\(\\tan^{-1}u+c\\)"
             },
             {
-              "explain": "Return to x to write the answer.",
-              "work": "\\(\\tan^{-1}(e^{x})+c\\)"
+              "explain": "Replace \\(u\\).",
+              "work": "\\(\\tan^{-1}(e^x)+c\\)"
             },
             {
               "explain": "Why not the others: B is not the derivative of \\(\\ln(e^{x}+e^{-x})\\) (that gives \\(\\dfrac{e^{x}-e^{-x}}{e^{x}+e^{-x}}\\)); C has an extra \\(\\dfrac{1}{2}\\); D differentiates to a NEGATIVE.",
@@ -3235,24 +3243,32 @@
           "hint": "Everything in \\(x\\) must become \\(u\\): \\(x=\\dfrac{1}{u}\\), \\(dx=-\\dfrac{1}{u^{2}}du\\), and the limits change too. Use \\(\\ln\\dfrac{1}{u}=-\\ln u\\). The two minus signs will cancel.",
           "steps": [
             {
-              "explain": "Make the substitution u equal to reciprocal.",
-              "work": "\\(x=\\dfrac{1}{u},\\quad dx=-\\dfrac{du}{u^{2}}\\)"
+              "explain": "With \\(u=\\dfrac{1}{x}\\), write \\(x\\) and \\(dx\\) in terms of \\(u\\).",
+              "work": "\\(x=\\dfrac{1}{u},\\quad dx=-\\dfrac{1}{u^2}\\,du\\)"
             },
             {
-              "explain": "Change the limits to match the new variable.",
-              "work": "\\(x:\\dfrac12\\to1,\\ u:2\\to1\\)"
+              "explain": "Change the limits.",
+              "work": "\\(x=\\dfrac{1}{2}\\Rightarrow u=2,\\quad x=1\\Rightarrow u=1\\)"
             },
             {
-              "explain": "Rewrite the logarithm and denominator using u.",
-              "work": "\\(\\dfrac{\\ln x}{1+x^{2}}=\\dfrac{-u^{2}\\ln u}{u^{2}+1}\\)"
+              "explain": "Rewrite the logarithm.",
+              "work": "\\(\\ln x=\\ln\\dfrac{1}{u}=-\\ln u\\)"
             },
             {
-              "explain": "Multiply by the differential and simplify signs.",
-              "work": "\\(\\dfrac{\\ln u}{1+u^{2}}du\\)"
+              "explain": "Rewrite the denominator.",
+              "work": "\\(1+x^2=\\dfrac{u^2+1}{u^2}\\)"
             },
             {
-              "explain": "Write the integral with the new limits.",
-              "work": "\\(\\int_{2}^{1}\\dfrac{\\ln u}{1+u^{2}}du\\quad\\blacksquare\\)"
+              "explain": "Put these into the integrand.",
+              "work": "\\(\\dfrac{-u^2\\ln u}{u^2+1}\\)"
+            },
+            {
+              "explain": "Multiply by \\(dx\\); the \\(u^2\\) cancels and the minus signs make a plus.",
+              "work": "\\(\\dfrac{\\ln u}{1+u^2}\\,du\\)"
+            },
+            {
+              "explain": "So with the new limits the result holds.",
+              "work": "\\(\\int_2^1\\dfrac{\\ln u}{1+u^2}\\,du\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B loses the \\(-\\) from \\(dx\\) (sign error); C writes \\(dx=+\\dfrac{du}{u^{2}}\\); D forgets to change the limits.",
@@ -3293,23 +3309,23 @@
           "hint": "Split the interval at \\(x=1\\): \\(\\int_{\\frac{1}{2}}^{2}=\\int_{\\frac{1}{2}}^{1}+\\int_{1}^{2}\\). Use part (i) and the rule that reversing the limits changes the sign.",
           "steps": [
             {
-              "explain": "Split the integral at x equal to one.",
-              "work": "\\(\\int_{\\dfrac12}^{1}+\\int_{1}^{2}\\)"
+              "explain": "Split the integral at \\(x=1\\).",
+              "work": "\\(\\int_{\\frac12}^2=\\int_{\\frac12}^1+\\int_1^2\\)"
             },
             {
-              "explain": "Use part one on the first piece.",
-              "work": "\\(\\int_{2}^{1}\\dfrac{\\ln x}{1+x^{2}}dx\\)"
+              "explain": "By part (i), with the letter renamed, the first piece is this.",
+              "work": "\\(\\int_2^1\\dfrac{\\ln x}{1+x^2}\\,dx\\)"
             },
             {
-              "explain": "Swap the limits, which changes the sign.",
-              "work": "\\(-\\int_{1}^{2}\\dfrac{\\ln x}{1+x^{2}}dx\\)"
+              "explain": "Reversing the limits changes the sign.",
+              "work": "\\(-\\int_1^2\\dfrac{\\ln x}{1+x^2}\\,dx\\)"
             },
             {
-              "explain": "Add the two pieces together again here.",
-              "work": "\\(-\\int_{1}^{2}+\\int_{1}^{2}\\)"
+              "explain": "Add the two pieces.",
+              "work": "\\(-\\int_1^2+\\int_1^2=0\\)"
             },
             {
-              "explain": "They cancel exactly, giving zero for value.",
+              "explain": "State the value.",
               "work": "\\(0\\)"
             },
             {
@@ -3351,24 +3367,24 @@
           "hint": "\\(\\cos x\\,dx=d(\\sin x)\\): let \\(u=\\sin x\\), so the integral becomes \\(\\int u^{3}du\\). Don't forget to change the limits.",
           "steps": [
             {
-              "explain": "Let u equal sine of x here.",
-              "work": "\\(u=\\sin x,\\quad du=\\cos x\\,dx\\)"
+              "explain": "\\(\\cos x\\) is the derivative of \\(\\sin x\\), so let \\(u=\\sin x\\).",
+              "work": "\\(du=\\cos x\\,dx\\)"
             },
             {
-              "explain": "Change limits to zero and a half.",
-              "work": "\\(0\\to\\dfrac12\\)"
+              "explain": "Change the limits.",
+              "work": "\\(x=0\\Rightarrow u=0,\\quad x=\\dfrac{\\pi}{6}\\Rightarrow u=\\dfrac{1}{2}\\)"
             },
             {
-              "explain": "Rewrite the integral as a simple power.",
-              "work": "\\(\\int_{0}^{\\dfrac12}u^{3}du\\)"
+              "explain": "Integrate the power.",
+              "work": "\\(\\int_0^{\\frac12}u^3\\,du=\\left[\\dfrac{u^4}{4}\\right]_0^{\\frac12}\\)"
             },
             {
-              "explain": "Integrate using the power rule for u.",
-              "work": "\\(\\left[\\dfrac{u^{4}}{4}\\right]_{0}^{\\dfrac12}\\)"
+              "explain": "Substitute.",
+              "work": "\\(\\dfrac{1}{4}\\times\\dfrac{1}{16}\\)"
             },
             {
-              "explain": "Substitute the upper limit to evaluate it.",
-              "work": "\\(\\dfrac14\\times\\dfrac1{16}=\\dfrac1{64}\\)"
+              "explain": "Multiply.",
+              "work": "\\(\\dfrac{1}{64}\\)"
             },
             {
               "explain": "Why not the others: B forgets the \\(\\dfrac{1}{4}\\) from integrating; C uses \\(u=\\dfrac{\\pi}{6}\\) or \\(u=1\\) as the upper limit; D mistakes \\(\\left(\\dfrac{1}{2}\\right)^{4}\\) for \\(\\dfrac{3}{16}\\).",
@@ -15872,28 +15888,32 @@
           "hint": "The denominator has a linear factor and an irreducible quadratic, so use partial fractions \\(\\dfrac{A}{x-2}+\\dfrac{Bx+C}{x^{2}+1}\\). The \\(x\\) in \\(Bx+C\\) gives a LOG term after integrating and the constant gives \\(\\tan^{-1}\\).",
           "steps": [
             {
-              "explain": "Set up partial fractions for this integrand.",
-              "work": "\\(\\dfrac{A}{x-2}+\\dfrac{Bx+C}{x^{2}+1}\\)"
+              "explain": "A quadratic factor takes a linear numerator.",
+              "work": "\\(\\dfrac{2x^2-2x+1}{(x-2)(x^2+1)}=\\dfrac{A}{x-2}+\\dfrac{Bx+C}{x^2+1}\\)"
             },
             {
-              "explain": "Multiply through by the whole denominator here.",
-              "work": "\\(2x^{2}-2x+1=A(x^{2}+1)+(Bx+C)(x-2)\\)"
+              "explain": "Clear the denominators.",
+              "work": "\\(2x^2-2x+1=A(x^2+1)+(Bx+C)(x-2)\\)"
             },
             {
-              "explain": "Substitute x equal two to find A.",
-              "work": "\\(5=5A,\\quad A=1\\)"
+              "explain": "Put \\(x=2\\).",
+              "work": "\\(5=5A\\ \\Rightarrow\\ A=1\\)"
             },
             {
-              "explain": "Compare the other coefficients of both sides.",
-              "work": "\\(B=1,\\ C=0\\)"
+              "explain": "Compare the \\(x^2\\) coefficients.",
+              "work": "\\(2=A+B\\ \\Rightarrow\\ B=1\\)"
             },
             {
-              "explain": "Integrate the first term as a logarithm.",
-              "work": "\\(\\ln|x-2|\\)"
+              "explain": "Compare the constants.",
+              "work": "\\(1=A-2C\\ \\Rightarrow\\ C=0\\)"
             },
             {
-              "explain": "Integrate the second and add the constant.",
-              "work": "\\(\\ln|x-2|+\\dfrac12\\ln(x^{2}+1)+c\\)"
+              "explain": "Rewrite the integral.",
+              "work": "\\(\\int\\left(\\dfrac{1}{x-2}+\\dfrac{x}{x^2+1}\\right)dx\\)"
+            },
+            {
+              "explain": "The first is a logarithm; in the second the top is half the derivative of the bottom.",
+              "work": "\\(\\ln|x-2|+\\dfrac{1}{2}\\ln(x^2+1)+c\\)"
             },
             {
               "explain": "Why not the others: B forgets the factor \\(\\dfrac{1}{2}\\); C has \\(C\\ne0\\) (a \\(\\tan^{-1}x\\) would need a constant numerator); D uses \\(A=2\\) (wrong value).",
@@ -19932,24 +19952,24 @@
           "hint": "Integrate by parts TWICE. The original integral \\(I\\) reappears with a minus sign — treat the equation as an equation in \\(I\\) and solve for \\(I\\).",
           "steps": [
             {
-              "explain": "Integrate by parts with the exponential first.",
-              "work": "\\(I=e^{x}\\cos x+\\int e^{x}\\sin x\\,dx\\)"
+              "explain": "Call the integral \\(I\\) and use parts with \\(u=\\cos x\\), \\(dv=e^x\\,dx\\).",
+              "work": "\\(I=e^x\\cos x+\\int e^x\\sin x\\,dx\\)"
             },
             {
-              "explain": "Integrate the new integral by parts again.",
-              "work": "\\(\\int e^{x}\\sin x\\,dx=e^{x}\\sin x-I\\)"
+              "explain": "Use parts again with \\(u=\\sin x\\), \\(dv=e^x\\,dx\\).",
+              "work": "\\(\\int e^x\\sin x\\,dx=e^x\\sin x-I\\)"
             },
             {
-              "explain": "Substitute this back into the first line.",
-              "work": "\\(I=e^{x}\\cos x+e^{x}\\sin x-I\\)"
+              "explain": "Substitute; \\(I\\) appears on both sides.",
+              "work": "\\(I=e^x\\cos x+e^x\\sin x-I\\)"
             },
             {
-              "explain": "Add I to both sides of this.",
-              "work": "\\(2I=e^{x}(\\cos x+\\sin x)\\)"
+              "explain": "Add \\(I\\) to both sides so that it appears once.",
+              "work": "\\(2I=e^x(\\cos x+\\sin x)\\)"
             },
             {
-              "explain": "Divide by two and add constant term.",
-              "work": "\\(I=\\dfrac{e^{x}}{2}(\\cos x+\\sin x)+c\\)"
+              "explain": "Divide both sides by 2 and add the constant of integration.",
+              "work": "\\(I=\\dfrac{e^x}{2}(\\cos x+\\sin x)+c\\)"
             },
             {
               "explain": "Why not the others: B and D give \\(e^{x}\\sin x\\) or a wrong sign when differentiated; C forgets the factor \\(\\dfrac{1}{2}\\).",
@@ -23928,28 +23948,24 @@
           "hint": "Replace \\(\\cos^{5}\\theta\\) by the sum from part (ii), then integrate each cosine: \\(\\int\\cos k\\theta\\,d\\theta=\\dfrac{\\sin k\\theta}{k}\\).",
           "steps": [
             {
-              "explain": "Use the identity found in the earlier part.",
-              "work": "\\(\\dfrac1{16}\\int_{0}^{\\dfrac{\\pi}{2}}(\\cos5\\theta+5\\cos3\\theta+10\\cos\\theta)d\\theta\\)"
+              "explain": "Replace \\(\\cos^5\\theta\\) with the result of part (ii).",
+              "work": "\\(\\dfrac{1}{16}\\int_0^{\\frac{\\pi}{2}}(\\cos5\\theta+5\\cos3\\theta+10\\cos\\theta)\\,d\\theta\\)"
             },
             {
-              "explain": "Integrate each cosine term separately now.",
-              "work": "\\(\\dfrac1{16}\\left[\\dfrac{\\sin5\\theta}{5}+\\dfrac{5\\sin3\\theta}{3}+10\\sin\\theta\\right]_{0}^{\\dfrac{\\pi}{2}}\\)"
+              "explain": "Integrate, dividing by each coefficient of \\(\\theta\\).",
+              "work": "\\(\\dfrac{1}{16}\\left[\\dfrac{\\sin5\\theta}{5}+\\dfrac{5\\sin3\\theta}{3}+10\\sin\\theta\\right]_0^{\\frac{\\pi}{2}}\\)"
             },
             {
-              "explain": "Evaluate the sine values at upper limit.",
-              "work": "\\(\\sin\\dfrac{5\\pi}{2}=1,\\ \\sin\\dfrac{3\\pi}{2}=-1\\)"
+              "explain": "At the upper limit the sines are \\(1,-1,1\\); at 0 they are all zero.",
+              "work": "\\(\\dfrac{1}{16}\\left(\\dfrac{1}{5}-\\dfrac{5}{3}+10\\right)\\)"
             },
             {
-              "explain": "Substitute these into the bracketed expression.",
-              "work": "\\(\\dfrac1{16}\\left(\\dfrac15-\\dfrac53+10\\right)\\)"
+              "explain": "Use the denominator 15.",
+              "work": "\\(\\dfrac{3-25+150}{15}=\\dfrac{128}{15}\\)"
             },
             {
-              "explain": "Add the fractions inside the bracket here.",
-              "work": "\\(\\dfrac1{16}\\times\\dfrac{128}{15}\\)"
-            },
-            {
-              "explain": "Simplify to get the final value of integral.",
-              "work": "\\(\\dfrac8{15}\\)"
+              "explain": "Multiply.",
+              "work": "\\(\\dfrac{1}{16}\\times\\dfrac{128}{15}=\\dfrac{8}{15}\\)"
             },
             {
               "explain": "Why not the others: B is twice the answer (it forgets that \\(\\dfrac{128}{15}\\) is divided by 16 only once, not by 8); C and D drop terms or mis-evaluate \\(\\sin\\dfrac{3\\pi}{2}\\).",
@@ -28042,24 +28058,20 @@
           "hint": "Both integrals have the same denominator \\(2+\\sin x\\), so ADD the numerators. Factor \\(\\sin^{n}x\\) out: \\(\\sin^{n+1}x+2\\sin^{n}x=\\sin^{n}x(\\sin x+2)\\) — it cancels the denominator.",
           "steps": [
             {
-              "explain": "Combine the two integrals into a single one.",
-              "work": "\\(\\int_{0}^{\\dfrac{\\pi}{2}}\\dfrac{\\sin^{n+1}x+2\\sin^{n}x}{2+\\sin x}dx\\)"
+              "explain": "Add the two integrals over the same denominator.",
+              "work": "\\(I_{n+1}+2I_n=\\int_0^{\\frac{\\pi}{2}}\\dfrac{\\sin^{n+1}x+2\\sin^nx}{2+\\sin x}\\,dx\\)"
             },
             {
-              "explain": "Take out the common power of sine.",
-              "work": "\\(\\dfrac{\\sin^{n}x(\\sin x+2)}{2+\\sin x}\\)"
+              "explain": "Take out the common factor on top.",
+              "work": "\\(\\sin^nx(\\sin x+2)\\)"
             },
             {
-              "explain": "Cancel the matching factor from the fraction.",
-              "work": "\\(\\sin^{n}x\\)"
+              "explain": "Cancel with the denominator, which is never zero.",
+              "work": "\\(\\dfrac{\\sin^nx(\\sin x+2)}{2+\\sin x}=\\sin^nx\\)"
             },
             {
-              "explain": "So the integral becomes simply this one.",
-              "work": "\\(\\int_{0}^{\\dfrac{\\pi}{2}}\\sin^{n}x\\,dx\\)"
-            },
-            {
-              "explain": "This proves the required relation between them.",
-              "work": "\\(\\blacksquare\\)"
+              "explain": "So the result holds.",
+              "work": "\\(I_{n+1}+2I_n=\\int_0^{\\frac{\\pi}{2}}\\sin^nx\\,dx\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -28092,27 +28104,35 @@
           "hint": "Use the recurrence \\(I_{n+1}=\\displaystyle\\int_{0}^{\\frac{\\pi}{2}}\\sin^{n}x\\,dx-2I_{n}\\) twice, starting from \\(I_{0}=\\displaystyle\\int_{0}^{\\frac{\\pi}{2}}\\dfrac{dx}{2+\\sin x}\\). Get \\(I_{0}\\) from part (iii) with \\(k=\\dfrac{1}{2}\\).",
           "steps": [
             {
-              "explain": "Find I zero using the earlier result with half.",
-              "work": "\\(I_{0}=\\dfrac{\\sqrt3\\pi}{9}\\)"
+              "explain": "Write \\(I_0\\) in the form of part (iii).",
+              "work": "\\(I_0=\\int_0^{\\frac{\\pi}{2}}\\dfrac{dx}{2+\\sin x}=\\dfrac{1}{2}\\int_0^{\\frac{\\pi}{2}}\\dfrac{dx}{1+\\dfrac{1}{2}\\sin x}\\)"
             },
             {
-              "explain": "Use the relation with n equal to zero.",
-              "work": "\\(I_{1}+2I_{0}=\\dfrac{\\pi}{2}\\)"
+              "explain": "With \\(k=\\dfrac{1}{2}\\), work out the two expressions.",
+              "work": "\\(\\sqrt{1-k^2}=\\dfrac{\\sqrt3}{2},\\quad\\sqrt{\\dfrac{1-k}{1+k}}=\\dfrac{1}{\\sqrt3}\\)"
             },
             {
-              "explain": "Make I one the subject of equation.",
-              "work": "\\(I_{1}=\\dfrac{\\pi}{2}-\\dfrac{2\\sqrt3\\pi}{9}\\)"
+              "explain": "Substitute.",
+              "work": "\\(I_0=\\dfrac{1}{2}\\times\\dfrac{4}{\\sqrt3}\\times\\dfrac{\\pi}{6}=\\dfrac{\\sqrt3\\pi}{9}\\)"
             },
             {
-              "explain": "Use the relation with n equal one.",
-              "work": "\\(I_{2}+2I_{1}=1\\)"
+              "explain": "Use part (iv) with \\(n=0\\).",
+              "work": "\\(I_1+2I_0=\\int_0^{\\frac{\\pi}{2}}1\\,dx=\\dfrac{\\pi}{2}\\)"
             },
             {
-              "explain": "Substitute the value of I one here.",
-              "work": "\\(I_{2}=1-\\pi+\\dfrac{4\\sqrt3\\pi}{9}\\)"
+              "explain": "So find \\(I_1\\).",
+              "work": "\\(I_1=\\dfrac{\\pi}{2}-\\dfrac{2\\sqrt3\\pi}{9}\\)"
             },
             {
-              "explain": "Factor pi out to match form given.",
+              "explain": "Use part (iv) with \\(n=1\\).",
+              "work": "\\(I_2+2I_1=\\int_0^{\\frac{\\pi}{2}}\\sin x\\,dx=1\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(I_2=1-\\pi+\\dfrac{4\\sqrt3\\pi}{9}\\)"
+            },
+            {
+              "explain": "Write in the required form.",
               "work": "\\(\\left(\\dfrac{4\\sqrt3}{9}-1\\right)\\pi+1\\)"
             },
             {
@@ -36133,27 +36153,27 @@
           "hint": "Substitute \\(u=a-x\\) on the RIGHT-hand side. Change \\(dx\\) AND the limits. The minus sign from \\(du=-dx\\) is cancelled by reversing the limits.",
           "steps": [
             {
-              "explain": "Make the substitution u equal a minus x.",
-              "work": "\\(u=a-x,\\quad dx=-du\\)",
+              "explain": "Start with the right side and let \\(u=a-x\\).",
+              "work": "\\(du=-dx\\)"
+            },
+            {
+              "explain": "Change the limits.",
+              "work": "\\(x=0\\Rightarrow u=a,\\quad x=a\\Rightarrow u=0\\)"
+            },
+            {
+              "explain": "Substitute.",
+              "work": "\\(\\int_0^af(a-x)\\,dx=\\int_a^0f(u)(-du)\\)"
+            },
+            {
+              "explain": "The minus sign reverses the limits.",
+              "work": "\\(\\int_0^af(u)\\,du\\)"
+            },
+            {
+              "explain": "The variable name does not matter.",
+              "work": "\\(\\int_0^af(x)\\,dx\\quad\\blacksquare\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\" width=\"100%\" height=\"auto\" style=\"max-width:330px;display:block;margin:0 auto\"><text x=\"160.0\" y=\"22.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#334155\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">u = a − x reflects the interval [0, a]</text><line x1=\"30.0\" y1=\"70.0\" x2=\"290.0\" y2=\"70.0\" stroke=\"#334155\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"30\" cy=\"70\" r=\"5\" fill=\"#3b4ea8\"/><circle cx=\"290\" cy=\"70\" r=\"5\" fill=\"#d97706\"/><text x=\"30.0\" y=\"96.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">x = 0</text><text x=\"290.0\" y=\"96.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">x = a</text><line x1=\"30.0\" y1=\"130.0\" x2=\"290.0\" y2=\"130.0\" stroke=\"#334155\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"30\" cy=\"130\" r=\"5\" fill=\"#d97706\"/><circle cx=\"290\" cy=\"130\" r=\"5\" fill=\"#3b4ea8\"/><text x=\"30.0\" y=\"156.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">u = a</text><text x=\"290.0\" y=\"156.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\">u = 0</text><line x1=\"30.0\" y1=\"75.0\" x2=\"290.0\" y2=\"125.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"290.0\" y1=\"75.0\" x2=\"30.0\" y2=\"125.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/></svg>"
               }
-            },
-            {
-              "explain": "Change both limits to match new variable.",
-              "work": "\\(x:0\\to a,\\ u:a\\to0\\)"
-            },
-            {
-              "explain": "Rewrite the right hand integral using u.",
-              "work": "\\(\\int_{a}^{0}f(u)(-du)\\)"
-            },
-            {
-              "explain": "Swap limits to remove the minus sign.",
-              "work": "\\(\\int_{0}^{a}f(u)\\,du\\)"
-            },
-            {
-              "explain": "Rename the variable to complete the proof.",
-              "work": "\\(\\int_{0}^{a}f(x)\\,dx\\quad\\blacksquare\\)"
             },
             {
               "explain": "Why not the others: B and C lose the sign change from reversing the limits or from \\(du=-dx\\); D keeps the limits unchanged although \\(u=a-x\\) swaps them.",
@@ -36190,24 +36210,28 @@
           "hint": "Use part (i) with \\(a=\\pi\\): \\(I=\\displaystyle\\int_{0}^{\\pi}\\dfrac{(\\pi-x)\\sin x}{1+\\cos^{2}x}dx\\). ADD the two forms of \\(I\\) so the \\(x\\) cancels, leaving \\(\\pi\\displaystyle\\int\\dfrac{\\sin x}{1+\\cos^{2}x}dx\\).",
           "steps": [
             {
-              "explain": "Apply the property with a equal to pi.",
-              "work": "\\(I=\\int_{0}^{\\pi}\\dfrac{(\\pi-x)\\sin x}{1+\\cos^{2}x}dx\\)"
+              "explain": "Call the integral \\(I\\) and replace \\(x\\) by \\(\\pi-x\\) using part (i). Sine is unchanged and \\(\\cos^2\\) too.",
+              "work": "\\(I=\\int_0^\\pi\\dfrac{(\\pi-x)\\sin x}{1+\\cos^2x}\\,dx\\)"
             },
             {
-              "explain": "Add this to the original form of I.",
-              "work": "\\(2I=\\pi\\int_{0}^{\\pi}\\dfrac{\\sin x}{1+\\cos^{2}x}dx\\)"
+              "explain": "Add the two forms of \\(I\\); the \\(x\\) terms cancel.",
+              "work": "\\(2I=\\pi\\int_0^\\pi\\dfrac{\\sin x}{1+\\cos^2x}\\,dx\\)"
             },
             {
-              "explain": "Let u equal cosine to evaluate it.",
-              "work": "\\(\\int_{-1}^{1}\\dfrac{du}{1+u^{2}}\\)"
+              "explain": "Let \\(u=\\cos x\\).",
+              "work": "\\(du=-\\sin x\\,dx,\\quad u:1\\to-1\\)"
             },
             {
-              "explain": "Integrate to get an inverse tangent value.",
-              "work": "\\(\\tan^{-1}1-\\tan^{-1}(-1)=\\dfrac{\\pi}{2}\\)"
+              "explain": "The minus sign reverses the limits.",
+              "work": "\\(\\int_{-1}^1\\dfrac{du}{1+u^2}\\)"
             },
             {
-              "explain": "Multiply by pi and halve the result.",
-              "work": "\\(I=\\dfrac{\\pi^{2}}{4}\\)"
+              "explain": "Evaluate.",
+              "work": "\\(\\left[\\tan^{-1}u\\right]_{-1}^1=\\dfrac{\\pi}{4}+\\dfrac{\\pi}{4}=\\dfrac{\\pi}{2}\\)"
+            },
+            {
+              "explain": "Solve for \\(I\\).",
+              "work": "\\(2I=\\dfrac{\\pi^2}{2}\\ \\Rightarrow\\ I=\\dfrac{\\pi^2}{4}\\)"
             },
             {
               "explain": "Why not the others: B forgets to divide by 2 (that is \\(2I\\)); C and D lose a factor of \\(\\pi\\) or use \\(\\int=\\dfrac{\\pi}{4}\\) only once.",
@@ -36248,24 +36272,24 @@
           "hint": "Recognise \\(\\dfrac{1-\\tan x}{1+\\tan x}=\\dfrac{\\tan\\dfrac{\\pi}{4}-\\tan x}{1+\\tan\\dfrac{\\pi}{4}\\tan x}=\\tan\\left(\\dfrac{\\pi}{4}-x\\right)\\) (compound-angle formula), or convert to sin and cos.",
           "steps": [
             {
-              "explain": "Recognise the fraction as a tangent difference.",
+              "explain": "Since \\(\\tan\\dfrac{\\pi}{4}=1\\), the fraction matches \\(\\tan(A-B)=\\dfrac{\\tan A-\\tan B}{1+\\tan A\\tan B}\\).",
               "work": "\\(\\dfrac{1-\\tan x}{1+\\tan x}=\\tan\\left(\\dfrac{\\pi}{4}-x\\right)\\)"
             },
             {
-              "explain": "Write the integral using this simpler form.",
-              "work": "\\(\\int_{0}^{\\dfrac{\\pi}{4}}\\tan\\left(\\dfrac{\\pi}{4}-x\\right)dx\\)"
+              "explain": "Integrate; the inside has derivative \\(-1\\), which cancels the minus of the tangent integral.",
+              "work": "\\(\\left[\\ln\\cos\\left(\\dfrac{\\pi}{4}-x\\right)\\right]_0^{\\frac{\\pi}{4}}\\)"
             },
             {
-              "explain": "Integrate tangent as a logarithm of cosine.",
-              "work": "\\(\\left[\\ln\\cos\\left(\\dfrac{\\pi}{4}-x\\right)\\right]_{0}^{\\dfrac{\\pi}{4}}\\)"
+              "explain": "At the upper limit the angle inside the cosine is zero.",
+              "work": "\\(\\ln\\cos0=0\\)"
             },
             {
-              "explain": "Substitute both limits into the logarithm here.",
-              "work": "\\(0-\\ln\\dfrac1{\\sqrt2}\\)"
+              "explain": "At the lower limit the angle inside the cosine is \\(\\dfrac{\\pi}{4}\\).",
+              "work": "\\(\\ln\\cos\\dfrac{\\pi}{4}=\\ln\\dfrac{1}{\\sqrt2}=-\\dfrac{1}{2}\\ln2\\)"
             },
             {
-              "explain": "Simplify to get the final value required.",
-              "work": "\\(\\dfrac12\\ln2\\)"
+              "explain": "Subtract the value at the lower limit from the value at the upper limit.",
+              "work": "\\(0-\\left(-\\dfrac{1}{2}\\ln2\\right)=\\dfrac{1}{2}\\ln2\\)"
             },
             {
               "explain": "Why not the others: B forgets \\(\\ln\\sqrt2=\\dfrac{1}{2}\\ln2\\); C and D confuse the integral with \\(\\int1\\,dx\\) or lose the sign from \\(du=-dx\\).",
@@ -36306,28 +36330,28 @@
           "hint": "Only \\(\\sin^{2}x\\) appears, so use \\(t=\\tan x\\) (then \\(\\sin^{2}x=\\dfrac{t^{2}}{1+t^{2}}\\) and \\(dx=\\dfrac{dt}{1+t^{2}}\\)). The denominator simplifies to \\(\\dfrac{9+t^{2}}{1+t^{2}}\\) and the \\(1+t^{2}\\) cancels.",
           "steps": [
             {
-              "explain": "Use the tangent substitution for this integral.",
-              "work": "\\(t=\\tan x,\\ dx=\\dfrac{dt}{1+t^{2}},\\ \\sin^{2}x=\\dfrac{t^{2}}{1+t^{2}}\\)"
+              "explain": "Let \\(t=\\tan x\\).",
+              "work": "\\(dx=\\dfrac{dt}{1+t^2},\\quad\\sin^2x=\\dfrac{t^2}{1+t^2}\\)"
             },
             {
-              "explain": "Change the limits to match the new variable.",
-              "work": "\\(t:0\\to\\sqrt3\\)"
+              "explain": "Change the limits.",
+              "work": "\\(x=0\\Rightarrow t=0,\\quad x=\\dfrac{\\pi}{3}\\Rightarrow t=\\sqrt3\\)"
             },
             {
-              "explain": "Simplify the integrand using this substitution here.",
-              "work": "\\(\\dfrac{1}{9-8\\sin^{2}x}=\\dfrac{1+t^{2}}{9+t^{2}}\\)"
+              "explain": "Simplify the denominator.",
+              "work": "\\(9-\\dfrac{8t^2}{1+t^2}=\\dfrac{9+t^2}{1+t^2}\\)"
             },
             {
-              "explain": "Cancel the common factor with the differential.",
-              "work": "\\(\\int_{0}^{\\sqrt3}\\dfrac{dt}{9+t^{2}}\\)"
+              "explain": "The factors \\(1+t^2\\) cancel.",
+              "work": "\\(\\int_0^{\\sqrt3}\\dfrac{dt}{9+t^2}\\)"
             },
             {
-              "explain": "Integrate using the inverse tangent standard form.",
-              "work": "\\(\\left[\\dfrac13\\tan^{-1}\\dfrac{t}{3}\\right]_{0}^{\\sqrt3}\\)"
+              "explain": "Use the inverse tangent integral with \\(a=3\\).",
+              "work": "\\(\\left[\\dfrac{1}{3}\\tan^{-1}\\dfrac{t}{3}\\right]_0^{\\sqrt3}\\)"
             },
             {
-              "explain": "Evaluate at the upper limit for value.",
-              "work": "\\(\\dfrac13\\times\\dfrac{\\pi}{6}=\\dfrac{\\pi}{18}\\)"
+              "explain": "Evaluate, since \\(\\dfrac{\\sqrt3}{3}=\\dfrac{1}{\\sqrt3}\\).",
+              "work": "\\(\\dfrac{1}{3}\\times\\dfrac{\\pi}{6}=\\dfrac{\\pi}{18}\\)"
             },
             {
               "explain": "Why not the others: B forgets the \\(\\dfrac{1}{3}\\); C uses \\(\\tan^{-1}\\sqrt3=\\dfrac{\\pi}{3}\\) (wrong argument); D divides by 3 twice.",
