@@ -3990,7 +3990,7 @@
               "steps": [
                 {
                   "explain": "The intersections with \\(y=\\sqrt{24}\\) come from substituting \\(y^2=24\\) into the curve.",
-                  "work": "x^3-x^2-5x=3-24\\ \\Rightarrow\\ x^3-x^2-5x+21=0"
+                  "work": "\\(x^3-x^2-5x=3-24\\ \\Rightarrow\\ x^3-x^2-5x+21=0\\)"
                 },
                 {
                   "explain": "A cubic equation has exactly three roots in the complex numbers.",
@@ -4055,7 +4055,7 @@
                 },
                 {
                   "explain": "Check with the sum of the roots, which must equal 1 for this cubic.",
-                  "work": "-3+(2+\\sqrt3\\,i)+(2-\\sqrt3\\,i)=1\\ \\checkmark"
+                  "work": "\\(-3+(2+\\sqrt3\\,i)+(2-\\sqrt3\\,i)=1\\ \\checkmark\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -6258,7 +6258,7 @@
             },
             {
               "explain": "Check by expanding the answer back into the form \\(x+iy\\).",
-              "work": "2\\left(\\cos\\dfrac{\\pi}{3}+i\\sin\\dfrac{\\pi}{3}\\right)=1+\\sqrt3\\,i\\ \\checkmark"
+              "work": "\\(2\\left(\\cos\\dfrac{\\pi}{3}+i\\sin\\dfrac{\\pi}{3}\\right)=1+\\sqrt3\\,i\\ \\checkmark\\)"
             }
           ],
           "xp": 1,
@@ -6299,7 +6299,7 @@
             },
             {
               "explain": "Cube the modulus 2 and multiply the angle \\(\\dfrac{\\pi}{3}\\) by 3.",
-              "work": "2^3=8,\\quad3\\times\\dfrac{\\pi}{3}=\\pi"
+              "work": "\\(2^3=8,\\quad3\\times\\dfrac{\\pi}{3}=\\pi\\)"
             },
             {
               "explain": "Use the fact that \\(e^{\\pi i}=-1\\) to simplify.",
@@ -8280,7 +8280,7 @@
             },
             {
               "explain": "The reciprocal \\(\\dfrac{1}{z^n}\\) is the same as the power \\(z^{-n}\\).",
-              "work": "\\dfrac{1}{z^n}=z^{-n}=\\cos(-n\\theta)+i\\sin(-n\\theta)"
+              "work": "\\(\\dfrac{1}{z^n}=z^{-n}=\\cos(-n\\theta)+i\\sin(-n\\theta)\\)"
             },
             {
               "explain": "The reciprocal has the opposite angle.",
@@ -8336,7 +8336,7 @@
                 },
                 {
                   "explain": "Let \\(u=4\\theta\\), so the equation becomes a basic tangent equation.",
-                  "work": "\\tan u=1,\\quad0\\le u\\le4\\pi"
+                  "work": "\\(\\tan u=1,\\quad0\\le u\\le4\\pi\\)"
                 },
                 {
                   "explain": "The basic angle is \\(\\dfrac{\\pi}{4}\\) and tangent repeats every \\(\\pi\\).",
@@ -8386,7 +8386,7 @@
                 },
                 {
                   "explain": "Write the double angle as the sum of two equal angles.",
-                  "work": "\\tan2\\theta=\\tan(\\theta+\\theta)"
+                  "work": "\\(\\tan2\\theta=\\tan(\\theta+\\theta)\\)"
                 },
                 {
                   "explain": "Put \\(A=B=\\theta\\) into the compound angle formula.",
@@ -8428,7 +8428,7 @@
               "difficulty": "medium",
               "timeLimit": 60,
               "stem": "Hence show \\(\\tan4\\theta=\\dfrac{4\\tan\\theta-4\\tan^3\\theta}{1-6\\tan^2\\theta+\\tan^4\\theta}\\).",
-              "hint": "Apply the tan 2θ formula to 4θ = 2(2θ), then clear the fractions.",
+              "hint": "Apply the \\(\\tan2\\theta\\) formula to \\(4\\theta=2(2\\theta)\\), then clear the fractions.",
               "steps": [
                 {
                   "explain": "Write \\(t=\\tan\\theta\\) and apply the double angle formula to \\(4\\theta\\).",
@@ -9695,7 +9695,7 @@
             },
             {
               "explain": "Both lines share the same modulus of 1, so they can be added directly.",
-              "work": "|e^{in\\theta}|=|e^{-in\\theta}|=1"
+              "work": "\\(|e^{in\\theta}|=|e^{-in\\theta}|=1\\)"
             },
             {
               "explain": "Add the two expressions from De Moivre's theorem together.",
@@ -15468,7 +15468,7 @@
             },
             {
               "explain": "Let \\(x=\\dfrac{\\pi}{n}\\) so that the limit has the form we are given.",
-              "work": "n\\to\\infty\\ \\Rightarrow\\ x\\to0,\\quad\\lim_{x\\to0}\\dfrac{\\sin x}{x}=1"
+              "work": "\\(n\\to\\infty\\ \\Rightarrow\\ x\\to0,\\quad\\lim_{x\\to0}\\dfrac{\\sin x}{x}=1\\)"
             },
             {
               "explain": "As \\(n\\) increases, the angle tends to zero.",
@@ -17288,7 +17288,7 @@
             },
             {
               "explain": "Move the 1 across so that one side of the equation is zero.",
-              "work": "z^3=1\\ \\Rightarrow\\ \\omega^3=1"
+              "work": "\\(z^3=1\\ \\Rightarrow\\ \\omega^3=1\\)"
             },
             {
               "explain": "Factorise \\(\\omega^3-1\\) as a difference of two cubes.",

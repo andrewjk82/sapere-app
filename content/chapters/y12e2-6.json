@@ -1216,7 +1216,7 @@
             "school": "Abbotsleigh"
           },
           "options": [
-            "\\(\\int_{-\\dfrac{\\pi}{2}}^{\\pi/2}\\pi\\sin y\\,dy\\)",
+            "\\(\\int_{-\\frac{\\pi}{2}}^{\\frac{\\pi}{2}}\\pi\\sin y\\,dy\\)",
             "\\(\\pi\\int_0^\\pi\\sin y\\,dy\\)",
             "\\(\\dfrac{\\pi}{2}\\int_0^\\pi\\sin y\\,dy\\)",
             "\\(\\int_0^\\pi\\sin y\\,dy\\)"
@@ -1234,7 +1234,7 @@
           "type": "mc",
           "difficulty": "medium",
           "timeLimit": 60,
-          "stem": "Evaluate \\(\\int_{\\pi/2}^{\\pi}\\dfrac{x}{1-x\\cot x}\\,dx\\).",
+          "stem": "Evaluate \\(\\int_{\\frac{\\pi}{2}}^{\\pi}\\dfrac{x}{1-x\\cot x}\\,dx\\).",
           "hint": "Rewrite the denominator using sine, then differentiate \\(u=\\sin x-x\\cos x\\).",
           "solution": "\\(\\ln\\pi\\)",
           "steps": [
@@ -1273,7 +1273,7 @@
           "answer": 0,
           "keyPoints": [
             {
-              "text": "Evaluate \\(\\int_{\\pi/2}^{\\pi}\\dfrac{x}{1-x\\cot x}\\,dx\\)",
+              "text": "Evaluate \\(\\int_{\\frac{\\pi}{2}}^{\\pi}\\dfrac{x}{1-x\\cot x}\\,dx\\)",
               "note": "Rewrite the denominator using sine, then differentiate \\(u=\\sin x-x\\cos x\\)."
             }
           ]
@@ -6042,7 +6042,7 @@
               "work": "\\(\\int(u-1)\\sqrt u\\,du\\)"
             },
             {
-              "explain": "Expand the integrand, since \\(u\\times u^{1/2}=u^{3/2}\\).",
+              "explain": "Expand the integrand, since \\(u\\times u^{\\frac{1}{2}}=u^{\\frac{3}{2}}\\).",
               "work": "\\(\\int\\left(u^{\\frac32}-u^{\\frac12}\\right)du\\)"
             },
             {
@@ -9555,7 +9555,7 @@
           "difficulty": "medium",
           "timeLimit": 60,
           "stem": "Evaluate \\(\\int_{-2}^{1}\\dfrac{1+7x}{(x-2)(x+3)}\\,dx\\).",
-          "hint": "Write the rational function as \\(A/(x-2)+B/(x+3)\\) before integrating.",
+          "hint": "Write the rational function as \\(\\dfrac{A}{x-2}+\\dfrac{B}{x+3}\\) before integrating.",
           "solution": "\\(\\ln4\\)",
           "steps": [
             {
@@ -9602,7 +9602,7 @@
           "keyPoints": [
             {
               "text": "Evaluate \\(\\int_{-2}^{1}\\dfrac{1+7x}{(x-2)(x+3)}\\,dx\\)",
-              "note": "Write the rational function as \\(A/(x-2)+B/(x+3)\\) before integrating."
+              "note": "Write the rational function as \\(\\dfrac{A}{x-2}+\\dfrac{B}{x+3}\\) before integrating."
             }
           ]
         },
@@ -9737,7 +9737,7 @@
                 },
                 {
                   "explain": "At \\(x=\\dfrac{\\pi}{2}\\) the factor \\(\\pi-2x\\) becomes zero, so only \\(B\\) remains.",
-                  "work": "1=A(0)+B\\left(\\dfrac{\\pi}{2}\\right)"
+                  "work": "\\(1=A(0)+B\\left(\\dfrac{\\pi}{2}\\right)\\)"
                 },
                 {
                   "explain": "Solve this equation for the unknown constant \\(B\\).",
@@ -9791,11 +9791,11 @@
                 },
                 {
                   "explain": "At the upper limit the fraction is this.",
-                  "work": "\\(\\dfrac{\\pi/3}{\\pi/3}=1\\)"
+                  "work": "\\(\\dfrac{\\pi}{3}\\div\\dfrac{\\pi}{3}=1\\)"
                 },
                 {
                   "explain": "At the lower limit the fraction is this.",
-                  "work": "\\(\\dfrac{\\pi/6}{2\\pi/3}=\\dfrac{1}{4}\\)"
+                  "work": "\\(\\dfrac{\\pi}{6}\\div\\dfrac{2\\pi}{3}=\\dfrac{1}{4}\\)"
                 },
                 {
                   "explain": "Subtract and simplify with log laws.",
@@ -9809,7 +9809,7 @@
                 "year": 2021,
                 "number": "15(b)(ii)"
               },
-              "answer": "Using (i), \\(\\int_{\\pi/6}^{\\pi/3}\\dfrac{dx}{x(\\pi-2x)}=\\dfrac1\\pi\\int_{\\pi/6}^{\\pi/3}\\left(\\dfrac1x+\\dfrac{2}{\\pi-2x}\\right)dx=\\dfrac1\\pi\\Bigl[\\ln x-\\ln(\\pi-2x)\\Bigr]_{\\pi/6}^{\\pi/3}=\\dfrac1\\pi\\left[\\ln\\dfrac{x}{\\pi-2x}\\right]_{\\pi/6}^{\\pi/3}=\\dfrac1\\pi\\left(\\ln1-\\ln\\dfrac14\\right)=\\dfrac1\\pi\\ln4=\\dfrac2\\pi\\ln2\\).",
+              "answer": "Using (i), \\(\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{3}}\\dfrac{dx}{x(\\pi-2x)}=\\dfrac1\\pi\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{3}}\\left(\\dfrac1x+\\dfrac{2}{\\pi-2x}\\right)dx=\\dfrac1\\pi\\Bigl[\\ln x-\\ln(\\pi-2x)\\Bigr]_{\\frac{\\pi}{6}}^{\\frac{\\pi}{3}}=\\dfrac1\\pi\\left[\\ln\\dfrac{x}{\\pi-2x}\\right]_{\\frac{\\pi}{6}}^{\\frac{\\pi}{3}}=\\dfrac1\\pi\\left(\\ln1-\\ln\\dfrac14\\right)=\\dfrac1\\pi\\ln4=\\dfrac2\\pi\\ln2\\).",
               "manual": true,
               "keyPoints": [
                 {
@@ -18903,9 +18903,9 @@
           "type": "mc",
           "difficulty": "medium",
           "timeLimit": 60,
-          "stem": "Let \\(I_n=\\int_0^{1/4}\\dfrac{x^n}{e^x}\\,dx\\). Evaluate \\(I_1\\).",
+          "stem": "Let \\(I_n=\\int_0^{\\frac{1}{4}}\\dfrac{x^n}{e^x}\\,dx\\). Evaluate \\(I_1\\).",
           "hint": "Integrate \\(xe^{-x}\\) by parts on the stated interval.",
-          "solution": "\\(1-\\dfrac5{4e^{1/4}}\\)",
+          "solution": "\\(1-\\dfrac5{4e^{\\frac{1}{4}}}\\)",
           "steps": [
             {
               "explain": "Integrate by parts with \\(u=x\\) and \\(dv=e^{-x}dx\\).",
@@ -18925,7 +18925,7 @@
             },
             {
               "explain": "Add the two results together to get \\(I_1\\).",
-              "work": "\\(1-\\dfrac{5}{4}e^{-\\frac14}=1-\\dfrac{5}{4e^{1/4}}\\)"
+              "work": "\\(1-\\dfrac{5}{4}e^{-\\frac14}=1-\\dfrac{5}{4e^{\\frac{1}{4}}}\\)"
             }
           ],
           "xp": 1,
@@ -18934,15 +18934,15 @@
             "school": "Abbotsleigh"
           },
           "options": [
-            "\\(1-\\dfrac5{4e^{1/4}}\\)",
-            "\\(1-\\dfrac1{4e^{1/4}}\\)",
-            "\\(\\dfrac5{4e^{1/4}}-1\\)",
-            "\\(1-e^{-1/4}\\)"
+            "\\(1-\\dfrac5{4e^{\\frac{1}{4}}}\\)",
+            "\\(1-\\dfrac1{4e^{\\frac{1}{4}}}\\)",
+            "\\(\\dfrac5{4e^{\\frac{1}{4}}}-1\\)",
+            "\\(1-e^{-\\frac{1}{4}}\\)"
           ],
           "answer": 0,
           "keyPoints": [
             {
-              "text": "Let \\(I_n=\\int_0^{1/4}\\dfrac{x^n}{e^x}\\,dx\\)",
+              "text": "Let \\(I_n=\\int_0^{\\frac{1}{4}}\\dfrac{x^n}{e^x}\\,dx\\)",
               "note": "Integrate \\(xe^{-x}\\) by parts on the stated interval."
             }
           ]
@@ -18952,7 +18952,7 @@
           "type": "mc",
           "difficulty": "medium",
           "timeLimit": 60,
-          "stem": "For \\(I_k=\\int_0^{1/4}x^ke^{-x}dx\\), which is the correct recurrence?",
+          "stem": "For \\(I_k=\\int_0^{\\frac{1}{4}}x^ke^{-x}dx\\), which is the correct recurrence?",
           "hint": "Integrate the derivative of \\(x^{k+1}e^{-x}\\) over the interval.",
           "solution": "The first recurrence.",
           "steps": [
@@ -18983,15 +18983,15 @@
             "school": "Abbotsleigh"
           },
           "options": [
-            "\\(kI_k=I_{k+1}-I_k+4^{-k-1}e^{-1/4}\\)",
+            "\\(kI_k=I_{k+1}-I_k+4^{-k-1}e^{-\\frac{1}{4}}\\)",
             "\\(kI_k=I_{k+1}+I_k\\)",
-            "\\(kI_k=I_{k+1}-I_k-4^{-k-1}e^{-1/4}\\)",
-            "\\((k+1)I_k=I_{k+1}+e^{1/4}\\)"
+            "\\(kI_k=I_{k+1}-I_k-4^{-k-1}e^{-\\frac{1}{4}}\\)",
+            "\\((k+1)I_k=I_{k+1}+e^{\\frac{1}{4}}\\)"
           ],
           "answer": 0,
           "keyPoints": [
             {
-              "text": "For \\(I_k=\\int_0^{1/4}x^ke^{-x}dx\\), which is the correct recurrence?",
+              "text": "For \\(I_k=\\int_0^{\\frac{1}{4}}x^ke^{-x}dx\\), which is the correct recurrence?",
               "note": "Integrate the derivative of \\(x^{k+1}e^{-x}\\) over the interval."
             }
           ]
@@ -19001,7 +19001,7 @@
           "type": "mc",
           "difficulty": "medium",
           "timeLimit": 60,
-          "stem": "Using \\(kI_k=I_{k+1}-I_k+4^{-k-1}e^{-1/4}\\), what sum follows for k=1 to n?",
+          "stem": "Using \\(kI_k=I_{k+1}-I_k+4^{-k-1}e^{-\\frac{1}{4}}\\), what sum follows for k=1 to n?",
           "hint": "Sum the recurrence; the I-terms telescope and the remaining powers form a geometric series.",
           "solution": "The first expression.",
           "steps": [
@@ -19023,7 +19023,7 @@
             },
             {
               "explain": "Combine the two parts to obtain the final expression.",
-              "work": "\\(I_{n+1}-I_1+\\dfrac{1-\\left(\\dfrac14\\right)^n}{12e^{1/4}}\\)"
+              "work": "\\(I_{n+1}-I_1+\\dfrac{1-\\left(\\dfrac14\\right)^n}{12e^{\\frac{1}{4}}}\\)"
             }
           ],
           "xp": 1,
@@ -19032,15 +19032,15 @@
             "school": "Abbotsleigh"
           },
           "options": [
-            "\\(\\sum_{k=1}^n kI_k=I_{n+1}-I_1+\\dfrac{1-(1/4)^n}{12e^{1/4}}\\)",
-            "\\(I_{n+1}+I_1+\\dfrac{1-(1/4)^n}{12e^{1/4}}\\)",
-            "\\(I_{n+1}-I_1-\\dfrac{1-(1/4)^n}{12e^{1/4}}\\)",
+            "\\(\\sum_{k=1}^n kI_k=I_{n+1}-I_1+\\dfrac{1-\\left(\\dfrac{1}{4}\\right)^n}{12e^{\\frac{1}{4}}}\\)",
+            "\\(I_{n+1}+I_1+\\dfrac{1-\\left(\\dfrac{1}{4}\\right)^n}{12e^{\\frac{1}{4}}}\\)",
+            "\\(I_{n+1}-I_1-\\dfrac{1-\\left(\\dfrac{1}{4}\\right)^n}{12e^{\\frac{1}{4}}}\\)",
             "\\(\\sum_{k=1}^n kI_k=I_n-I_1\\)"
           ],
           "answer": 0,
           "keyPoints": [
             {
-              "text": "Using \\(kI_k=I_{k+1}-I_k+4^{-k-1}e^{-1/4}\\), what sum follows for k=1 to n?",
+              "text": "Using \\(kI_k=I_{k+1}-I_k+4^{-k-1}e^{-\\frac{1}{4}}\\), what sum follows for k=1 to n?",
               "note": "Sum the recurrence; the I-terms telescope and the remaining powers form a geometric series."
             }
           ]
@@ -19059,7 +19059,7 @@
             },
             {
               "explain": "Integrate the two terms on the right-hand side separately.",
-              "work": "\\int\\cos^{-1}x\\,dx=\\int\\dfrac{d}{dx}(x\\cos^{-1}x)\\,dx+\\int\\dfrac{x}{\\sqrt{1-x^2}}\\,dx"
+              "work": "\\(\\int\\cos^{-1}x\\,dx=\\int\\dfrac{d}{dx}(x\\cos^{-1}x)\\,dx+\\int\\dfrac{x}{\\sqrt{1-x^2}}\\,dx\\)"
             },
             {
               "explain": "Integrate both sides; integrating a derivative returns the function.",
@@ -22224,7 +22224,7 @@
               "work": "\\(u=\\tan^{-1}\\sqrt x,\\ du=\\dfrac{dx}{2\\sqrt x(1+x)};\\quad dv=\\sqrt x\\,dx,\\ v=\\dfrac{2}{3}x^{\\frac32}\\)"
             },
             {
-              "explain": "Apply the formula, noting that \\(x^{3/2}\\div\\sqrt x=x\\).",
+              "explain": "Apply the formula, noting that \\(x^{\\frac{3}{2}}\\div\\sqrt x=x\\).",
               "work": "\\(\\dfrac{2}{3}x^{\\frac32}\\tan^{-1}\\sqrt x-\\dfrac{1}{3}\\int\\dfrac{x}{1+x}\\,dx\\)"
             },
             {
@@ -23560,7 +23560,7 @@
           "type": "mc",
           "difficulty": "medium",
           "timeLimit": 60,
-          "stem": "Evaluate \\(16\\int_0^{\\pi/2}\\sin^5\\theta\\,d\\theta\\).",
+          "stem": "Evaluate \\(16\\int_0^{\\frac{\\pi}{2}}\\sin^5\\theta\\,d\\theta\\).",
           "hint": "Use the identity for sin^5θ and integrate the three sine terms, or apply the reduction formula.",
           "solution": "\\(\\dfrac{128}{15}\\)",
           "steps": [
@@ -23599,7 +23599,7 @@
           "answer": 0,
           "keyPoints": [
             {
-              "text": "Evaluate \\(16\\int_0^{\\pi/2}\\sin^5\\theta\\,d\\theta\\)",
+              "text": "Evaluate \\(16\\int_0^{\\frac{\\pi}{2}}\\sin^5\\theta\\,d\\theta\\)",
               "note": "Use the identity for sin^5θ and integrate the three sine terms, or apply the reduction formula."
             }
           ]
@@ -23653,7 +23653,7 @@
                 "year": 2021,
                 "number": "15(a)(i)"
               },
-              "answer": "\\(I_n+I_{n-2}=\\int_0^{\\pi/4}\\tan^{n-2}x\\left(\\tan^2x+1\\right)dx=\\int_0^{\\pi/4}\\tan^{n-2}x\\sec^2x\\,dx=\\left[\\dfrac{\\tan^{n-1}x}{n-1}\\right]_0^{\\pi/4}=\\dfrac{1}{n-1}(1-0)=\\dfrac{1}{n-1}\\).",
+              "answer": "\\(I_n+I_{n-2}=\\int_0^{\\frac{\\pi}{4}}\\tan^{n-2}x\\left(\\tan^2x+1\\right)dx=\\int_0^{\\frac{\\pi}{4}}\\tan^{n-2}x\\sec^2x\\,dx=\\left[\\dfrac{\\tan^{n-1}x}{n-1}\\right]_0^{\\frac{\\pi}{4}}=\\dfrac{1}{n-1}(1-0)=\\dfrac{1}{n-1}\\).",
               "manual": true,
               "keyPoints": [
                 {
@@ -28155,7 +28155,7 @@
           "steps": [
             {
               "explain": "Write both integrals from the definition, using \\(n+1\\) and then \\(n\\).",
-              "work": "I_{n+1}=\\int_0^{\\frac{\\pi}{2}}\\dfrac{\\sin^{n+1}x}{2+\\sin x}\\,dx,\\quad I_n=\\int_0^{\\frac{\\pi}{2}}\\dfrac{\\sin^nx}{2+\\sin x}\\,dx"
+              "work": "\\(I_{n+1}=\\int_0^{\\frac{\\pi}{2}}\\dfrac{\\sin^{n+1}x}{2+\\sin x}\\,dx,\\quad I_n=\\int_0^{\\frac{\\pi}{2}}\\dfrac{\\sin^nx}{2+\\sin x}\\,dx\\)"
             },
             {
               "explain": "Add the two integrals over the same denominator.",
@@ -32168,7 +32168,7 @@
                 },
                 {
                   "explain": "Factorials are positive, so dividing keeps the direction of both inequalities.",
-                  "work": "n!>0,\\quad(n+1)\\times n!=(n+1)!"
+                  "work": "\\(n!>0,\\quad(n+1)\\times n!=(n+1)!\\)"
                 },
                 {
                   "explain": "Divide by the positive number \\(n!\\).",

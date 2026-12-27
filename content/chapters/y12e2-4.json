@@ -26,7 +26,7 @@
             },
             {
               "explain": "Here the point is \\((1,-2,4)\\) and the direction is \\((5,2,-1)\\).",
-              "work": "(x,y,z)=(1,-2,4)+t(5,2,-1)"
+              "work": "\\((x,y,z)=(1,-2,4)+t(5,2,-1)\\)"
             },
             {
               "explain": "Make \\(t\\) the subject of each equation.",
@@ -4082,7 +4082,7 @@
             },
             {
               "explain": "So the vector from \\(A\\) to \\(O\\) is equal and parallel to side \\(BC\\).",
-              "work": "\\overrightarrow{AB}=\\mathbf a,\\quad\\overrightarrow{BA}=-\\mathbf a,\\quad\\overrightarrow{AO}=\\mathbf b"
+              "work": "\\(\\overrightarrow{AB}=\\mathbf a,\\quad\\overrightarrow{BA}=-\\mathbf a,\\quad\\overrightarrow{AO}=\\mathbf b\\)"
             },
             {
               "explain": "In a regular hexagon opposite sides of the small rhombus are parallel.",
@@ -4150,7 +4150,7 @@
                 },
                 {
                   "explain": "The second part is the given vector \\(\\overrightarrow{OB}\\) itself.",
-                  "work": "\\overrightarrow{OB}=6\\underset{\\sim}{b}"
+                  "work": "\\(\\overrightarrow{OB}=6\\underset{\\sim}{b}\\)"
                 },
                 {
                   "explain": "Substitute both vectors into the expression for \\(\\overrightarrow{AB}\\).",
@@ -9834,7 +9834,7 @@
               "steps": [
                 {
                   "explain": "Part of the question tells us that line \\(\\ell_1\\) joins \\(A\\) and \\(B\\), so subtract them.",
-                  "work": "\\overrightarrow{AB}=(-1,3,8)-(-2,4,7)=(1,-1,1)"
+                  "work": "\\(\\overrightarrow{AB}=(-1,3,8)-(-2,4,7)=(1,-1,1)\\)"
                 },
                 {
                   "explain": "Parallel lines share a direction, so copy it from \\(\\ell_1\\).",
@@ -15155,7 +15155,7 @@
             },
             {
               "explain": "Squaring both distances removes the square roots, and the squared terms then cancel.",
-              "work": "PQ^2=PR^2"
+              "work": "\\(PQ^2=PR^2\\)"
             },
             {
               "explain": "In three dimensions, the algebra gives a linear equation, so the set is a plane.",
@@ -20201,7 +20201,7 @@
             "school": "Abbotsleigh"
           },
           "options": [
-            "\\(a\\cdot b=b\\cdot c=a\\cdot c=1/2\\)",
+            "\\(a\\cdot b=b\\cdot c=a\\cdot c=\\dfrac{1}{2}\\)",
             "All are 0",
             "All are 1",
             "They are not equal"
@@ -20223,7 +20223,7 @@
           "difficulty": "medium",
           "timeLimit": 60,
           "stem": "In a regular tetrahedron with all edge lengths 1, \\(BX:XC=AY:YB=x:(1-x)\\). Find \\(|OY|\\).",
-          "hint": "Since Y lies on AB, write its position vector as a weighted combination of a and b; use \\(a\\cdot b=1/2\\).",
+          "hint": "Since Y lies on AB, write its position vector as a weighted combination of a and b; use \\(a\\cdot b=\\dfrac{1}{2}\\).",
           "solution": "\\(\\sqrt{1-x+x^2}\\)",
           "steps": [
             {
@@ -20274,7 +20274,7 @@
           "keyPoints": [
             {
               "text": "On the regular tetrahedron, \\(BX:XC=AY:YB=x:(1-x)\\)",
-              "note": "Since Y lies on AB, write its position vector as a weighted combination of a and b; use \\(a\\cdot b=1/2\\)."
+              "note": "Since Y lies on AB, write its position vector as a weighted combination of a and b; use \\(a\\cdot b=\\dfrac{1}{2}\\)."
             }
           ]
         },
@@ -25628,7 +25628,7 @@
             },
             {
               "explain": "Write down the values of the dot products for these unit vectors.",
-              "work": "a\\cdot b=b\\cdot c=c\\cdot a=0,\\quad|a|=|b|=|c|=1"
+              "work": "\\(a\\cdot b=b\\cdot c=c\\cdot a=0,\\quad|a|=|b|=|c|=1\\)"
             },
             {
               "explain": "Perpendicular vectors have zero dot product and unit vectors have length 1.",
@@ -29168,7 +29168,7 @@
                 },
                 {
                   "explain": "Take half of \\(\\overrightarrow{ON}\\) and compare it with \\(\\overrightarrow{NM}\\).",
-                  "work": "\\dfrac{1}{2}\\times\\dfrac{1}{3}(2\\mathbf a+\\mathbf c)=\\dfrac{1}{6}(2\\mathbf a+\\mathbf c)"
+                  "work": "\\(\\dfrac{1}{2}\\times\\dfrac{1}{3}(2\\mathbf a+\\mathbf c)=\\dfrac{1}{6}(2\\mathbf a+\\mathbf c)\\)"
                 },
                 {
                   "explain": "The second is half of the first.",
@@ -37471,7 +37471,7 @@
             },
             {
               "explain": "Use the index law for a power of a power to simplify.",
-              "work": "(t^2)^3=t^6,\\quad\\text{and }x=t^2"
+              "work": "\\((t^2)^3=t^6,\\quad\\text{and }x=t^2\\)"
             },
             {
               "explain": "So the equation of the curve is this.",
@@ -37535,7 +37535,7 @@
             },
             {
               "explain": "Check that \\(M\\) is the same distance from \\(A\\) as from \\(B\\).",
-              "work": "M-A=(5,\\ 3.5,\\ -10)=B-M\\ \\checkmark"
+              "work": "\\(M-A=(5,\\ 3.5,\\ -10)=B-M\\ \\checkmark\\)"
             },
             {
               "explain": "Write this as a position vector, keeping the order of the coordinates.",

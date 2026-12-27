@@ -35,7 +35,7 @@
             },
             {
               "explain": "Check with the four-term cycle: a remainder of 1 gives the first power, \\(i\\).",
-              "work": "i^{2025}=i^1=i\\ \\checkmark"
+              "work": "\\(i^{2025}=i^1=i\\ \\checkmark\\)"
             }
           ],
           "xp": 1,
@@ -84,7 +84,7 @@
             },
             {
               "explain": "Check by multiplying \\(i\\) into each original number first, then subtracting.",
-              "work": "iz_1-iz_2=(5-i)-(1+2i)=4-3i\\ \\checkmark"
+              "work": "\\(iz_1-iz_2=(5-i)-(1+2i)=4-3i\\ \\checkmark\\)"
             }
           ],
           "xp": 1,
@@ -285,7 +285,7 @@
                 },
                 {
                   "explain": "From part (i), name the real part \\(x\\) and the imaginary part \\(y\\).",
-                  "work": "x=-\\dfrac{1}{2},\\quad y=-\\dfrac{5}{2}"
+                  "work": "\\(x=-\\dfrac{1}{2},\\quad y=-\\dfrac{5}{2}\\)"
                 },
                 {
                   "explain": "Square each part; the minus signs disappear.",
@@ -3852,7 +3852,7 @@
             },
             {
               "explain": "Check by first writing the quotient in the form \\(a+ib\\).",
-              "work": "\\dfrac{(4+2i)(1+2i)}{(1-2i)(1+2i)}=\\dfrac{10i}{5}=2i,\\quad|2i|=2\\ \\checkmark"
+              "work": "\\(\\dfrac{(4+2i)(1+2i)}{(1-2i)(1+2i)}=\\dfrac{10i}{5}=2i,\\quad|2i|=2\\ \\checkmark\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -3913,7 +3913,7 @@
                 },
                 {
                   "explain": "Check the size: the modulus of the answer equals the product of the moduli.",
-                  "work": "|4+7i|=\\sqrt{65}=\\sqrt{13}\\times\\sqrt5=|z|\\,|\\bar w|\\ \\checkmark"
+                  "work": "\\(|4+7i|=\\sqrt{65}=\\sqrt{13}\\times\\sqrt5=|z|\\,|\\bar w|\\ \\checkmark\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -6494,7 +6494,7 @@
             },
             {
               "explain": "Check the root \\(z=-3\\) by substituting it into the original equation.",
-              "work": "9-3(5+5i)+6+15i=9-15-15i+6+15i=0\\ \\checkmark"
+              "work": "\\(9-3(5+5i)+6+15i=9-15-15i+6+15i=0\\ \\checkmark\\)"
             },
             {
               "explain": "Set each factor to zero and solve.",
@@ -22153,7 +22153,7 @@
                 },
                 {
                   "explain": "The left side now holds \\(\\sin\\theta\\) multiplied by the number \\(2i\\).",
-                  "work": "2i\\sin\\theta=e^{i\\theta}-e^{-i\\theta}"
+                  "work": "\\(2i\\sin\\theta=e^{i\\theta}-e^{-i\\theta}\\)"
                 },
                 {
                   "explain": "Divide both sides by \\(2i\\) to make \\(\\sin\\theta\\) the subject.",
@@ -27069,7 +27069,7 @@
                 },
                 {
                   "explain": "Draw the two axes and label them as the real and imaginary axes.",
-                  "work": "x=\\mathrm{Re}(z),\\quad y=\\mathrm{Im}(z)"
+                  "work": "\\(x=\\mathrm{Re}(z),\\quad y=\\mathrm{Im}(z)\\)"
                 },
                 {
                   "explain": "The circle crosses the axes at these points, which should be labelled.",
@@ -27121,7 +27121,7 @@
                 },
                 {
                   "explain": "Work out the new modulus to see where the point \\(z^2\\) lies.",
-                  "work": "|z^2|=2^2=4"
+                  "work": "\\(|z^2|=2^2=4\\)"
                 },
                 {
                   "explain": "Check the range: the doubled angle is still a principal argument.",
@@ -33378,7 +33378,7 @@
                 },
                 {
                   "explain": "Write \\(z=x+iy\\) and multiply it by its conjugate to confirm this.",
-                  "work": "z\\bar z=(x+iy)(x-iy)=x^2+y^2"
+                  "work": "\\(z\\bar z=(x+iy)(x-iy)=x^2+y^2\\)"
                 },
                 {
                   "explain": "So the condition fixes the distance from the origin.",
@@ -33480,7 +33480,7 @@
                 },
                 {
                   "explain": "Find where the line meets the circle, which gives the ends of the region.",
-                  "work": "x^2+(\\sqrt2-x)^2=4\\ \\Rightarrow\\ x=\\dfrac{\\sqrt2\\pm\\sqrt6}{2}"
+                  "work": "\\(x^2+(\\sqrt2-x)^2=4\\ \\Rightarrow\\ x=\\dfrac{\\sqrt2\\pm\\sqrt6}{2}\\)"
                 },
                 {
                   "explain": "Test the origin, which does not satisfy the line condition.",

@@ -4422,7 +4422,7 @@
                 },
                 {
                   "explain": "Expand the acceleration so that each term can be integrated.",
-                  "work": "a=x(2-3x)=2x-3x^2"
+                  "work": "\\(a=x(2-3x)=2x-3x^2\\)"
                 },
                 {
                   "explain": "Integrate both sides of the equation with respect to \\(x\\).",
@@ -9593,7 +9593,7 @@
               "steps": [
                 {
                   "explain": "Differentiate twice to show that the motion is simple harmonic.",
-                  "work": "\\ddot x=-8\\cos\\left(2t-\\dfrac{2\\pi}{3}\\right)=-4(x-3)"
+                  "work": "\\(\\ddot x=-8\\cos\\left(2t-\\dfrac{2\\pi}{3}\\right)=-4(x-3)\\)"
                 },
                 {
                   "explain": "Read the value of \\(n\\) from the equation.",
@@ -23429,8 +23429,8 @@
           "difficulty": "medium",
           "timeLimit": 60,
           "stem": "A unit-mass particle is projected vertically upwards at speed \\(u\\), with gravity \\(g\\) and resistance \\(\\dfrac12kv^2\\). Which integral gives its maximum height?",
-          "hint": "Use upward displacement as positive. During ascent, gravity and drag both act downward; also use \\(v\\,dv/dx=a\\).",
-          "solution": "\\(\\int_0^u\\dfrac{v}{g+kv^2/2}\\,dv\\)",
+          "hint": "Use upward displacement as positive. During ascent, gravity and drag both act downward; also use \\(v\\,\\dfrac{dv}{dx}=a\\).",
+          "solution": "\\(\\int_0^u\\dfrac{v}{g+\\dfrac{kv^2}{2}}\\,dv\\)",
           "steps": [
             {
               "explain": "Taking up as positive, both gravity and resistance act downwards.",
@@ -23459,16 +23459,16 @@
             "school": "Abbotsleigh"
           },
           "options": [
-            "\\(\\int_u^0\\dfrac{v}{g+kv^2/2}\\,dv\\)",
-            "\\(\\int_0^u\\dfrac{v}{g+kv^2/2}\\,dv\\)",
-            "\\(\\int_0^u\\dfrac{v}{g-kv^2/2}\\,dv\\)",
-            "\\(\\int_u^0\\dfrac{v}{g-kv^2/2}\\,dv\\)"
+            "\\(\\int_u^0\\dfrac{v}{g+\\dfrac{kv^2}{2}}\\,dv\\)",
+            "\\(\\int_0^u\\dfrac{v}{g+\\dfrac{kv^2}{2}}\\,dv\\)",
+            "\\(\\int_0^u\\dfrac{v}{g-\\dfrac{kv^2}{2}}\\,dv\\)",
+            "\\(\\int_u^0\\dfrac{v}{g-\\dfrac{kv^2}{2}}\\,dv\\)"
           ],
           "answer": 1,
           "keyPoints": [
             {
               "text": "A unit-mass particle is projected vertically upwards at speed \\(u\\), with gravity \\(g\\) and resistance \\(\\dfrac12kv^2\\)",
-              "note": "Use upward displacement as positive. During ascent, gravity and drag both act downward; also use \\(v\\,dv/dx=a\\)."
+              "note": "Use upward displacement as positive. During ascent, gravity and drag both act downward; also use \\(v\\,\\dfrac{dv}{dx}=a\\)."
             }
           ]
         },
@@ -23477,9 +23477,9 @@
           "type": "mc",
           "difficulty": "medium",
           "timeLimit": 60,
-          "stem": "A unit-mass body falls downward through resistance \\(v^2/100\\). Taking downward as positive, which equation of motion applies?",
+          "stem": "A unit-mass body falls downward through resistance \\(\\dfrac{v^2}{100}\\). Taking downward as positive, which equation of motion applies?",
           "hint": "Gravity is in the positive direction; resistance opposes the downward motion.",
-          "solution": "\\(\\ddot x=g-v^2/100\\)",
+          "solution": "\\(\\ddot x=g-\\dfrac{v^2}{100}\\)",
           "steps": [
             {
               "explain": "Taking downward as positive, gravity is positive.",
@@ -23495,7 +23495,7 @@
             },
             {
               "explain": "The two forces act in opposite directions, so subtract the resistance from gravity.",
-              "work": "m\\ddot x=F_g+F_r,\\quad1\\times\\ddot x=g-\\dfrac{v^2}{100}"
+              "work": "\\(m\\ddot x=F_g+F_r,\\quad1\\times\\ddot x=g-\\dfrac{v^2}{100}\\)"
             },
             {
               "explain": "This matches the equation in the chosen answer.",
@@ -23508,15 +23508,15 @@
             "school": "Abbotsleigh"
           },
           "options": [
-            "\\(\\ddot x=g-v^2/100\\)",
-            "\\(\\ddot x=g+v^2/100\\)",
-            "\\(\\ddot x=v^2/100-g\\)",
-            "\\(\\ddot x=-g-v^2/100\\)"
+            "\\(\\ddot x=g-\\dfrac{v^2}{100}\\)",
+            "\\(\\ddot x=g+\\dfrac{v^2}{100}\\)",
+            "\\(\\ddot x=\\dfrac{v^2}{100}-g\\)",
+            "\\(\\ddot x=-g-\\dfrac{v^2}{100}\\)"
           ],
           "answer": 0,
           "keyPoints": [
             {
-              "text": "A unit-mass body falls downward through resistance \\(v^2/100\\)",
+              "text": "A unit-mass body falls downward through resistance \\(\\dfrac{v^2}{100}\\)",
               "note": "Gravity is in the positive direction; resistance opposes the downward motion."
             }
           ]
@@ -23526,7 +23526,7 @@
           "type": "mc",
           "difficulty": "medium",
           "timeLimit": 60,
-          "stem": "For \\(\\ddot x=g-v^2/100\\), what is the terminal speed?",
+          "stem": "For \\(\\ddot x=g-\\dfrac{v^2}{100}\\), what is the terminal speed?",
           "hint": "At terminal speed, acceleration is zero.",
           "solution": "\\(10\\sqrt g\\)",
           "steps": [
@@ -23548,7 +23548,7 @@
             },
             {
               "explain": "Check by substituting the speed back into the equation of motion.",
-              "work": "g-\\dfrac{(10\\sqrt g)^2}{100}=g-g=0\\ \\checkmark"
+              "work": "\\(g-\\dfrac{(10\\sqrt g)^2}{100}=g-g=0\\ \\checkmark\\)"
             }
           ],
           "xp": 1,
@@ -23558,14 +23558,14 @@
           },
           "options": [
             "\\(10\\sqrt g\\)",
-            "\\(\\sqrt{g/100}\\)",
+            "\\(\\sqrt{\\dfrac{g}{100}}\\)",
             "\\(100g\\)",
             "\\(10g\\)"
           ],
           "answer": 0,
           "keyPoints": [
             {
-              "text": "For \\(\\ddot x=g-v^2/100\\), what is the terminal speed?",
+              "text": "For \\(\\ddot x=g-\\dfrac{v^2}{100}\\), what is the terminal speed?",
               "note": "At terminal speed, acceleration is zero."
             }
           ]
@@ -23576,8 +23576,8 @@
           "difficulty": "medium",
           "timeLimit": 60,
           "stem": "For the falling body, which expression gives speed after falling distance x?",
-          "hint": "Use \\(v\\,dv/dx=g-v^2/100\\), then solve the resulting linear differential equation in \\(v^2\\).",
-          "solution": "\\(v^2=V^2(1-e^{-x/50})\\)",
+          "hint": "Use \\(v\\,\\dfrac{dv}{dx}=g-\\dfrac{v^2}{100}\\), then solve the resulting linear differential equation in \\(v^2\\).",
+          "solution": "\\(v^2=V^2(1-e^{-\\frac{x}{50}})\\)",
           "steps": [
             {
               "explain": "Use \\(\\ddot x=\\dfrac{1}{2}\\dfrac{d(v^2)}{dx}\\) and let \\(w=v^2\\).",
@@ -23606,16 +23606,16 @@
             "school": "Abbotsleigh"
           },
           "options": [
-            "\\(v^2=V^2(1-e^{-x/50})\\)",
-            "\\(v^2=V^2(1-e^{-x/100})\\)",
-            "\\(v^2=V^2(1+e^{-x/50})\\)",
-            "\\(v=V(1-e^{-x/50})\\)"
+            "\\(v^2=V^2(1-e^{-\\frac{x}{50}})\\)",
+            "\\(v^2=V^2(1-e^{-\\frac{x}{100}})\\)",
+            "\\(v^2=V^2(1+e^{-\\frac{x}{50}})\\)",
+            "\\(v=V(1-e^{-\\frac{x}{50}})\\)"
           ],
           "answer": 0,
           "keyPoints": [
             {
               "text": "For the falling body, which expression gives speed after falling distance x?",
-              "note": "Use \\(v\\,dv/dx=g-v^2/100\\), then solve the resulting linear differential equation in \\(v^2\\)."
+              "note": "Use \\(v\\,\\dfrac{dv}{dx}=g-\\dfrac{v^2}{100}\\), then solve the resulting linear differential equation in \\(v^2\\)."
             }
           ]
         },
@@ -23625,8 +23625,8 @@
           "difficulty": "medium",
           "timeLimit": 60,
           "stem": "At what distance has the falling body first reached half its terminal speed?",
-          "hint": "Substitute \\(v=V/2\\) into the speed-distance relation and solve the exponential equation.",
-          "solution": "\\(50\\ln(4/3)\\text{ m}\\)",
+          "hint": "Substitute \\(v=\\dfrac{V}{2}\\) into the speed-distance relation and solve the exponential equation.",
+          "solution": "\\(50\\ln\\left(\\dfrac{4}{3}\\right)\\text{ m}\\)",
           "steps": [
             {
               "explain": "Set the speed to half of the terminal speed.",
@@ -23655,16 +23655,16 @@
             "school": "Abbotsleigh"
           },
           "options": [
-            "\\(50\\ln(4/3)\\text{ m}\\)",
-            "\\(50\\ln(3/4)\\text{ m}\\)",
+            "\\(50\\ln\\left(\\dfrac{4}{3}\\right)\\text{ m}\\)",
+            "\\(50\\ln\\left(\\dfrac{3}{4}\\right)\\text{ m}\\)",
             "\\(100\\ln2\\text{ m}\\)",
-            "\\(25\\ln(4/3)\\text{ m}\\)"
+            "\\(25\\ln\\left(\\dfrac{4}{3}\\right)\\text{ m}\\)"
           ],
           "answer": 0,
           "keyPoints": [
             {
               "text": "At what distance has the falling body first reached half its terminal speed?",
-              "note": "Substitute \\(v=V/2\\) into the speed-distance relation and solve the exponential equation."
+              "note": "Substitute \\(v=\\dfrac{V}{2}\\) into the speed-distance relation and solve the exponential equation."
             }
           ]
         },
@@ -26558,7 +26558,7 @@
                 },
                 {
                   "explain": "Multiply both sides by 100 to remove the fraction.",
-                  "work": "1000-v^2=0"
+                  "work": "\\(1000-v^2=0\\)"
                 },
                 {
                   "explain": "Speed is positive, so take the positive root.",
@@ -27462,7 +27462,7 @@
                 },
                 {
                   "explain": "The acceleration \\(g-kv\\) is then zero at the start of the motion.",
-                  "work": "a=g-kv=g-k\\times\\dfrac{g}{k}=0"
+                  "work": "\\(a=g-kv=g-k\\times\\dfrac{g}{k}=0\\)"
                 },
                 {
                   "explain": "So the speed stays constant for this object.",
