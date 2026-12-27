@@ -6371,11 +6371,11 @@
           "hint": "Separate the variables.",
           "steps": [
             {
-              "explain": "Write acceleration as \\(\\dfrac{dv}{dt}\\).",
+              "explain": "Write the acceleration as \\(\\dfrac{dv}{dt}\\) in the equation.",
               "work": "\\(\\dfrac{dv}{dt}=2v+1\\)"
             },
             {
-              "explain": "Turn it over and integrate.",
+              "explain": "Turn the fraction over and integrate both sides.",
               "work": "\\(t=\\int\\dfrac{dv}{2v+1}=\\dfrac{1}{2}\\ln(2v+1)+C\\)"
             },
             {
@@ -6387,7 +6387,7 @@
               "work": "\\(2v+1=e^{2t}\\)"
             },
             {
-              "explain": "Solve for \\(v\\).",
+              "explain": "Solve the equation for \\(v\\) as a function of \\(t\\).",
               "work": "\\(v=\\dfrac{1}{2}\\left(e^{2t}-1\\right)\\)"
             },
             {
@@ -6432,23 +6432,23 @@
               "hint": "Use the cover-up method.",
               "steps": [
                 {
-                  "explain": "Multiply through by the denominator.",
+                  "explain": "Multiply through by the denominator to clear fractions.",
                   "work": "\\(5=A(3x+2)+B(x-1)\\)"
                 },
                 {
-                  "explain": "Put \\(x=1\\).",
+                  "explain": "Put \\(x=1\\) so that only \\(A\\) remains.",
                   "work": "\\(5=5A\\ \\Rightarrow\\ A=1\\)"
                 },
                 {
-                  "explain": "Put \\(x=-\\dfrac{2}{3}\\).",
+                  "explain": "Put \\(x=-\\dfrac23\\) so that only \\(B\\) remains.",
                   "work": "\\(5=-\\dfrac{5}{3}B\\)"
                 },
                 {
-                  "explain": "Solve.",
+                  "explain": "Solve this equation to find the value of \\(B\\).",
                   "work": "\\(B=-3\\)"
                 },
                 {
-                  "explain": "State the values.",
+                  "explain": "State the values of both constants together.",
                   "work": "\\(A=1,\\ B=-3\\)"
                 },
                 {
@@ -6499,15 +6499,15 @@
                   "work": "\\(\\ln v=\\ln(x-1)-\\ln(3x+2)+C\\)"
                 },
                 {
-                  "explain": "Combine the logarithms.",
+                  "explain": "Combine the two logarithms into a single logarithm.",
                   "work": "\\(v=\\dfrac{K(x-1)}{3x+2}\\)"
                 },
                 {
-                  "explain": "Use \\(v(2)=8\\).",
+                  "explain": "Use the condition \\(v(2)=8\\) to find \\(K\\).",
                   "work": "\\(8=\\dfrac{K}{8}\\ \\Rightarrow\\ K=64\\)"
                 },
                 {
-                  "explain": "State the solution.",
+                  "explain": "State the solution for \\(v\\) in terms of \\(x\\).",
                   "work": "\\(v=\\dfrac{64(x-1)}{3x+2}\\)"
                 },
                 {
@@ -11621,15 +11621,15 @@
               "work": "\\(n=\\pi,\\quad\\text{centre }2\\)"
             },
             {
-              "explain": "SHM satisfies \\(\\ddot x=-n^2(x-c)\\).",
+              "explain": "Use the simple harmonic motion form \\(\\ddot x=-n^2(x-c)\\).",
               "work": "\\(\\ddot x=-\\pi^2(x-2)\\)"
             },
             {
-              "explain": "At the origin \\(x=0\\).",
+              "explain": "Substitute the position of the origin, \\(x=0\\).",
               "work": "\\(\\ddot x=-\\pi^2(0-2)\\)"
             },
             {
-              "explain": "Simplify.",
+              "explain": "Simplify to find the acceleration at the origin.",
               "work": "\\(\\ddot x=2\\pi^2\\)"
             },
             {
@@ -11682,15 +11682,15 @@
                   "work": "\\(\\dot x=-3\\sin3t+6\\cos3t\\)"
                 },
                 {
-                  "explain": "Differentiate again.",
+                  "explain": "Differentiate once more to find the acceleration.",
                   "work": "\\(\\ddot x=-9\\cos3t-18\\sin3t\\)"
                 },
                 {
-                  "explain": "Take out \\(-9\\).",
+                  "explain": "Take out the common factor \\(-9\\) from both terms.",
                   "work": "\\(\\ddot x=-9(\\cos3t+2\\sin3t)\\)"
                 },
                 {
-                  "explain": "The bracket is \\(x\\).",
+                  "explain": "The bracket is simply the displacement \\(x\\) itself.",
                   "work": "\\(\\ddot x=-9x\\)"
                 },
                 {
@@ -11724,23 +11724,23 @@
               "hint": "Expand the sine and match coefficients.",
               "steps": [
                 {
-                  "explain": "Expand \\(R\\sin(3t+\\alpha)\\).",
+                  "explain": "Expand \\(R\\sin(3t+\\alpha)\\) using the compound angle formula.",
                   "work": "\\(R\\sin3t\\cos\\alpha+R\\cos3t\\sin\\alpha\\)"
                 },
                 {
-                  "explain": "Match with \\(2\\sin3t+\\cos3t\\).",
+                  "explain": "Match the coefficients with those in \\(2\\sin3t+\\cos3t\\).",
                   "work": "\\(R\\cos\\alpha=2,\\quad R\\sin\\alpha=1\\)"
                 },
                 {
-                  "explain": "Square and add.",
+                  "explain": "Square and add the two equations to find \\(R\\).",
                   "work": "\\(R=\\sqrt{4+1}=\\sqrt5\\)"
                 },
                 {
-                  "explain": "Divide the two equations.",
+                  "explain": "Divide the two equations to find \\(\\tan\\alpha\\).",
                   "work": "\\(\\tan\\alpha=\\dfrac{1}{2}\\)"
                 },
                 {
-                  "explain": "Write the form.",
+                  "explain": "Write the displacement as a single sine function.",
                   "work": "\\(x=\\sqrt5\\sin\\left(3t+\\tan^{-1}\\dfrac{1}{2}\\right)\\)"
                 },
                 {
@@ -11779,23 +11779,23 @@
               "hint": "Solve for the whole angle first.",
               "steps": [
                 {
-                  "explain": "Set \\(x=2\\).",
+                  "explain": "Set the displacement equal to 2 metres.",
                   "work": "\\(\\sqrt5\\sin(3t+\\alpha)=2\\)"
                 },
                 {
-                  "explain": "Divide.",
+                  "explain": "Divide both sides by \\(\\sqrt5\\) to isolate sine.",
                   "work": "\\(\\sin(3t+\\alpha)=\\dfrac{2}{\\sqrt5}\\)"
                 },
                 {
-                  "explain": "The first solution, in radians.",
+                  "explain": "Take the first positive solution, working in radians.",
                   "work": "\\(3t+\\alpha\\approx1.1071\\)"
                 },
                 {
-                  "explain": "Subtract \\(\\alpha\\approx0.4636\\).",
+                  "explain": "Subtract the value of \\(\\alpha\\) from both sides.",
                   "work": "\\(3t\\approx0.6435\\)"
                 },
                 {
-                  "explain": "Divide by 3.",
+                  "explain": "Divide both sides by 3 to find the time.",
                   "work": "\\(t\\approx0.21\\ \\text{s}\\)"
                 },
                 {
@@ -19827,7 +19827,7 @@
               "work": "\\(13-5\\cos\\dfrac{2\\pi t}{25}\\ge12\\ \\Rightarrow\\ \\cos\\dfrac{2\\pi t}{25}\\le\\dfrac{1}{5}\\)"
             },
             {
-              "explain": "Find the boundary angle.",
+              "explain": "Find the boundary angle using inverse cosine.",
               "work": "\\(\\cos^{-1}\\dfrac{1}{5}\\approx1.3694\\)"
             },
             {
@@ -19835,7 +19835,7 @@
               "work": "\\(5.449\\le t\\le19.551\\)"
             },
             {
-              "explain": "Convert to clock times.",
+              "explain": "Convert the angle values into clock times.",
               "work": "\\(\\text{enter }20{:}27,\\ \\text{leave by }10{:}33\\)"
             },
             {
@@ -29502,7 +29502,7 @@
               "hint": "Use dv/dt.",
               "steps": [
                 {
-                  "explain": "Upwards, \\(\\dfrac{dv}{dt}=-(g+kv)\\). Separate.",
+                  "explain": "Write \\(\\dfrac{dv}{dt}=-(g+kv)\\) and separate the variables.",
                   "work": "\\(dt=-\\dfrac{dv}{g+kv}\\)"
                 },
                 {
@@ -29510,15 +29510,15 @@
                   "work": "\\(T=\\int_0^u\\dfrac{dv}{g+kv}\\)"
                 },
                 {
-                  "explain": "Integrate.",
+                  "explain": "Integrate both sides to get a logarithm.",
                   "work": "\\(\\dfrac{1}{k}\\left[\\ln(g+kv)\\right]_0^u\\)"
                 },
                 {
-                  "explain": "Substitute the limits.",
+                  "explain": "Substitute the limits of integration into the logarithm.",
                   "work": "\\(\\dfrac{1}{k}\\left[\\ln(g+ku)-\\ln g\\right]\\)"
                 },
                 {
-                  "explain": "Combine.",
+                  "explain": "Combine the two logarithms into one expression.",
                   "work": "\\(T=\\dfrac{1}{k}\\ln\\dfrac{g+ku}{g}\\quad\\blacksquare\\)"
                 }
               ],
@@ -29548,23 +29548,23 @@
               "hint": "Use v dv/dy.",
               "steps": [
                 {
-                  "explain": "Use \\(v\\dfrac{dv}{dy}=-(g+kv)\\) and separate.",
+                  "explain": "Use \\(v\\dfrac{dv}{dy}=-(g+kv)\\) and separate the variables.",
                   "work": "\\(H=\\int_0^u\\dfrac{v\\,dv}{g+kv}\\)"
                 },
                 {
-                  "explain": "Split the fraction.",
+                  "explain": "Split the fraction so each part can be integrated.",
                   "work": "\\(\\dfrac{v}{g+kv}=\\dfrac{1}{k}\\left(1-\\dfrac{g}{g+kv}\\right)\\)"
                 },
                 {
-                  "explain": "Integrate.",
+                  "explain": "Integrate the two terms with respect to \\(v\\).",
                   "work": "\\(H=\\dfrac{1}{k}\\left[v-\\dfrac{g}{k}\\ln(g+kv)\\right]_0^u\\)"
                 },
                 {
-                  "explain": "Substitute the limits.",
+                  "explain": "Substitute the limits into the integrated expression.",
                   "work": "\\(H=\\dfrac{1}{k}\\left(u-\\dfrac{g}{k}\\ln\\dfrac{g+ku}{g}\\right)\\)"
                 },
                 {
-                  "explain": "From part (i), \\(\\dfrac{1}{k}\\ln\\dfrac{g+ku}{g}=T\\).",
+                  "explain": "Use part (i) to replace the logarithm with \\(T\\).",
                   "work": "\\(H=\\dfrac{u-gT}{k}\\quad\\blacksquare\\)"
                 }
               ],
@@ -29602,15 +29602,15 @@
                   "work": "\\(\\text{resistance: }-mkv\\)"
                 },
                 {
-                  "explain": "Apply Newton's second law.",
+                  "explain": "Apply Newton's second law to the downward motion.",
                   "work": "\\(m\\ddot y=mg-mkv\\)"
                 },
                 {
-                  "explain": "Divide by \\(m\\).",
+                  "explain": "Divide both sides of the equation by \\(m\\).",
                   "work": "\\(\\ddot y=g-kv\\)"
                 },
                 {
-                  "explain": "This is the new equation.",
+                  "explain": "This is the new equation of motion downwards.",
                   "work": "\\(\\ddot y=g-kv\\)"
                 },
                 {
@@ -32355,7 +32355,7 @@
               "work": "\\(24t-\\dfrac{1}{2}gt^2=h+16t-\\dfrac{1}{2}gt^2\\ \\Rightarrow\\ h=8t\\)"
             },
             {
-              "explain": "Divide; the time \\(t\\) cancels.",
+              "explain": "Divide the two distances, and the time cancels out.",
               "work": "\\(d:h=44t:8t=11:2\\)"
             },
             {

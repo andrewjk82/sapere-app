@@ -12635,15 +12635,15 @@
                   "work": "\\(x\\ \\text{east},\\ y\\ \\text{north},\\ z\\ \\text{up}\\)"
                 },
                 {
-                  "explain": "A negative \\(x\\) means west.",
+                  "explain": "A negative \\(x\\)-value means the point lies to the west.",
                   "work": "\\(2\\ \\text{km west}\\)"
                 },
                 {
-                  "explain": "\\(y\\) is positive.",
+                  "explain": "A positive \\(y\\)-value means the point lies to the north.",
                   "work": "\\(5\\ \\text{km north}\\)"
                 },
                 {
-                  "explain": "The height is \\(z\\).",
+                  "explain": "The \\(z\\)-value gives the height, or altitude.",
                   "work": "\\(1.5\\ \\text{km altitude}\\)"
                 },
                 {
@@ -12690,11 +12690,11 @@
                   "work": "\\(\\underset{\\sim}{d_P}=\\left(3,-1,\\dfrac{1}{4}\\right)\\)"
                 },
                 {
-                  "explain": "For \\(Q\\).",
+                  "explain": "Write the direction vector for the path of \\(Q\\).",
                   "work": "\\(\\underset{\\sim}{d_Q}=\\left(1,2,\\dfrac{1}{5}\\right)\\)"
                 },
                 {
-                  "explain": "For \\(R\\).",
+                  "explain": "Write the direction vector for the path of \\(R\\).",
                   "work": "\\(\\underset{\\sim}{d_R}=\\left(-2,1,-\\dfrac{1}{2}\\right)\\)"
                 },
                 {
@@ -12745,11 +12745,11 @@
                   "work": "\\(5-\\lambda=6\\lambda-9\\ \\Rightarrow\\ \\lambda=2,\\ \\mu=5\\)"
                 },
                 {
-                  "explain": "Check the heights agree.",
+                  "explain": "Check that both paths give the same height.",
                   "work": "\\(\\dfrac{3}{2}+\\dfrac{2}{4}=2=1+\\dfrac{5}{5}\\ \\checkmark\\)"
                 },
                 {
-                  "explain": "Substitute \\(\\lambda=2\\).",
+                  "explain": "Substitute \\(\\lambda=2\\) to find the point of intersection.",
                   "work": "\\(A(4,3,2)\\)"
                 },
                 {
@@ -12792,15 +12792,15 @@
               "hint": "Find the time R reaches A.",
               "steps": [
                 {
-                  "explain": "Find when \\(R\\) has \\(x=4\\).",
+                  "explain": "Find when the plane \\(R\\) reaches \\(x=4\\).",
                   "work": "\\(8-2t=4\\ \\Rightarrow\\ t=2\\)"
                 },
                 {
-                  "explain": "Check \\(y\\).",
+                  "explain": "Check that the \\(y\\)-coordinate matches at this time.",
                   "work": "\\(t+1=3\\ \\checkmark\\)"
                 },
                 {
-                  "explain": "Check \\(z\\).",
+                  "explain": "Check that the \\(z\\)-coordinate matches at this time too.",
                   "work": "\\(3-\\dfrac{t}{2}=2\\ \\checkmark\\)"
                 },
                 {
@@ -28466,15 +28466,15 @@
               "work": "\\((-1,-2,2)\\ \\text{and}\\ (-2,1,2)\\)"
             },
             {
-              "explain": "Dot product.",
+              "explain": "Find the dot product of the two direction vectors.",
               "work": "\\((-1)(-2)+(-2)(1)+(2)(2)=4\\)"
             },
             {
-              "explain": "Lengths.",
+              "explain": "Find the length of each of the two vectors.",
               "work": "\\(\\sqrt{1+4+4}=3,\\quad\\sqrt{4+1+4}=3\\)"
             },
             {
-              "explain": "Use the angle formula.",
+              "explain": "Use the angle formula with these three values.",
               "work": "\\(\\cos\\theta=\\dfrac{4}{3\\times3}=\\dfrac{4}{9}\\)"
             },
             {
@@ -28521,19 +28521,19 @@
               "work": "\\(|\\underset{\\sim}{p}-\\underset{\\sim}{q}|^2=(\\underset{\\sim}{p}-\\underset{\\sim}{q})\\cdot(\\underset{\\sim}{p}-\\underset{\\sim}{q})\\)"
             },
             {
-              "explain": "Expand.",
+              "explain": "Expand the squared length using the dot product.",
               "work": "\\(|\\underset{\\sim}{p}|^2+|\\underset{\\sim}{q}|^2-2\\,\\underset{\\sim}{p}\\cdot\\underset{\\sim}{q}\\)"
             },
             {
-              "explain": "Substitute the given values.",
+              "explain": "Substitute the given values into the expansion.",
               "work": "\\(16+25-14\\)"
             },
             {
-              "explain": "Add.",
+              "explain": "Add the numbers to get the squared length.",
               "work": "\\(27\\)"
             },
             {
-              "explain": "Take the positive square root.",
+              "explain": "Take the positive square root to get the length.",
               "work": "\\(\\sqrt{27}=3\\sqrt3\\)"
             },
             {

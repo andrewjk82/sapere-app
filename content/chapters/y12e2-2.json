@@ -5867,7 +5867,7 @@
           "hint": "Swap the two parts and negate both.",
           "steps": [
             {
-              "explain": "Name the two parts.",
+              "explain": "Name the two parts of the statement \\(P\\) and \\(Q\\).",
               "work": "\\(P:\\ \\text{you like board games},\\quad Q:\\ \\text{you are cool}\\)"
             },
             {
@@ -5875,15 +5875,15 @@
               "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
             },
             {
-              "explain": "Negate \\(Q\\).",
+              "explain": "Negate the statement \\(Q\\) about being cool.",
               "work": "\\(\\neg Q:\\ \\text{you are not cool}\\)"
             },
             {
-              "explain": "Negate \\(P\\).",
+              "explain": "Negate the statement \\(P\\) about liking board games.",
               "work": "\\(\\neg P:\\ \\text{you do not like board games}\\)"
             },
             {
-              "explain": "Write it as a sentence.",
+              "explain": "Write the contrapositive as a complete English sentence.",
               "work": "\\(\\text{If you are not cool then you do not like to play board games.}\\)"
             },
             {
@@ -5926,15 +5926,15 @@
               "work": "\\(1^2-1+1=1\\ \\text{(not prime)}\\)"
             },
             {
-              "explain": "Test \\(n=3\\).",
+              "explain": "Test the value \\(n=3\\) to see whether it is prime.",
               "work": "\\(9-3+1=7\\ \\text{(prime)}\\)"
             },
             {
-              "explain": "Test \\(n=5\\).",
+              "explain": "Test the value \\(n=5\\), which gives a composite number.",
               "work": "\\(25-5+1=21=3\\times7\\)"
             },
             {
-              "explain": "Test \\(n=8\\).",
+              "explain": "Test the value \\(n=8\\), which is also composite.",
               "work": "\\(64-8+1=57=3\\times19\\)"
             },
             {
@@ -9266,11 +9266,11 @@
               "work": "\\((2n-1)^2-1\\)"
             },
             {
-              "explain": "Expand.",
+              "explain": "Expand the square and then subtract the 1.",
               "work": "\\(4n^2-4n+1-1=4n^2-4n\\)"
             },
             {
-              "explain": "Factorise.",
+              "explain": "Take out the common factor \\(4n\\) from both terms.",
               "work": "\\(4n(n-1)\\)"
             },
             {
@@ -9278,7 +9278,7 @@
               "work": "\\(n(n-1)=2m,\\quad m\\in Z\\)"
             },
             {
-              "explain": "Substitute.",
+              "explain": "Since \\(n(n-1)\\) is even, substitute \\(2m\\) for it.",
               "work": "\\(4n(n-1)=4\\times2m=8m\\)"
             },
             {
@@ -14182,11 +14182,11 @@
               "work": "\\(p^2+q^2<2pq\\)"
             },
             {
-              "explain": "Subtract \\(2pq\\).",
+              "explain": "Subtract \\(2pq\\) from both sides of the inequality.",
               "work": "\\(p^2-2pq+q^2<0\\)"
             },
             {
-              "explain": "Factorise.",
+              "explain": "Factorise the left side as a perfect square.",
               "work": "\\((p-q)^2<0\\)"
             },
             {
@@ -14194,7 +14194,7 @@
               "work": "\\((p-q)^2\\ge0\\)"
             },
             {
-              "explain": "So the assumption is false.",
+              "explain": "A square cannot be negative, so the assumption is false.",
               "work": "\\(\\dfrac{p}{q}+\\dfrac{q}{p}\\ge2\\quad\\blacksquare\\)"
             }
           ],
@@ -14230,7 +14230,7 @@
               "hint": "Swap and negate.",
               "steps": [
                 {
-                  "explain": "Name the two parts.",
+                  "explain": "Name the two parts of the statement \\(P\\) and \\(Q\\).",
                   "work": "\\(P:\\ x^2-6x+5\\ \\text{is even},\\quad Q:\\ x\\ \\text{is odd}\\)"
                 },
                 {
@@ -14238,15 +14238,15 @@
                   "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
                 },
                 {
-                  "explain": "Negate \\(Q\\).",
+                  "explain": "Negate the statement \\(Q\\) about \\(x\\) being odd.",
                   "work": "\\(x\\ \\text{is even}\\)"
                 },
                 {
-                  "explain": "Negate \\(P\\).",
+                  "explain": "Negate the statement \\(P\\) about the expression being even.",
                   "work": "\\(x^2-6x+5\\ \\text{is odd}\\)"
                 },
                 {
-                  "explain": "State it.",
+                  "explain": "State the contrapositive as a complete sentence.",
                   "work": "\\(\\text{If }x\\text{ is even, then }x^2-6x+5\\text{ is odd.}\\)"
                 },
                 {
@@ -14289,15 +14289,15 @@
                   "work": "\\(x=2n,\\quad n\\in Z\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute \\(x=2n\\) into the quadratic expression.",
                   "work": "\\(x^2-6x+5=4n^2-12n+5\\)"
                 },
                 {
-                  "explain": "Write 5 as \\(4+1\\).",
+                  "explain": "Write the constant 5 as the sum \\(4+1\\).",
                   "work": "\\(4n^2-12n+4+1\\)"
                 },
                 {
-                  "explain": "Take out 2.",
+                  "explain": "Take out the factor 2, leaving a remainder of 1.",
                   "work": "\\(2(2n^2-6n+2)+1\\)"
                 },
                 {
@@ -28672,7 +28672,7 @@
               "work": "\\((1+x)^1=1+1x\\ \\checkmark\\)"
             },
             {
-              "explain": "Assume true for \\(n=k\\).",
+              "explain": "Assume the inequality is true for the value \\(n=k\\).",
               "work": "\\((1+x)^k\\ge1+kx\\)"
             },
             {
@@ -28680,7 +28680,7 @@
               "work": "\\((1+x)^{k+1}\\ge(1+kx)(1+x)\\)"
             },
             {
-              "explain": "Expand the right side.",
+              "explain": "Expand the right side after multiplying by \\(1+x\\).",
               "work": "\\((1+kx)(1+x)=1+(k+1)x+kx^2\\)"
             },
             {

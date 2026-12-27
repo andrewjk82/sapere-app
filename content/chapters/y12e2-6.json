@@ -9334,11 +9334,11 @@
               "work": "\\(u=x^4,\\quad du=4x^3\\,dx\\)"
             },
             {
-              "explain": "The bottom is \\(1+u^2\\).",
+              "explain": "Since \\(x^8=u^2\\), the denominator becomes \\(1+u^2\\).",
               "work": "\\(x^8=u^2\\)"
             },
             {
-              "explain": "Rewrite the integral.",
+              "explain": "Rewrite the whole integral in terms of \\(u\\).",
               "work": "\\(\\int\\dfrac{du}{1+u^2}\\)"
             },
             {
@@ -9346,7 +9346,7 @@
               "work": "\\(\\tan^{-1}u+C\\)"
             },
             {
-              "explain": "Replace \\(u\\).",
+              "explain": "Replace \\(u\\) with \\(x^4\\) to return to \\(x\\).",
               "work": "\\(\\tan^{-1}(x^4)+C\\)"
             },
             {
@@ -9389,19 +9389,19 @@
               "work": "\\(du=\\dfrac{dx}{2\\sqrt x}\\ \\Rightarrow\\ \\dfrac{dx}{\\sqrt x}=2\\,du\\)"
             },
             {
-              "explain": "Change the limits.",
+              "explain": "Change the limits from values of \\(x\\) to values of \\(u\\).",
               "work": "\\(x=1\\Rightarrow u=1,\\quad x=4\\Rightarrow u=2\\)"
             },
             {
-              "explain": "Rewrite the integral.",
+              "explain": "Rewrite the integral using the new variable \\(u\\).",
               "work": "\\(\\int_1^22e^u\\,du\\)"
             },
             {
-              "explain": "Integrate.",
+              "explain": "Integrate the exponential and substitute the new limits.",
               "work": "\\(\\left[2e^u\\right]_1^2=2e^2-2e\\)"
             },
             {
-              "explain": "Factorise.",
+              "explain": "Take out the common factor to simplify the answer.",
               "work": "\\(2e(e-1)\\)"
             },
             {
@@ -15133,19 +15133,19 @@
               "hint": "Change limits and dx.",
               "steps": [
                 {
-                  "explain": "Let \\(x=\\dfrac{1}{u}\\).",
+                  "explain": "Let \\(x=\\dfrac1u\\) and differentiate to find \\(dx\\).",
                   "work": "\\(dx=-\\dfrac{du}{u^2}\\)"
                 },
                 {
-                  "explain": "Change the limits.",
+                  "explain": "Change the limits as \\(x\\) goes from 1 to infinity.",
                   "work": "\\(x=1\\Rightarrow u=1,\\quad x\\to\\infty\\Rightarrow u\\to0\\)"
                 },
                 {
-                  "explain": "Rewrite the integrand.",
+                  "explain": "Rewrite the integrand in terms of the new variable.",
                   "work": "\\(\\dfrac{1}{1+\\dfrac{1}{u^3}}=\\dfrac{u^3}{u^3+1}\\)"
                 },
                 {
-                  "explain": "Multiply by \\(dx\\).",
+                  "explain": "Multiply the rewritten integrand by the new \\(dx\\).",
                   "work": "\\(\\dfrac{u^3}{u^3+1}\\times\\dfrac{1}{u^2}=\\dfrac{u}{1+u^3}\\)"
                 },
                 {
@@ -15187,15 +15187,15 @@
                   "work": "\\(\\int_0^1\\dfrac{1+x}{1+x^3}\\,dx\\)"
                 },
                 {
-                  "explain": "Factorise \\(1+x^3=(1+x)(x^2-x+1)\\) and cancel.",
+                  "explain": "Factorise \\(1+x^3\\) and cancel the common factor.",
                   "work": "\\(\\int_0^1\\dfrac{dx}{x^2-x+1}\\)"
                 },
                 {
-                  "explain": "Complete the square.",
+                  "explain": "Complete the square in the denominator of the integrand.",
                   "work": "\\(\\int_0^1\\dfrac{dx}{\\left(x-\\dfrac12\\right)^2+\\dfrac34}\\)"
                 },
                 {
-                  "explain": "Use the inverse tangent form.",
+                  "explain": "Use the inverse tangent form to integrate this.",
                   "work": "\\(\\dfrac{2}{\\sqrt3}\\left[\\tan^{-1}\\dfrac{2x-1}{\\sqrt3}\\right]_0^1\\)"
                 },
                 {
@@ -23442,15 +23442,15 @@
               "work": "\\(\\int2\\sin^{-1}x\\,dx\\)"
             },
             {
-              "explain": "Differentiate \\(u\\).",
+              "explain": "Differentiate \\(u\\) to find \\(du\\) for integration by parts.",
               "work": "\\(du=\\dfrac{dx}{\\sqrt{1-x^2}}\\)"
             },
             {
-              "explain": "Integrate \\(dv\\).",
+              "explain": "Integrate \\(dv\\) to find the function \\(v\\).",
               "work": "\\(v=2x\\)"
             },
             {
-              "explain": "Apply \\(uv-\\int v\\,du\\).",
+              "explain": "Apply the integration by parts formula \\(uv-\\int v\\,du\\).",
               "work": "\\(2x\\sin^{-1}x-\\int\\dfrac{2x}{\\sqrt{1-x^2}}\\,dx\\)"
             },
             {
@@ -26429,7 +26429,7 @@
               "work": "\\(\\cos^3(\\pi-x)=-\\cos^3x\\)"
             },
             {
-              "explain": "So the two halves cancel.",
+              "explain": "The two halves cancel, so statement III is true.",
               "work": "\\(\\text{III true}\\)"
             },
             {
@@ -35650,7 +35650,7 @@
                   "work": "\\(du=(n-2)\\sec^{n-2}x\\tan x\\,dx,\\quad v=\\tan x\\)"
                 },
                 {
-                  "explain": "Apply the formula.",
+                  "explain": "Apply the integration by parts formula with these choices.",
                   "work": "\\(I_n=\\left[\\sec^{n-2}x\\tan x\\right]_0^{\\frac{\\pi}{4}}-(n-2)\\int_0^{\\frac{\\pi}{4}}\\sec^{n-2}x\\tan^2x\\,dx\\)"
                 },
                 {
@@ -35658,15 +35658,15 @@
                   "work": "\\((\\sqrt2)^{n-2}\\)"
                 },
                 {
-                  "explain": "Use \\(\\tan^2x=\\sec^2x-1\\).",
+                  "explain": "Use the identity \\(\\tan^2x=\\sec^2x-1\\) inside the integral.",
                   "work": "\\(I_n=(\\sqrt2)^{n-2}-(n-2)(I_n-I_{n-2})\\)"
                 },
                 {
-                  "explain": "Collect the \\(I_n\\) terms.",
+                  "explain": "Collect the terms containing \\(I_n\\) on one side.",
                   "work": "\\((n-1)I_n=(\\sqrt2)^{n-2}+(n-2)I_{n-2}\\)"
                 },
                 {
-                  "explain": "Divide.",
+                  "explain": "Divide by \\(n-1\\) to make \\(I_n\\) the subject.",
                   "work": "\\(I_n=\\dfrac{1}{n-1}\\left((\\sqrt2)^{n-2}+(n-2)I_{n-2}\\right)\\quad\\blacksquare\\)"
                 }
               ],
@@ -35696,23 +35696,23 @@
               "hint": "Chain rule.",
               "steps": [
                 {
-                  "explain": "Use \\(\\dfrac{d}{dx}\\ln f=\\dfrac{f'}{f}\\).",
+                  "explain": "Use \\(\\dfrac{d}{dx}\\ln f=\\dfrac{f'}{f}\\) with this choice of \\(f\\).",
                   "work": "\\(f=\\sec x+\\tan x\\)"
                 },
                 {
-                  "explain": "Differentiate \\(f\\).",
+                  "explain": "Differentiate the function \\(f\\) term by term.",
                   "work": "\\(f'=\\sec x\\tan x+\\sec^2x\\)"
                 },
                 {
-                  "explain": "Form the fraction.",
+                  "explain": "Form the fraction \\(\\dfrac{f'}{f}\\) from the two results.",
                   "work": "\\(\\dfrac{\\sec x\\tan x+\\sec^2x}{\\sec x+\\tan x}\\)"
                 },
                 {
-                  "explain": "Take out \\(\\sec x\\).",
+                  "explain": "Take out the common factor \\(\\sec x\\) from the top.",
                   "work": "\\(\\dfrac{\\sec x(\\tan x+\\sec x)}{\\sec x+\\tan x}\\)"
                 },
                 {
-                  "explain": "Cancel.",
+                  "explain": "Cancel the common bracket from the top and bottom.",
                   "work": "\\(\\sec x\\quad\\blacksquare\\)"
                 }
               ],
@@ -35754,15 +35754,15 @@
                   "work": "\\(I_3=\\dfrac{1}{2}\\left(\\sqrt2+I_1\\right)\\)"
                 },
                 {
-                  "explain": "Now with \\(n=5\\).",
+                  "explain": "Now use the reduction formula with \\(n=5\\).",
                   "work": "\\(I_5=\\dfrac{1}{4}\\left((\\sqrt2)^3+3I_3\\right)\\)"
                 },
                 {
-                  "explain": "Substitute \\(I_3\\).",
+                  "explain": "Substitute the expression for \\(I_3\\) into this.",
                   "work": "\\(I_5=\\dfrac{1}{4}\\left(2\\sqrt2+\\dfrac{3\\sqrt2}{2}+\\dfrac{3}{2}I_1\\right)\\)"
                 },
                 {
-                  "explain": "Simplify.",
+                  "explain": "Simplify the expression to get the value of \\(I_5\\).",
                   "work": "\\(I_5=\\dfrac{1}{8}\\left(7\\sqrt2+3\\ln(\\sqrt2+1)\\right)\\)"
                 }
               ],

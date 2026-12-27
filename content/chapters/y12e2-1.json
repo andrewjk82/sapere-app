@@ -6094,7 +6094,7 @@
               "hint": "Double w first.",
               "steps": [
                 {
-                  "explain": "Double \\(w\\) first.",
+                  "explain": "Start by doubling the complex number \\(w\\).",
                   "work": "\\(2w=2(1-3i)=2-6i\\)"
                 },
                 {
@@ -6106,11 +6106,11 @@
                   "work": "\\(-3+4i-2+6i\\)"
                 },
                 {
-                  "explain": "Add the real parts.",
+                  "explain": "Now add the real parts of the two numbers.",
                   "work": "\\(-3-2=-5\\)"
                 },
                 {
-                  "explain": "Add the imaginary parts.",
+                  "explain": "Add the imaginary parts to finish the subtraction.",
                   "work": "\\(4i+6i=10i,\\quad\\text{so }z-2w=-5+10i\\)"
                 },
                 {
@@ -6149,23 +6149,23 @@
               "hint": "Expand and use i squared.",
               "steps": [
                 {
-                  "explain": "Multiply the two numbers.",
+                  "explain": "Multiply the two complex numbers \\(z\\) and \\(w\\) together.",
                   "work": "\\(zw=(-3+4i)(1-3i)\\)"
                 },
                 {
-                  "explain": "Expand term by term.",
+                  "explain": "Expand the brackets one term at a time.",
                   "work": "\\(-3+9i+4i-12i^2\\)"
                 },
                 {
-                  "explain": "Use \\(i^2=-1\\).",
+                  "explain": "Replace \\(i^2\\) with \\(-1\\) to remove the power.",
                   "work": "\\(-12i^2=12\\)"
                 },
                 {
-                  "explain": "Collect the real parts.",
+                  "explain": "Collect the real parts of the expansion together.",
                   "work": "\\(-3+12=9\\)"
                 },
                 {
-                  "explain": "Collect the imaginary parts.",
+                  "explain": "Collect the imaginary parts to finish the product.",
                   "work": "\\(9i+4i=13i,\\quad\\text{so }zw=9+13i\\)"
                 },
                 {
@@ -6208,19 +6208,19 @@
                   "work": "\\(\\dfrac{1}{-3+4i}\\times\\dfrac{-3-4i}{-3-4i}\\)"
                 },
                 {
-                  "explain": "The bottom is \\(a^2+b^2\\).",
+                  "explain": "The denominator is the sum of squares \\(a^2+b^2\\).",
                   "work": "\\((-3)^2+4^2=25\\)"
                 },
                 {
-                  "explain": "The top is the conjugate.",
+                  "explain": "The numerator is the conjugate of the original number.",
                   "work": "\\(-3-4i\\)"
                 },
                 {
-                  "explain": "Put them together.",
+                  "explain": "Put the numerator and denominator together as one fraction.",
                   "work": "\\(\\dfrac{1}{z}=\\dfrac{-3-4i}{25}\\)"
                 },
                 {
-                  "explain": "Check: \\(z\\times\\dfrac{1}{z}=1\\).",
+                  "explain": "Check the answer by showing \\(z\\times\\dfrac1z\\) equals 1.",
                   "work": "\\(\\dfrac{(-3+4i)(-3-4i)}{25}=\\dfrac{25}{25}=1\\ \\checkmark\\)"
                 },
                 {
@@ -6259,15 +6259,15 @@
               "hint": "Find the sum, then take the conjugate.",
               "steps": [
                 {
-                  "explain": "Find \\(iw\\) first, using \\(i^2=-1\\).",
+                  "explain": "Find \\(iw\\) first, remembering that \\(i^2=-1\\).",
                   "work": "\\(iw=i(1-3i)=i-3i^2=3+i\\)"
                 },
                 {
-                  "explain": "Add \\(z\\).",
+                  "explain": "Now add the number \\(z\\) to this result.",
                   "work": "\\(z+iw=(-3+4i)+(3+i)\\)"
                 },
                 {
-                  "explain": "Collect.",
+                  "explain": "Collect the real and imaginary parts of the sum.",
                   "work": "\\(z+iw=5i\\)"
                 },
                 {
@@ -6275,7 +6275,7 @@
                   "work": "\\(\\overline{5i}=-5i\\)"
                 },
                 {
-                  "explain": "State the value.",
+                  "explain": "State the value of the conjugate of the sum.",
                   "work": "\\(\\overline{z+iw}=-5i\\)"
                 },
                 {
@@ -10387,22 +10387,22 @@
                   "work": "\\(\\overrightarrow{AB}=B-A\\)"
                 },
                 {
-                  "explain": "Substitute the two numbers.",
+                  "explain": "Substitute the two complex numbers into the subtraction.",
                   "work": "\\((6+4i)-(2+2i)\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 345 315\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"280.0\" x2=\"323.6\" y2=\"280.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"330.0,280.0 322.0,283.2 322.0,276.8\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"300.0\" x2=\"50.0\" y2=\"21.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"50.0,15.0 53.2,23.0 46.8,23.0\" fill=\"#1e293b\"/><line x1=\"130.0\" y1=\"200.0\" x2=\"290.0\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"290.0\" y1=\"120.0\" x2=\"250.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"40.0\" x2=\"90.0\" y2=\"120.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"90.0\" y1=\"120.0\" x2=\"130.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"130.0\" y1=\"200.0\" x2=\"282.8\" y2=\"123.6\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"290.0,120.0 282.8,128.0 279.3,120.9\" fill=\"#dc2626\"/><line x1=\"130.0\" y1=\"200.0\" x2=\"93.6\" y2=\"127.2\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><polygon points=\"90.0,120.0 98.0,127.2 90.9,130.7\" fill=\"#2563eb\"/><text x=\"124.0\" y=\"219.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"303.0\" y=\"126.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"250.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"76.0\" y=\"124.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"325.0\" y=\"298.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"37.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text></svg>"
                   }
                 },
                 {
-                  "explain": "Subtract the real parts.",
+                  "explain": "Subtract the real parts of the two numbers.",
                   "work": "\\(6-2=4\\)"
                 },
                 {
-                  "explain": "Subtract the imaginary parts.",
+                  "explain": "Subtract the imaginary parts of the two numbers.",
                   "work": "\\(4-2=2\\)"
                 },
                 {
-                  "explain": "State the vector.",
+                  "explain": "State the vector \\(\\overrightarrow{AB}\\) as a complex number.",
                   "work": "\\(\\overrightarrow{AB}=4+2i\\)"
                 },
                 {
@@ -10452,15 +10452,15 @@
                   }
                 },
                 {
-                  "explain": "Substitute from part (i).",
+                  "explain": "Substitute the result from part (i) into this expression.",
                   "work": "\\(\\dfrac{i}{2}(4+2i)\\)"
                 },
                 {
-                  "explain": "Expand.",
+                  "explain": "Expand the bracket by multiplying each term by \\(i\\).",
                   "work": "\\(2i+i^2\\)"
                 },
                 {
-                  "explain": "Use \\(i^2=-1\\).",
+                  "explain": "Replace \\(i^2\\) with \\(-1\\) to finish the calculation.",
                   "work": "\\(\\overrightarrow{AD}=-1+2i\\)"
                 },
                 {
@@ -10510,15 +10510,15 @@
                   }
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute the known values into the vector addition.",
                   "work": "\\((6+4i)+(-1+2i)\\)"
                 },
                 {
-                  "explain": "Add the real parts.",
+                  "explain": "Add the real parts of the two numbers.",
                   "work": "\\(6-1=5\\)"
                 },
                 {
-                  "explain": "Add the imaginary parts.",
+                  "explain": "Add the imaginary parts to find the number for \\(C\\).",
                   "work": "\\(4+2=6,\\quad C=5+6i\\)"
                 },
                 {
@@ -10592,7 +10592,7 @@
                   "work": "\\(|z_2|=1\\)"
                 },
                 {
-                  "explain": "So adjacent sides are equal.",
+                  "explain": "Both adjacent sides have the same length of 1 unit.",
                   "work": "\\(OA=OB=1\\)"
                 },
                 {
@@ -10637,7 +10637,7 @@
                   "work": "\\(\\angle AOB=\\beta-\\alpha\\)"
                 },
                 {
-                  "explain": "Halve it.",
+                  "explain": "Halve this angle to find the angle \\(AOC\\).",
                   "work": "\\(\\angle AOC=\\dfrac{\\beta-\\alpha}{2}\\)"
                 },
                 {
@@ -10645,7 +10645,7 @@
                   "work": "\\(\\theta=\\alpha+\\dfrac{\\beta-\\alpha}{2}\\)"
                 },
                 {
-                  "explain": "Simplify.",
+                  "explain": "Simplify the expression for the argument \\(\\theta\\).",
                   "work": "\\(\\theta=\\dfrac{\\alpha+\\beta}{2}\\)"
                 },
                 {
@@ -10699,11 +10699,11 @@
                   "work": "\\(OM=\\cos\\dfrac{\\beta-\\alpha}{2}\\)"
                 },
                 {
-                  "explain": "\\(OC\\) is twice \\(OM\\).",
+                  "explain": "The length \\(OC\\) is twice the length \\(OM\\).",
                   "work": "\\(OC=2\\,OM\\)"
                 },
                 {
-                  "explain": "So \\(r=|z_1+z_2|=OC\\).",
+                  "explain": "So the modulus \\(r\\) equals the length \\(OC\\).",
                   "work": "\\(r=2\\cos\\dfrac{\\beta-\\alpha}{2}\\)"
                 },
                 {
@@ -10746,19 +10746,19 @@
                   "work": "\\(\\mathrm{cis}\\,\\alpha+\\mathrm{cis}\\,\\beta=r\\,\\mathrm{cis}\\,\\theta\\)"
                 },
                 {
-                  "explain": "Equate the real parts.",
+                  "explain": "Equate the real parts of the two sides.",
                   "work": "\\(\\cos\\alpha+\\cos\\beta=r\\cos\\theta\\)"
                 },
                 {
-                  "explain": "Substitute \\(r\\) from part (iii).",
+                  "explain": "Substitute the value of \\(r\\) found in part (iii).",
                   "work": "\\(r=2\\cos\\dfrac{\\beta-\\alpha}{2}\\)"
                 },
                 {
-                  "explain": "Substitute \\(\\theta\\) from part (ii).",
+                  "explain": "Substitute the value of \\(\\theta\\) found in part (ii).",
                   "work": "\\(\\theta=\\dfrac{\\beta+\\alpha}{2}\\)"
                 },
                 {
-                  "explain": "This gives the identity.",
+                  "explain": "Combining these results gives the required trigonometric identity.",
                   "work": "\\(\\cos\\alpha+\\cos\\beta=2\\cos\\dfrac{\\beta-\\alpha}{2}\\cos\\dfrac{\\beta+\\alpha}{2}\\quad\\blacksquare\\)"
                 }
               ],
@@ -21547,15 +21547,15 @@
               "work": "\\(\\dfrac{1+i}{1-i}\\times\\dfrac{1+i}{1+i}\\)"
             },
             {
-              "explain": "The bottom is \\(1^2+1^2\\).",
+              "explain": "The denominator is the sum of squares \\(1^2+1^2\\).",
               "work": "\\(\\dfrac{(1+i)^2}{2}\\)"
             },
             {
-              "explain": "Expand the top.",
+              "explain": "Expand the numerator using the square of a binomial.",
               "work": "\\((1+i)^2=1+2i+i^2=2i\\)"
             },
             {
-              "explain": "Simplify.",
+              "explain": "Simplify the fraction by cancelling the common factor.",
               "work": "\\(\\dfrac{2i}{2}=i\\)"
             },
             {
@@ -21602,7 +21602,7 @@
               "work": "\\(\\dfrac{1}{\\sqrt2}+\\dfrac{i}{\\sqrt2}=e^{\\frac{\\pi}{4}i}\\)"
             },
             {
-              "explain": "Raise to the power 2021.",
+              "explain": "Raise the exponential form to the power 2021.",
               "work": "\\(e^{\\frac{2021\\pi}{4}i}\\)"
             },
             {
@@ -21669,7 +21669,7 @@
               "work": "\\(2i\\sin\\dfrac{5\\pi}{6}\\)"
             },
             {
-              "explain": "\\(\\sin\\dfrac{5\\pi}{6}=\\dfrac{1}{2}\\).",
+              "explain": "Use the exact value \\(\\sin\\dfrac{5\\pi}{6}=\\dfrac12\\) here.",
               "work": "\\(2i\\times\\dfrac{1}{2}=i\\)"
             },
             {
@@ -21718,11 +21718,11 @@
                   "work": "\\((\\cos\\theta+i\\sin\\theta)^1=\\cos\\theta+i\\sin\\theta\\ \\checkmark\\)"
                 },
                 {
-                  "explain": "Assume true for \\(n=k\\).",
+                  "explain": "Assume the statement is true for the value \\(n=k\\).",
                   "work": "\\((\\cos\\theta+i\\sin\\theta)^k=\\cos k\\theta+i\\sin k\\theta\\)"
                 },
                 {
-                  "explain": "Multiply both sides by \\(\\cos\\theta+i\\sin\\theta\\).",
+                  "explain": "Multiply both sides by \\(\\cos\\theta+i\\sin\\theta\\) to reach \\(k+1\\).",
                   "work": "\\((\\cos\\theta+i\\sin\\theta)^{k+1}=(\\cos k\\theta+i\\sin k\\theta)(\\cos\\theta+i\\sin\\theta)\\)"
                 },
                 {
@@ -21730,7 +21730,7 @@
                   "work": "\\(\\cos k\\theta\\cos\\theta-\\sin k\\theta\\sin\\theta=\\cos(k+1)\\theta\\)"
                 },
                 {
-                  "explain": "Find the imaginary part.",
+                  "explain": "Find the imaginary part and use the compound angle formula.",
                   "work": "\\(\\sin k\\theta\\cos\\theta+\\cos k\\theta\\sin\\theta=\\sin(k+1)\\theta\\)"
                 },
                 {
@@ -21768,15 +21768,15 @@
                   "work": "\\(\\left(\\mathrm{cis}\\dfrac{\\pi}{18}\\right)^{11}=\\mathrm{cis}\\dfrac{11\\pi}{18}\\)"
                 },
                 {
-                  "explain": "Apply it to the denominator.",
+                  "explain": "Apply De Moivre's theorem to the denominator as well.",
                   "work": "\\(\\left(\\mathrm{cis}\\dfrac{\\pi}{36}\\right)^4=\\mathrm{cis}\\dfrac{\\pi}{9}\\)"
                 },
                 {
-                  "explain": "Dividing subtracts the arguments.",
+                  "explain": "Dividing numbers in this form subtracts their arguments.",
                   "work": "\\(\\mathrm{cis}\\left(\\dfrac{11\\pi}{18}-\\dfrac{\\pi}{9}\\right)\\)"
                 },
                 {
-                  "explain": "With a common denominator, \\(\\dfrac{\\pi}{9}=\\dfrac{2\\pi}{18}\\).",
+                  "explain": "Write both angles over the common denominator of 18.",
                   "work": "\\(\\mathrm{cis}\\dfrac{9\\pi}{18}=\\mathrm{cis}\\dfrac{\\pi}{2}\\)"
                 },
                 {
@@ -21827,7 +21827,7 @@
               "hint": "Simplify the left side.",
               "steps": [
                 {
-                  "explain": "Expand the numerator.",
+                  "explain": "Expand the numerator by multiplying out the two brackets.",
                   "work": "\\((3+4i)(1+2i)=3+6i+4i-8=-5+10i\\)"
                 },
                 {
@@ -21835,15 +21835,15 @@
                   "work": "\\(\\dfrac{(-5+10i)(1-3i)}{1+9}\\)"
                 },
                 {
-                  "explain": "Expand the top.",
+                  "explain": "Expand the new numerator after multiplying by the conjugate.",
                   "work": "\\(-5+15i+10i+30=25+25i\\)"
                 },
                 {
-                  "explain": "Divide by 10.",
+                  "explain": "Divide both parts by 10 to simplify the fraction.",
                   "work": "\\(\\dfrac{25+25i}{10}=\\dfrac{5}{2}(1+i)\\)"
                 },
                 {
-                  "explain": "Compare with \\((1+i)q\\).",
+                  "explain": "Compare with \\((1+i)q\\) to read off the value of \\(q\\).",
                   "work": "\\(q=\\dfrac{5}{2}\\)"
                 },
                 {
@@ -21886,7 +21886,7 @@
                   "work": "\\(\\arg(3+4i)=\\tan^{-1}\\dfrac{4}{3}\\)"
                 },
                 {
-                  "explain": "The other two arguments.",
+                  "explain": "Write the arguments of the other two numbers similarly.",
                   "work": "\\(\\arg(1+2i)=\\tan^{-1}2,\\quad\\arg(1+3i)=\\tan^{-1}3\\)"
                 },
                 {
@@ -36568,7 +36568,7 @@
                   "work": "\\((x-2)^2+(x-1)^2=1\\ \\Rightarrow\\ 2x^2-6x+4=0\\)"
                 },
                 {
-                  "explain": "Solve.",
+                  "explain": "Solve the factorised equation for both values of \\(x\\).",
                   "work": "\\((x-1)(x-2)=0\\ \\Rightarrow\\ x=1,2\\)"
                 },
                 {
@@ -36631,7 +36631,7 @@
                   "work": "\\(\\tan^{-1}\\dfrac{1}{2}<\\dfrac{\\pi}{4}\\)"
                 },
                 {
-                  "explain": "State the maximum.",
+                  "explain": "State the maximum value found from the calculation.",
                   "work": "\\(1+\\sqrt5\\)"
                 },
                 {
