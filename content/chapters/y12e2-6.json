@@ -5986,24 +5986,24 @@
           "hint": "Let \\(u=1+x\\).",
           "steps": [
             {
-              "explain": "Let u equal one plus x here.",
-              "work": "\\(u=1+x,\\ x=u-1,\\ dx=du\\)"
+              "explain": "The square root is awkward, so let \\(u=1+x\\).",
+              "work": "\\(u=1+x,\\quad x=u-1,\\quad dx=du\\)"
             },
             {
-              "explain": "Rewrite the integrand in terms of u.",
+              "explain": "Rewrite the whole integral in \\(u\\).",
               "work": "\\(\\int(u-1)\\sqrt u\\,du\\)"
             },
             {
-              "explain": "Expand into two separate powers of u.",
-              "work": "\\(\\int\\left(u^{\\dfrac32}-u^{\\dfrac12}\\right)du\\)"
+              "explain": "Expand, using \\(u\\times u^{\\frac12}=u^{\\frac32}\\).",
+              "work": "\\(\\int\\left(u^{\\frac32}-u^{\\frac12}\\right)du\\)"
             },
             {
-              "explain": "Integrate each power using the usual rule.",
-              "work": "\\(\\dfrac25u^{\\dfrac52}-\\dfrac23u^{\\dfrac32}+C\\)"
+              "explain": "Integrate each power: add 1 to the index and divide by the new index.",
+              "work": "\\(\\dfrac{2}{5}u^{\\frac52}-\\dfrac{2}{3}u^{\\frac32}+C\\)"
             },
             {
-              "explain": "Return to x to write the answer.",
-              "work": "\\(\\dfrac25(1+x)^{\\dfrac52}-\\dfrac23(1+x)^{\\dfrac32}+C\\)"
+              "explain": "Replace \\(u\\).",
+              "work": "\\(\\dfrac{2}{5}(1+x)^{\\frac52}-\\dfrac{2}{3}(1+x)^{\\frac32}+C\\)"
             },
             {
               "explain": "Why not the other options?",
@@ -12654,28 +12654,32 @@
           "hint": "Write the integrand as \\(\\dfrac{A}{x-2}+\\dfrac{B}{x+1}\\).",
           "steps": [
             {
-              "explain": "Set up partial fractions for the integrand.",
-              "work": "\\(\\dfrac{A}{x-2}+\\dfrac{B}{x+1}\\)"
+              "explain": "Split into partial fractions and multiply through by the denominator.",
+              "work": "\\(\\dfrac{x+7}{(x-2)(x+1)}=\\dfrac{A}{x-2}+\\dfrac{B}{x+1}\\ \\Rightarrow\\ x+7=A(x+1)+B(x-2)\\)"
             },
             {
-              "explain": "Multiply through by the common denominator.",
-              "work": "\\(x+7=A(x+1)+B(x-2)\\)"
+              "explain": "Put \\(x=2\\) to remove \\(B\\).",
+              "work": "\\(9=3A\\ \\Rightarrow\\ A=3\\)"
             },
             {
-              "explain": "Substitute x equal two to find A.",
-              "work": "\\(9=3A,\\ A=3\\)"
+              "explain": "Put \\(x=-1\\) to remove \\(A\\).",
+              "work": "\\(6=-3B\\ \\Rightarrow\\ B=-2\\)"
             },
             {
-              "explain": "Substitute x equal negative one for B.",
-              "work": "\\(6=-3B,\\ B=-2\\)"
+              "explain": "Integrate each fraction as a logarithm.",
+              "work": "\\(\\int_0^1\\left(\\dfrac{3}{x-2}-\\dfrac{2}{x+1}\\right)dx=\\left[3\\ln|x-2|-2\\ln|x+1|\\right]_0^1\\)"
             },
             {
-              "explain": "Integrate both terms as natural logarithms.",
-              "work": "\\(\\left[3\\ln|x-2|-2\\ln|x+1|\\right]_{0}^{1}\\)"
+              "explain": "At \\(x=1\\), using \\(\\ln1=0\\).",
+              "work": "\\(3\\ln1-2\\ln2=-2\\ln2\\)"
             },
             {
-              "explain": "Substitute the limits and simplify the result.",
-              "work": "\\((0-2\\ln2)-(3\\ln2-0)=-5\\ln2\\quad\\blacksquare\\)"
+              "explain": "At \\(x=0\\).",
+              "work": "\\(3\\ln2-2\\ln1=3\\ln2\\)"
+            },
+            {
+              "explain": "Subtract the lower value from the upper.",
+              "work": "\\(-2\\ln2-3\\ln2=-5\\ln2\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -17352,32 +17356,32 @@
           "hint": "Split the numerator into a multiple of the derivative of the denominator plus a constant.",
           "steps": [
             {
-              "explain": "Differentiate the denominator to compare numerator.",
-              "work": "\\(\\dfrac{d}{dx}(4x^{2}-4x+5)=8x-4\\)"
+              "explain": "The derivative of the bottom is \\(8x-4\\).",
+              "work": "\\(\\dfrac{d}{dx}(4x^2-4x+5)=8x-4\\)"
             },
             {
-              "explain": "Rewrite the numerator using this derivative.",
-              "work": "\\(4x-3=\\dfrac12(8x-4)-1\\)"
+              "explain": "Write the top as a multiple of this plus a constant.",
+              "work": "\\(4x-3=\\dfrac{1}{2}(8x-4)-1\\)"
             },
             {
-              "explain": "Integrate the first part as a logarithm.",
-              "work": "\\(\\dfrac12\\left[\\ln(4x^{2}-4x+5)\\right]_{0}^{\\dfrac12}=\\dfrac12\\ln\\dfrac45\\)"
+              "explain": "The first part integrates to a logarithm.",
+              "work": "\\(\\dfrac{1}{2}\\left[\\ln(4x^2-4x+5)\\right]_0^{\\frac12}=\\dfrac{1}{2}(\\ln4-\\ln5)=\\dfrac{1}{2}\\ln\\dfrac{4}{5}\\)"
             },
             {
-              "explain": "Complete the square in the second denominator.",
-              "work": "\\(4x^{2}-4x+5=(2x-1)^{2}+4\\)"
+              "explain": "For the second part, complete the square.",
+              "work": "\\(4x^2-4x+5=(2x-1)^2+4\\)"
             },
             {
-              "explain": "Integrate using the inverse tangent form.",
-              "work": "\\(\\int_{0}^{\\dfrac12}\\dfrac{dx}{(2x-1)^{2}+4}=\\dfrac14\\left[\\tan^{-1}\\dfrac{2x-1}{2}\\right]_{0}^{\\dfrac12}\\)"
+              "explain": "Use the inverse tangent integral, dividing by 2 for the inner derivative.",
+              "work": "\\(\\int\\dfrac{dx}{(2x-1)^2+4}=\\dfrac{1}{4}\\tan^{-1}\\dfrac{2x-1}{2}\\)"
             },
             {
-              "explain": "Substitute the limits into inverse tangent.",
-              "work": "\\(\\dfrac14\\tan^{-1}\\dfrac12\\)"
+              "explain": "Substitute the limits; \\(\\tan^{-1}\\) is an odd function.",
+              "work": "\\(\\dfrac{1}{4}\\left[0-\\tan^{-1}\\left(-\\dfrac{1}{2}\\right)\\right]=\\dfrac{1}{4}\\tan^{-1}\\dfrac{1}{2}\\)"
             },
             {
-              "explain": "Subtract this from the logarithm part.",
-              "work": "\\(\\dfrac12\\ln\\dfrac45-\\dfrac14\\tan^{-1}\\dfrac12\\)"
+              "explain": "Subtract the second part from the first.",
+              "work": "\\(\\dfrac{1}{2}\\ln\\dfrac{4}{5}-\\dfrac{1}{4}\\tan^{-1}\\dfrac{1}{2}\\)"
             },
             {
               "explain": "Why not the other options?",
@@ -31453,24 +31457,24 @@
               "hint": "Take 2 out of every factor.",
               "steps": [
                 {
-                  "explain": "Write the double factorial of two k.",
-                  "work": "\\((2k)!!=(2k)(2k-2)\\cdots4\\cdot2\\)"
+                  "explain": "The double factorial of an even number multiplies every second number down to 2.",
+                  "work": "\\((2k)!!=(2k)(2k-2)(2k-4)\\cdots4\\cdot2\\)"
                 },
                 {
-                  "explain": "Each factor contains a factor of two.",
-                  "work": "\\(2k=2\\times k,\\ 2k-2=2(k-1)\\)"
+                  "explain": "Write each factor as 2 times a whole number.",
+                  "work": "\\(=(2\\cdot k)(2\\cdot(k-1))(2\\cdot(k-2))\\cdots(2\\cdot2)(2\\cdot1)\\)"
                 },
                 {
-                  "explain": "There are exactly k factors in total.",
-                  "work": "\\(2^{k}\\)"
+                  "explain": "There are \\(k\\) factors, so collect \\(k\\) twos.",
+                  "work": "\\(=2^k\\left[k(k-1)(k-2)\\cdots2\\cdot1\\right]\\)"
                 },
                 {
-                  "explain": "Take out all of these twos together.",
-                  "work": "\\(2^{k}\\,k(k-1)\\cdots2\\cdot1\\)"
+                  "explain": "The bracket is \\(k!\\).",
+                  "work": "\\((2k)!!=2^k\\,k!\\quad\\blacksquare\\)"
                 },
                 {
-                  "explain": "The remaining product is k factorial.",
-                  "work": "\\(2^{k}k!\\quad\\blacksquare\\)"
+                  "explain": "Check with \\(k=3\\).",
+                  "work": "\\(6\\cdot4\\cdot2=48=2^3\\times3!\\ \\checkmark\\)"
                 }
               ],
               "keyPoints": [
@@ -31499,24 +31503,24 @@
               "hint": "Split \\((2k+1)!\\) into odd and even factors.",
               "steps": [
                 {
-                  "explain": "Split the factorial into odd and even parts.",
+                  "explain": "Write out the factorial and separate odd factors from even factors.",
+                  "work": "\\((2k+1)!=\\left[(2k+1)(2k-1)\\cdots1\\right]\\times\\left[(2k)(2k-2)\\cdots2\\right]\\)"
+                },
+                {
+                  "explain": "Name the two groups.",
                   "work": "\\((2k+1)!=(2k+1)!!\\times(2k)!!\\)"
                 },
                 {
-                  "explain": "The odd numbers form the first product.",
-                  "work": "\\((2k+1)!!=(2k+1)(2k-1)\\cdots1\\)"
+                  "explain": "Replace the even group using part (i).",
+                  "work": "\\((2k+1)!=(2k+1)!!\\times k!\\,2^k\\)"
                 },
                 {
-                  "explain": "Use the result from part one here.",
-                  "work": "\\((2k)!!=k!\\,2^{k}\\)"
+                  "explain": "Divide both sides by \\(k!\\,2^k\\).",
+                  "work": "\\((2k+1)!!=\\dfrac{(2k+1)!}{k!\\,2^k}\\quad\\blacksquare\\)"
                 },
                 {
-                  "explain": "Substitute this into the factorial identity.",
-                  "work": "\\((2k+1)!=(2k+1)!!\\times k!\\,2^{k}\\)"
-                },
-                {
-                  "explain": "Divide to make the double factorial subject.",
-                  "work": "\\((2k+1)!!=\\dfrac{(2k+1)!}{k!\\,2^{k}}\\quad\\blacksquare\\)"
+                  "explain": "Check with \\(k=2\\).",
+                  "work": "\\(5\\cdot3\\cdot1=15=\\dfrac{120}{2\\times4}\\ \\checkmark\\)"
                 }
               ],
               "keyPoints": [
@@ -31545,28 +31549,32 @@
               "hint": "Find a reduction formula by parts, then apply it repeatedly.",
               "steps": [
                 {
-                  "explain": "Integrate by parts to form a reduction formula.",
-                  "work": "\\(I_{m}=\\left[\\cos^{m-1}x\\sin x\\right]_{0}^{\\dfrac{\\pi}{2}}+(m-1)\\int\\cos^{m-2}x\\sin^{2}x\\,dx\\)"
+                  "explain": "Let \\(I_m=\\int_0^{\\frac{\\pi}{2}}\\cos^mx\\,dx\\) and use parts with \\(u=\\cos^{m-1}x\\), \\(dv=\\cos x\\,dx\\).",
+                  "work": "\\(I_m=\\left[\\cos^{m-1}x\\sin x\\right]_0^{\\frac{\\pi}{2}}+(m-1)\\int_0^{\\frac{\\pi}{2}}\\cos^{m-2}x\\sin^2x\\,dx\\)"
                 },
                 {
-                  "explain": "Replace sine squared and solve for I m.",
-                  "work": "\\(I_{m}=\\dfrac{m-1}{m}I_{m-2}\\)"
+                  "explain": "The bracket is zero at both limits. Then use \\(\\sin^2x=1-\\cos^2x\\).",
+                  "work": "\\(I_m=(m-1)\\left(I_{m-2}-I_m\\right)\\)"
                 },
                 {
-                  "explain": "Apply repeatedly down to I zero.",
-                  "work": "\\(I_{2n}=\\dfrac{(2n-1)!!}{(2n)!!}\\cdot\\dfrac{\\pi}{2}\\)"
+                  "explain": "Solve for \\(I_m\\).",
+                  "work": "\\(mI_m=(m-1)I_{m-2}\\ \\Rightarrow\\ I_m=\\dfrac{m-1}{m}I_{m-2}\\)"
                 },
                 {
-                  "explain": "Use the earlier double factorial results here.",
-                  "work": "\\((2n-1)!!=\\dfrac{(2n)!}{n!\\,2^{n}},\\ (2n)!!=n!\\,2^{n}\\)"
+                  "explain": "Apply this with \\(m=2n,2n-2,\\dots,2\\), ending at \\(I_0=\\dfrac{\\pi}{2}\\).",
+                  "work": "\\(I_{2n}=\\dfrac{(2n-1)!!}{(2n)!!}\\times\\dfrac{\\pi}{2}\\)"
                 },
                 {
-                  "explain": "Substitute these two into the expression.",
-                  "work": "\\(I_{2n}=\\dfrac{(2n)!}{(n!)^{2}2^{2n}}\\cdot\\dfrac{\\pi}{2}\\)"
+                  "explain": "Use part (ii) with \\(k=n-1\\) for the top.",
+                  "work": "\\((2n-1)!!=\\dfrac{(2n-1)!}{(n-1)!\\,2^{n-1}}=\\dfrac{(2n)!}{n!\\,2^n}\\)"
                 },
                 {
-                  "explain": "Combine the powers of two to finish.",
-                  "work": "\\(\\dfrac{(2n)!\\,\\pi}{2^{2n+1}(n!)^{2}}\\quad\\blacksquare\\)"
+                  "explain": "Use part (i) for the bottom.",
+                  "work": "\\((2n)!!=n!\\,2^n\\)"
+                },
+                {
+                  "explain": "Substitute both.",
+                  "work": "\\(I_{2n}=\\dfrac{(2n)!}{(n!)^2\\,2^{2n}}\\times\\dfrac{\\pi}{2}=\\dfrac{(2n)!\\,\\pi}{2^{2n+1}(n!)^2}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
