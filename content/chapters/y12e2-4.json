@@ -7713,24 +7713,24 @@
               "hint": "Parallel ⇔ direction vectors are scalar multiples.",
               "steps": [
                 {
-                  "explain": "Parallel lines need proportional direction vectors.",
-                  "work": "\\((1,4,1),\\ (4,-11,3)\\)"
+                  "explain": "Read the direction vector of each of the two lines.",
+                  "work": "\\(\\mathbf d_1=(1,4,1),\\qquad\\mathbf d_2=(4,-11,3)\\)"
                 },
                 {
-                  "explain": "Compare the first components.",
-                  "work": "\\(4=1k,\\quad k=4\\)"
+                  "explain": "Parallel lines need one direction to be a multiple.",
+                  "work": "\\(\\mathbf d_2=k\\,\\mathbf d_1\\)"
                 },
                 {
-                  "explain": "Check the second component.",
-                  "work": "\\(4k=16\\ne-11\\)"
+                  "explain": "The first component fixes the only possible multiplier.",
+                  "work": "\\(4=k\\times1\\ \\Rightarrow\\ k=4\\)"
                 },
                 {
-                  "explain": "The ratios do not all agree.",
-                  "work": "\\(\\text{not proportional}\\)"
+                  "explain": "Test this multiplier in the second component.",
+                  "work": "\\(4\\times4=16\\ne-11\\)"
                 },
                 {
-                  "explain": "So the lines are not parallel.",
-                  "work": "\\(\\text{not parallel}\\)"
+                  "explain": "No multiplier works, so the directions differ.",
+                  "work": "\\(\\text{the lines are not parallel}\\)"
                 }
               ],
               "xp": 1,
@@ -7763,28 +7763,28 @@
               "hint": "Solve two component equations for λ and μ, then test the third.",
               "steps": [
                 {
-                  "explain": "Equate the components of both lines.",
-                  "work": "\\(2+\\lambda=-4+4\\mu,\\quad1+\\lambda=-2+3\\mu\\)"
+                  "explain": "A common point needs all three components to match.",
+                  "work": "\\(2+\\lambda=-4+4\\mu,\\quad-3+4\\lambda=6-11\\mu,\\quad1+\\lambda=-2+3\\mu\\)"
                 },
                 {
-                  "explain": "Subtract the third from the first.",
-                  "work": "\\(1=-2+\\mu,\\quad\\mu=3\\)"
+                  "explain": "Rearrange the first and third equations to standard form.",
+                  "work": "\\(\\lambda-4\\mu=-6,\\qquad\\lambda-3\\mu=-3\\)"
                 },
                 {
-                  "explain": "Find lambda from the first equation.",
-                  "work": "\\(\\lambda=6\\)"
+                  "explain": "Subtract one from the other to find \\(\\mu\\).",
+                  "work": "\\(\\mu=3\\)"
                 },
                 {
-                  "explain": "Test the second component equation.",
-                  "work": "\\(-3+4(6)=21,\\quad6-11(3)=-27\\)"
+                  "explain": "Substitute back to find the other parameter value.",
+                  "work": "\\(\\lambda=-3+3(3)=6\\)"
                 },
                 {
-                  "explain": "These are unequal, so no common point.",
+                  "explain": "Check both values in the unused second equation.",
+                  "work": "\\(-3+4(6)=21,\\qquad6-11(3)=-27\\)"
+                },
+                {
+                  "explain": "They disagree and the lines are not parallel, so skew.",
                   "work": "\\(21\\ne-27\\)"
-                },
-                {
-                  "explain": "Not parallel and not meeting, so skew.",
-                  "work": "\\(\\text{skew lines}\\)"
                 }
               ],
               "xp": 1,
@@ -15395,24 +15395,28 @@
               "hint": "Substitute r = b + λm into r·r = a² and use the discriminant.",
               "steps": [
                 {
-                  "explain": "Substitute the line into the sphere.",
-                  "work": "\\((b+\\lambda m)\\cdot(b+\\lambda m)=a^{2}\\)"
+                  "explain": "Points on the sphere are a distance \\(a\\) from \\(O\\).",
+                  "work": "\\(\\mathbf r\\cdot\\mathbf r=a^2\\)"
                 },
                 {
-                  "explain": "Use that m is a unit vector.",
-                  "work": "\\(\\lambda^{2}+2\\lambda(b\\cdot m)+b\\cdot b-a^{2}=0\\)"
+                  "explain": "Substitute the equation of the line into this condition.",
+                  "work": "\\((\\mathbf b+\\lambda\\mathbf m)\\cdot(\\mathbf b+\\lambda\\mathbf m)=a^2\\)"
                 },
                 {
-                  "explain": "Two points need two distinct roots.",
-                  "work": "\\(\\Delta>0\\)"
+                  "explain": "Expand the dot product in the same way as brackets.",
+                  "work": "\\(\\mathbf b\\cdot\\mathbf b+2\\lambda(\\mathbf b\\cdot\\mathbf m)+\\lambda^2(\\mathbf m\\cdot\\mathbf m)=a^2\\)"
                 },
                 {
-                  "explain": "Write the discriminant of this quadratic.",
-                  "work": "\\(4(b\\cdot m)^{2}-4(b\\cdot b-a^{2})>0\\)"
+                  "explain": "A unit vector dotted with itself equals 1.",
+                  "work": "\\(\\lambda^2+2\\lambda(\\mathbf b\\cdot\\mathbf m)+(\\mathbf b\\cdot\\mathbf b-a^2)=0\\)"
                 },
                 {
-                  "explain": "Rearrange to the required condition.",
-                  "work": "\\(a^{2}>b\\cdot b-(b\\cdot m)^{2}\\quad\\blacksquare\\)"
+                  "explain": "Two intersection points need two distinct real roots.",
+                  "work": "\\(\\Delta=4(\\mathbf b\\cdot\\mathbf m)^2-4(\\mathbf b\\cdot\\mathbf b-a^2)>0\\)"
+                },
+                {
+                  "explain": "Divide by 4 and rearrange to obtain the condition.",
+                  "work": "\\(a^2>\\mathbf b\\cdot\\mathbf b-(\\mathbf b\\cdot\\mathbf m)^2\\ \\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -15440,28 +15444,32 @@
               "hint": "For a tangent the quadratic has a repeated root λ = −b·m; then check m·p = 0.",
               "steps": [
                 {
-                  "explain": "A tangent meets the sphere at only one point.",
-                  "work": "\\(\\Delta=0\\)"
+                  "explain": "A tangent meets the sphere at exactly one point.",
+                  "work": "\\(\\Delta=0\\ \\Rightarrow\\ \\mathbf b\\cdot\\mathbf b-a^2=(\\mathbf b\\cdot\\mathbf m)^2\\)"
                 },
                 {
-                  "explain": "The quadratic becomes a perfect square.",
-                  "work": "\\((\\lambda+b\\cdot m)^{2}=0\\)"
+                  "explain": "The quadratic from part (i) becomes a perfect square.",
+                  "work": "\\((\\lambda+\\mathbf b\\cdot\\mathbf m)^2=0\\)"
                 },
                 {
-                  "explain": "So the parameter has one value.",
-                  "work": "\\(\\lambda=-b\\cdot m\\)"
+                  "explain": "So there is a single value of the parameter.",
+                  "work": "\\(\\lambda=-\\mathbf b\\cdot\\mathbf m\\)"
                 },
                 {
-                  "explain": "The point of contact is then found.",
-                  "work": "\\(p=b-(b\\cdot m)m\\)"
+                  "explain": "This gives the position vector of the contact point.",
+                  "work": "\\(\\mathbf p=\\mathbf b-(\\mathbf b\\cdot\\mathbf m)\\mathbf m\\)"
                 },
                 {
-                  "explain": "Take the scalar product with the direction.",
-                  "work": "\\(m\\cdot p=m\\cdot b-(b\\cdot m)(m\\cdot m)\\)"
+                  "explain": "The centre is \\(O\\), so this is also the radius.",
+                  "work": "\\(\\overrightarrow{OP}=\\mathbf p\\)"
                 },
                 {
-                  "explain": "This equals zero, so they are perpendicular.",
-                  "work": "\\(m\\cdot p=0\\quad\\blacksquare\\)"
+                  "explain": "Take the dot product with the tangent's direction.",
+                  "work": "\\(\\mathbf m\\cdot\\mathbf p=\\mathbf m\\cdot\\mathbf b-(\\mathbf b\\cdot\\mathbf m)(\\mathbf m\\cdot\\mathbf m)\\)"
+                },
+                {
+                  "explain": "It vanishes, so the radius is perpendicular to the tangent.",
+                  "work": "\\(\\mathbf m\\cdot\\mathbf p=0\\ \\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -20722,24 +20730,24 @@
           "hint": "proj_v u = (u·v / v·v) v — it points along v.",
           "steps": [
             {
-              "explain": "Recall the formula for a vector projection.",
-              "work": "\\(\\text{proj}_{v}u=\\dfrac{u\\cdot v}{v\\cdot v}v\\)"
+              "explain": "The projection onto \\(\\mathbf v\\) is a multiple of it.",
+              "work": "\\(\\mathrm{proj}_{\\mathbf v}\\mathbf u=\\dfrac{\\mathbf u\\cdot\\mathbf v}{\\mathbf v\\cdot\\mathbf v}\\,\\mathbf v\\)"
             },
             {
-              "explain": "Find the scalar product of u and v.",
-              "work": "\\(u\\cdot v=6-8-12=-14\\)"
+              "explain": "Multiply matching components to find the top dot product.",
+              "work": "\\(\\mathbf u\\cdot\\mathbf v=(3)(2)+(-4)(2)+(12)(-1)\\)"
             },
             {
-              "explain": "Find the squared length of v.",
-              "work": "\\(v\\cdot v=4+4+1=9\\)"
+              "explain": "Add the three products together with their signs.",
+              "work": "\\(\\mathbf u\\cdot\\mathbf v=6-8-12=-14\\)"
             },
             {
-              "explain": "Substitute into the formula.",
-              "work": "\\(-\\dfrac{14}{9}v\\)"
+              "explain": "Find the dot product of \\(\\mathbf v\\) with itself.",
+              "work": "\\(\\mathbf v\\cdot\\mathbf v=4+4+1=9\\)"
             },
             {
-              "explain": "Write v in component form.",
-              "work": "\\(-\\dfrac{14}{9}(2i+2j-k)\\)"
+              "explain": "Substitute both numbers into the projection formula.",
+              "work": "\\(\\mathrm{proj}_{\\mathbf v}\\mathbf u=-\\dfrac{14}{9}\\left(2\\mathbf i+2\\mathbf j-\\mathbf k\\right)\\)"
             }
           ],
           "xp": 1,
@@ -29343,24 +29351,24 @@
           "hint": "Same direction and half the length: QR = ½PQ as vectors.",
           "steps": [
             {
-              "explain": "Q is between P and R with a given ratio.",
-              "work": "\\(\\overrightarrow{QR}=\\dfrac12\\overrightarrow{PQ}\\)"
+              "explain": "The point \\(Q\\) lies between, so both vectors point alike.",
+              "work": "\\(\\overrightarrow{QR}=\\dfrac{1}{2}\\overrightarrow{PQ}\\)"
             },
             {
-              "explain": "Write each side with position vectors.",
-              "work": "\\(r-q=\\dfrac12(q-p)\\)"
+              "explain": "Write each vector as end point minus start point.",
+              "work": "\\(\\mathbf r-\\mathbf q=\\dfrac{1}{2}(\\mathbf q-\\mathbf p)\\)"
             },
             {
-              "explain": "Add q to both sides.",
-              "work": "\\(r=q+\\dfrac12q-\\dfrac12p\\)"
+              "explain": "Add \\(\\mathbf q\\) to both sides of this equation.",
+              "work": "\\(\\mathbf r=\\mathbf q+\\dfrac{1}{2}\\mathbf q-\\dfrac{1}{2}\\mathbf p\\)"
             },
             {
-              "explain": "Collect the q terms.",
-              "work": "\\(r=\\dfrac32q-\\dfrac12p\\)"
+              "explain": "Collect the two multiples of \\(\\mathbf q\\) together.",
+              "work": "\\(\\mathbf r=\\dfrac{3}{2}\\mathbf q-\\dfrac{1}{2}\\mathbf p\\)"
             },
             {
-              "explain": "This matches one option.",
-              "work": "\\(\\dfrac32q-\\dfrac12p\\)"
+              "explain": "Check that the coefficients add to 1 for collinear points.",
+              "work": "\\(\\dfrac{3}{2}-\\dfrac{1}{2}=1\\)"
             }
           ],
           "xp": 1,
@@ -34876,24 +34884,24 @@
               "hint": "E = (0, 4, 8); direction = E − A.",
               "steps": [
                 {
-                  "explain": "Read the coordinates of E from the prism.",
-                  "work": "\\(E=(0,4,8)\\)"
+                  "explain": "The point \\(E\\) is the top corner directly above \\(B\\).",
+                  "work": "\\(E=(0,4,8),\\qquad A=(4,0,0)\\)"
                 },
                 {
-                  "explain": "Subtract A from E.",
-                  "work": "\\(\\overrightarrow{AE}=(-4,4,8)\\)"
+                  "explain": "Subtract coordinates to find the direction of the line.",
+                  "work": "\\(\\overrightarrow{AE}=(0-4,\\ 4-0,\\ 8-0)=(-4,4,8)\\)"
                 },
                 {
-                  "explain": "Divide by four for a simpler direction.",
-                  "work": "\\((-1,1,2)\\)"
+                  "explain": "Take out a common factor to get a simpler direction.",
+                  "work": "\\(\\overrightarrow{AE}=4(-1,1,2)\\)"
                 },
                 {
-                  "explain": "Use point A as the start.",
-                  "work": "\\((4,0,0)\\)"
+                  "explain": "A line needs a point on it and a direction.",
+                  "work": "\\(\\mathbf r=\\mathbf a+\\lambda\\mathbf d\\)"
                 },
                 {
-                  "explain": "Write the vector equation.",
-                  "work": "\\(r=(4,0,0)+\\lambda(-1,1,2)\\)"
+                  "explain": "Use point \\(A\\) with the simplified direction vector.",
+                  "work": "\\(\\mathbf r=\\begin{pmatrix}4\\cr0\\cr0\\end{pmatrix}+\\lambda\\begin{pmatrix}-1\\cr1\\cr2\\end{pmatrix}\\)"
                 }
               ],
               "xp": 1,
@@ -34926,27 +34934,35 @@
               "hint": "Use vectors from the midpoint of a base edge: one up the face to V, one across the base to the centre.",
               "steps": [
                 {
-                  "explain": "The diagonals meet at the centre point.",
-                  "work": "\\(V=(2,2,4)\\)",
+                  "explain": "The two space diagonals meet at the centre of the box.",
+                  "work": "\\(V=(2,2,4)\\)"
+                },
+                {
+                  "explain": "Choose the face \\(VBD\\) and the midpoint of \\(BD\\).",
+                  "work": "\\(M=(2,4,0),\\qquad N=(2,2,0)\\)"
+                },
+                {
+                  "explain": "Both \\(MV\\) and \\(MN\\) are perpendicular to edge \\(BD\\).",
+                  "work": "\\(\\overrightarrow{MV}=(0,-2,4),\\quad\\overrightarrow{MN}=(0,-2,0)\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"340\" height=\"300\"><defs><marker id=\"ah64748b\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#64748b\"/></marker><marker id=\"ah1e293b\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1e293b\"/></marker></defs><rect width=\"340\" height=\"300\" rx=\"8\" fill=\"white\"/><line x1=\"150.0\" y1=\"185.0\" x2=\"47.4\" y2=\"276.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\" marker-end=\"url(#ah64748b)\"/><line x1=\"150.0\" y1=\"185.0\" x2=\"326.8\" y2=\"185.0\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><line x1=\"150.0\" y1=\"185.0\" x2=\"150.0\" y2=\"32.0\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><text x=\"49.7\" y=\"278.8\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#64748b\" font-style=\"italic\">x</text><text x=\"322.8\" y=\"177.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#64748b\" font-style=\"italic\">y</text><text x=\"156.0\" y=\"34.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#64748b\" font-style=\"italic\">z</text><line x1=\"74.0\" y1=\"253.0\" x2=\"210.0\" y2=\"253.0\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"253.0\" x2=\"286.0\" y2=\"185.0\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"74.0\" y1=\"253.0\" x2=\"74.0\" y2=\"117.0\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"253.0\" x2=\"210.0\" y2=\"117.0\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"286.0\" y1=\"185.0\" x2=\"286.0\" y2=\"49.0\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"49.0\" x2=\"74.0\" y2=\"117.0\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"74.0\" y1=\"117.0\" x2=\"210.0\" y2=\"117.0\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"117.0\" x2=\"286.0\" y2=\"49.0\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"286.0\" y1=\"49.0\" x2=\"150.0\" y2=\"49.0\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"74.0\" y1=\"253.0\" x2=\"286.0\" y2=\"49.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\" marker-end=\"url(#ah1e293b)\"/><line x1=\"286.0\" y1=\"185.0\" x2=\"74.0\" y2=\"117.0\" stroke=\"#1e293b\" stroke-width=\"1.8\" stroke-linecap=\"round\" marker-end=\"url(#ah1e293b)\"/><line x1=\"180.0\" y1=\"151.0\" x2=\"150.0\" y2=\"185.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><line x1=\"180.0\" y1=\"151.0\" x2=\"74.0\" y2=\"253.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"180.0\" y1=\"151.0\" x2=\"210.0\" y2=\"253.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"180.0\" y1=\"151.0\" x2=\"286.0\" y2=\"185.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"158.0\" y=\"199.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#1e293b\" font-style=\"italic\">O</text><text x=\"58.0\" y=\"269.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#1e293b\" font-style=\"italic\">A</text><text x=\"294.0\" y=\"197.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#1e293b\" font-style=\"italic\">B</text><text x=\"216.0\" y=\"269.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#1e293b\" font-style=\"italic\">D</text><text x=\"131.1\" y=\"45.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#1e293b\" font-style=\"italic\">C</text><text x=\"52.3\" y=\"117.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#1e293b\" font-style=\"italic\">G</text><text x=\"294.0\" y=\"45.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#1e293b\" font-style=\"italic\">E</text><text x=\"194.1\" y=\"109.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#1e293b\" font-style=\"italic\">F</text><text x=\"188.0\" y=\"147.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#dc2626\" font-style=\"italic\">V</text><line x1=\"180.0\" y1=\"151.0\" x2=\"248.0\" y2=\"219.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"180.0\" y1=\"219.0\" x2=\"248.0\" y2=\"219.0\" stroke=\"#2563eb\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"180.0\" y1=\"151.0\" x2=\"180.0\" y2=\"219.0\" stroke=\"#16a34a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><circle cx=\"248.0\" cy=\"219.0\" r=\"3.5\" fill=\"#dc2626\"/><circle cx=\"180.0\" cy=\"219.0\" r=\"3.5\" fill=\"#2563eb\"/><text x=\"256.0\" y=\"233.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"12.3\" fill=\"#dc2626\" font-style=\"italic\">M</text><text x=\"267.4\" y=\"233.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"11.0\" fill=\"#dc2626\">(2, 4, 0)</text><text x=\"134.5\" y=\"235.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"11.0\" fill=\"#2563eb\">(2, 2, 0)</text><text x=\"217.8\" y=\"209.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#dc2626\" font-style=\"italic\">θ</text></svg>"
                   }
                 },
                 {
-                  "explain": "Take M as the midpoint of a base edge.",
-                  "work": "\\(M=(2,4,0),\\ \\overrightarrow{MV}=(0,-2,4)\\)"
+                  "explain": "Find the dot product of these two vectors.",
+                  "work": "\\(\\overrightarrow{MV}\\cdot\\overrightarrow{MN}=0+4+0=4\\)"
                 },
                 {
-                  "explain": "Take the line to the base centre.",
-                  "work": "\\(\\overrightarrow{MN}=(0,-2,0)\\)"
+                  "explain": "Find the length of each of the two vectors.",
+                  "work": "\\(|\\overrightarrow{MV}|=\\sqrt{20},\\qquad|\\overrightarrow{MN}|=2\\)"
                 },
                 {
-                  "explain": "Apply the angle formula with these vectors.",
-                  "work": "\\(\\cos\\theta=\\dfrac{4}{\\sqrt{20}\\times2}=\\dfrac{1}{\\sqrt5}\\)"
+                  "explain": "Use the dot product formula for the angle.",
+                  "work": "\\(\\cos\\theta=\\dfrac{4}{2\\sqrt{20}}=\\dfrac{1}{\\sqrt5}\\)"
                 },
                 {
-                  "explain": "Take the inverse cosine.",
-                  "work": "\\(\\theta\\approx63^{\\circ}\\)"
+                  "explain": "Take the inverse cosine and round to a degree.",
+                  "work": "\\(\\theta=\\cos^{-1}\\dfrac{1}{\\sqrt5}\\approx63^\\circ\\)"
                 }
               ],
               "xp": 1,

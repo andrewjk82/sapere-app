@@ -314,24 +314,24 @@
               "hint": "Expand: the z⁴ terms cancel.",
               "steps": [
                 {
-                  "explain": "Expand the right side of the equation.",
-                  "work": "\\((z-1)^{4}=z^{4}-4z^{3}+6z^{2}-4z+1\\)"
+                  "explain": "Move everything to one side to form a polynomial.",
+                  "work": "\\(z^4-(z-1)^4=0\\)"
                 },
                 {
-                  "explain": "Subtract this from the left side.",
-                  "work": "\\(z^{4}-(z-1)^{4}\\)"
+                  "explain": "Expand the bracket using the binomial theorem carefully.",
+                  "work": "\\((z-1)^4=z^4-4z^3+6z^2-4z+1\\)"
                 },
                 {
-                  "explain": "The quartic terms cancel out.",
-                  "work": "\\(=4z^{3}-6z^{2}+4z-1\\)"
+                  "explain": "Subtract this expansion from the first fourth power.",
+                  "work": "\\(z^4-(z-1)^4=4z^3-6z^2+4z-1\\)"
                 },
                 {
-                  "explain": "The equation is only a cubic.",
-                  "work": "\\(\\text{degree }3\\)"
+                  "explain": "The fourth powers cancel, leaving degree three only.",
+                  "work": "\\(\\deg=3\\)"
                 },
                 {
-                  "explain": "So it has at most three roots.",
-                  "work": "\\(\\text{not four roots}\\)"
+                  "explain": "A cubic has at most three roots, not four.",
+                  "work": "\\(4z^3-6z^2+4z-1=0\\)"
                 }
               ],
               "xp": 1,
@@ -364,28 +364,32 @@
               "hint": "Let x = z/(z − 1) so x⁴ = 1; solve each case for z.",
               "steps": [
                 {
-                  "explain": "Divide both sides by the fourth power.",
-                  "work": "\\(\\left(\\dfrac{z}{z-1}\\right)^{4}=1\\)"
+                  "explain": "The number 1 is not a solution, so division is safe.",
+                  "work": "\\(\\left(\\dfrac{z}{z-1}\\right)^4=1\\)"
                 },
                 {
-                  "explain": "Take the fourth roots of unity.",
-                  "work": "\\(\\dfrac{z}{z-1}=1,-1,i,-i\\)"
+                  "explain": "The fourth roots of one are these four values.",
+                  "work": "\\(\\dfrac{z}{z-1}=1,\\ -1,\\ i,\\ -i\\)"
                 },
                 {
-                  "explain": "The value one gives no solution.",
-                  "work": "\\(z=z-1\\ \\text{impossible}\\)"
+                  "explain": "The value 1 is impossible, giving no root.",
+                  "work": "\\(z=z-1\\quad\\text{has no solution}\\)"
                 },
                 {
-                  "explain": "Solve with negative one.",
-                  "work": "\\(z=\\dfrac12\\)"
+                  "explain": "Solve the case where the ratio equals \\(-1\\).",
+                  "work": "\\(z=1-z\\ \\Rightarrow\\ z=\\dfrac{1}{2}\\)"
                 },
                 {
-                  "explain": "Solve with i and simplify.",
-                  "work": "\\(z=\\dfrac12-\\dfrac12i\\)"
+                  "explain": "Solve the case where the ratio equals \\(i\\).",
+                  "work": "\\(z(1-i)=-i\\ \\Rightarrow\\ z=\\dfrac{-i}{1-i}\\)"
                 },
                 {
-                  "explain": "Solve with negative i.",
-                  "work": "\\(z=\\dfrac12+\\dfrac12i\\)"
+                  "explain": "Multiply by the conjugate to simplify this fraction.",
+                  "work": "\\(z=\\dfrac{-i(1+i)}{2}=\\dfrac{1}{2}-\\dfrac{1}{2}i\\)"
+                },
+                {
+                  "explain": "Real coefficients mean the conjugate is also a root.",
+                  "work": "\\(z=\\dfrac{1}{2},\\ \\dfrac{1}{2}+\\dfrac{1}{2}i,\\ \\dfrac{1}{2}-\\dfrac{1}{2}i\\)"
                 }
               ],
               "xp": 1,
@@ -8965,23 +8969,23 @@
           "hint": "e^(2iθ) − e^(−2iθ) = 2i sin 2θ; solve over 2θ ∈ (−2π, 2π].",
           "steps": [
             {
-              "explain": "The difference of exponentials is a sine.",
-              "work": "\\(2i\\sin2\\theta=i\\sqrt3\\)"
+              "explain": "Use Euler's formula to write both exponentials with sine.",
+              "work": "\\(e^{2i\\theta}-e^{-2i\\theta}=2i\\sin2\\theta\\)"
             },
             {
-              "explain": "Solve for the sine value.",
+              "explain": "Set this equal to the right side and simplify.",
               "work": "\\(\\sin2\\theta=\\dfrac{\\sqrt3}{2}\\)"
             },
             {
-              "explain": "Find the range for two theta.",
+              "explain": "Double the interval, since the angle is now \\(2\\theta\\).",
               "work": "\\(-2\\pi<2\\theta\\le2\\pi\\)"
             },
             {
-              "explain": "List all angles in that range.",
+              "explain": "List every solution of the sine equation in that interval.",
               "work": "\\(2\\theta=\\dfrac{\\pi}{3},\\ \\dfrac{2\\pi}{3},\\ -\\dfrac{5\\pi}{3},\\ -\\dfrac{4\\pi}{3}\\)"
             },
             {
-              "explain": "Halve each of these angles.",
+              "explain": "Halve each value to find the angle itself.",
               "work": "\\(\\theta=\\dfrac{\\pi}{6},\\ \\dfrac{\\pi}{3},\\ -\\dfrac{5\\pi}{6},\\ -\\dfrac{2\\pi}{3}\\)"
             }
           ],

@@ -2565,24 +2565,28 @@
           "hint": "Use ẍ = v dv/dx since distance is given; F = ma.",
           "steps": [
             {
-              "explain": "Use Newton's law with velocity and position.",
-              "work": "\\(2v\\dfrac{dv}{dx}=F\\)"
+              "explain": "The data involve distance, so use this acceleration form.",
+              "work": "\\(m\\,v\\dfrac{dv}{dx}=F,\\qquad m=2\\)"
             },
             {
-              "explain": "Separate the variables.",
-              "work": "\\(v\\,dv=\\dfrac F2dx\\)"
+              "explain": "Divide by the mass and separate the two variables.",
+              "work": "\\(v\\,dv=\\dfrac{F}{2}\\,dx\\)"
             },
             {
-              "explain": "Integrate from rest to the final speed.",
-              "work": "\\(\\dfrac{144}{2}=\\dfrac F2\\times16\\)"
+              "explain": "Integrate from rest up to the final speed.",
+              "work": "\\(\\int_0^{12}v\\,dv=\\dfrac{F}{2}\\int_0^{16}dx\\)"
             },
             {
-              "explain": "Simplify the right side.",
+              "explain": "Evaluate both of the integrals at their limits.",
               "work": "\\(72=8F\\)"
             },
             {
-              "explain": "Solve for the force.",
+              "explain": "Solve this equation for the size of the force.",
               "work": "\\(F=9\\)"
+            },
+            {
+              "explain": "Check with acceleration \\(4.5\\) over the same distance.",
+              "work": "\\(v^2=2\\times4.5\\times16=144\\)"
             }
           ],
           "xp": 1,
@@ -12281,24 +12285,28 @@
           "hint": "SHM: ẍ = −n²x. What kind of graph is that?",
           "steps": [
             {
-              "explain": "Simple harmonic motion has a defining equation.",
-              "work": "\\(\\ddot x=-n^{2}x\\)"
+              "explain": "Simple harmonic motion is defined by this equation.",
+              "work": "\\(\\ddot x=-n^2x\\)"
             },
             {
-              "explain": "Acceleration is a multiple of displacement.",
-              "work": "\\(\\ddot x\\propto x\\)"
+              "explain": "Acceleration is therefore a linear function of displacement.",
+              "work": "\\(\\text{gradient}=-n^2\\)"
             },
             {
-              "explain": "The graph of acceleration against x is linear.",
-              "work": "\\(\\text{gradient }-n^{2}\\)"
+              "explain": "A linear function has a straight line as its graph.",
+              "work": "\\(\\text{the line passes through }(0,0)\\)"
             },
             {
-              "explain": "It passes through the origin.",
-              "work": "\\(\\ddot x=0\\ \\text{at}\\ x=0\\)"
+              "explain": "The minus sign means acceleration always points towards \\(O\\).",
+              "work": "\\(\\text{so A and C are false}\\)"
             },
             {
-              "explain": "So the graph is a straight line.",
-              "work": "\\(\\text{straight line}\\)"
+              "explain": "Velocity and acceleration are opposite only while moving outward.",
+              "work": "\\(\\text{so B is false}\\)"
+            },
+            {
+              "explain": "Only the statement about a straight line remains.",
+              "work": "\\(\\text{D}\\)"
             }
           ],
           "xp": 1,
@@ -12342,24 +12350,24 @@
               "hint": "Differentiate twice and compare with −4x.",
               "steps": [
                 {
-                  "explain": "Differentiate the proposed displacement once.",
+                  "explain": "Differentiate the proposed displacement once for velocity.",
                   "work": "\\(\\dot x=-2\\alpha\\sin(2t+\\beta)\\)"
                 },
                 {
-                  "explain": "Differentiate it a second time.",
+                  "explain": "The factor of 2 comes from the chain rule.",
+                  "work": "\\(\\dfrac{d}{dt}(2t+\\beta)=2\\)"
+                },
+                {
+                  "explain": "Differentiate a second time to get the acceleration.",
                   "work": "\\(\\ddot x=-4\\alpha\\cos(2t+\\beta)\\)"
                 },
                 {
-                  "explain": "Replace the cosine term with x.",
+                  "explain": "Replace the cosine term with the displacement itself.",
                   "work": "\\(\\ddot x=-4x\\)"
                 },
                 {
-                  "explain": "This matches the given equation.",
-                  "work": "\\(\\ddot x=-4x\\)"
-                },
-                {
-                  "explain": "So it is a possible equation.",
-                  "work": "\\(x=\\alpha\\cos(2t+\\beta)\\quad\\blacksquare\\)"
+                  "explain": "This matches the given equation, so the form works.",
+                  "work": "\\(x=\\alpha\\cos(2t+\\beta)\\ \\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -12387,24 +12395,28 @@
               "hint": "Use v² = n²(a² − x²) with n = 2, x = 4, v = 2.",
               "steps": [
                 {
-                  "explain": "Use the initial displacement.",
+                  "explain": "Use the displacement of 4 metres at time zero.",
                   "work": "\\(4=\\alpha\\cos\\beta\\)"
                 },
                 {
-                  "explain": "Use the initial velocity.",
-                  "work": "\\(2=-2\\alpha\\sin\\beta\\)"
+                  "explain": "Use the velocity of 2 at the same time.",
+                  "work": "\\(2=-2\\alpha\\sin\\beta\\ \\Rightarrow\\ \\alpha\\sin\\beta=-1\\)"
                 },
                 {
-                  "explain": "Simplify the second equation.",
-                  "work": "\\(\\alpha\\sin\\beta=-1\\)"
+                  "explain": "Square both equations and add them together.",
+                  "work": "\\(\\alpha^2(\\cos^2\\beta+\\sin^2\\beta)=16+1\\)"
                 },
                 {
-                  "explain": "Square and add both equations.",
-                  "work": "\\(\\alpha^{2}=16+1\\)"
+                  "explain": "The Pythagorean identity removes the unknown phase angle.",
+                  "work": "\\(\\alpha^2=17\\)"
                 },
                 {
-                  "explain": "Take the positive root for amplitude.",
-                  "work": "\\(\\alpha=\\sqrt{17}\\)"
+                  "explain": "The amplitude is positive, so take that root.",
+                  "work": "\\(\\alpha=\\sqrt{17}\\ \\text{m}\\)"
+                },
+                {
+                  "explain": "Check with the velocity formula at this point.",
+                  "work": "\\(4=4(17-16)\\)"
                 }
               ],
               "xp": 1,
@@ -12437,24 +12449,24 @@
               "hint": "Maximum speed = n × amplitude.",
               "steps": [
                 {
-                  "explain": "Identify the frequency from the equation.",
-                  "work": "\\(n=2\\)"
+                  "explain": "Start from the velocity found by differentiating the displacement.",
+                  "work": "\\(\\dot x=-2\\alpha\\sin(2t+\\beta)\\)"
                 },
                 {
-                  "explain": "Maximum speed happens at the centre.",
-                  "work": "\\(v_{\\max}=n\\alpha\\)"
+                  "explain": "Substitute the amplitude found in part (ii).",
+                  "work": "\\(\\dot x=-2\\sqrt{17}\\sin(2t+\\beta)\\)"
                 },
                 {
-                  "explain": "Use the amplitude found earlier.",
-                  "work": "\\(\\alpha=\\sqrt{17}\\)"
+                  "explain": "The sine function never exceeds 1 in size.",
+                  "work": "\\(|\\sin(2t+\\beta)|\\le1\\)"
                 },
                 {
-                  "explain": "Multiply the two values.",
-                  "work": "\\(v_{\\max}=2\\sqrt{17}\\)"
+                  "explain": "So the speed has this greatest possible value.",
+                  "work": "\\(|\\dot x|\\le2\\sqrt{17}\\)"
                 },
                 {
-                  "explain": "Write with its units.",
-                  "work": "\\(2\\sqrt{17}\\ \\text{m s}^{-1}\\)"
+                  "explain": "This maximum occurs as the particle passes the centre.",
+                  "work": "\\(v_{\\max}=2\\sqrt{17}\\ \\mathrm{ms}^{-1}\\)"
                 }
               ],
               "xp": 1,
@@ -23720,23 +23732,27 @@
               "hint": "Up positive: dv/dt = −(g/u²)(u² + v²); integrate from v = u to v = 0.",
               "steps": [
                 {
-                  "explain": "Gravity and resistance both act downward.",
-                  "work": "\\(m\\ddot x=-mg-\\dfrac{mv^{2}g}{u^{2}}\\)"
+                  "explain": "Taking upwards positive, both forces act downwards here.",
+                  "work": "\\(m\\ddot x=-mg-\\dfrac{mv^2g}{u^2}\\)"
                 },
                 {
-                  "explain": "Cancel the mass and factorise.",
-                  "work": "\\(\\dfrac{dv}{dt}=-\\dfrac{g}{u^{2}}(u^{2}+v^{2})\\)"
+                  "explain": "Cancel the mass and write acceleration using time.",
+                  "work": "\\(\\dfrac{dv}{dt}=-\\dfrac{g}{u^2}(u^2+v^2)\\)"
                 },
                 {
-                  "explain": "Separate and integrate to the top.",
-                  "work": "\\(T=-\\dfrac{u^{2}}{g}\\int_{u}^{0}\\dfrac{dv}{u^{2}+v^{2}}\\)"
+                  "explain": "Separate the variables from launch to the highest point.",
+                  "work": "\\(T=-\\dfrac{u^2}{g}\\int_u^0\\dfrac{dv}{u^2+v^2}\\)"
                 },
                 {
-                  "explain": "Integrate with inverse tangent.",
-                  "work": "\\(-\\dfrac ug\\left[\\tan^{-1}\\dfrac vu\\right]_{u}^{0}\\)"
+                  "explain": "Integrate using the inverse tangent standard form.",
+                  "work": "\\(T=-\\dfrac{u^2}{g}\\left[\\dfrac{1}{u}\\tan^{-1}\\dfrac{v}{u}\\right]_u^0\\)"
                 },
                 {
-                  "explain": "Evaluate at the limits.",
+                  "explain": "Substitute both limits into the inverse tangent.",
+                  "work": "\\(T=-\\dfrac{u}{g}\\left(0-\\dfrac{\\pi}{4}\\right)\\)"
+                },
+                {
+                  "explain": "Simplify to give the time to maximum height.",
                   "work": "\\(T=\\dfrac{\\pi u}{4g}\\)"
                 }
               ],
@@ -23770,24 +23786,28 @@
               "hint": "Use ẍ = v dv/dx and integrate from v = u to v = 0.",
               "steps": [
                 {
-                  "explain": "Write acceleration in terms of distance.",
-                  "work": "\\(v\\dfrac{dv}{dx}=-\\dfrac{g}{u^{2}}(u^{2}+v^{2})\\)"
+                  "explain": "Height involves distance, so change the acceleration form.",
+                  "work": "\\(v\\dfrac{dv}{dx}=-\\dfrac{g}{u^2}(u^2+v^2)\\)"
                 },
                 {
-                  "explain": "Separate the variables.",
-                  "work": "\\(dx=-\\dfrac{u^{2}}{g}\\times\\dfrac{v\\,dv}{u^{2}+v^{2}}\\)"
+                  "explain": "Separate the variables to isolate the small distance.",
+                  "work": "\\(dx=-\\dfrac{u^2}{g}\\times\\dfrac{v\\,dv}{u^2+v^2}\\)"
                 },
                 {
-                  "explain": "Integrate from launch speed to zero.",
-                  "work": "\\(H=-\\dfrac{u^{2}}{2g}\\left[\\ln(u^{2}+v^{2})\\right]_{u}^{0}\\)"
+                  "explain": "Integrate from the launch to the highest point.",
+                  "work": "\\(H=-\\dfrac{u^2}{2g}\\int_u^0\\dfrac{2v\\,dv}{u^2+v^2}\\)"
                 },
                 {
-                  "explain": "Evaluate the logarithms.",
-                  "work": "\\(-\\dfrac{u^{2}}{2g}\\ln\\dfrac12\\)"
+                  "explain": "The top is the derivative of the bottom.",
+                  "work": "\\(H=-\\dfrac{u^2}{2g}\\left[\\ln(u^2+v^2)\\right]_u^0\\)"
                 },
                 {
-                  "explain": "Simplify to the required height.",
-                  "work": "\\(H=\\dfrac{u^{2}\\ln2}{2g}\\quad\\blacksquare\\)"
+                  "explain": "Substitute the two limits into the logarithm.",
+                  "work": "\\(H=-\\dfrac{u^2}{2g}\\left(\\ln u^2-\\ln2u^2\\right)\\)"
+                },
+                {
+                  "explain": "Use the logarithm law for a quotient here.",
+                  "work": "\\(H=-\\dfrac{u^2}{2g}\\ln\\dfrac{1}{2}=\\dfrac{u^2\\ln2}{2g}\\ \\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -29802,28 +29822,32 @@
               "hint": "Find cos α, sin α; resolve the horizontal distance at bearing 330° into west and north parts.",
               "steps": [
                 {
-                  "explain": "Find sine and cosine from the tangent.",
-                  "work": "\\(\\cos\\alpha=\\dfrac{2}{\\sqrt5},\\quad\\sin\\alpha=\\dfrac{1}{\\sqrt5}\\)"
+                  "explain": "Use the given angle to find cosine and sine.",
+                  "work": "\\(\\tan\\alpha=\\dfrac{1}{2}\\ \\Rightarrow\\ \\cos\\alpha=\\dfrac{2}{\\sqrt5},\\ \\sin\\alpha=\\dfrac{1}{\\sqrt5}\\)"
                 },
                 {
-                  "explain": "Find the horizontal and vertical distances.",
-                  "work": "\\(25t\\cos\\alpha=10\\sqrt5t,\\quad y=5\\sqrt5t-5t^{2}\\)"
+                  "explain": "Find the horizontal distance travelled after \\(t\\) seconds.",
+                  "work": "\\(25t\\times\\dfrac{2}{\\sqrt5}=10\\sqrt5\\,t\\)"
                 },
                 {
-                  "explain": "The bearing makes sixty degrees with west.",
-                  "work": "\\(\\text{west}=10\\sqrt5t\\cos60^{\\circ}=5\\sqrt5t\\)"
+                  "explain": "Find the height after the same number of seconds.",
+                  "work": "\\(z=25t\\times\\dfrac{1}{\\sqrt5}-5t^2=5\\sqrt5\\,t-5t^2\\)"
                 },
                 {
-                  "explain": "Find the north component.",
-                  "work": "\\(10\\sqrt5t\\sin60^{\\circ}=5\\sqrt{15}t\\)"
+                  "explain": "This bearing is 30 degrees west of due north.",
+                  "work": "\\(360^\\circ-330^\\circ=30^\\circ\\)"
                 },
                 {
-                  "explain": "Measure from O, fifty metres west of B.",
-                  "work": "\\(x=50-5\\sqrt5t\\)"
+                  "explain": "Resolve the horizontal distance into west and north parts.",
+                  "work": "\\(\\text{west}=10\\sqrt5\\,t\\sin30^\\circ=5\\sqrt5\\,t,\\quad\\text{north}=10\\sqrt5\\,t\\cos30^\\circ=5\\sqrt{15}\\,t\\)"
                 },
                 {
-                  "explain": "Assemble the position vector.",
-                  "work": "\\((50-5\\sqrt5t,\\ 5\\sqrt{15}t,\\ 5\\sqrt5t-5t^{2})\\quad\\blacksquare\\)"
+                  "explain": "The start is 50 metres east, and west reduces this.",
+                  "work": "\\(\\text{east}=50-5\\sqrt5\\,t\\)"
+                },
+                {
+                  "explain": "Combine the three components into one position vector.",
+                  "work": "\\(\\overrightarrow{OP}=(50-5\\sqrt5t)\\mathbf i+5\\sqrt{15}t\\,\\mathbf j+(5\\sqrt5t-5t^2)\\mathbf k\\ \\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -29851,24 +29875,32 @@
               "hint": "Compute |OP|² and recognise it as 25(t² − √5t + 10)².",
               "steps": [
                 {
-                  "explain": "Square the length of the position vector.",
-                  "work": "\\((50-5\\sqrt5t)^{2}+(5\\sqrt{15}t)^{2}+(5\\sqrt5t-5t^{2})^{2}\\)"
+                  "explain": "The length squared is the sum of squared components.",
+                  "work": "\\(|\\overrightarrow{OP}|^2=(50-5\\sqrt5t)^2+(5\\sqrt{15}t)^2+(5\\sqrt5t-5t^2)^2\\)"
                 },
                 {
-                  "explain": "Take out a factor of twenty five.",
-                  "work": "\\(25[(10-\\sqrt5t)^{2}+15t^{2}+(\\sqrt5t-t^{2})^{2}]\\)"
+                  "explain": "Take out the common factor of 25 from all.",
+                  "work": "\\(=25\\left[(10-\\sqrt5t)^2+15t^2+(\\sqrt5t-t^2)^2\\right]\\)"
                 },
                 {
-                  "explain": "Expand and collect the powers.",
-                  "work": "\\(25[t^{4}-2\\sqrt5t^{3}+25t^{2}-20\\sqrt5t+100]\\)"
+                  "explain": "Expand each of the squares inside the bracket.",
+                  "work": "\\(=25\\left[100-20\\sqrt5t+5t^2+15t^2+5t^2-2\\sqrt5t^3+t^4\\right]\\)"
                 },
                 {
-                  "explain": "Recognise the perfect square inside.",
-                  "work": "\\(25(t^{2}-\\sqrt5t+10)^{2}\\)"
+                  "explain": "Collect the like terms in descending powers.",
+                  "work": "\\(=25\\left[t^4-2\\sqrt5t^3+25t^2-20\\sqrt5t+100\\right]\\)"
                 },
                 {
-                  "explain": "Take the positive square root.",
-                  "work": "\\(|\\overrightarrow{OP}|=5(t^{2}-\\sqrt5t+10)\\quad\\blacksquare\\)"
+                  "explain": "Recognise the bracket as the square of a quadratic.",
+                  "work": "\\(=25\\left(t^2-\\sqrt5t+10\\right)^2\\)"
+                },
+                {
+                  "explain": "The quadratic has a negative discriminant, so stays positive.",
+                  "work": "\\(\\Delta=5-40<0\\)"
+                },
+                {
+                  "explain": "Take the positive square root to finish the proof.",
+                  "work": "\\(|\\overrightarrow{OP}|=5(t^2-\\sqrt5t+10)\\ \\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -29896,24 +29928,28 @@
               "hint": "Find when |OP| is least (vertex of the quadratic) and when ż = 0.",
               "steps": [
                 {
-                  "explain": "The distance is a quadratic in time.",
-                  "work": "\\(|OP|=5(t^{2}-\\sqrt5t+10)\\)"
+                  "explain": "The distance from \\(O\\) is a quadratic in time.",
+                  "work": "\\(|\\overrightarrow{OP}|=5(t^2-\\sqrt5t+10)\\)"
                 },
                 {
-                  "explain": "Its minimum is at the vertex.",
+                  "explain": "Its graph opens upwards, so the vertex is least.",
+                  "work": "\\(t=-\\dfrac{b}{2a}=\\dfrac{\\sqrt5}{2}\\)"
+                },
+                {
+                  "explain": "Write the height from the third component.",
+                  "work": "\\(z=5\\sqrt5\\,t-5t^2\\)"
+                },
+                {
+                  "explain": "Height is greatest when the vertical velocity is zero.",
+                  "work": "\\(\\dot z=5\\sqrt5-10t=0\\)"
+                },
+                {
+                  "explain": "Solve this equation to find that time.",
                   "work": "\\(t=\\dfrac{\\sqrt5}{2}\\)"
                 },
                 {
-                  "explain": "Differentiate the height with respect to time.",
-                  "work": "\\(\\dot z=5\\sqrt5-10t\\)"
-                },
-                {
-                  "explain": "Set the vertical velocity to zero.",
-                  "work": "\\(t=\\dfrac{\\sqrt5}{2}\\)"
-                },
-                {
-                  "explain": "Both times agree, so both happen together.",
-                  "work": "\\(\\text{shown}\\quad\\blacksquare\\)"
+                  "explain": "Both events happen at the same instant, as required.",
+                  "work": "\\(t=\\dfrac{\\sqrt5}{2}\\ \\blacksquare\\)"
                 }
               ],
               "xp": 1,

@@ -1798,24 +1798,28 @@
           "hint": "Replace x, dx and √(25 − x²) = 5cos θ, then cancel.",
           "steps": [
             {
-              "explain": "Simplify the square root with the substitution.",
-              "work": "\\(\\sqrt{25-x^{2}}=5\\cos\\theta\\)"
+              "explain": "Substitute for \\(x\\) and differentiate to replace \\(dx\\).",
+              "work": "\\(x=5\\sin\\theta,\\qquad dx=5\\cos\\theta\\,d\\theta\\)"
             },
             {
-              "explain": "Differentiate the substitution.",
-              "work": "\\(dx=5\\cos\\theta\\,d\\theta\\)"
+              "explain": "Use the identity to simplify the bracket in the denominator.",
+              "work": "\\(25-x^2=25\\cos^2\\theta\\)"
             },
             {
-              "explain": "Substitute into the integral.",
-              "work": "\\(\\int\\dfrac{25\\sin^{2}\\theta\\times5\\cos\\theta}{25\\cos^{2}\\theta\\times5\\cos\\theta}d\\theta\\)"
+              "explain": "Take the square root of this expression too.",
+              "work": "\\(\\sqrt{25-x^2}=5\\cos\\theta\\)"
             },
             {
-              "explain": "Cancel the common factors.",
-              "work": "\\(\\int\\dfrac{\\sin^{2}\\theta}{\\cos^{2}\\theta}d\\theta\\)"
+              "explain": "Replace every piece of the integral with these.",
+              "work": "\\(\\int\\dfrac{25\\sin^2\\theta\\times5\\cos\\theta}{25\\cos^2\\theta\\times5\\cos\\theta}\\,d\\theta\\)"
             },
             {
-              "explain": "Write as tangent squared.",
-              "work": "\\(\\int\\tan^{2}\\theta\\,d\\theta\\)"
+              "explain": "Cancel the common factors from top and bottom.",
+              "work": "\\(=\\int\\dfrac{\\sin^2\\theta}{\\cos^2\\theta}\\,d\\theta\\)"
+            },
+            {
+              "explain": "Use the ratio identity to write a single function.",
+              "work": "\\(=\\int\\tan^2\\theta\\,d\\theta\\)"
             }
           ],
           "xp": 1,
@@ -1848,24 +1852,28 @@
           "hint": "Use t = tan(x/2); the denominator becomes 9 + t².",
           "steps": [
             {
-              "explain": "Use the half angle substitution.",
-              "work": "\\(t=\\tan\\dfrac x2,\\quad dx=\\dfrac{2\\,dt}{1+t^{2}}\\)"
+              "explain": "Use the half angle substitution for this type of integral.",
+              "work": "\\(t=\\tan\\dfrac{x}{2},\\quad dx=\\dfrac{2\\,dt}{1+t^2},\\quad\\cos x=\\dfrac{1-t^2}{1+t^2}\\)"
             },
             {
-              "explain": "Change the upper limit of integration.",
-              "work": "\\(x=\\dfrac{2\\pi}{3}\\to t=\\sqrt3\\)"
+              "explain": "Change both of the limits into values of \\(t\\).",
+              "work": "\\(x=0\\Rightarrow t=0,\\qquad x=\\dfrac{2\\pi}{3}\\Rightarrow t=\\sqrt3\\)"
             },
             {
-              "explain": "Simplify the denominator.",
-              "work": "\\(5(1+t^{2})+4(1-t^{2})=9+t^{2}\\)"
+              "explain": "Substitute and multiply the denominator by \\(1+t^2\\).",
+              "work": "\\(\\int_0^{\\sqrt3}\\dfrac{2\\,dt}{5(1+t^2)+4(1-t^2)}\\)"
             },
             {
-              "explain": "Integrate with inverse tangent.",
-              "work": "\\(\\dfrac23\\left[\\tan^{-1}\\dfrac t3\\right]_{0}^{\\sqrt3}\\)"
+              "explain": "Simplify the denominator by collecting like terms.",
+              "work": "\\(=\\int_0^{\\sqrt3}\\dfrac{2\\,dt}{9+t^2}\\)"
             },
             {
-              "explain": "Evaluate at the limits.",
-              "work": "\\(\\dfrac23\\times\\dfrac{\\pi}{6}=\\dfrac{\\pi}{9}\\)"
+              "explain": "Apply the inverse tangent rule with constant 3.",
+              "work": "\\(=\\dfrac{2}{3}\\left[\\tan^{-1}\\dfrac{t}{3}\\right]_0^{\\sqrt3}\\)"
+            },
+            {
+              "explain": "Evaluate at the limits using the exact angle.",
+              "work": "\\(=\\dfrac{2}{3}\\times\\dfrac{\\pi}{6}=\\dfrac{\\pi}{9}\\)"
             }
           ],
           "xp": 1,
@@ -1898,24 +1906,24 @@
           "hint": "Multiply top and bottom by cos x; du = x cos x dx.",
           "steps": [
             {
-              "explain": "Differentiate the substitution.",
-              "work": "\\(du=(\\sin x+x\\cos x-\\sin x)dx=x\\cos x\\,dx\\)"
+              "explain": "Differentiate \\(u\\) using the product rule on the first term.",
+              "work": "\\(\\dfrac{du}{dx}=x\\cos x+\\sin x-\\sin x\\)"
             },
             {
-              "explain": "Rewrite the integrand using cosine.",
+              "explain": "The sine terms cancel, leaving a single product.",
+              "work": "\\(du=x\\cos x\\,dx\\)"
+            },
+            {
+              "explain": "Multiply top and bottom of the integrand by cosine.",
               "work": "\\(\\dfrac{x}{x\\tan x+1}=\\dfrac{x\\cos x}{x\\sin x+\\cos x}\\)"
             },
             {
-              "explain": "Substitute u and du.",
-              "work": "\\(\\int\\dfrac{du}{u}\\)"
+              "explain": "The integral now matches \\(u\\) and \\(du\\) exactly.",
+              "work": "\\(\\int\\dfrac{x\\cos x\\,dx}{x\\sin x+\\cos x}=\\int\\dfrac{du}{u}\\)"
             },
             {
-              "explain": "Integrate to a logarithm.",
-              "work": "\\(\\ln|u|+c\\)"
-            },
-            {
-              "explain": "Return to x.",
-              "work": "\\(\\ln|x\\sin x+\\cos x|+c\\)"
+              "explain": "Integrate and then replace \\(u\\) with the expression.",
+              "work": "\\(=\\ln\\left|x\\sin x+\\cos x\\right|+c\\)"
             }
           ],
           "xp": 1,
@@ -9940,24 +9948,28 @@
           "hint": "A repeated factor (x + c)² needs A/(x + c) + B/(x + c)².",
           "steps": [
             {
-              "explain": "Write the fraction with a repeated factor.",
-              "work": "\\(\\dfrac{x}{3(x+c)^{2}}=\\dfrac{\\dfrac x3}{(x+c)^{2}}\\)"
+              "explain": "The number 3 is a constant and can be set aside.",
+              "work": "\\(\\dfrac{x}{3(x+c)^2}=\\dfrac{\\dfrac{x}{3}}{(x+c)^2}\\)"
             },
             {
-              "explain": "A repeated linear factor needs two terms.",
-              "work": "\\((x+c),\\ (x+c)^{2}\\)"
+              "explain": "A repeated factor needs one term for each power.",
+              "work": "\\(\\dfrac{A}{x+c}+\\dfrac{B}{(x+c)^2}\\)"
             },
             {
-              "explain": "Each term has a constant numerator.",
-              "work": "\\(\\dfrac{A}{x+c}+\\dfrac{B}{(x+c)^{2}}\\)"
+              "explain": "Multiply through by the square to compare numerators.",
+              "work": "\\(\\dfrac{x}{3}=A(x+c)+B\\)"
             },
             {
-              "explain": "Check the degree of the numerator.",
-              "work": "\\(\\deg1<\\deg2\\)"
+              "explain": "Compare the coefficients of \\(x\\) on both sides.",
+              "work": "\\(A=\\dfrac{1}{3}\\)"
             },
             {
-              "explain": "This matches one option.",
-              "work": "\\(\\dfrac{A}{x+c}+\\dfrac{B}{(x+c)^{2}}\\)"
+              "explain": "Compare the constant terms to find the other value.",
+              "work": "\\(B=-\\dfrac{c}{3}\\)"
+            },
+            {
+              "explain": "Both constants exist, so this form is correct.",
+              "work": "\\(\\dfrac{A}{x+c}+\\dfrac{B}{(x+c)^2}\\)"
             }
           ],
           "xp": 1,
@@ -10001,23 +10013,23 @@
               "hint": "Substitute x = 3 and x = −2, then compare x² coefficients.",
               "steps": [
                 {
-                  "explain": "Multiply both sides by the denominator.",
-                  "work": "\\(16x-43=A(x+2)+B(x+2)(x-3)+C(x-3)^{2}\\)"
+                  "explain": "Multiply both sides by the whole common denominator.",
+                  "work": "\\(16x-43=A(x+2)+B(x+2)(x-3)+C(x-3)^2\\)"
                 },
                 {
-                  "explain": "Put x equal to three.",
-                  "work": "\\(5=5A,\\quad A=1\\)"
+                  "explain": "Put \\(x=3\\), which removes two of the terms.",
+                  "work": "\\(48-43=5A\\ \\Rightarrow\\ A=1\\)"
                 },
                 {
-                  "explain": "Put x equal to negative two.",
-                  "work": "\\(-75=25C,\\quad C=-3\\)"
+                  "explain": "Put \\(x=-2\\), which leaves only the last term.",
+                  "work": "\\(-32-43=25C\\ \\Rightarrow\\ C=-3\\)"
                 },
                 {
-                  "explain": "Compare the squared terms.",
+                  "explain": "Compare the coefficients of \\(x^2\\) on both sides.",
                   "work": "\\(0=B+C\\)"
                 },
                 {
-                  "explain": "Solve for B.",
+                  "explain": "Substitute the value of \\(C\\) to find \\(B\\).",
                   "work": "\\(B=3\\)"
                 }
               ],
@@ -10051,24 +10063,24 @@
               "hint": "Integrate each partial fraction; ∫(x − 3)⁻² dx = −1/(x − 3).",
               "steps": [
                 {
-                  "explain": "Use the partial fractions found.",
-                  "work": "\\(\\int\\left(\\dfrac{1}{(x-3)^{2}}+\\dfrac{3}{x-3}-\\dfrac{3}{x+2}\\right)dx\\)"
+                  "explain": "Use part (i) to split the integral into three.",
+                  "work": "\\(\\int\\left(\\dfrac{1}{(x-3)^2}+\\dfrac{3}{x-3}-\\dfrac{3}{x+2}\\right)dx\\)"
                 },
                 {
-                  "explain": "Integrate the first power term.",
-                  "work": "\\(-\\dfrac{1}{x-3}\\)"
+                  "explain": "Integrate the squared term using the power rule.",
+                  "work": "\\(\\int(x-3)^{-2}\\,dx=-\\dfrac{1}{x-3}\\)"
                 },
                 {
-                  "explain": "Integrate the two logarithm terms.",
+                  "explain": "Integrate the two remaining terms as natural logarithms.",
                   "work": "\\(3\\ln|x-3|-3\\ln|x+2|\\)"
                 },
                 {
-                  "explain": "Combine the logarithms.",
-                  "work": "\\(3\\ln\\left|\\dfrac{x-3}{x+2}\\right|\\)"
+                  "explain": "Add the three results and include the constant.",
+                  "work": "\\(-\\dfrac{1}{x-3}+3\\ln|x-3|-3\\ln|x+2|+c\\)"
                 },
                 {
-                  "explain": "Add the constant of integration.",
-                  "work": "\\(-\\dfrac{1}{x-3}+3\\ln\\left|\\dfrac{x-3}{x+2}\\right|+c\\)"
+                  "explain": "Combine the two logarithms using the quotient law.",
+                  "work": "\\(=-\\dfrac{1}{x-3}+3\\ln\\left|\\dfrac{x-3}{x+2}\\right|+c\\)"
                 }
               ],
               "xp": 1,
@@ -19243,24 +19255,24 @@
           "hint": "Integration by parts with u = ln x, v′ = x².",
           "steps": [
             {
-              "explain": "Choose the logarithm as u for parts.",
-              "work": "\\(u=\\ln x,\\quad v'=x^{2}\\)"
+              "explain": "Use parts, choosing the logarithm to be differentiated.",
+              "work": "\\(u=\\ln x,\\qquad v'=x^2\\)"
             },
             {
-              "explain": "Find du and v.",
-              "work": "\\(u'=\\dfrac{1}{x},\\quad v=\\dfrac{x^{3}}{3}\\)"
+              "explain": "Differentiate one part and integrate the other part.",
+              "work": "\\(u'=\\dfrac{1}{x},\\qquad v=\\dfrac{x^3}{3}\\)"
             },
             {
-              "explain": "Apply the formula.",
-              "work": "\\(\\dfrac{x^{3}}{3}\\ln x-\\int\\dfrac{x^{2}}{3}dx\\)"
+              "explain": "Apply the integration by parts formula with these.",
+              "work": "\\(\\int x^2\\ln x\\,dx=\\dfrac{x^3}{3}\\ln x-\\int\\dfrac{x^3}{3}\\times\\dfrac{1}{x}\\,dx\\)"
             },
             {
-              "explain": "Integrate the remaining term.",
-              "work": "\\(\\dfrac{x^{3}}{3}\\ln x-\\dfrac{x^{3}}{9}\\)"
+              "explain": "Simplify the integrand that remains on the right.",
+              "work": "\\(=\\dfrac{x^3}{3}\\ln x-\\dfrac{1}{3}\\int x^2\\,dx\\)"
             },
             {
-              "explain": "Add the constant.",
-              "work": "\\(\\dfrac13x^{3}\\ln x-\\dfrac19x^{3}+c\\)"
+              "explain": "Integrate the remaining power and add the constant.",
+              "work": "\\(=\\dfrac{1}{3}x^3\\ln x-\\dfrac{1}{9}x^3+c\\)"
             }
           ],
           "xp": 1,
@@ -26976,24 +26988,24 @@
               "hint": "d/dx √(1 + x²) = x/√(1 + x²).",
               "steps": [
                 {
-                  "explain": "Write the integral for n equals one.",
-                  "work": "\\(I_{1}=\\int_{0}^{1}\\dfrac{x}{\\sqrt{1+x^{2}}}dx\\)"
+                  "explain": "Write the integral with the power set to one.",
+                  "work": "\\(I_1=\\int_0^1\\dfrac{x}{\\sqrt{1+x^2}}\\,dx\\)"
                 },
                 {
-                  "explain": "The top is half the derivative inside.",
-                  "work": "\\(\\left[\\sqrt{1+x^{2}}\\right]_{0}^{1}\\)"
+                  "explain": "Notice the top is half the derivative of the inside.",
+                  "work": "\\(\\dfrac{d}{dx}\\sqrt{1+x^2}=\\dfrac{x}{\\sqrt{1+x^2}}\\)"
                 },
                 {
-                  "explain": "Substitute the upper limit.",
-                  "work": "\\(\\sqrt2\\)"
+                  "explain": "So the square root is an antiderivative here.",
+                  "work": "\\(I_1=\\left[\\sqrt{1+x^2}\\right]_0^1\\)"
                 },
                 {
-                  "explain": "Substitute the lower limit.",
-                  "work": "\\(1\\)"
+                  "explain": "Substitute the upper and the lower limits in.",
+                  "work": "\\(=\\sqrt{1+1}-\\sqrt{1+0}\\)"
                 },
                 {
-                  "explain": "Subtract to finish.",
-                  "work": "\\(\\sqrt2-1\\)"
+                  "explain": "Simplify the two square roots to finish.",
+                  "work": "\\(=\\sqrt2-1\\)"
                 }
               ],
               "xp": 1,
@@ -27026,24 +27038,36 @@
               "hint": "Parts with u = x^(n−1), v′ = x/√(1 + x²); then write √(1 + x²) = (1 + x²)/√(1 + x²).",
               "steps": [
                 {
-                  "explain": "Split x to the n into two factors.",
-                  "work": "\\(I_{n}=\\int_{0}^{1}x^{n-1}\\times\\dfrac{x}{\\sqrt{1+x^{2}}}dx\\)"
+                  "explain": "Split the integrand so one factor integrates easily.",
+                  "work": "\\(u=x^{n-1},\\qquad v'=\\dfrac{x}{\\sqrt{1+x^2}}\\)"
                 },
                 {
-                  "explain": "Integrate by parts.",
-                  "work": "\\(I_{n}=\\left[x^{n-1}\\sqrt{1+x^{2}}\\right]_{0}^{1}-(n-1)\\int_{0}^{1}x^{n-2}\\sqrt{1+x^{2}}dx\\)"
+                  "explain": "Find the derivative and antiderivative of these parts.",
+                  "work": "\\(u'=(n-1)x^{n-2},\\qquad v=\\sqrt{1+x^2}\\)"
                 },
                 {
-                  "explain": "Rewrite the root as a fraction.",
-                  "work": "\\(\\int x^{n-2}\\sqrt{1+x^{2}}=I_{n-2}+I_{n}\\)"
+                  "explain": "Apply integration by parts over the given limits.",
+                  "work": "\\(I_n=\\left[x^{n-1}\\sqrt{1+x^2}\\right]_0^1-(n-1)\\int_0^1x^{n-2}\\sqrt{1+x^2}\\,dx\\)"
                 },
                 {
-                  "explain": "Substitute into the line above.",
-                  "work": "\\(I_{n}=\\sqrt2-(n-1)(I_{n-2}+I_{n})\\)"
+                  "explain": "The bracket equals \\(\\sqrt2\\) because \\(n\\) exceeds 1.",
+                  "work": "\\(\\left[x^{n-1}\\sqrt{1+x^2}\\right]_0^1=\\sqrt2\\)"
                 },
                 {
-                  "explain": "Collect the I n terms.",
-                  "work": "\\(I_{n}=\\dfrac{\\sqrt2-(n-1)I_{n-2}}{n}\\quad\\blacksquare\\)"
+                  "explain": "Rewrite the surd as a fraction with the same root.",
+                  "work": "\\(\\int_0^1x^{n-2}\\dfrac{1+x^2}{\\sqrt{1+x^2}}\\,dx=I_{n-2}+I_n\\)"
+                },
+                {
+                  "explain": "Substitute this back into the expression for \\(I_n\\).",
+                  "work": "\\(I_n=\\sqrt2-(n-1)(I_{n-2}+I_n)\\)"
+                },
+                {
+                  "explain": "Collect the terms in \\(I_n\\) on one side.",
+                  "work": "\\(nI_n=\\sqrt2-(n-1)I_{n-2}\\)"
+                },
+                {
+                  "explain": "Divide by \\(n\\) to reach the required formula.",
+                  "work": "\\(I_n=\\dfrac{\\sqrt2-(n-1)I_{n-2}}{n}\\ \\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -27071,24 +27095,28 @@
               "hint": "Show 0 ≤ I_n ≤ √2/n and squeeze.",
               "steps": [
                 {
-                  "explain": "The integrand is never negative.",
-                  "work": "\\(I_{n}\\ge0\\)"
+                  "explain": "The integrand is never negative between zero and one.",
+                  "work": "\\(I_n\\ge0\\)"
                 },
                 {
-                  "explain": "Use the reduction formula from part two.",
-                  "work": "\\(nI_{n}=\\sqrt2-(n-1)I_{n-2}\\le\\sqrt2\\)"
+                  "explain": "So the subtracted term in part (ii) is non-negative.",
+                  "work": "\\((n-1)I_{n-2}\\ge0\\)"
                 },
                 {
-                  "explain": "Divide both sides by n.",
-                  "work": "\\(0\\le I_{n}\\le\\dfrac{\\sqrt2}{n}\\)"
+                  "explain": "This gives an upper bound for \\(n\\) times \\(I_n\\).",
+                  "work": "\\(nI_n\\le\\sqrt2\\)"
                 },
                 {
-                  "explain": "The upper bound tends to zero.",
-                  "work": "\\(\\dfrac{\\sqrt2}{n}\\to0\\)"
+                  "explain": "Divide by \\(n\\) and combine with the lower bound.",
+                  "work": "\\(0\\le I_n\\le\\dfrac{\\sqrt2}{n}\\)"
                 },
                 {
-                  "explain": "By the squeeze theorem, the limit is zero.",
-                  "work": "\\(\\lim I_{n}=0\\quad\\blacksquare\\)"
+                  "explain": "The upper bound tends to zero as \\(n\\) grows.",
+                  "work": "\\(\\lim_{n\\to\\infty}\\dfrac{\\sqrt2}{n}=0\\)"
+                },
+                {
+                  "explain": "The squeeze theorem then forces the same limit.",
+                  "work": "\\(\\lim_{n\\to\\infty}I_n=0\\ \\blacksquare\\)"
                 }
               ],
               "xp": 1,
