@@ -910,24 +910,24 @@
           "hint": "Let \\(u=\\ln x\\).",
           "steps": [
             {
-              "explain": "Substitute u equals the logarithm.",
-              "work": "\\(u=\\ln x,\\quad du=\\dfrac{dx}{x}\\)"
+              "explain": "Choose the logarithm as the new variable.",
+              "work": "\\(u=\\ln x\\)"
             },
             {
-              "explain": "Change the limits of integration.",
-              "work": "\\(x=1\\to u=0,\\quad x=e\\to u=1\\)"
+              "explain": "Differentiate to match the remaining factor.",
+              "work": "\\(du=\\dfrac{dx}{x}\\)"
             },
             {
-              "explain": "Write the integral in u.",
-              "work": "\\(\\int_{0}^{1}u^{3}du\\)"
+              "explain": "Change both limits into values of \\(u\\).",
+              "work": "\\(x=1\\to u=0,\\qquad x=e\\to u=1\\)"
             },
             {
-              "explain": "Integrate with the power rule.",
-              "work": "\\(\\left[\\dfrac{u^{4}}{4}\\right]_{0}^{1}\\)"
+              "explain": "Rewrite the integral entirely in \\(u\\).",
+              "work": "\\(\\int_0^1u^3\\,du\\)"
             },
             {
-              "explain": "Evaluate the limits.",
-              "work": "\\(\\dfrac14\\)"
+              "explain": "Integrate and substitute the two limits.",
+              "work": "\\(\\left[\\dfrac{u^4}{4}\\right]_0^1=\\dfrac{1}{4}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -13356,28 +13356,36 @@
           "hint": "Let \\(u=\\tan\\theta\\).",
           "steps": [
             {
-              "explain": "Substitute u equals tangent.",
-              "work": "\\(du=\\sec^{2}\\theta\\,d\\theta,\\quad\\sec^{2}\\theta=1+u^{2}\\)"
+              "explain": "Substitute \\(u=\\tan\\theta\\) to simplify this integral.",
+              "work": "\\(du=\\sec^2\\theta\\,d\\theta\\)"
             },
             {
-              "explain": "Rewrite the integral in u.",
-              "work": "\\(\\int\\dfrac{2u+3}{u^{2}+u+1}du\\)"
+              "explain": "Replace secant squared in the denominator too.",
+              "work": "\\(\\sec^2\\theta=1+u^2\\)"
             },
             {
-              "explain": "Split the numerator using the derivative.",
-              "work": "\\(\\int\\dfrac{2u+1}{u^{2}+u+1}du+\\int\\dfrac{2}{u^{2}+u+1}du\\)"
+              "explain": "The integral becomes a rational function now.",
+              "work": "\\(\\int\\dfrac{2u+3}{u^2+u+1}\\,du\\)"
             },
             {
-              "explain": "Complete the square in the second.",
-              "work": "\\(\\left(u+\\dfrac12\\right)^{2}+\\dfrac34\\)"
+              "explain": "Split off the derivative of the denominator.",
+              "work": "\\(\\int\\dfrac{2u+1}{u^2+u+1}\\,du+\\int\\dfrac{2}{u^2+u+1}\\,du\\)"
             },
             {
-              "explain": "Integrate both parts.",
-              "work": "\\(\\ln(u^{2}+u+1)+\\dfrac{4}{\\sqrt3}\\tan^{-1}\\dfrac{2u+1}{\\sqrt3}\\)"
+              "explain": "The first part is a natural logarithm.",
+              "work": "\\(\\ln(u^2+u+1)\\)"
             },
             {
-              "explain": "Return to theta.",
-              "work": "\\(\\ln(\\tan^{2}\\theta+\\tan\\theta+1)+\\dfrac{4}{\\sqrt3}\\tan^{-1}\\dfrac{2\\tan\\theta+1}{\\sqrt3}+C\\)"
+              "explain": "Complete the square in the second part.",
+              "work": "\\(u^2+u+1=\\left(u+\\dfrac{1}{2}\\right)^2+\\dfrac{3}{4}\\)"
+            },
+            {
+              "explain": "Use the inverse tangent standard form here.",
+              "work": "\\(\\dfrac{4}{\\sqrt3}\\tan^{-1}\\left(\\dfrac{2u+1}{\\sqrt3}\\right)\\)"
+            },
+            {
+              "explain": "Replace \\(u\\) by \\(\\tan\\theta\\) in both.",
+              "work": "\\(\\ln(\\tan^2\\theta+\\tan\\theta+1)+\\dfrac{4}{\\sqrt3}\\tan^{-1}\\left(\\dfrac{2\\tan\\theta+1}{\\sqrt3}\\right)+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -17814,24 +17822,28 @@
           "hint": "Complete the square.",
           "steps": [
             {
-              "explain": "Complete the square under the root.",
-              "work": "\\(6-5x-x^{2}=\\dfrac{49}{4}-\\left(x+\\dfrac52\\right)^{2}\\)"
+              "explain": "Factor out the negative sign before completing.",
+              "work": "\\(6-5x-x^2=6-(x^2+5x)\\)"
             },
             {
-              "explain": "Identify u and a in the standard form.",
-              "work": "\\(u=x+\\dfrac52,\\quad a=\\dfrac72\\)"
+              "explain": "Complete the square inside the bracket now.",
+              "work": "\\(x^2+5x=\\left(x+\\dfrac{5}{2}\\right)^2-\\dfrac{25}{4}\\)"
             },
             {
-              "explain": "Apply the inverse sine integral.",
-              "work": "\\(\\sin^{-1}\\dfrac ua+C\\)"
+              "explain": "Collect the constants to rewrite the expression.",
+              "work": "\\(\\dfrac{49}{4}-\\left(x+\\dfrac{5}{2}\\right)^2\\)"
             },
             {
-              "explain": "Substitute and simplify the fraction.",
-              "work": "\\(\\sin^{-1}\\dfrac{2x+5}{7}\\)"
+              "explain": "This matches the inverse sine standard form.",
+              "work": "\\(\\int\\dfrac{du}{\\sqrt{a^2-u^2}}=\\sin^{-1}\\dfrac{u}{a}+C\\)"
             },
             {
-              "explain": "Add the constant.",
-              "work": "\\(\\sin^{-1}\\dfrac{2x+5}{7}+C\\)"
+              "explain": "Here \\(a\\) is seven over two.",
+              "work": "\\(\\sin^{-1}\\left(\\dfrac{x+\\dfrac52}{\\dfrac72}\\right)+C\\)"
+            },
+            {
+              "explain": "Simplify the fraction inside the function.",
+              "work": "\\(\\sin^{-1}\\left(\\dfrac{2x+5}{7}\\right)+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -25150,28 +25162,32 @@
           "hint": "Change the limits to \\(t\\).",
           "steps": [
             {
-              "explain": "Use the half angle substitution.",
-              "work": "\\(\\sin x=\\dfrac{2t}{1+t^{2}},\\quad dx=\\dfrac{2\\,dt}{1+t^{2}}\\)"
+              "explain": "Use the half angle substitution given here.",
+              "work": "\\(t=\\tan\\dfrac{x}{2}\\)"
             },
             {
-              "explain": "Change the limits of integration.",
-              "work": "\\(x=\\dfrac{\\pi}{3}\\to\\dfrac{1}{\\sqrt3},\\quad x=\\dfrac{\\pi}{2}\\to1\\)"
+              "explain": "Write sine and the differential in \\(t\\).",
+              "work": "\\(\\sin x=\\dfrac{2t}{1+t^2},\\qquad dx=\\dfrac{2\\,dt}{1+t^2}\\)"
             },
             {
-              "explain": "Simplify the integrand.",
-              "work": "\\(\\dfrac{4}{(1+t)^{2}}\\)"
+              "explain": "Change the limits into values of \\(t\\).",
+              "work": "\\(\\dfrac{\\pi}{3}\\to\\dfrac{1}{\\sqrt3},\\qquad\\dfrac{\\pi}{2}\\to1\\)"
             },
             {
-              "explain": "Integrate the power.",
-              "work": "\\(\\left[-\\dfrac{4}{1+t}\\right]_{\\dfrac{1}{\\sqrt3}}^{1}\\)"
+              "explain": "Substitute everything and simplify the fraction.",
+              "work": "\\(\\int_{\\frac{1}{\\sqrt3}}^1\\dfrac{4}{(1+t)^2}\\,dt\\)"
             },
             {
-              "explain": "Evaluate both limits.",
+              "explain": "Integrate this power of the bracket.",
+              "work": "\\(\\left[-\\dfrac{4}{1+t}\\right]_{\\frac{1}{\\sqrt3}}^1\\)"
+            },
+            {
+              "explain": "Substitute both limits into the result.",
               "work": "\\(-2+\\dfrac{4\\sqrt3}{\\sqrt3+1}\\)"
             },
             {
-              "explain": "Rationalise the denominator.",
-              "work": "\\(-2+6-2\\sqrt3=4-2\\sqrt3\\)"
+              "explain": "Rationalise the denominator to finish off.",
+              "work": "\\(4-2\\sqrt3\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -33162,24 +33178,24 @@
               "hint": "It is an area you know.",
               "steps": [
                 {
-                  "explain": "The integral with n zero is a quarter circle area.",
-                  "work": "\\(I_{0}=\\int_{0}^{1}\\sqrt{1-x^{2}}dx\\)"
+                  "explain": "Put \\(n=0\\) into the definition given.",
+                  "work": "\\(I_0=\\int_0^1\\sqrt{1-x^2}\\,dx\\)"
                 },
                 {
-                  "explain": "The curve is the upper part of a unit circle.",
-                  "work": "\\(y=\\sqrt{1-x^{2}}\\)"
+                  "explain": "The curve is the upper unit semicircle.",
+                  "work": "\\(y=\\sqrt{1-x^2}\\)"
                 },
                 {
-                  "explain": "The area between zero and one is a quadrant.",
-                  "work": "\\(\\dfrac14\\pi(1)^{2}\\)"
+                  "explain": "The limits cover one quarter of circle.",
+                  "work": "\\(0\\le x\\le1\\)"
                 },
                 {
-                  "explain": "Evaluate this area.",
-                  "work": "\\(\\dfrac{\\pi}{4}\\)"
+                  "explain": "So take a quarter of the area.",
+                  "work": "\\(\\dfrac{1}{4}\\times\\pi(1)^2\\)"
                 },
                 {
-                  "explain": "State the value.",
-                  "work": "\\(I_{0}=\\dfrac{\\pi}{4}\\)"
+                  "explain": "This gives the value of the integral.",
+                  "work": "\\(I_0=\\dfrac{\\pi}{4}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -33217,28 +33233,36 @@
               "hint": "Split \\(x^{2n}=x^{2n-1}\\cdot x\\).",
               "steps": [
                 {
-                  "explain": "Choose u and dv for parts.",
-                  "work": "\\(u=x^{2n-1},\\quad dv=x\\sqrt{1-x^{2}}dx\\)"
+                  "explain": "Split the integrand for integration by parts.",
+                  "work": "\\(u=x^{2n-1},\\qquad dv=x\\sqrt{1-x^2}\\,dx\\)"
                 },
                 {
-                  "explain": "Integrate dv.",
-                  "work": "\\(v=-\\dfrac13(1-x^{2})^{\\dfrac32}\\)"
+                  "explain": "Differentiate one part and integrate the other.",
+                  "work": "\\(du=(2n-1)x^{2n-2}dx,\\qquad v=-\\dfrac{1}{3}(1-x^2)^{\\frac32}\\)"
                 },
                 {
-                  "explain": "The boundary term vanishes at both ends.",
-                  "work": "\\(\\left[uv\\right]_{0}^{1}=0\\)"
+                  "explain": "The boundary term vanishes at both limits.",
+                  "work": "\\(\\left[-\\dfrac{1}{3}x^{2n-1}(1-x^2)^{\\frac32}\\right]_0^1=0\\)"
                 },
                 {
-                  "explain": "Apply the parts formula.",
-                  "work": "\\(I_{n}=\\dfrac{2n-1}{3}\\int_{0}^{1}x^{2n-2}(1-x^{2})^{\\dfrac32}dx\\)"
+                  "explain": "Write the remaining integral from the formula.",
+                  "work": "\\(I_n=\\dfrac{2n-1}{3}\\int_0^1x^{2n-2}(1-x^2)^{\\frac32}\\,dx\\)"
                 },
                 {
-                  "explain": "Split one factor of one minus x squared.",
-                  "work": "\\(I_{n}=\\dfrac{2n-1}{3}(I_{n-1}-I_{n})\\)"
+                  "explain": "Split one factor of the power off.",
+                  "work": "\\((1-x^2)^{\\frac32}=(1-x^2)\\sqrt{1-x^2}\\)"
                 },
                 {
-                  "explain": "Collect the terms in I n.",
-                  "work": "\\(I_{n}=\\dfrac{2n-1}{2n+2}I_{n-1}\\quad\\blacksquare\\)"
+                  "explain": "The integral then splits into two terms.",
+                  "work": "\\(I_n=\\dfrac{2n-1}{3}(I_{n-1}-I_n)\\)"
+                },
+                {
+                  "explain": "Collect the terms in \\(I_n\\) and solve.",
+                  "work": "\\((2n+2)I_n=(2n-1)I_{n-1}\\)"
+                },
+                {
+                  "explain": "Divide to obtain the required reduction formula.",
+                  "work": "\\(I_n=\\dfrac{2n-1}{2n+2}I_{n-1}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -33267,24 +33291,24 @@
               "hint": "Which \\(n\\) gives \\(x^6\\)?",
               "steps": [
                 {
-                  "explain": "We need the integral with n equals three.",
-                  "work": "\\(2n=6,\\quad n=3\\)"
+                  "explain": "The required integral is the case \\(n=3\\).",
+                  "work": "\\(x^6=x^{2\\times3}\\)"
                 },
                 {
-                  "explain": "Apply the formula with n one.",
-                  "work": "\\(I_{1}=\\dfrac14I_{0}=\\dfrac{\\pi}{16}\\)"
+                  "explain": "Start from the value of \\(I_0\\).",
+                  "work": "\\(I_0=\\dfrac{\\pi}{4}\\)"
                 },
                 {
-                  "explain": "Apply it with n two.",
-                  "work": "\\(I_{2}=\\dfrac36I_{1}=\\dfrac{\\pi}{32}\\)"
+                  "explain": "Apply the reduction formula with \\(n=1\\).",
+                  "work": "\\(I_1=\\dfrac{1}{4}I_0=\\dfrac{\\pi}{16}\\)"
                 },
                 {
-                  "explain": "Apply it with n three.",
-                  "work": "\\(I_{3}=\\dfrac58I_{2}\\)"
+                  "explain": "Apply the formula again, this time with \\(n=2\\).",
+                  "work": "\\(I_2=\\dfrac{3}{6}I_1=\\dfrac{\\pi}{32}\\)"
                 },
                 {
-                  "explain": "Multiply the values.",
-                  "work": "\\(\\dfrac{5\\pi}{256}\\)"
+                  "explain": "Apply it a third time with \\(n=3\\).",
+                  "work": "\\(I_3=\\dfrac{5}{8}I_2=\\dfrac{5\\pi}{256}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -39185,24 +39209,24 @@
                   "work": "\\((3A+4B)\\cos x+(4A-3B)\\sin x\\)"
                 },
                 {
-                  "explain": "Compare coefficients of cosine.",
+                  "explain": "Compare the coefficients of cosine first.",
                   "work": "\\(3A+4B=1\\)"
                 },
                 {
-                  "explain": "Compare coefficients of sine.",
+                  "explain": "Compare the coefficients of sine as well.",
                   "work": "\\(4A-3B=0\\)"
                 },
                 {
-                  "explain": "Make B the subject of the second.",
-                  "work": "\\(B=\\dfrac{4A}{3}\\)"
+                  "explain": "Express \\(B\\) from the second equation.",
+                  "work": "\\(B=\\dfrac{4}{3}A\\)"
                 },
                 {
-                  "explain": "Substitute into the first equation.",
-                  "work": "\\(3A+\\dfrac{16A}{3}=1\\)"
+                  "explain": "Substitute this into the first equation.",
+                  "work": "\\(3A+\\dfrac{16}{3}A=1\\ \\Rightarrow\\ A=\\dfrac{3}{25}\\)"
                 },
                 {
-                  "explain": "Solve for both constants.",
-                  "work": "\\(A=\\dfrac{3}{25},\\ B=\\dfrac{4}{25}\\quad\\blacksquare\\)"
+                  "explain": "Find the other constant from this value.",
+                  "work": "\\(B=\\dfrac{4}{3}\\times\\dfrac{3}{25}=\\dfrac{4}{25}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -39231,28 +39255,28 @@
               "hint": "The integrand is a product-rule derivative.",
               "steps": [
                 {
-                  "explain": "Use the identity to write cosine.",
-                  "work": "\\(\\cos x=\\dfrac{3}{25}u+\\dfrac{4}{25}u',\\quad u=3\\cos x+4\\sin x\\)"
+                  "explain": "Guess a product made from these two factors.",
+                  "work": "\\(F=e^{\\frac x2}(3\\cos x+4\\sin x)^{\\frac23}\\)"
                 },
                 {
-                  "explain": "Guess the form of the answer.",
-                  "work": "\\(y=e^{\\dfrac x2}u^{\\dfrac23}\\)"
+                  "explain": "Differentiate the power using the chain rule.",
+                  "work": "\\(\\dfrac{2}{3}(3\\cos x+4\\sin x)^{-\\frac13}(4\\cos x-3\\sin x)\\)"
                 },
                 {
-                  "explain": "Differentiate with the product rule.",
-                  "work": "\\(y'=e^{\\dfrac x2}u^{-\\dfrac13}\\left(\\dfrac12u+\\dfrac23u'\\right)\\)"
+                  "explain": "Differentiate the exponential and add the parts.",
+                  "work": "\\(F'=e^{\\frac x2}(3\\cos x+4\\sin x)^{-\\frac13}\\left[\\dfrac{1}{2}(3\\cos x+4\\sin x)+\\dfrac{2}{3}(4\\cos x-3\\sin x)\\right]\\)"
                 },
                 {
-                  "explain": "Substitute u and its derivative.",
-                  "work": "\\(\\dfrac12u+\\dfrac23u'=\\dfrac{25}{6}\\cos x\\)"
+                  "explain": "The sine terms cancel inside the bracket.",
+                  "work": "\\(F'=\\dfrac{25}{6}e^{\\frac x2}(3\\cos x+4\\sin x)^{-\\frac13}\\cos x\\)"
                 },
                 {
-                  "explain": "So the derivative is a multiple of the integrand.",
-                  "work": "\\(y'=\\dfrac{25}{6}\\times\\dfrac{e^{\\dfrac x2}\\cos x}{\\sqrt[3]{u}}\\)"
+                  "explain": "Divide by the constant to match integrand.",
+                  "work": "\\(\\int=\\dfrac{6}{25}F+C\\)"
                 },
                 {
-                  "explain": "Divide by the multiple and add constant.",
-                  "work": "\\(\\dfrac{6}{25}e^{\\dfrac x2}(3\\cos x+4\\sin x)^{\\dfrac23}+C\\)"
+                  "explain": "Write the final answer in full form.",
+                  "work": "\\(\\dfrac{6}{25}e^{\\frac x2}(3\\cos x+4\\sin x)^{\\frac23}+C\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",

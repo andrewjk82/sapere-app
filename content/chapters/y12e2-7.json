@@ -4550,24 +4550,28 @@
           "hint": "Write \\(dt\\) in terms of \\(dv\\) and let \\(v=\\tan\\theta\\).",
           "steps": [
             {
-              "explain": "Write acceleration as a derivative of velocity.",
-              "work": "\\(\\dfrac{dv}{dt}=(1+v^{2})^{\\dfrac32}\\)"
+              "explain": "Acceleration is the time derivative of velocity.",
+              "work": "\\(\\dfrac{dv}{dt}=(1+v^2)^{\\frac32}\\)"
             },
             {
-              "explain": "Separate the variables.",
-              "work": "\\(t=\\int_{0}^{v}\\dfrac{dv}{(1+v^{2})^{\\dfrac32}}\\)"
+              "explain": "Separate the variables and integrate from rest.",
+              "work": "\\(t=\\int_0^v\\dfrac{dv}{(1+v^2)^{\\frac32}}\\)"
             },
             {
-              "explain": "Substitute v equals tangent theta.",
-              "work": "\\(dv=\\sec^{2}\\theta\\,d\\theta\\)"
+              "explain": "Substitute a tangent for the velocity.",
+              "work": "\\(v=\\tan\\theta,\\qquad dv=\\sec^2\\theta\\,d\\theta\\)"
             },
             {
-              "explain": "Simplify the integral.",
+              "explain": "The denominator becomes a cube of secant.",
+              "work": "\\((1+\\tan^2\\theta)^{\\frac32}=\\sec^3\\theta\\)"
+            },
+            {
+              "explain": "So the integrand simplifies to cosine.",
               "work": "\\(t=\\int\\cos\\theta\\,d\\theta=\\sin\\theta\\)"
             },
             {
-              "explain": "Solve for theta and then v.",
-              "work": "\\(v=\\tan(\\sin^{-1}t)\\)"
+              "explain": "Invert to express velocity using time.",
+              "work": "\\(\\theta=\\sin^{-1}t,\\qquad v=\\tan(\\sin^{-1}t)\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -4605,24 +4609,28 @@
           "hint": "Use \\(a=v\\dfrac{dv}{dx}\\).",
           "steps": [
             {
-              "explain": "Write acceleration with velocity and distance.",
-              "work": "\\(v\\dfrac{dv}{dx}=v^{2}(e^{4}+\\ln v)\\)"
+              "explain": "Use the acceleration form with displacement here.",
+              "work": "\\(v\\dfrac{dv}{dx}=v^2(e^4+\\ln v)\\)"
             },
             {
-              "explain": "Separate the variables.",
-              "work": "\\(dx=\\dfrac{dv}{v(e^{4}+\\ln v)}\\)"
+              "explain": "Separate the variables, dividing by \\(v\\).",
+              "work": "\\(dx=\\dfrac{dv}{v(e^4+\\ln v)}\\)"
             },
             {
-              "explain": "Integrate using a logarithm.",
-              "work": "\\(x=\\ln(e^{4}+\\ln v)+C\\)"
+              "explain": "The numerator is the derivative of bracket.",
+              "work": "\\(x=\\ln(e^4+\\ln v)+C\\)"
             },
             {
-              "explain": "Use velocity e at the start.",
-              "work": "\\(\\ln(e^{4}+1)=\\ln(e^{4}+1)+C\\)"
+              "explain": "The starting velocity is \\(e\\) here.",
+              "work": "\\(x=\\ln(e^4+1)\\ \\text{when}\\ v=e\\)"
             },
             {
-              "explain": "The constant is zero.",
-              "work": "\\(x=\\ln(e^{4}+\\ln v)\\)"
+              "explain": "Substitute these values to find constant.",
+              "work": "\\(\\ln(e^4+1)=\\ln(e^4+1)+C\\ \\Rightarrow\\ C=0\\)"
+            },
+            {
+              "explain": "So write the displacement in terms of \\(v\\).",
+              "work": "\\(x=\\ln(e^4+\\ln v)\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -10213,19 +10221,19 @@
               "work": "\\(v=8\\cos\\left(2t-\\dfrac{\\pi}{5}\\right)\\)"
             },
             {
-              "explain": "The minimum velocity is when cosine is negative one.",
-              "work": "\\(\\cos\\left(2t-\\dfrac{\\pi}{5}\\right)=-1\\)"
+              "explain": "Velocity is smallest when cosine is \\(-1\\).",
+              "work": "\\(v_{\\min}=-8\\)"
             },
             {
-              "explain": "Take the first such angle.",
+              "explain": "The first such angle is a half turn.",
               "work": "\\(2t-\\dfrac{\\pi}{5}=\\pi\\)"
             },
             {
-              "explain": "Solve for twice the time.",
+              "explain": "Add the phase to both of sides.",
               "work": "\\(2t=\\dfrac{6\\pi}{5}\\)"
             },
             {
-              "explain": "Halve both sides.",
+              "explain": "Halve to find the first time required.",
               "work": "\\(t=\\dfrac{3\\pi}{5}\\)"
             },
             {
@@ -18115,27 +18123,27 @@
           "hint": "Compare with \\(v^2=n^2(a^2-(x-c)^2)\\).",
           "steps": [
             {
-              "explain": "Compare with the standard velocity formula.",
-              "work": "\\(v^{2}=n^{2}(a^{2}-(x-c)^{2})\\)"
+              "explain": "Simple harmonic motion has this standard form.",
+              "work": "\\(v^2=n^2\\left(a^2-(x-c)^2\\right)\\)"
             },
             {
-              "explain": "The coefficient of x squared gives n squared.",
-              "work": "\\(n^{2}=6\\)"
+              "explain": "Substitute the given centre and amplitude values.",
+              "work": "\\(v^2=n^2\\left(9-(x-2)^2\\right)\\)"
             },
             {
-              "explain": "Use centre two and amplitude three.",
-              "work": "\\(v^{2}=6(9-(x-2)^{2})\\)"
+              "explain": "Match the coefficient of \\(x^2\\) first.",
+              "work": "\\(n^2=6\\)"
             },
             {
-              "explain": "Expand the expression.",
-              "work": "\\(v^{2}=30+24x-6x^{2}\\)"
+              "explain": "Expand the bracket with this value.",
+              "work": "\\(v^2=6(5+4x-x^2)\\)"
             },
             {
-              "explain": "Compare to find the constants.",
-              "work": "\\(p=30,\\ q=24\\)"
+              "explain": "Compare with the given expression for velocity.",
+              "work": "\\(p=30,\\qquad q=24\\)"
             },
             {
-              "explain": "Find the period from n.",
+              "explain": "Use the period formula with \\(n=\\sqrt6\\).",
               "work": "\\(T=\\dfrac{2\\pi}{\\sqrt6}\\)"
             },
             {

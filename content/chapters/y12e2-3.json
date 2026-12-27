@@ -4126,27 +4126,27 @@
               "hint": "Real coefficients give the conjugate root.",
               "steps": [
                 {
-                  "explain": "Real coefficients give the conjugate root.",
+                  "explain": "Real coefficients give the conjugate as well.",
                   "work": "\\(3+i,\\quad3-i\\)"
                 },
                 {
-                  "explain": "Form the quadratic factor from them.",
-                  "work": "\\(z^{2}-6z+10\\)"
+                  "explain": "Multiply the two factors into one quadratic.",
+                  "work": "\\((z-3-i)(z-3+i)=z^2-6z+10\\)"
                 },
                 {
-                  "explain": "The other factor has the form with constant.",
-                  "work": "\\((z^{2}+mz-8)\\)"
+                  "explain": "Let the other factor have constant \\(-8\\).",
+                  "work": "\\(Q(z)=(z^2-6z+10)(z^2+mz-8)\\)"
                 },
                 {
-                  "explain": "Compare the cubic coefficient.",
-                  "work": "\\(m-6=-8,\\quad m=-2\\)"
+                  "explain": "Compare the coefficients of \\(z^3\\) next.",
+                  "work": "\\(m-6=-8\\ \\Rightarrow\\ m=-2\\)"
                 },
                 {
-                  "explain": "Factorise the second quadratic.",
-                  "work": "\\(z^{2}-2z-8=(z-4)(z+2)\\)"
+                  "explain": "Factorise the second quadratic expression now.",
+                  "work": "\\(z^2-2z-8=(z-4)(z+2)\\)"
                 },
                 {
-                  "explain": "List all four roots.",
+                  "explain": "So list all four roots of \\(Q\\).",
                   "work": "\\(3+i,\\ 3-i,\\ 4,\\ -2\\)"
                 },
                 {
@@ -4185,24 +4185,24 @@
               "hint": "Use your factors from (i).",
               "steps": [
                 {
-                  "explain": "The pair of conjugate roots forms one factor.",
-                  "work": "\\((z-3-i)(z-3+i)=z^{2}-6z+10\\)"
+                  "explain": "The complex pair of roots gives one factor.",
+                  "work": "\\((z-3-i)(z-3+i)=z^2-6z+10\\)"
                 },
                 {
-                  "explain": "The two real roots form the other.",
-                  "work": "\\((z-4)(z+2)=z^{2}-2z-8\\)"
+                  "explain": "The two real roots give the other factor.",
+                  "work": "\\((z-4)(z+2)\\)"
                 },
                 {
-                  "explain": "Both have real coefficients.",
-                  "work": "\\(\\text{real quadratics}\\)"
+                  "explain": "Expand this product into a quadratic.",
+                  "work": "\\(z^2-2z-8\\)"
                 },
                 {
-                  "explain": "Check the constant term.",
-                  "work": "\\(10\\times(-8)=-80\\ \\checkmark\\)"
+                  "explain": "Write \\(Q\\) as the product of both.",
+                  "work": "\\(Q(z)=(z^2-6z+10)(z^2-2z-8)\\)"
                 },
                 {
-                  "explain": "Write the product.",
-                  "work": "\\((z^{2}-6z+10)(z^{2}-2z-8)\\)"
+                  "explain": "Check the constant term of this product.",
+                  "work": "\\(10\\times(-8)=-80\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -13465,24 +13465,28 @@
           "hint": "Expand \\(\\left(z+\\dfrac1z\\right)^6\\).",
           "steps": [
             {
-              "explain": "Expand the sixth power of the sum.",
-              "work": "\\(\\left(z+\\dfrac{1}{z}\\right)^{6}=(2\\cos\\theta)^{6}=64\\cos^{6}\\theta\\)"
+              "explain": "Add the number to its reciprocal first.",
+              "work": "\\(z+\\dfrac{1}{z}=2\\cos\\theta\\)"
             },
             {
-              "explain": "Use the binomial theorem.",
-              "work": "\\(z^{6}+6z^{4}+15z^{2}+20+\\dfrac{15}{z^{2}}+\\dfrac{6}{z^{4}}+\\dfrac{1}{z^{6}}\\)"
+              "explain": "Raise both sides to the sixth power.",
+              "work": "\\(\\left(z+\\dfrac{1}{z}\\right)^6=64\\cos^6\\theta\\)"
             },
             {
-              "explain": "Group terms with matching powers.",
+              "explain": "Expand the left side using binomial coefficients.",
+              "work": "\\(z^6+6z^4+15z^2+20+\\dfrac{15}{z^2}+\\dfrac{6}{z^4}+\\dfrac{1}{z^6}\\)"
+            },
+            {
+              "explain": "Group each power with its reciprocal.",
+              "work": "\\(\\left(z^6+\\dfrac{1}{z^6}\\right)+6\\left(z^4+\\dfrac{1}{z^4}\\right)+15\\left(z^2+\\dfrac{1}{z^2}\\right)+20\\)"
+            },
+            {
+              "explain": "Use the given result on each group.",
               "work": "\\(2\\cos6\\theta+12\\cos4\\theta+30\\cos2\\theta+20\\)"
             },
             {
-              "explain": "Set this equal to the left side.",
-              "work": "\\(64\\cos^{6}\\theta\\)"
-            },
-            {
-              "explain": "Divide by sixty four.",
-              "work": "\\(\\cos^{6}\\theta=\\dfrac{1}{32}(\\cos6\\theta+6\\cos4\\theta+15\\cos2\\theta+10)\\)"
+              "explain": "Divide both sides by sixty four.",
+              "work": "\\(\\cos^6\\theta=\\dfrac{1}{32}(\\cos6\\theta+6\\cos4\\theta+15\\cos2\\theta+10)\\)"
             }
           ],
           "keyPoints": [

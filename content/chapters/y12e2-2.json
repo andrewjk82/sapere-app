@@ -4197,23 +4197,27 @@
           "hint": "Solve the first inequality and look for a value outside the second.",
           "steps": [
             {
-              "explain": "Solve the inequality to see its solutions.",
-              "work": "\\(-5\\le2x+1\\le5\\iff-3\\le x\\le2\\)"
+              "explain": "A counterexample needs a true condition, false conclusion.",
+              "work": "\\(|2x+1|\\le5\\quad\\text{but}\\quad|x|>2\\)"
             },
             {
-              "explain": "Choose the value x equals negative three.",
+              "explain": "Solve the inequality given in the condition.",
+              "work": "\\(-5\\le2x+1\\le5\\ \\Rightarrow\\ -3\\le x\\le2\\)"
+            },
+            {
+              "explain": "Choose the value at the left end.",
               "work": "\\(x=-3\\)"
             },
             {
-              "explain": "The first statement holds for this value.",
+              "explain": "Check that the condition holds for it.",
               "work": "\\(|2(-3)+1|=5\\le5\\)"
             },
             {
-              "explain": "The conclusion fails for this value.",
+              "explain": "Check that the conclusion fails for it.",
               "work": "\\(|-3|=3>2\\)"
             },
             {
-              "explain": "So the assertion is false.",
+              "explain": "So the assertion has been shown false.",
               "work": "\\(\\blacksquare\\)"
             }
           ],
@@ -8365,28 +8369,28 @@
           "hint": "Write down the converse first.",
           "steps": [
             {
-              "explain": "The converse starts from n even.",
-              "work": "\\(n\\ \\text{even}\\Rightarrow16\\mid5n^{4}+8n\\)"
+              "explain": "The converse swaps the condition and the conclusion.",
+              "work": "\\(n\\ \\text{even}\\ \\Rightarrow\\ 16\\mid5n^4+8n\\)"
             },
             {
-              "explain": "Write n as twice an integer.",
-              "work": "\\(n=2m\\)"
+              "explain": "Write an even integer in general form.",
+              "work": "\\(n=2m,\\qquad m\\in\\mathbb Z\\)"
             },
             {
-              "explain": "Substitute into the expression.",
-              "work": "\\(5(2m)^{4}+8(2m)\\)"
+              "explain": "Substitute this into the given expression.",
+              "work": "\\(5(2m)^4+8(2m)\\)"
             },
             {
-              "explain": "Expand the powers.",
-              "work": "\\(80m^{4}+16m\\)"
+              "explain": "Expand the power and the product.",
+              "work": "\\(80m^4+16m\\)"
             },
             {
-              "explain": "Factorise out sixteen.",
-              "work": "\\(16(5m^{4}+m)\\)"
+              "explain": "Take out the common factor of sixteen.",
+              "work": "\\(16(5m^4+m)\\)"
             },
             {
-              "explain": "The bracket is an integer, so it is a multiple.",
-              "work": "\\(\\blacksquare\\)"
+              "explain": "The bracket is an integer, so done.",
+              "work": "\\(16\\mid5n^4+8n\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -12357,27 +12361,27 @@
           "hint": "State the contrapositive, and add five consecutive integers.",
           "steps": [
             {
-              "explain": "State the contrapositive of the statement.",
-              "work": "\\(p\\ \\text{not such a sum}\\Rightarrow5\\nmid p\\)"
+              "explain": "State the contrapositive of the given statement.",
+              "work": "\\(\\text{not a sum of five consecutive integers}\\Rightarrow5\\nmid p\\)"
             },
             {
-              "explain": "Write five consecutive integers around n.",
+              "explain": "Write five consecutive integers about their middle.",
               "work": "\\((n-2)+(n-1)+n+(n+1)+(n+2)\\)"
             },
             {
-              "explain": "Add them together.",
+              "explain": "The constants cancel when these are added.",
               "work": "\\(=5n\\)"
             },
             {
-              "explain": "If no such n exists, p is not five times an integer.",
-              "work": "\\(p\\ne5n\\)"
+              "explain": "So such sums are exactly the multiples of five.",
+              "work": "\\(\\{5n:\\ n\\in\\mathbb Z\\}\\)"
             },
             {
-              "explain": "So p is not divisible by five.",
+              "explain": "If \\(p\\) is not one, then \\(p\\ne5n\\).",
               "work": "\\(5\\nmid p\\)"
             },
             {
-              "explain": "The contrapositive holds, so the statement does.",
+              "explain": "The contrapositive is true, so the statement is.",
               "work": "\\(\\blacksquare\\)"
             }
           ],
@@ -19951,24 +19955,24 @@
               "hint": "Apply AM-GM to \\(x-1\\) and 1.",
               "steps": [
                 {
-                  "explain": "Apply the inequality to two positive numbers.",
-                  "work": "\\(a+b\\ge2\\sqrt{ab}\\)"
+                  "explain": "The number \\(x-1\\) is positive here.",
+                  "work": "\\(x>1\\ \\Rightarrow\\ x-1>0\\)"
                 },
                 {
-                  "explain": "Choose x minus one and one.",
+                  "explain": "Apply AM-GM to this number and one.",
                   "work": "\\((x-1)+1\\ge2\\sqrt{(x-1)\\times1}\\)"
                 },
                 {
-                  "explain": "Simplify the left side.",
+                  "explain": "Simplify the left side of this inequality.",
                   "work": "\\(x\\ge2\\sqrt{x-1}\\)"
                 },
                 {
-                  "explain": "The root is positive since x exceeds one.",
+                  "explain": "The square root is positive, so divide.",
                   "work": "\\(\\sqrt{x-1}>0\\)"
                 },
                 {
-                  "explain": "Divide both sides by it.",
-                  "work": "\\(\\dfrac{x}{\\sqrt{x-1}}\\ge2\\quad\\blacksquare\\)"
+                  "explain": "Dividing keeps the direction of the inequality.",
+                  "work": "\\(\\dfrac{x}{\\sqrt{x-1}}\\ge2\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -19997,24 +20001,28 @@
               "hint": "Apply AM-GM to the two fractions.",
               "steps": [
                 {
-                  "explain": "Apply the inequality to the two fractions.",
-                  "work": "\\(\\dfrac{a^{2}}{b-1}+\\dfrac{b^{2}}{a-1}\\ge2\\sqrt{\\dfrac{a^{2}b^{2}}{(a-1)(b-1)}}\\)"
+                  "explain": "Both fractions are positive, so use AM-GM.",
+                  "work": "\\(\\dfrac{a^2}{b-1}+\\dfrac{b^2}{a-1}\\ge2\\sqrt{\\dfrac{a^2b^2}{(a-1)(b-1)}}\\)"
                 },
                 {
-                  "explain": "Take the square root of the numerator.",
-                  "work": "\\(\\dfrac{2ab}{\\sqrt{(a-1)(b-1)}}\\)"
+                  "explain": "Both letters are positive, so take roots.",
+                  "work": "\\(=\\dfrac{2ab}{\\sqrt{(a-1)(b-1)}}\\)"
                 },
                 {
-                  "explain": "Split into two separate factors.",
-                  "work": "\\(2\\times\\dfrac{a}{\\sqrt{a-1}}\\times\\dfrac{b}{\\sqrt{b-1}}\\)"
+                  "explain": "Regroup the factors into two similar parts.",
+                  "work": "\\(=2\\times\\dfrac{a}{\\sqrt{a-1}}\\times\\dfrac{b}{\\sqrt{b-1}}\\)"
                 },
                 {
-                  "explain": "Use part one on each factor.",
-                  "work": "\\(\\dfrac{a}{\\sqrt{a-1}}\\ge2,\\quad\\dfrac{b}{\\sqrt{b-1}}\\ge2\\)"
+                  "explain": "Apply part (i) to the first fraction.",
+                  "work": "\\(\\dfrac{a}{\\sqrt{a-1}}\\ge2\\)"
                 },
                 {
-                  "explain": "Multiply the bounds together.",
-                  "work": "\\(\\ge2\\times2\\times2=8\\quad\\blacksquare\\)"
+                  "explain": "Apply it to the second one too.",
+                  "work": "\\(\\dfrac{b}{\\sqrt{b-1}}\\ge2\\)"
+                },
+                {
+                  "explain": "Multiply the bounds to finish the proof.",
+                  "work": "\\(\\ge2\\times2\\times2=8\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -20054,24 +20062,28 @@
           "hint": "Assume the opposite.",
           "steps": [
             {
-              "explain": "Assume the opposite of the statement.",
+              "explain": "Assume the opposite of the required result.",
               "work": "\\(\\sqrt{2a+2}\\le\\sqrt{a+8}\\)"
             },
             {
-              "explain": "Both sides are positive so square them.",
+              "explain": "Since \\(a>6\\), both sides are positive.",
+              "work": "\\(2a+2>0,\\qquad a+8>0\\)"
+            },
+            {
+              "explain": "So squaring keeps the direction of inequality.",
               "work": "\\(2a+2\\le a+8\\)"
             },
             {
-              "explain": "Subtract a and two from both sides.",
+              "explain": "Subtract \\(a\\) and two from both sides.",
               "work": "\\(a\\le6\\)"
             },
             {
-              "explain": "This contradicts the given condition.",
+              "explain": "This contradicts the given condition on \\(a\\).",
               "work": "\\(a>6\\)"
             },
             {
-              "explain": "So the original statement is true.",
-              "work": "\\(\\sqrt{2a+2}>\\sqrt{a+8}\\quad\\blacksquare\\)"
+              "explain": "Therefore the assumption is false, as required.",
+              "work": "\\(\\sqrt{2a+2}>\\sqrt{a+8}\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -26932,24 +26944,28 @@
               "hint": "Cross-multiply; both denominators are positive.",
               "steps": [
                 {
-                  "explain": "Compare the two sides by cross multiplying.",
-                  "work": "\\(2k(k+3)\\quad\\text{and}\\quad(2k+2)(k+2)\\)"
+                  "explain": "Both denominators are positive when \\(k>0\\).",
+                  "work": "\\(k+2>0,\\qquad k+3>0\\)"
                 },
                 {
-                  "explain": "Expand the left side.",
-                  "work": "\\(2k^{2}+6k\\)"
+                  "explain": "So compare the two cross products instead.",
+                  "work": "\\(2k(k+3)\\ \\text{and}\\ (2k+2)(k+2)\\)"
                 },
                 {
-                  "explain": "Expand the right side.",
-                  "work": "\\(2k^{2}+6k+4\\)"
+                  "explain": "Expand the product on the left side.",
+                  "work": "\\(2k(k+3)=2k^2+6k\\)"
+                },
+                {
+                  "explain": "Expand the product on the right side.",
+                  "work": "\\((2k+2)(k+2)=2k^2+6k+4\\)"
                 },
                 {
                   "explain": "The right side is larger by four.",
-                  "work": "\\(2k^{2}+6k<2k^{2}+6k+4\\)"
+                  "work": "\\(2k^2+6k<2k^2+6k+4\\)"
                 },
                 {
-                  "explain": "Both denominators are positive, so divide back.",
-                  "work": "\\(\\dfrac{2k}{k+2}<\\dfrac{2k+2}{k+3}\\quad\\blacksquare\\)"
+                  "explain": "Divide by the positive denominators to finish.",
+                  "work": "\\(\\dfrac{2k}{k+2}<\\dfrac{2k+2}{k+3}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -26978,32 +26994,36 @@
               "hint": "Use (i) in the last step.",
               "steps": [
                 {
-                  "explain": "Check the statement when n is one.",
-                  "work": "\\(\\dfrac16<\\dfrac23-\\dfrac16=\\dfrac12\\)"
+                  "explain": "Check the first case, where \\(n=1\\).",
+                  "work": "\\(\\text{LHS}=\\dfrac{1}{6},\\quad\\text{RHS}=\\dfrac{2}{3}-\\dfrac{1}{6}=\\dfrac{1}{2}\\)"
                 },
                 {
-                  "explain": "Assume it holds for n equals k.",
-                  "work": "\\(S_{k}<\\dfrac{2k}{k+2}-\\dfrac{1}{(k+2)!}\\)"
+                  "explain": "The left side is smaller, so true.",
+                  "work": "\\(\\dfrac{1}{6}<\\dfrac{1}{2}\\)"
+                },
+                {
+                  "explain": "Assume the result holds when \\(n=k\\).",
+                  "work": "\\(S_k<\\dfrac{2k}{k+2}-\\dfrac{1}{(k+2)!}\\)"
                 },
                 {
                   "explain": "Add the next term to both sides.",
                   "work": "\\(S_{k+1}<\\dfrac{2k}{k+2}-\\dfrac{1}{(k+2)!}+\\dfrac{k+1}{(k+3)!}\\)"
                 },
                 {
-                  "explain": "Combine the factorial fractions.",
-                  "work": "\\(-\\dfrac{k+3}{(k+3)!}+\\dfrac{k+1}{(k+3)!}=-\\dfrac{2}{(k+3)!}\\)"
+                  "explain": "Use a common denominator for factorial terms.",
+                  "work": "\\(\\dfrac{-(k+3)+(k+1)}{(k+3)!}=-\\dfrac{2}{(k+3)!}\\)"
                 },
                 {
-                  "explain": "Use the inequality from part one.",
+                  "explain": "Apply part (i) to the first fraction.",
                   "work": "\\(\\dfrac{2k}{k+2}<\\dfrac{2k+2}{k+3}\\)"
                 },
                 {
-                  "explain": "The extra negative term is at most one.",
-                  "work": "\\(S_{k+1}<\\dfrac{2k+2}{k+3}-\\dfrac{1}{(k+3)!}\\)"
+                  "explain": "Also use \\(-2<-1\\) for the other term.",
+                  "work": "\\(S_{k+1}<\\dfrac{2(k+1)}{k+3}-\\dfrac{1}{(k+3)!}\\)"
                 },
                 {
-                  "explain": "So it holds for all n by induction.",
-                  "work": "\\(\\blacksquare\\)"
+                  "explain": "This is the result for \\(k+1\\), so done.",
+                  "work": "\\(\\text{true for all }n\\ge1\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -27043,28 +27063,36 @@
           "hint": "Two starting cases are needed.",
           "steps": [
             {
-              "explain": "Check the first two terms of the formula.",
-              "work": "\\(5(-2)+4(3)=2,\\quad5(4)+4(9)=56\\)"
+              "explain": "Check the formula for the first term.",
+              "work": "\\(5(-2)+4(3)=2=a_1\\)"
             },
             {
-              "explain": "Assume it for the two terms before k.",
-              "work": "\\(a_{k-1},\\ a_{k-2}\\)"
+              "explain": "Check it for the second term too.",
+              "work": "\\(5(4)+4(9)=56=a_2\\)"
             },
             {
-              "explain": "Substitute into the recurrence.",
-              "work": "\\(a_{k}=a_{k-1}+6a_{k-2}\\)"
+              "explain": "Assume it holds for \\(n=k-1\\) and \\(k-2\\).",
+              "work": "\\(k\\ge3\\)"
             },
             {
-              "explain": "Collect the powers of negative two.",
-              "work": "\\(5(-2)^{k-2}(-2+6)=5(-2)^{k-2}\\times4\\)"
+              "explain": "Substitute both into the recurrence relation.",
+              "work": "\\(a_k=5(-2)^{k-1}+4\\times3^{k-1}+6\\left(5(-2)^{k-2}+4\\times3^{k-2}\\right)\\)"
             },
             {
-              "explain": "Collect the powers of three.",
-              "work": "\\(4\\times3^{k-2}(3+6)=4\\times3^{k}\\)"
+              "explain": "Collect the powers of \\(-2\\) together.",
+              "work": "\\((-2)^{k-2}(-10+30)=20(-2)^{k-2}\\)"
             },
             {
-              "explain": "Combine to get the formula.",
-              "work": "\\(a_{k}=5(-2)^{k}+4\\times3^{k}\\quad\\blacksquare\\)"
+              "explain": "Collect the powers of three as well.",
+              "work": "\\(3^{k-2}(12+24)=36\\times3^{k-2}\\)"
+            },
+            {
+              "explain": "Rewrite both with the power \\(k\\).",
+              "work": "\\(a_k=5(-2)^k+4\\times3^k\\)"
+            },
+            {
+              "explain": "Hence it is true for every positive integer.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "keyPoints": [
