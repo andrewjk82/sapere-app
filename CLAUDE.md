@@ -296,7 +296,11 @@ Applies to **creating and editing** any `steps`, every time, without being asked
 1. Every calculation is on screen: formula in general form → substitution → each intermediate line → result. A line like "Multiply moduli" must show the multiplication itself.
 2. Every `explain` says what and why (rule, theorem, where each number comes from). Accuracy and completeness matter; step count alone does not. No filler steps.
 3. A "Hence" / later sub-part names the earlier part it uses and writes the borrowed result.
-4. A highlighted figure on each step that uses a side, angle, region or point.
+4. When a question needs a diagram, **every step that uses a side, angle, area, region, point or line has its own figure**
+   showing exactly what that step uses: highlight it in colour, label it, and keep what earlier steps found. One figure
+   for the whole solution is not enough; never repeat the question figure or the previous step's figure unchanged.
+   This also applies when the question has no figure but a diagram is needed to follow it (geometry, trigonometry,
+   vectors, graphs, areas, motion with forces).
 5. Plain, grammatical sentences a student understands. Note printed-paper errors in the steps; keep the question word for word.
 
 **Editing an existing solution**

@@ -3,7 +3,9 @@
  * Editing gate (CLAUDE.md "Writing and editing steps: one checklist").
  * Compares every changed question with its earlier version and fails when an edit
  * loses something: a calculation, a step figure, or most of the working.
- * It also requires a changed "Hence" sub-part to say which earlier part it uses.
+ * It also requires a changed "Hence" sub-part to say which earlier part it uses, and, when the
+ * question has a figure, a fresh step figure on every new or edited step that names a side, angle,
+ * area, region, point or line.
  *
  *   node tools/content/stepsRegression.mjs                    working tree vs origin/main
  *   node tools/content/stepsRegression.mjs --from A --to B    two git revisions
@@ -25,11 +27,12 @@ try { from = from || git('merge-base', 'HEAD', 'origin/main').trim(); } catch {
 const exceptions = fs.existsSync('tools/content/steps-exceptions.json')
   ? JSON.parse(fs.readFileSync('tools/content/steps-exceptions.json', 'utf8')) : {};
 
+const parents = new Map();
 const leaves = (text, out) => {
-  const walk = (q) => (q.type === 'multipart'
-    ? q.parts.forEach(walk)
-    : out.set(q.id, q));
-  for (const t of JSON.parse(text).topics) t.questions.forEach(walk);
+  const walk = (q, parentFigure) => (q.type === 'multipart'
+    ? q.parts.forEach((p) => walk(p, q.figure?.svg))
+    : (parentFigure && parents.set(q.id, parentFigure), out.set(q.id, q)));
+  for (const t of JSON.parse(text).topics) t.questions.forEach((q) => walk(q));
 };
 const changed = git('diff', '--name-only', from, ...(to ? [to] : []), '--', 'content/chapters')
   .split('\n').filter((f) => f.endsWith('.json'));
@@ -49,6 +52,26 @@ const stats = (q) => {
     figures: core(q).filter((s) => s.figure).length,
   };
 };
+const GEOMETRY = /\b(sides?|angles?|areas?|lengths?|radius|radii|diameter|triangles?|hypotenuse|altitude|arcs?|sector|region|shaded?|chord|midpoint|points?|lines?|rays?|circle|perpendicular|parallel)\b|\\angle|\\triangle/i;
+const needsFigures = (q, parentFigure, old) => {
+  const stem = q.figure?.svg || parentFigure;
+  if (!stem) return null;
+  const kept = new Set((old?.steps || []).map((s) => `${s.explain}|${s.work}`));
+  const missing = [];
+  const repeated = [];
+  let previous = stem;
+  core(q).forEach((s, i) => {
+    const svg = s.figure?.svg;
+    const edited = !kept.has(`${s.explain}|${s.work}`);
+    if (edited && !svg && GEOMETRY.test(`${s.explain} ${s.work}`)) missing.push(i + 1);
+    if (svg && svg === previous && edited) repeated.push(i + 1);
+    if (svg) previous = svg;
+  });
+  const out = [];
+  if (missing.length) out.push(`step ${missing.join(', ')} uses a side/angle/area/point but has no figure`);
+  if (repeated.length) out.push(`step ${repeated.join(', ')} repeats the earlier figure unchanged`);
+  return out.length ? out.join('; ') : null;
+};
 const failures = [];
 let checked = 0;
 for (const [id, q] of after) {
@@ -65,6 +88,8 @@ for (const [id, q] of after) {
   if (/\bHence\b/.test(q.stem || '') && !core(q).some((s) => /\bpart\b|\([ivx]+\)/i.test(s.explain || ''))) {
     out.push('"Hence" question: no step says which earlier part is used');
   }
+  const fig = needsFigures(q, parents.get(id), old);
+  if (fig) out.push(fig);
   if (out.length) failures.push(`ERROR steps ${id}: ${out.join('; ')}`);
 }
 console.log(`steps regression: ${checked} changed, ${failures.length} failing`);
