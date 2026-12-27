@@ -16896,24 +16896,24 @@
           "hint": "A sphere is every point at a FIXED DISTANCE from a centre: \\(|\\mathbf{r}-\\mathbf{c}|=\\text{radius}\\), where \\(\\mathbf{c}\\) is the position vector of the centre.",
           "steps": [
             {
-              "explain": "The sphere is points at fixed distance.",
-              "work": "\\(|r-c|=R\\)"
+              "explain": "A sphere is the set of all points at one fixed distance, the radius R, from its centre. In vector form that distance is the length of r minus c.",
+              "work": "\\(\\left|\\mathbf{r}-\\mathbf{c}\\right|=R\\)"
             },
             {
-              "explain": "Identify the centre position vector here.",
-              "work": "\\(c=(1,3,1)\\)"
+              "explain": "The centre is P(1,3,1), so c is the position vector of P.",
+              "work": "\\(\\mathbf{c}=\\overrightarrow{OP}=\\begin{pmatrix}1\\\\ 3\\\\ 1\\end{pmatrix}\\)"
             },
             {
-              "explain": "Identify the radius of the sphere.",
-              "work": "\\(R=\\sqrt{14}\\ \\text{or}\\ 14\\)"
-            },
-            {
-              "explain": "The question states the radius fourteen.",
+              "explain": "The question gives the radius directly as 14 units, so no square root is needed.",
               "work": "\\(R=14\\)"
             },
             {
-              "explain": "Write the vector equation of sphere.",
-              "work": "\\(|r-(1,3,1)|=14\\)"
+              "explain": "Substitute the centre and the radius into the general equation.",
+              "work": "\\(\\left|\\mathbf{r}-\\begin{pmatrix}1\\\\ 3\\\\ 1\\end{pmatrix}\\right|=14\\)"
+            },
+            {
+              "explain": "Check by squaring both sides: this must give the Cartesian sphere equation with radius squared on the right.",
+              "work": "\\((x-1)^{2}+(y-3)^{2}+(z-1)^{2}=14^{2}=196\\)"
             },
             {
               "explain": "Why not the others: B uses \\(\\mathbf{r}+\\mathbf{c}\\) (centre at \\((-1,-3,-1)\\)). C has radius \\(\\sqrt{14}\\). D squares only the left side (radius \\(\\sqrt{14}\\)).",
