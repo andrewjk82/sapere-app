@@ -9270,11 +9270,11 @@
               "work": "\\((-2+4i)(-2-4i)=4+16=20\\)"
             },
             {
-              "explain": "Put it together.",
+              "explain": "Put the numerator and denominator together as one fraction.",
               "work": "\\(\\dfrac{-2-4i}{20}\\)"
             },
             {
-              "explain": "Cancel a factor of 2.",
+              "explain": "Cancel the common factor of 2 from top and bottom.",
               "work": "\\(\\dfrac{-1-2i}{10}\\)"
             },
             {
@@ -25119,7 +25119,7 @@
               }
             },
             {
-              "explain": "Opposite sides are parallel.",
+              "explain": "Opposite sides of this shape are parallel to each other.",
               "work": "\\(\\underset{\\sim}{a}\\parallel\\underset{\\sim}{c}\\)"
             },
             {
@@ -25127,7 +25127,7 @@
               "work": "\\(\\underset{\\sim}{c}=-\\underset{\\sim}{a}\\)"
             },
             {
-              "explain": "Add \\(\\underset{\\sim}{a}\\) to both sides.",
+              "explain": "Add \\(\\underset{\\sim}{a}\\) to both sides of the equation.",
               "work": "\\(\\underset{\\sim}{a}+\\underset{\\sim}{c}=\\underset{\\sim}{0}\\)"
             },
             {
@@ -25174,19 +25174,19 @@
               "work": "\\(\\hat{\\underset{\\sim}{v}}=\\dfrac{\\underset{\\sim}{v}}{|\\underset{\\sim}{v}|}\\)"
             },
             {
-              "explain": "Find the length.",
+              "explain": "Find the length of the vector using its three components.",
               "work": "\\(|\\underset{\\sim}{v}|=\\sqrt{6^2+3^2+(-1)^2}\\)"
             },
             {
-              "explain": "Add the squares.",
+              "explain": "Add the squares of the components under the square root.",
               "work": "\\(|\\underset{\\sim}{v}|=\\sqrt{36+9+1}=\\sqrt{46}\\)"
             },
             {
-              "explain": "Divide the vector by it.",
+              "explain": "Divide the vector by its length to make a unit vector.",
               "work": "\\(\\hat{\\underset{\\sim}{v}}=\\dfrac{1}{\\sqrt{46}}\\begin{bmatrix}6\\cr 3\\cr -1\\end{bmatrix}\\)"
             },
             {
-              "explain": "Check the new length.",
+              "explain": "Check that the new vector really has a length of 1.",
               "work": "\\(\\dfrac{36+9+1}{46}=1\\ \\checkmark\\)"
             },
             {
@@ -32094,19 +32094,19 @@
                   "work": "\\(x^2+y^2=(x-6)^2+(y+4)^2\\)"
                 },
                 {
-                  "explain": "Expand the right side.",
+                  "explain": "Expand the squared brackets on the right-hand side fully.",
                   "work": "\\(x^2+y^2=x^2-12x+36+y^2+8y+16\\)"
                 },
                 {
-                  "explain": "Cancel the squared terms.",
+                  "explain": "Cancel the squared terms, which appear on both sides.",
                   "work": "\\(0=-12x+8y+52\\)"
                 },
                 {
-                  "explain": "Divide by \\(-4\\).",
+                  "explain": "Divide every term by \\(-4\\) to simplify the line.",
                   "work": "\\(3x-2y-13=0\\)"
                 },
                 {
-                  "explain": "Check with the midpoint \\((3,-2)\\).",
+                  "explain": "Check the line by substituting the midpoint \\((3,-2)\\) into it.",
                   "work": "\\(9+4-13=0\\ \\checkmark\\)"
                 },
                 {
@@ -32149,7 +32149,7 @@
                   "work": "\\(x=\\dfrac{13}{3}\\)"
                 },
                 {
-                  "explain": "Put \\(x=0\\).",
+                  "explain": "Put \\(x=0\\) to find where the line cuts the axis.",
                   "work": "\\(y=-\\dfrac{13}{2}\\)"
                 },
                 {
@@ -32205,11 +32205,11 @@
                   }
                 },
                 {
-                  "explain": "Find its distance from \\(O\\).",
+                  "explain": "Find the distance of this point from the origin \\(O\\).",
                   "work": "\\(|z|=\\sqrt{3^2+(-2)^2}\\)"
                 },
                 {
-                  "explain": "Evaluate.",
+                  "explain": "Evaluate the square root to get the minimum modulus.",
                   "work": "\\(|z|_{\\min}=\\sqrt{13}\\)"
                 },
                 {

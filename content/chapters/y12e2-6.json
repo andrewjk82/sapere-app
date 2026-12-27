@@ -5983,19 +5983,19 @@
               "work": "\\(u=\\ln x,\\quad du=\\dfrac{dx}{x}\\)"
             },
             {
-              "explain": "Change the lower limit.",
+              "explain": "Change the lower limit using the substitution for \\(u\\).",
               "work": "\\(x=1\\Rightarrow u=\\ln1=0\\)"
             },
             {
-              "explain": "Change the upper limit.",
+              "explain": "Change the upper limit using the same substitution.",
               "work": "\\(x=e^3\\Rightarrow u=\\ln e^3=3\\)"
             },
             {
-              "explain": "Replace \\((\\ln x)^3\\) and \\(\\dfrac{dx}{x}\\).",
+              "explain": "Replace \\((\\ln x)^3\\) and \\(\\dfrac{dx}{x}\\) using the substitution.",
               "work": "\\((\\ln x)^3\\dfrac{dx}{x}=u^3\\,du\\)"
             },
             {
-              "explain": "Write the integral.",
+              "explain": "Write the integral in its new form in \\(u\\).",
               "work": "\\(\\int_0^3u^3\\,du\\)"
             },
             {
@@ -12647,27 +12647,27 @@
           "hint": "Clear the denominators and substitute \\(x=2\\).",
           "steps": [
             {
-              "explain": "Multiply both sides by \\((x^2+1)(x-2)\\).",
+              "explain": "Multiply both sides by \\((x^2+1)(x-2)\\) to clear fractions.",
               "work": "\\(5x^2-3x+1=(Ax+1)(x-2)+B(x^2+1)\\)"
             },
             {
-              "explain": "Put \\(x=2\\).",
+              "explain": "Put \\(x=2\\) so that only \\(B\\) remains.",
               "work": "\\(15=5B\\ \\Rightarrow\\ B=3\\)"
             },
             {
-              "explain": "Compare the \\(x^2\\) coefficients.",
+              "explain": "Compare the coefficients of \\(x^2\\) to find \\(A\\).",
               "work": "\\(5=A+B\\ \\Rightarrow\\ A=2\\)"
             },
             {
-              "explain": "Split the integral.",
+              "explain": "Split the integral into three simpler standard integrals.",
               "work": "\\(\\int\\left(\\dfrac{2x}{x^2+1}+\\dfrac{1}{x^2+1}+\\dfrac{3}{x-2}\\right)dx\\)"
             },
             {
-              "explain": "Integrate each term.",
+              "explain": "Integrate each of the three terms separately.",
               "work": "\\(\\ln(x^2+1)+\\tan^{-1}x+3\\ln|x-2|\\)"
             },
             {
-              "explain": "Add the constant.",
+              "explain": "Add the constant of integration to finish the answer.",
               "work": "\\(\\ln(x^2+1)+\\tan^{-1}x+3\\ln|x-2|+c\\)"
             },
             {
@@ -17318,7 +17318,7 @@
           "hint": "Compare the numerator with the derivative of the denominator.",
           "steps": [
             {
-              "explain": "Differentiate the denominator.",
+              "explain": "Differentiate the denominator to see the form we need.",
               "work": "\\(\\dfrac{d}{dx}(x^2+2x+5)=2x+2\\)"
             },
             {
@@ -17326,7 +17326,7 @@
               "work": "\\(x+1=\\dfrac{1}{2}(2x+2)\\)"
             },
             {
-              "explain": "Rewrite the integral.",
+              "explain": "Rewrite the integral so the numerator is that derivative.",
               "work": "\\(\\dfrac{1}{2}\\int\\dfrac{2x+2}{x^2+2x+5}\\,dx\\)"
             },
             {
@@ -17334,7 +17334,7 @@
               "work": "\\(\\dfrac{1}{2}\\ln(x^2+2x+5)+c\\)"
             },
             {
-              "explain": "Check by differentiating.",
+              "explain": "Differentiate the answer to check it gives the integrand.",
               "work": "\\(\\dfrac{1}{2}\\times\\dfrac{2x+2}{x^2+2x+5}=\\dfrac{x+1}{x^2+2x+5}\\ \\checkmark\\)"
             },
             {
@@ -17377,19 +17377,19 @@
               "work": "\\(x^2+2x+5=(x+1)^2+4\\)"
             },
             {
-              "explain": "Identify \\(a\\).",
+              "explain": "Identify the constant \\(a\\) from the completed square.",
               "work": "\\(a^2=4,\\ a=2\\)"
             },
             {
-              "explain": "Use the inverse tangent form.",
+              "explain": "Use the standard inverse tangent form of the integral.",
               "work": "\\(\\int\\dfrac{du}{u^2+a^2}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{u}{a}\\)"
             },
             {
-              "explain": "Put \\(u=x+1\\).",
+              "explain": "Substitute \\(u=x+1\\) back into the formula.",
               "work": "\\(\\dfrac{1}{2}\\tan^{-1}\\dfrac{x+1}{2}\\)"
             },
             {
-              "explain": "Add the constant.",
+              "explain": "Add the constant of integration to complete the answer.",
               "work": "\\(\\dfrac{1}{2}\\tan^{-1}\\dfrac{x+1}{2}+c\\)"
             },
             {
@@ -21536,15 +21536,15 @@
           "hint": "Integrate by parts twice, differentiating the power of \\(x\\).",
           "steps": [
             {
-              "explain": "Use parts with \\(u=x^2\\), \\(dv=e^x\\,dx\\).",
+              "explain": "Use integration by parts with \\(u=x^2\\) and \\(dv=e^x\\,dx\\).",
               "work": "\\(\\int x^2e^x\\,dx=x^2e^x-\\int2xe^x\\,dx\\)"
             },
             {
-              "explain": "Use parts again with \\(u=2x\\).",
+              "explain": "Apply integration by parts again with \\(u=2x\\).",
               "work": "\\(\\int2xe^x\\,dx=2xe^x-\\int2e^x\\,dx\\)"
             },
             {
-              "explain": "Integrate the last term.",
+              "explain": "Integrate the last remaining term directly.",
               "work": "\\(=2xe^x-2e^x\\)"
             },
             {
@@ -21552,7 +21552,7 @@
               "work": "\\(x^2e^x-(2xe^x-2e^x)\\)"
             },
             {
-              "explain": "Expand and add the constant.",
+              "explain": "Expand the brackets and add the constant of integration.",
               "work": "\\(x^2e^x-2xe^x+2e^x+c\\)"
             },
             {
@@ -31447,11 +31447,11 @@
               "hint": "Integrate by parts, differentiating \\(x^n\\).",
               "steps": [
                 {
-                  "explain": "Use parts with \\(u=x^n\\), \\(dv=e^{-x}dx\\).",
+                  "explain": "Use integration by parts with \\(u=x^n\\) and \\(dv=e^{-x}dx\\).",
                   "work": "\\(du=nx^{n-1}dx,\\quad v=-e^{-x}\\)"
                 },
                 {
-                  "explain": "Apply the formula.",
+                  "explain": "Apply the integration by parts formula with these choices.",
                   "work": "\\(I_n=\\left[-x^ne^{-x}\\right]_0^1+n\\int_0^1x^{n-1}e^{-x}\\,dx\\)"
                 },
                 {
@@ -31459,11 +31459,11 @@
                   "work": "\\(\\left[-x^ne^{-x}\\right]_0^1=-\\dfrac{1}{e}\\)"
                 },
                 {
-                  "explain": "The remaining integral is \\(I_{n-1}\\).",
+                  "explain": "Notice that the remaining integral is just \\(I_{n-1}\\).",
                   "work": "\\(\\int_0^1x^{n-1}e^{-x}\\,dx=I_{n-1}\\)"
                 },
                 {
-                  "explain": "So the result follows.",
+                  "explain": "Therefore the required reduction formula follows from this.",
                   "work": "\\(I_n=nI_{n-1}-\\dfrac{1}{e}\\quad\\blacksquare\\)"
                 }
               ],
@@ -31493,23 +31493,23 @@
               "hint": "Start with \\(I_0\\) and apply the formula three times.",
               "steps": [
                 {
-                  "explain": "Start with \\(I_0\\).",
+                  "explain": "Start by calculating the first integral \\(I_0\\) directly.",
                   "work": "\\(I_0=\\int_0^1e^{-x}\\,dx=\\left[-e^{-x}\\right]_0^1=1-\\dfrac{1}{e}\\)"
                 },
                 {
-                  "explain": "Use the formula with \\(n=1\\).",
+                  "explain": "Use the reduction formula with \\(n=1\\) to find \\(I_1\\).",
                   "work": "\\(I_1=I_0-\\dfrac{1}{e}=1-\\dfrac{2}{e}\\)"
                 },
                 {
-                  "explain": "With \\(n=2\\).",
+                  "explain": "Now use the formula again with \\(n=2\\).",
                   "work": "\\(I_2=2I_1-\\dfrac{1}{e}=2-\\dfrac{4}{e}-\\dfrac{1}{e}=2-\\dfrac{5}{e}\\)"
                 },
                 {
-                  "explain": "With \\(n=3\\).",
+                  "explain": "Use the formula once more with \\(n=3\\).",
                   "work": "\\(I_3=3I_2-\\dfrac{1}{e}=6-\\dfrac{15}{e}-\\dfrac{1}{e}\\)"
                 },
                 {
-                  "explain": "Simplify.",
+                  "explain": "Simplify the expression to get the value of \\(I_3\\).",
                   "work": "\\(I_3=6-\\dfrac{16}{e}\\)"
                 },
                 {

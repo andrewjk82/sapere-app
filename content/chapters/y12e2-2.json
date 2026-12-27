@@ -2999,7 +2999,7 @@
               "work": "\\(a-b>0\\ \\Rightarrow\\ \\dfrac{1}{a-b}>0\\)"
             },
             {
-              "explain": "Test (A) with numbers.",
+              "explain": "Test option (A) by choosing some simple numbers.",
               "work": "\\(a=-1,\\ b=-2:\\ \\dfrac{1}{a-b}=1>0\\)"
             },
             {
@@ -3050,15 +3050,15 @@
               "work": "\\(x=2m+1,\\quad y=2n+1,\\quad m,n\\in Z\\)"
             },
             {
-              "explain": "Subtract.",
+              "explain": "Subtract the two odd numbers written in this general form.",
               "work": "\\(x-y=(2m+1)-(2n+1)\\)"
             },
             {
-              "explain": "The ones cancel.",
+              "explain": "The ones cancel each other when we subtract.",
               "work": "\\(x-y=2m-2n\\)"
             },
             {
-              "explain": "Take out 2.",
+              "explain": "Take out the common factor of 2 from both terms.",
               "work": "\\(x-y=2(m-n)\\)"
             },
             {
@@ -3107,7 +3107,7 @@
               "hint": "Replace each letter with its sentence.",
               "steps": [
                 {
-                  "explain": "Read the meaning of \\(p\\).",
+                  "explain": "Read what the letter \\(p\\) means from the definitions.",
                   "work": "\\(p:\\ \\text{it is not a doggo}\\)"
                 },
                 {
@@ -3119,11 +3119,11 @@
                   "work": "\\(p\\Rightarrow\\neg r\\)"
                 },
                 {
-                  "explain": "Put \\(p\\) after \"if\".",
+                  "explain": "Put the statement \\(p\\) straight after the word \"if\".",
                   "work": "\\(\\text{If it is not a doggo,}\\)"
                 },
                 {
-                  "explain": "Put \\(\\neg r\\) after \"then\".",
+                  "explain": "Put the statement \\(\\neg r\\) straight after the word \"then\".",
                   "work": "\\(\\text{then it is not a woofer.}\\)"
                 },
                 {
@@ -3166,7 +3166,7 @@
                   "work": "\\(A=p,\\quad B=(\\neg q\\wedge r)\\)"
                 },
                 {
-                  "explain": "The statement is \\(A\\Rightarrow B\\).",
+                  "explain": "The statement has the form \\(A\\Rightarrow B\\) in symbols.",
                   "work": "\\(p\\Rightarrow(\\neg q\\wedge r)\\)"
                 },
                 {
@@ -3174,11 +3174,11 @@
                   "work": "\\(B\\Rightarrow A\\)"
                 },
                 {
-                  "explain": "Keep the bracket together.",
+                  "explain": "Keep the bracket together, because it forms one statement.",
                   "work": "\\((\\neg q\\wedge r)\\ \\text{comes first}\\)"
                 },
                 {
-                  "explain": "Write the converse.",
+                  "explain": "Write the converse by swapping the two sides around.",
                   "work": "\\((\\neg q\\wedge r)\\Rightarrow p\\)"
                 },
                 {
@@ -3225,11 +3225,11 @@
                   "work": "\\(\\neg(\\neg q)=q\\)"
                 },
                 {
-                  "explain": "Negate \\(A\\).",
+                  "explain": "Negate the statement \\(A\\) to form the contrapositive.",
                   "work": "\\(\\neg A=\\neg p\\)"
                 },
                 {
-                  "explain": "Put them in order.",
+                  "explain": "Put the two negations in the reversed order.",
                   "work": "\\(q\\Rightarrow\\neg p\\)"
                 },
                 {
@@ -11642,15 +11642,15 @@
               "work": "\\(N=100x+10y+z\\)"
             },
             {
-              "explain": "Substitute \\(y=x+z\\).",
+              "explain": "Substitute \\(y=x+z\\) into the expression for the number.",
               "work": "\\(N=100x+10(x+z)+z\\)"
             },
             {
-              "explain": "Expand.",
+              "explain": "Expand the bracket so that all terms appear separately.",
               "work": "\\(N=100x+10x+10z+z\\)"
             },
             {
-              "explain": "Collect.",
+              "explain": "Collect the like terms in \\(x\\) and in \\(z\\).",
               "work": "\\(N=110x+11z\\)"
             },
             {
@@ -18789,11 +18789,11 @@
                   "work": "\\((a-b)^2\\ge0\\)"
                 },
                 {
-                  "explain": "Expand.",
+                  "explain": "Expand the square, which is never negative for real numbers.",
                   "work": "\\(a^2-2ab+b^2\\ge0\\)"
                 },
                 {
-                  "explain": "Add \\(2ab\\) to both sides.",
+                  "explain": "Add \\(2ab\\) to both sides of the inequality.",
                   "work": "\\(a^2+b^2\\ge2ab\\)"
                 },
                 {
@@ -18835,7 +18835,7 @@
                   "work": "\\(x^2+2^2\\ge2\\times x\\times2\\)"
                 },
                 {
-                  "explain": "Simplify.",
+                  "explain": "Simplify both sides to reach the line shown below.",
                   "work": "\\(x^2+4\\ge4x\\)"
                 },
                 {
@@ -18846,11 +18846,11 @@
                   }
                 },
                 {
-                  "explain": "Cancel on both sides.",
+                  "explain": "Cancel the common factor from both sides of the inequality.",
                   "work": "\\(\\dfrac{1}{4}\\ge\\dfrac{x}{x^2+4}\\)"
                 },
                 {
-                  "explain": "Write it as asked.",
+                  "explain": "Write the inequality in the form the question asks for.",
                   "work": "\\(\\dfrac{x}{x^2+4}\\le\\dfrac{1}{4}\\quad\\blacksquare\\)"
                 }
               ],
@@ -18888,11 +18888,11 @@
                   "work": "\\(\\dfrac{1}{2}\\left[\\ln(x^2+4)\\right]_0^X\\le\\dfrac{X}{4}\\)"
                 },
                 {
-                  "explain": "Substitute the limits.",
+                  "explain": "Substitute the limits of integration into both sides.",
                   "work": "\\(\\dfrac{1}{2}\\ln(X^2+4)-\\dfrac{1}{2}\\ln4\\le\\dfrac{X}{4}\\)"
                 },
                 {
-                  "explain": "Combine the logarithms.",
+                  "explain": "Combine the two logarithms using the subtraction law.",
                   "work": "\\(\\dfrac{1}{2}\\ln\\dfrac{X^2+4}{4}\\le\\dfrac{X}{4}\\)"
                 },
                 {
@@ -26196,11 +26196,11 @@
           "hint": "Check \\(n=3\\), then multiply the assumption by \\(\\dfrac{1}{k+1}\\).",
           "steps": [
             {
-              "explain": "Base case \\(n=3\\).",
+              "explain": "Check the base case \\(n=3\\) by computing both sides.",
               "work": "\\(\\dfrac{1}{3!}=\\dfrac{1}{6}<\\dfrac{1}{4}=\\dfrac{1}{2^2}\\ \\checkmark\\)"
             },
             {
-              "explain": "Assume true for \\(n=k\\ge3\\).",
+              "explain": "Assume the statement is true for \\(n=k\\), where \\(k\\ge3\\).",
               "work": "\\(\\dfrac{1}{k!}<\\dfrac{1}{2^{k-1}}\\)"
             },
             {
@@ -26212,7 +26212,7 @@
               "work": "\\(\\dfrac{1}{2^{k-1}(k+1)}<\\dfrac{1}{2^{k-1}\\times2}\\)"
             },
             {
-              "explain": "Simplify.",
+              "explain": "Simplify the right side to reach the next case.",
               "work": "\\(\\dfrac{1}{(k+1)!}<\\dfrac{1}{2^k}\\)"
             },
             {
@@ -26256,19 +26256,19 @@
                   "work": "\\(\\sin\\left(\\theta+\\dfrac{\\pi}{2}\\right)=\\sin\\theta\\cos\\dfrac{\\pi}{2}+\\cos\\theta\\sin\\dfrac{\\pi}{2}\\)"
                 },
                 {
-                  "explain": "Recall the exact values.",
+                  "explain": "Recall the exact values of sine and cosine at \\(\\dfrac{\\pi}{2}\\).",
                   "work": "\\(\\cos\\dfrac{\\pi}{2}=0,\\quad\\sin\\dfrac{\\pi}{2}=1\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute these exact values into the compound angle expansion.",
                   "work": "\\(=\\sin\\theta\\times0+\\cos\\theta\\times1\\)"
                 },
                 {
-                  "explain": "The first term vanishes.",
+                  "explain": "The first term is multiplied by zero, so it vanishes.",
                   "work": "\\(=\\cos\\theta\\)"
                 },
                 {
-                  "explain": "Therefore the result holds.",
+                  "explain": "Therefore the required identity holds for every value of \\(\\theta\\).",
                   "work": "\\(\\sin\\left(\\theta+\\dfrac{\\pi}{2}\\right)=\\cos\\theta\\quad\\blacksquare\\)"
                 }
               ],
@@ -26298,15 +26298,15 @@
               "hint": "Differentiate the assumed formula once, then use part (i).",
               "steps": [
                 {
-                  "explain": "Base case \\(n=1\\): differentiate once.",
+                  "explain": "Check the base case \\(n=1\\) by differentiating once.",
                   "work": "\\(f'(x)=a\\cos ax\\)"
                 },
                 {
-                  "explain": "Use part (i) with \\(\\theta=ax\\).",
+                  "explain": "Use the identity from part (i) with \\(\\theta=ax\\).",
                   "work": "\\(f'(x)=a\\sin\\left(ax+\\dfrac{\\pi}{2}\\right)\\ \\checkmark\\)"
                 },
                 {
-                  "explain": "Assume true for \\(n=k\\).",
+                  "explain": "Assume the formula is true for the value \\(n=k\\).",
                   "work": "\\(f^{(k)}(x)=a^k\\sin\\left(ax+\\dfrac{k\\pi}{2}\\right)\\)"
                 },
                 {
@@ -26314,7 +26314,7 @@
                   "work": "\\(f^{(k+1)}(x)=a^{k+1}\\cos\\left(ax+\\dfrac{k\\pi}{2}\\right)\\)"
                 },
                 {
-                  "explain": "Use part (i) with \\(\\theta=ax+\\dfrac{k\\pi}{2}\\).",
+                  "explain": "Apply part (i) with \\(\\theta=ax+\\dfrac{k\\pi}{2}\\) to finish the step.",
                   "work": "\\(f^{(k+1)}(x)=a^{k+1}\\sin\\left(ax+\\dfrac{(k+1)\\pi}{2}\\right)\\)"
                 },
                 {

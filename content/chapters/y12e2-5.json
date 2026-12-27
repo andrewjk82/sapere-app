@@ -2339,19 +2339,19 @@
                   "work": "\\(\\dfrac{\\tan x}{7\\sin^2x+5\\cos^2x}=\\dfrac{\\dfrac{\\tan x}{\\cos^2x}}{\\dfrac{7\\sin^2x}{\\cos^2x}+\\dfrac{5\\cos^2x}{\\cos^2x}}\\)"
                 },
                 {
-                  "explain": "The top: \\(\\dfrac{1}{\\cos^2x}=\\sec^2x\\).",
+                  "explain": "Rewrite the top of the fraction, using \\(\\dfrac{1}{\\cos^2x}=\\sec^2x\\).",
                   "work": "\\(\\tan x\\sec^2x\\)"
                 },
                 {
-                  "explain": "The first bottom term.",
+                  "explain": "Simplify the first term of the denominator into tangent form.",
                   "work": "\\(\\dfrac{7\\sin^2x}{\\cos^2x}=7\\tan^2x\\)"
                 },
                 {
-                  "explain": "The second bottom term.",
+                  "explain": "Simplify the second term of the denominator in the same way.",
                   "work": "\\(\\dfrac{5\\cos^2x}{\\cos^2x}=5\\)"
                 },
                 {
-                  "explain": "Put them together.",
+                  "explain": "Put the numerator and denominator back together to finish.",
                   "work": "\\(\\dfrac{\\tan x\\sec^2x}{7\\tan^2x+5}\\quad\\blacksquare\\)"
                 }
               ],
@@ -2385,11 +2385,11 @@
                   "work": "\\(\\int_0^{\\frac{\\pi}{3}}\\dfrac{\\tan x\\sec^2x}{7\\tan^2x+5}\\,dx\\)"
                 },
                 {
-                  "explain": "Change the limits.",
+                  "explain": "Change the limits from values of \\(x\\) to values of \\(s\\).",
                   "work": "\\(x=0\\Rightarrow s=0,\\quad x=\\dfrac{\\pi}{3}\\Rightarrow s=\\sqrt3\\)"
                 },
                 {
-                  "explain": "Rewrite in \\(s\\).",
+                  "explain": "Rewrite the whole integral in terms of \\(s\\).",
                   "work": "\\(\\int_0^{\\sqrt3}\\dfrac{s}{7s^2+5}\\,ds\\)"
                 },
                 {
@@ -2397,11 +2397,11 @@
                   "work": "\\(\\dfrac{1}{14}\\left[\\ln(7s^2+5)\\right]_0^{\\sqrt3}\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute the two limits into the logarithm and subtract.",
                   "work": "\\(\\dfrac{1}{14}(\\ln26-\\ln5)\\)"
                 },
                 {
-                  "explain": "Combine.",
+                  "explain": "Combine the two logarithms into a single logarithm.",
                   "work": "\\(\\dfrac{1}{14}\\ln\\dfrac{26}{5}\\)"
                 },
                 {
