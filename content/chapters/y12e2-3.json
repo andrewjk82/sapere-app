@@ -2679,24 +2679,24 @@
           "hint": "Non-real roots of a polynomial with REAL coefficients come in CONJUGATE PAIRS. Check each non-real root in the list for its conjugate; add any that are missing.",
           "steps": [
             {
-              "explain": "Real coefficients mean complex roots pair up.",
-              "work": "\\(1+2i,\\ 1-2i\\)"
+              "explain": "A polynomial with real coefficients has non-real roots in conjugate pairs \\(a+ib,\\ a-ib\\). A real root needs no partner.",
+              "work": "\\(z=1\\ \\text{is real}\\)"
             },
             {
-              "explain": "The root two i also needs conjugate.",
-              "work": "\\(-2i\\)"
+              "explain": "\\(1+2i\\) and \\(1-2i\\) are already a pair.",
+              "work": "\\(\\overline{1+2i}=1-2i\\ \\checkmark\\)"
             },
             {
-              "explain": "The real root one stands alone.",
-              "work": "\\(1\\)"
+              "explain": "\\(2i=0+2i\\) is not real, so its conjugate must also be a root, and it is not in the list.",
+              "work": "\\(\\overline{2i}=-2i\\)"
             },
             {
-              "explain": "Count all of the required distinct roots.",
-              "work": "\\(1,\\ 1\\pm2i,\\ \\pm2i\\)"
+              "explain": "Count every root that must be there.",
+              "work": "\\(1,\\ 1+2i,\\ 1-2i,\\ 2i,\\ -2i\\ \\Rightarrow\\ 5\\text{ roots}\\)"
             },
             {
-              "explain": "So the minimum number is five.",
-              "work": "\\(5\\)"
+              "explain": "Check that five is enough: this polynomial has real coefficients and exactly these roots.",
+              "work": "\\((z-1)(z^2-2z+5)(z^2+4)\\ \\checkmark\\)"
             },
             {
               "explain": "Why not the others: A (4) leaves \\(2i\\) without its conjugate. C and D would also work (more roots can be added) but the question asks for the MINIMUM.",
@@ -7494,32 +7494,36 @@
           "hint": "Write \\(\\sqrt{3}+i\\) and \\(\\sqrt{3}-i\\) in POLAR form (modulus 2, arguments \\(\\pm\\dfrac{\\pi}{6}\\)). Use de Moivre: \\(\\left(r\\operatorname{cis}\\theta\\right)^{n}=r^{n}\\operatorname{cis}n\\theta\\). The difference becomes \\(2^{n}\\cdot2i\\sin\\dfrac{n\\pi}{6}\\).",
           "steps": [
             {
-              "explain": "Write both numbers in modulus argument form.",
-              "work": "\\(\\sqrt3+i=2\\,\\mathrm{cis}\\dfrac{\\pi}{6},\\ \\sqrt3-i=2\\,\\mathrm{cis}\\left(-\\dfrac{\\pi}{6}\\right)\\)"
+              "explain": "De Moivre's theorem needs modulus-argument form, so convert first. For \\(\\sqrt3+i\\) the point is in the first quadrant.",
+              "work": "\\(|\\sqrt3+i|=\\sqrt{(\\sqrt3)^2+1^2}=\\sqrt{4}=2\\)\n\\(\\arg=\\tan^{-1}\\dfrac{1}{\\sqrt3}=\\dfrac{\\pi}{6}\\)"
             },
             {
-              "explain": "Raise both to the nth power here.",
-              "work": "\\(2^{n}\\mathrm{cis}\\dfrac{n\\pi}{6},\\ 2^{n}\\mathrm{cis}\\left(-\\dfrac{n\\pi}{6}\\right)\\)"
+              "explain": "\\(\\sqrt3-i\\) is the conjugate: same modulus, argument with the opposite sign.",
+              "work": "\\(\\sqrt3+i=2\\,\\mathrm{cis}\\dfrac{\\pi}{6},\\quad\\sqrt3-i=2\\,\\mathrm{cis}\\left(-\\dfrac{\\pi}{6}\\right)\\)"
             },
             {
-              "explain": "Subtract and cancel the cosine parts.",
-              "work": "\\(2^{n+1}i\\sin\\dfrac{n\\pi}{6}=0\\)"
+              "explain": "De Moivre's theorem \\((r\\,\\mathrm{cis}\\,\\theta)^n=r^n\\,\\mathrm{cis}\\,n\\theta\\): raise the modulus to the power \\(n\\) and multiply the argument by \\(n\\).",
+              "work": "\\((\\sqrt3+i)^n=2^n\\,\\mathrm{cis}\\dfrac{n\\pi}{6}\\)\n\\((\\sqrt3-i)^n=2^n\\,\\mathrm{cis}\\left(-\\dfrac{n\\pi}{6}\\right)\\)"
             },
             {
-              "explain": "The sine must therefore equal zero.",
+              "explain": "Subtract. With \\(\\varphi=\\dfrac{n\\pi}{6}\\), use \\(\\cos(-\\varphi)=\\cos\\varphi\\) and \\(\\sin(-\\varphi)=-\\sin\\varphi\\): the cosines cancel and the sines double.",
+              "work": "\\(2^n\\left[(\\cos\\varphi+i\\sin\\varphi)-(\\cos\\varphi-i\\sin\\varphi)\\right]=2^n\\times2i\\sin\\varphi\\)"
+            },
+            {
+              "explain": "The difference must be zero. \\(2^n\\) and \\(2i\\) are not zero, so the sine must be zero.",
               "work": "\\(\\sin\\dfrac{n\\pi}{6}=0\\)"
             },
             {
-              "explain": "Solve for the angle as multiples of pi.",
-              "work": "\\(\\dfrac{n\\pi}{6}=k\\pi\\)"
+              "explain": "Sine is zero exactly at whole-number multiples of \\(\\pi\\). Divide by \\(\\pi\\) and multiply by 6.",
+              "work": "\\(\\dfrac{n\\pi}{6}=k\\pi\\ \\Rightarrow\\ \\dfrac{n}{6}=k\\ \\Rightarrow\\ n=6k\\)"
             },
             {
-              "explain": "Make n the subject of equation.",
-              "work": "\\(n=6k\\)"
+              "explain": "\\(n\\) is a positive integer, so \\(k\\) must be positive.",
+              "work": "\\(n=6k,\\quad k=1,2,3,\\dots\\)"
             },
             {
-              "explain": "Since n positive, take k positive.",
-              "work": "\\(k=1,2,3,\\ldots\\)"
+              "explain": "Check with \\(n=6\\).",
+              "work": "\\(2^6\\,\\mathrm{cis}\\,\\pi-2^6\\,\\mathrm{cis}(-\\pi)=-64-(-64)=0\\ \\checkmark\\)"
             },
             {
               "explain": "Why not the others: B (\\(3k\\)) fails at \\(n=3\\): \\(\\sin\\dfrac{\\pi}{2}=1\\ne0\\). C (\\(12k\\)) misses \\(n=6\\). D (\\(2k\\)) fails at \\(n=2\\): \\(\\sin\\dfrac{\\pi}{3}\\ne0\\).",
@@ -19023,27 +19027,27 @@
           "hint": "Solve \\(z^{5}=1\\) with polar form: \\(1=\\operatorname{cis}(2k\\pi)\\), so the roots are spaced \\(\\dfrac{360^{\\circ}}{5}\\) apart on the unit circle.",
           "steps": [
             {
-              "explain": "Solutions are the fifth roots of unity.",
-              "work": "\\(z=\\mathrm{cis}\\dfrac{2k\\pi}{5},\\ k=0,\\ldots,4\\)",
+              "explain": "\\(\\omega\\) satisfies \\(z^5=1\\). Write 1 in modulus-argument form, adding whole turns \\(2k\\pi\\) so that no solution is missed.",
+              "work": "\\(z^5=1=\\mathrm{cis}(2k\\pi)\\)"
+            },
+            {
+              "explain": "Use De Moivre's theorem backwards: a fifth root divides the argument by 5. Five values of \\(k\\) give the five roots.",
+              "work": "\\(z=\\mathrm{cis}\\dfrac{2k\\pi}{5},\\quad k=0,1,2,3,4\\)"
+            },
+            {
+              "explain": "Change to degrees: \\(\\dfrac{2\\pi}{5}=72^\\circ\\). The roots are the corners of a regular pentagon.",
+              "work": "\\(\\arg z=0^\\circ,\\ 72^\\circ,\\ 144^\\circ,\\ 216^\\circ,\\ 288^\\circ\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 250\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><circle cx=\"165\" cy=\"125\" r=\"84\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><line x1=\"59.0\" y1=\"125.0\" x2=\"270.8\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"275.0,125.0 268.6,127.7 268.6,122.3\" fill=\"#1e293b\"/><line x1=\"165.0\" y1=\"227.0\" x2=\"165.0\" y2=\"25.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"165.0,21.0 167.7,27.4 162.3,27.4\" fill=\"#1e293b\"/><text x=\"275.0\" y=\"140.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"171.0\" y=\"23.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"165.0\" y1=\"125.0\" x2=\"249.0\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"249.0\" cy=\"125.0\" r=\"4.4\" fill=\"#1e293b\"/><text x=\"259.0\" y=\"117.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"165.0\" y1=\"125.0\" x2=\"191.0\" y2=\"45.1\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"191.0\" cy=\"45.1\" r=\"4.4\" fill=\"#2563eb\"/><text x=\"201.0\" y=\"37.1\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω</text><line x1=\"165.0\" y1=\"125.0\" x2=\"97.0\" y2=\"75.6\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"97.0\" cy=\"75.6\" r=\"4.4\" fill=\"#94a3b8\"/><text x=\"87.0\" y=\"67.6\" font-size=\"12.5\" fill=\"#94a3b8\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω²</text><line x1=\"165.0\" y1=\"125.0\" x2=\"97.0\" y2=\"174.4\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"97.0\" cy=\"174.4\" r=\"4.4\" fill=\"#94a3b8\"/><text x=\"87.0\" y=\"188.4\" font-size=\"12.5\" fill=\"#94a3b8\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω³</text><line x1=\"165.0\" y1=\"125.0\" x2=\"191.0\" y2=\"204.9\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"191.0\" cy=\"204.9\" r=\"4.4\" fill=\"#94a3b8\"/><text x=\"201.0\" y=\"218.9\" font-size=\"12.5\" fill=\"#94a3b8\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω⁴</text><path d=\"M189.0,125.0 A24,24 0 0 0 172.4,102.2\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.4\"/><text x=\"199.0\" y=\"113.0\" font-size=\"11\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">72°</text><text x=\"61.0\" y=\"141.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text></svg>"
               }
             },
             {
-              "explain": "List the arguments of these five roots.",
-              "work": "\\(0^{\\circ},72^{\\circ},144^{\\circ},216^{\\circ},288^{\\circ}\\)"
+              "explain": "\\(P\\) is in the first quadrant, so \\(0^\\circ<\\theta<90^\\circ\\). The root at \\(0^\\circ\\) is on the axis, and \\(144^\\circ\\) is in the second quadrant.",
+              "work": "\\(\\theta=72^\\circ\\quad\\blacksquare\\)"
             },
             {
-              "explain": "Only the first quadrant root qualifies here.",
-              "work": "\\(0<\\theta<90^{\\circ}\\)"
-            },
-            {
-              "explain": "The argument zero lies on the axis.",
-              "work": "\\(0^{\\circ}\\ \\text{excluded}\\)"
-            },
-            {
-              "explain": "So the angle must be this.",
-              "work": "\\(\\theta=72^{\\circ}\\quad\\blacksquare\\)"
+              "explain": "Check by putting the root back into the equation.",
+              "work": "\\((\\mathrm{cis}72^\\circ)^5=\\mathrm{cis}360^\\circ=1\\ \\checkmark\\)"
             }
           ],
           "keyPoints": [
@@ -19073,27 +19077,31 @@
           "hint": "Factorise \\(z^{5}-1\\) as a DIFFERENCE OF POWERS: \\(z^{5}-1=(z-1)\\left(z^{4}+z^{3}+z^{2}+z+1\\right)\\). \\(\\omega\\) makes the product 0, but \\(\\omega\\ne1\\).",
           "steps": [
             {
-              "explain": "Omega is a root of fifth unity.",
-              "work": "\\(\\omega^{5}-1=0\\)",
-              "figure": {
-                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 250\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><circle cx=\"165\" cy=\"125\" r=\"84\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><line x1=\"59.0\" y1=\"125.0\" x2=\"270.8\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"275.0,125.0 268.6,127.7 268.6,122.3\" fill=\"#1e293b\"/><line x1=\"165.0\" y1=\"227.0\" x2=\"165.0\" y2=\"25.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"165.0,21.0 167.7,27.4 162.3,27.4\" fill=\"#1e293b\"/><text x=\"275.0\" y=\"140.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"171.0\" y=\"23.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"165.0\" y1=\"125.0\" x2=\"249.0\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"249.0\" cy=\"125.0\" r=\"4.4\" fill=\"#1e293b\"/><text x=\"259.0\" y=\"117.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"165.0\" y1=\"125.0\" x2=\"191.0\" y2=\"45.1\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"191.0\" cy=\"45.1\" r=\"4.4\" fill=\"#2563eb\"/><text x=\"201.0\" y=\"37.1\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω</text><line x1=\"165.0\" y1=\"125.0\" x2=\"97.0\" y2=\"75.6\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"97.0\" cy=\"75.6\" r=\"4.4\" fill=\"#94a3b8\"/><text x=\"87.0\" y=\"67.6\" font-size=\"12.5\" fill=\"#94a3b8\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω²</text><line x1=\"165.0\" y1=\"125.0\" x2=\"97.0\" y2=\"174.4\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"97.0\" cy=\"174.4\" r=\"4.4\" fill=\"#94a3b8\"/><text x=\"87.0\" y=\"188.4\" font-size=\"12.5\" fill=\"#94a3b8\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω³</text><line x1=\"165.0\" y1=\"125.0\" x2=\"191.0\" y2=\"204.9\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"191.0\" cy=\"204.9\" r=\"4.4\" fill=\"#94a3b8\"/><text x=\"201.0\" y=\"218.9\" font-size=\"12.5\" fill=\"#94a3b8\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω⁴</text><path d=\"M189.0,125.0 A24,24 0 0 0 172.4,102.2\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.4\"/><text x=\"199.0\" y=\"113.0\" font-size=\"11\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">72°</text><text x=\"61.0\" y=\"141.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text></svg>"
-              }
+              "explain": "\\(z=\\omega\\) is a root of \\(z^5-1=0\\), so substituting it gives zero.",
+              "work": "\\(\\omega^5-1=0\\)"
             },
             {
-              "explain": "Factorise the left hand side here.",
-              "work": "\\((\\omega-1)(\\omega^{4}+\\omega^{3}+\\omega^{2}+\\omega+1)=0\\)"
+              "explain": "Factorise using \\(z^5-1=(z-1)(z^4+z^3+z^2+z+1)\\). Expanding the right side, all the middle terms cancel.",
+              "work": "\\((\\omega-1)(\\omega^4+\\omega^3+\\omega^2+\\omega+1)=0\\)"
             },
             {
-              "explain": "Omega is not equal to one.",
+              "explain": "A product is zero only when one factor is zero.",
+              "work": "\\(\\omega-1=0\\quad\\text{or}\\quad\\omega^4+\\omega^3+\\omega^2+\\omega+1=0\\)"
+            },
+            {
+              "explain": "\\(P\\) is in the first quadrant, so \\(\\omega=\\mathrm{cis}72^\\circ\\), which is not 1. The first factor is not zero.",
               "work": "\\(\\omega-1\\ne0\\)"
             },
             {
-              "explain": "So the second factor must be zero.",
-              "work": "\\(\\omega^{4}+\\omega^{3}+\\omega^{2}+\\omega+1=0\\)"
+              "explain": "So the second factor is zero.",
+              "work": "\\(1+\\omega+\\omega^2+\\omega^3+\\omega^4=0\\quad\\blacksquare\\)"
             },
             {
-              "explain": "This proves the required identity stated.",
-              "work": "\\(\\blacksquare\\)"
+              "explain": "Picture check: the five roots are spread evenly around the origin, so as vectors they balance and add to zero.",
+              "work": "\\(\\text{vector sum}=0\\ \\checkmark\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 250\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><circle cx=\"165\" cy=\"125\" r=\"84\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><line x1=\"59.0\" y1=\"125.0\" x2=\"270.8\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"275.0,125.0 268.6,127.7 268.6,122.3\" fill=\"#1e293b\"/><line x1=\"165.0\" y1=\"227.0\" x2=\"165.0\" y2=\"25.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"165.0,21.0 167.7,27.4 162.3,27.4\" fill=\"#1e293b\"/><text x=\"275.0\" y=\"140.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"171.0\" y=\"23.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"165.0\" y1=\"125.0\" x2=\"249.0\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"249.0\" cy=\"125.0\" r=\"4.4\" fill=\"#1e293b\"/><text x=\"259.0\" y=\"117.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"165.0\" y1=\"125.0\" x2=\"191.0\" y2=\"45.1\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"191.0\" cy=\"45.1\" r=\"4.4\" fill=\"#2563eb\"/><text x=\"201.0\" y=\"37.1\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω</text><line x1=\"165.0\" y1=\"125.0\" x2=\"97.0\" y2=\"75.6\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"97.0\" cy=\"75.6\" r=\"4.4\" fill=\"#94a3b8\"/><text x=\"87.0\" y=\"67.6\" font-size=\"12.5\" fill=\"#94a3b8\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω²</text><line x1=\"165.0\" y1=\"125.0\" x2=\"97.0\" y2=\"174.4\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"97.0\" cy=\"174.4\" r=\"4.4\" fill=\"#94a3b8\"/><text x=\"87.0\" y=\"188.4\" font-size=\"12.5\" fill=\"#94a3b8\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω³</text><line x1=\"165.0\" y1=\"125.0\" x2=\"191.0\" y2=\"204.9\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"191.0\" cy=\"204.9\" r=\"4.4\" fill=\"#94a3b8\"/><text x=\"201.0\" y=\"218.9\" font-size=\"12.5\" fill=\"#94a3b8\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω⁴</text><path d=\"M189.0,125.0 A24,24 0 0 0 172.4,102.2\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.4\"/><text x=\"199.0\" y=\"113.0\" font-size=\"11\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">72°</text><text x=\"61.0\" y=\"141.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text></svg>"
+              }
             }
           ],
           "keyPoints": [
@@ -19123,31 +19131,27 @@
           "hint": "Use part (ii) for the SUM. For the PRODUCT, expand and reduce powers with \\(\\omega^{5}=1\\) (so \\(\\omega^{6}=\\omega\\), \\(\\omega^{7}=\\omega^{2}\\)).",
           "steps": [
             {
-              "explain": "Add the two expressions a and b.",
-              "work": "\\(a+b=\\omega+\\omega^{2}+\\omega^{3}+\\omega^{4}\\)",
+              "explain": "Add \\(a\\) and \\(b\\). In the diagram \\(a\\) pairs the blue roots and \\(b\\) the red roots.",
+              "work": "\\(a+b=(\\omega+\\omega^4)+(\\omega^2+\\omega^3)=\\omega+\\omega^2+\\omega^3+\\omega^4\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 250\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><circle cx=\"165\" cy=\"125\" r=\"84\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><line x1=\"59.0\" y1=\"125.0\" x2=\"270.8\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"275.0,125.0 268.6,127.7 268.6,122.3\" fill=\"#1e293b\"/><line x1=\"165.0\" y1=\"227.0\" x2=\"165.0\" y2=\"25.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"165.0,21.0 167.7,27.4 162.3,27.4\" fill=\"#1e293b\"/><text x=\"275.0\" y=\"140.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"171.0\" y=\"23.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"165.0\" y1=\"125.0\" x2=\"249.0\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"249.0\" cy=\"125.0\" r=\"4.4\" fill=\"#1e293b\"/><text x=\"259.0\" y=\"117.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"165.0\" y1=\"125.0\" x2=\"191.0\" y2=\"45.1\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"191.0\" cy=\"45.1\" r=\"4.4\" fill=\"#2563eb\"/><text x=\"201.0\" y=\"37.1\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω</text><line x1=\"165.0\" y1=\"125.0\" x2=\"97.0\" y2=\"75.6\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"97.0\" cy=\"75.6\" r=\"4.4\" fill=\"#dc2626\"/><text x=\"87.0\" y=\"67.6\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω²</text><line x1=\"165.0\" y1=\"125.0\" x2=\"97.0\" y2=\"174.4\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"97.0\" cy=\"174.4\" r=\"4.4\" fill=\"#dc2626\"/><text x=\"87.0\" y=\"188.4\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω³</text><line x1=\"165.0\" y1=\"125.0\" x2=\"191.0\" y2=\"204.9\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"191.0\" cy=\"204.9\" r=\"4.4\" fill=\"#2563eb\"/><text x=\"201.0\" y=\"218.9\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω⁴</text><path d=\"M189.0,125.0 A24,24 0 0 0 172.4,102.2\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.4\"/><text x=\"199.0\" y=\"113.0\" font-size=\"11\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">72°</text><text x=\"61.0\" y=\"141.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text></svg>"
               }
             },
             {
-              "explain": "Use the identity from previous part.",
-              "work": "\\(a+b=-1\\)"
+              "explain": "From part (ii), \\(1+\\omega+\\omega^2+\\omega^3+\\omega^4=0\\). Subtract 1 from both sides.",
+              "work": "\\(\\omega+\\omega^2+\\omega^3+\\omega^4=-1\\ \\Rightarrow\\ a+b=-1\\)"
             },
             {
-              "explain": "Multiply a by b and expand.",
-              "work": "\\(ab=\\omega^{3}+\\omega^{4}+\\omega^{6}+\\omega^{7}\\)"
+              "explain": "Now multiply, taking each term of the first bracket times each term of the second and adding the indices.",
+              "work": "\\(ab=(\\omega+\\omega^4)(\\omega^2+\\omega^3)=\\omega^3+\\omega^4+\\omega^6+\\omega^7\\)"
             },
             {
-              "explain": "Reduce powers using omega fifth is one.",
-              "work": "\\(\\omega^{6}=\\omega,\\ \\omega^{7}=\\omega^{2}\\)"
+              "explain": "Since \\(\\omega^5=1\\), higher powers can be reduced.",
+              "work": "\\(\\omega^6=\\omega^5\\times\\omega=\\omega,\\quad\\omega^7=\\omega^5\\times\\omega^2=\\omega^2\\)"
             },
             {
-              "explain": "So the product equals the same sum.",
-              "work": "\\(ab=\\omega+\\omega^{2}+\\omega^{3}+\\omega^{4}=-1\\)"
-            },
-            {
-              "explain": "This proves both of the results.",
-              "work": "\\(\\blacksquare\\)"
+              "explain": "Substitute these, and use the sum from above.",
+              "work": "\\(ab=\\omega^3+\\omega^4+\\omega+\\omega^2=-1\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -19177,24 +19181,24 @@
           "hint": "Use the identity \\((a-b)^{2}=(a+b)^{2}-4ab\\) and substitute the two results from part (iii).",
           "steps": [
             {
-              "explain": "Relate the difference squared to sum.",
-              "work": "\\((a-b)^{2}=(a+b)^{2}-4ab\\)"
+              "explain": "We know \\(a+b\\) and \\(ab\\), so rewrite \\((a-b)^2\\) using them. Expand it first.",
+              "work": "\\((a-b)^2=a^2-2ab+b^2\\)"
             },
             {
-              "explain": "Substitute the sum which equals negative.",
-              "work": "\\((-1)^{2}-4ab\\)"
+              "explain": "Add and subtract \\(2ab\\): \\(-2ab\\) is the same as \\(+2ab-4ab\\).",
+              "work": "\\(=(a^2+2ab+b^2)-4ab\\)"
             },
             {
-              "explain": "Substitute the product of a and b.",
-              "work": "\\(1-4(-1)\\)"
+              "explain": "The bracket is a perfect square.",
+              "work": "\\(=(a+b)^2-4ab\\)"
             },
             {
-              "explain": "Simplify the arithmetic on the right.",
-              "work": "\\(1+4=5\\)"
+              "explain": "Substitute \\(a+b=-1\\) and \\(ab=-1\\).",
+              "work": "\\(=(-1)^2-4(-1)\\)"
             },
             {
-              "explain": "This proves the required identity stated.",
-              "work": "\\(\\blacksquare\\)"
+              "explain": "Evaluate: the square is 1, and minus four times minus one is plus 4.",
+              "work": "\\(=1+4=5\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -19230,35 +19234,31 @@
           "hint": "Express \\(a\\) with a COSINE: \\(\\omega+\\omega^{4}=\\omega+\\bar{\\omega}=2\\cos72^{\\circ}\\) (since \\(\\omega^{4}=\\omega^{-1}=\\bar{\\omega}\\)). Then solve the simultaneous equations \\(a+b=-1\\), \\(a-b=\\sqrt{5}\\).",
           "steps": [
             {
-              "explain": "The sum omega plus omega fourth is real.",
-              "work": "\\(a=2\\cos72^{\\circ}\\)",
+              "explain": "Since \\(\\omega^5=1\\), \\(\\omega^4=\\dfrac{1}{\\omega}\\). On the unit circle \\(\\dfrac{1}{\\omega}=\\bar\\omega\\), so \\(\\omega^4\\) is the mirror image of \\(\\omega\\) in the real axis (blue pair).",
+              "work": "\\(a=\\omega+\\omega^4=\\omega+\\bar\\omega\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 250\" width=\"100%\" style=\"max-width:330px;height:auto\" font-family=\"system-ui,sans-serif\"><circle cx=\"165\" cy=\"125\" r=\"84\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.3\"/><line x1=\"59.0\" y1=\"125.0\" x2=\"270.8\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"275.0,125.0 268.6,127.7 268.6,122.3\" fill=\"#1e293b\"/><line x1=\"165.0\" y1=\"227.0\" x2=\"165.0\" y2=\"25.2\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"165.0,21.0 167.7,27.4 162.3,27.4\" fill=\"#1e293b\"/><text x=\"275.0\" y=\"140.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"171.0\" y=\"23.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><line x1=\"165.0\" y1=\"125.0\" x2=\"249.0\" y2=\"125.0\" stroke=\"#1e293b\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"249.0\" cy=\"125.0\" r=\"4.4\" fill=\"#1e293b\"/><text x=\"259.0\" y=\"117.0\" font-size=\"12.5\" fill=\"#1e293b\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"165.0\" y1=\"125.0\" x2=\"191.0\" y2=\"45.1\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"191.0\" cy=\"45.1\" r=\"4.4\" fill=\"#2563eb\"/><text x=\"201.0\" y=\"37.1\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω</text><line x1=\"165.0\" y1=\"125.0\" x2=\"97.0\" y2=\"75.6\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"97.0\" cy=\"75.6\" r=\"4.4\" fill=\"#dc2626\"/><text x=\"87.0\" y=\"67.6\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω²</text><line x1=\"165.0\" y1=\"125.0\" x2=\"97.0\" y2=\"174.4\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"97.0\" cy=\"174.4\" r=\"4.4\" fill=\"#dc2626\"/><text x=\"87.0\" y=\"188.4\" font-size=\"12.5\" fill=\"#dc2626\" font-weight=\"800\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω³</text><line x1=\"165.0\" y1=\"125.0\" x2=\"191.0\" y2=\"204.9\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"191.0\" cy=\"204.9\" r=\"4.4\" fill=\"#2563eb\"/><text x=\"201.0\" y=\"218.9\" font-size=\"12.5\" fill=\"#2563eb\" font-weight=\"800\" text-anchor=\"start\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ω⁴</text><path d=\"M189.0,125.0 A24,24 0 0 0 172.4,102.2\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"2.4\"/><text x=\"199.0\" y=\"113.0\" font-size=\"11\" fill=\"#d97706\" font-weight=\"800\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">72°</text><text x=\"61.0\" y=\"141.0\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"600\" text-anchor=\"end\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text></svg>"
               }
             },
             {
-              "explain": "Use the positive difference of roots.",
+              "explain": "A number plus its conjugate is twice its real part, and \\(\\omega=\\cos72^\\circ+i\\sin72^\\circ\\).",
+              "work": "\\(a=(\\cos72^\\circ+i\\sin72^\\circ)+(\\cos72^\\circ-i\\sin72^\\circ)=2\\cos72^\\circ\\)"
+            },
+            {
+              "explain": "So finding \\(a\\) gives \\(\\cos72^\\circ\\). We are told \\((a-b)^2=5\\) and \\(a-b>0\\), so take the positive square root.",
               "work": "\\(a-b=\\sqrt5\\)"
             },
             {
-              "explain": "Combine with the sum of a b.",
-              "work": "\\(a+b=-1\\)"
+              "explain": "We are also told \\(a+b=-1\\). Add the two equations so that \\(b\\) cancels.",
+              "work": "\\((a+b)+(a-b)=-1+\\sqrt5\\ \\Rightarrow\\ 2a=\\sqrt5-1\\)\n\\(a=\\dfrac{\\sqrt5-1}{2}\\)"
             },
             {
-              "explain": "Add the two equations to find a.",
-              "work": "\\(2a=\\sqrt5-1\\)"
+              "explain": "Replace \\(a\\) with \\(2\\cos72^\\circ\\), then divide both sides by 2.",
+              "work": "\\(2\\cos72^\\circ=\\dfrac{\\sqrt5-1}{2}\\ \\Rightarrow\\ \\cos72^\\circ=\\dfrac{\\sqrt5-1}{4}\\)"
             },
             {
-              "explain": "Solve for the value of a.",
-              "work": "\\(a=\\dfrac{\\sqrt5-1}{2}\\)"
-            },
-            {
-              "explain": "Set this equal to twice cosine.",
-              "work": "\\(2\\cos72^{\\circ}=\\dfrac{\\sqrt5-1}{2}\\)"
-            },
-            {
-              "explain": "Divide by two to find cosine.",
-              "work": "\\(\\cos72^{\\circ}=\\dfrac{\\sqrt5-1}{4}\\)"
+              "explain": "Check with decimals. The value is positive, as it must be in the first quadrant.",
+              "work": "\\(\\dfrac{2.236-1}{4}=0.309,\\quad\\cos72^\\circ=0.309\\ \\checkmark\\)"
             },
             {
               "explain": "Why not the others: B is \\(\\cos36^{\\circ}\\). C is the value of \\(a\\) (forgot to divide by 2 for \\(\\cos\\)). D has the wrong sign (that is \\(\\cos108^{\\circ}\\)).",

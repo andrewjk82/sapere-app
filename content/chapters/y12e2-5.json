@@ -1920,32 +1920,32 @@
           "hint": "\\(t\\)-formulae: \\(\\cos x=\\dfrac{1-t^{2}}{1+t^{2}}\\), \\(\\sin x=\\dfrac{2t}{1+t^{2}}\\), \\(dx=\\dfrac{2\\,dt}{1+t^{2}}\\). Substitute, put the denominator over a common fraction, and expect a lot to cancel.",
           "steps": [
             {
-              "explain": "Write cosine and sine in terms t.",
-              "work": "\\(\\cos x=\\dfrac{1-t^{2}}{1+t^{2}},\\ \\sin x=\\dfrac{2t}{1+t^{2}}\\)"
+              "explain": "For \\(t=\\tan\\dfrac{x}{2}\\) use the t-formulae, and \\(dx=\\dfrac{2\\,dt}{1+t^2}\\).",
+              "work": "\\(\\cos x=\\dfrac{1-t^2}{1+t^2},\\quad\\sin x=\\dfrac{2t}{1+t^2},\\quad dx=\\dfrac{2\\,dt}{1+t^2}\\)"
             },
             {
-              "explain": "Write dx in terms of dt.",
-              "work": "\\(dx=\\dfrac{2\\,dt}{1+t^{2}}\\)"
+              "explain": "Put the denominator over the single denominator \\(1+t^2\\). The \\(t^2\\) terms cancel.",
+              "work": "\\(1+\\cos x-\\sin x=\\dfrac{(1+t^2)+(1-t^2)-2t}{1+t^2}=\\dfrac{2-2t}{1+t^2}\\)"
             },
             {
-              "explain": "Simplify the denominator of integrand.",
-              "work": "\\(1+\\cos x-\\sin x=\\dfrac{2-2t}{1+t^{2}}\\)"
+              "explain": "Substitute. Dividing by a fraction means multiplying by its reciprocal.",
+              "work": "\\(\\int\\dfrac{dx}{1+\\cos x-\\sin x}=\\int\\dfrac{1+t^2}{2-2t}\\times\\dfrac{2}{1+t^2}\\,dt\\)"
             },
             {
-              "explain": "Invert and multiply by the differential.",
-              "work": "\\(\\dfrac{1+t^{2}}{2-2t}\\times\\dfrac{2}{1+t^{2}}\\)"
+              "explain": "Cancel \\(1+t^2\\) and the factor 2.",
+              "work": "\\(=\\int\\dfrac{dt}{1-t}\\)"
             },
             {
-              "explain": "Simplify to a basic rational function.",
-              "work": "\\(\\int\\dfrac{dt}{1-t}\\)"
+              "explain": "Integrate. The derivative of \\(1-t\\) is \\(-1\\), which gives the minus sign.",
+              "work": "\\(=-\\ln|1-t|+c\\)"
             },
             {
-              "explain": "Integrate to get a logarithm form.",
-              "work": "\\(-\\ln|1-t|+c\\)"
+              "explain": "Return to \\(x\\).",
+              "work": "\\(=-\\ln\\left|1-\\tan\\dfrac{x}{2}\\right|+c\\)"
             },
             {
-              "explain": "Return to x to finish integral.",
-              "work": "\\(-\\ln\\left|1-\\tan\\dfrac{x}{2}\\right|+c\\)"
+              "explain": "Check by differentiating, with \\(\\dfrac{dt}{dx}=\\dfrac{1+t^2}{2}\\).",
+              "work": "\\(\\dfrac{d}{dx}\\left[-\\ln(1-t)\\right]=\\dfrac{1}{1-t}\\times\\dfrac{1+t^2}{2}=\\dfrac{1+t^2}{2-2t}=\\dfrac{1}{1+\\cos x-\\sin x}\\ \\checkmark\\)"
             },
             {
               "explain": "Why not the others: B misses the minus sign. C has \\(1+t\\) (sign error in the denominator). D has a stray \\(\\dfrac{1}{2}\\) (the 2's cancelled).",
