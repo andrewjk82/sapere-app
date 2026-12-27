@@ -6814,28 +6814,28 @@
           "hint": "Assume x² − 4y = 2 and show x must be even; then reach a non-integer.",
           "steps": [
             {
-              "explain": "Assume the opposite, that integers satisfy the equation exactly.",
-              "work": "\\(x^{2}-4y=2,\\quad x,y\\in\\mathbb{Z}\\)"
+              "explain": "Use contradiction: assume integers exist that satisfy the equation.",
+              "work": "\\(x^2-4y=2,\\quad x,y\\in Z\\)"
             },
             {
-              "explain": "Rearrange to show that the square is an even number.",
-              "work": "\\(x^{2}=4y+2=2(2y+1)\\)"
+              "explain": "Rearrange to make \\(x^2\\) the subject and take out the factor 2.",
+              "work": "\\(x^2=4y+2=2(2y+1)\\)"
             },
             {
-              "explain": "A square is even only when the number itself is even.",
-              "work": "\\(x=2c,\\quad c\\in\\mathbb{Z}\\)"
+              "explain": "So \\(x^2\\) is even, and an odd number has an odd square, so \\(x\\) is even.",
+              "work": "\\(x=2c,\\quad c\\in Z\\)"
             },
             {
-              "explain": "Substitute this into the equation and simplify the left side.",
-              "work": "\\(4c^{2}-4y=2\\)"
+              "explain": "Substitute this into the equation.",
+              "work": "\\(4c^2-4y=2\\)"
             },
             {
-              "explain": "Divide by four, which leaves an integer equal to a half.",
-              "work": "\\(c^{2}-y=\\dfrac12\\)"
+              "explain": "Divide both sides by 4.",
+              "work": "\\(c^2-y=\\dfrac{1}{2}\\)"
             },
             {
-              "explain": "This is impossible, so the assumption must be false.",
-              "work": "\\(x^{2}-4y\\ne2\\quad\\blacksquare\\)"
+              "explain": "The left side is an integer but the right side is not, which is a contradiction.",
+              "work": "\\(\\therefore x^2-4y\\ne2\\quad\\blacksquare\\)"
             }
           ],
           "xp": 1,
@@ -9570,27 +9570,27 @@
           "hint": "Write the rule as P ⇒ Q and think about which statement is logically equivalent to it.",
           "steps": [
             {
-              "explain": "Name the two statements contained in the rule about the cards.",
-              "work": "\\(P:\\ \\text{tree},\\qquad Q:\\ \\text{yellow}\\)",
+              "explain": "Write the rule as an implication between two statements.",
+              "work": "\\(P:\\ \\text{tree},\\quad Q:\\ \\text{yellow on the back}\\)"
+            },
+            {
+              "explain": "An implication is equivalent to its contrapositive, so test that too.",
+              "work": "\\(P\\Rightarrow Q\\ \\equiv\\ \\neg Q\\Rightarrow\\neg P\\)"
+            },
+            {
+              "explain": "A card that is not yellow must not show a tree, so the blue card must be turned over.",
+              "work": "\\(\\text{check the blue card}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 140\" width=\"420\" height=\"140\"><rect width=\"420\" height=\"140\" rx=\"8\" fill=\"white\"/><rect x=\"20\" y=\"14\" width=\"80\" height=\"90\" rx=\"4\" fill=\"white\" stroke=\"#475569\" stroke-width=\"1.6\"/><rect x=\"120\" y=\"14\" width=\"80\" height=\"90\" rx=\"4\" fill=\"white\" stroke=\"#475569\" stroke-width=\"1.6\"/><rect x=\"220\" y=\"14\" width=\"80\" height=\"90\" rx=\"4\" fill=\"#38bdf8\" stroke=\"#dc2626\" stroke-width=\"3\"/><rect x=\"320\" y=\"14\" width=\"80\" height=\"90\" rx=\"4\" fill=\"#fde047\" stroke=\"#475569\" stroke-width=\"1.6\"/><rect x=\"56\" y=\"62\" width=\"8\" height=\"30\" fill=\"#92400e\"/><circle cx=\"60\" cy=\"50\" r=\"20\" fill=\"#16a34a\"/><circle cx=\"48\" cy=\"58\" r=\"13\" fill=\"#16a34a\"/><circle cx=\"72\" cy=\"58\" r=\"13\" fill=\"#16a34a\"/><circle cx=\"60\" cy=\"36\" r=\"13\" fill=\"#16a34a\"/><ellipse cx=\"160\" cy=\"66\" rx=\"26\" ry=\"16\" fill=\"#f97316\"/><circle cx=\"160\" cy=\"42\" r=\"14\" fill=\"#f97316\"/><circle cx=\"150\" cy=\"30\" r=\"5\" fill=\"#f97316\"/><circle cx=\"170\" cy=\"30\" r=\"5\" fill=\"#f97316\"/><line x1=\"146\" y1=\"54\" x2=\"143\" y2=\"78\" stroke=\"#1e293b\" stroke-width=\"3\"/><line x1=\"156\" y1=\"54\" x2=\"153\" y2=\"78\" stroke=\"#1e293b\" stroke-width=\"3\"/><line x1=\"166\" y1=\"54\" x2=\"163\" y2=\"78\" stroke=\"#1e293b\" stroke-width=\"3\"/><line x1=\"176\" y1=\"54\" x2=\"173\" y2=\"78\" stroke=\"#1e293b\" stroke-width=\"3\"/><circle cx=\"155\" cy=\"40\" r=\"2\" fill=\"#1e293b\"/><circle cx=\"165\" cy=\"40\" r=\"2\" fill=\"#1e293b\"/><text x=\"60.0\" y=\"124.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"middle\">tree</text><text x=\"160.0\" y=\"124.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"middle\">tiger</text><text x=\"260.0\" y=\"124.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" text-anchor=\"middle\">blue</text><text x=\"360.0\" y=\"124.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"middle\">yellow</text></svg>"
               }
             },
             {
-              "explain": "The rule says that whenever P is true, Q must be true.",
-              "work": "\\(P\\Rightarrow Q\\)"
+              "explain": "The yellow card would only test the converse, and the tiger card says nothing about trees.",
+              "work": "\\(Q\\Rightarrow P\\ \\text{is not the rule}\\)"
             },
             {
-              "explain": "The contrapositive is logically equivalent to the original statement.",
-              "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
-            },
-            {
-              "explain": "So a card that is not yellow must not show a tree.",
-              "work": "\\(\\neg Q:\\ \\text{check for no tree}\\)"
-            },
-            {
-              "explain": "The argument used is therefore proof by contrapositive.",
-              "work": "\\(\\text{contrapositive}\\)"
+              "explain": "The reasoning used is the contrapositive, which matches option D.",
+              "work": "\\(\\text{D}\\)"
             }
           ],
           "xp": 1,
@@ -14475,32 +14475,32 @@
           "hint": "Replace 1 − a by b + c, etc., expand, then use x² + y² ≥ 2xy three times.",
           "steps": [
             {
-              "explain": "Use the condition to rewrite each factor as a sum of two numbers.",
+              "explain": "Use \\(a+b+c=1\\) to rewrite each bracket, with \\(a,b,c\\) positive.",
               "work": "\\(1-a=b+c,\\quad1-b=a+c,\\quad1-c=a+b\\)"
             },
             {
-              "explain": "The left side is then a product of three pairwise sums.",
+              "explain": "Replace the brackets on the left side.",
               "work": "\\(\\text{LHS}=(b+c)(a+c)(a+b)\\)"
             },
             {
-              "explain": "Expand the first two brackets using the distributive law.",
-              "work": "\\((b+c)(a+c)=ab+bc+ac+c^{2}\\)"
+              "explain": "Expand the first two brackets.",
+              "work": "\\((b+c)(a+c)=ab+bc+ac+c^2\\)"
             },
             {
-              "explain": "Multiply by the third bracket and collect the terms.",
-              "work": "\\(\\text{LHS}=a^{2}b+a^{2}c+ab^{2}+b^{2}c+ac^{2}+bc^{2}+2abc\\)"
+              "explain": "Multiply by the third bracket.",
+              "work": "\\(a^2b+ab^2+b^2c+a^2c+ac^2+bc^2+2abc\\)"
             },
             {
-              "explain": "Group the terms by the single letter in front of squares.",
-              "work": "\\(=b(a^{2}+c^{2})+c(a^{2}+b^{2})+a(b^{2}+c^{2})+2abc\\)"
+              "explain": "Group the terms so that sums of two squares appear.",
+              "work": "\\(b(a^2+c^2)+c(a^2+b^2)+a(b^2+c^2)+2abc\\)"
             },
             {
-              "explain": "Apply the given inequality to each bracket of squares.",
-              "work": "\\(\\ge2abc+2abc+2abc+2abc\\)"
+              "explain": "Apply \\(x^2+y^2\\ge2xy\\) to each bracket; the multipliers are positive.",
+              "work": "\\(\\ge b(2ac)+c(2ab)+a(2bc)+2abc\\)"
             },
             {
-              "explain": "Add the four equal terms to finish the proof.",
-              "work": "\\(\\text{LHS}\\ge8abc\\quad\\blacksquare\\)"
+              "explain": "Add the four equal terms.",
+              "work": "\\((1-a)(1-b)(1-c)\\ge8abc\\quad\\blacksquare\\)"
             }
           ],
           "xp": 1,
@@ -14541,24 +14541,24 @@
               "hint": "Start from √k < √(k + 1) and add √k to both sides.",
               "steps": [
                 {
-                  "explain": "The square root function increases, so compare the two roots.",
-                  "work": "\\(\\sqrt k<\\sqrt{k+1}\\)"
+                  "explain": "Start from the fact that the square root function increases.",
+                  "work": "\\(\\sqrt k\\lt\\sqrt{k+1},\\quad k\\gt0\\)"
                 },
                 {
-                  "explain": "Add the square root of k to both sides.",
-                  "work": "\\(2\\sqrt k<\\sqrt{k+1}+\\sqrt k\\)"
+                  "explain": "Add \\(\\sqrt k\\) to both sides.",
+                  "work": "\\(2\\sqrt k\\lt\\sqrt{k+1}+\\sqrt k\\)"
                 },
                 {
-                  "explain": "Both sides are positive, so reciprocals reverse the inequality.",
-                  "work": "\\(\\dfrac{1}{2\\sqrt k}>\\dfrac{1}{\\sqrt{k+1}+\\sqrt k}\\)"
+                  "explain": "Both sides are positive, so taking reciprocals reverses the sign.",
+                  "work": "\\(\\dfrac{1}{2\\sqrt k}\\gt\\dfrac{1}{\\sqrt{k+1}+\\sqrt k}\\)"
                 },
                 {
-                  "explain": "Multiply both sides of this inequality by the number two.",
-                  "work": "\\(\\dfrac{1}{\\sqrt k}>\\dfrac{2}{\\sqrt{k+1}+\\sqrt k}\\)"
+                  "explain": "Multiply both sides by 2.",
+                  "work": "\\(\\dfrac{1}{\\sqrt k}\\gt\\dfrac{2}{\\sqrt{k+1}+\\sqrt k}\\)"
                 },
                 {
-                  "explain": "This is the required statement written the other way round.",
-                  "work": "\\(\\dfrac{2}{\\sqrt{k+1}+\\sqrt k}<\\dfrac{1}{\\sqrt k}\\quad\\blacksquare\\)"
+                  "explain": "This is the required inequality read from the other side.",
+                  "work": "\\(\\dfrac{2}{\\sqrt{k+1}+\\sqrt k}\\lt\\dfrac{1}{\\sqrt k}\\quad\\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -14586,32 +14586,32 @@
               "hint": "Rationalise (i) to get 1/√k > 2(√(k+1) − √k) and sum — it telescopes. For the upper bound start from √(k−1) < √k.",
               "steps": [
                 {
-                  "explain": "Rationalise the left side of the inequality from the first part.",
-                  "work": "\\(\\dfrac{2}{\\sqrt{k+1}+\\sqrt k}=2(\\sqrt{k+1}-\\sqrt k)\\)"
+                  "explain": "Rationalise the left side of part (i) by multiplying by the conjugate.",
+                  "work": "\\(\\dfrac{2(\\sqrt{k+1}-\\sqrt k)}{(k+1)-k}=2(\\sqrt{k+1}-\\sqrt k)\\)"
                 },
                 {
-                  "explain": "Sum from one to eighty; the middle terms cancel in pairs.",
-                  "work": "\\(\\sum_{k=1}^{80}\\dfrac{1}{\\sqrt k}>2(\\sqrt{81}-\\sqrt1)\\)"
+                  "explain": "So part (i) gives a lower bound for every term.",
+                  "work": "\\(\\dfrac{1}{\\sqrt k}\\gt2(\\sqrt{k+1}-\\sqrt k)\\)"
                 },
                 {
-                  "explain": "Evaluate the two square roots to get the lower bound.",
-                  "work": "\\(2(9-1)=16\\)"
+                  "explain": "Add for \\(k=1\\) to 80; the middle roots cancel in pairs.",
+                  "work": "\\(\\sum_{k=1}^{80}\\dfrac{1}{\\sqrt k}\\gt2(\\sqrt{81}-\\sqrt1)=16\\)"
                 },
                 {
-                  "explain": "Compare with the previous root to obtain an upper bound.",
-                  "work": "\\(\\dfrac{1}{\\sqrt k}<2(\\sqrt k-\\sqrt{k-1})\\)"
+                  "explain": "For an upper bound use \\(\\sqrt{k-1}\\lt\\sqrt k\\) in the same way.",
+                  "work": "\\(\\dfrac{1}{\\sqrt k}\\lt\\dfrac{2}{\\sqrt k+\\sqrt{k-1}}=2(\\sqrt k-\\sqrt{k-1})\\)"
                 },
                 {
-                  "explain": "Sum this from two up to eighty, which telescopes again.",
-                  "work": "\\(\\sum_{k=2}^{80}\\dfrac{1}{\\sqrt k}<2(\\sqrt{80}-1)\\)"
+                  "explain": "Add for \\(k=2\\) to 80, which again cancels in pairs.",
+                  "work": "\\(\\sum_{k=2}^{80}\\dfrac{1}{\\sqrt k}\\lt2(\\sqrt{80}-1)\\)"
                 },
                 {
-                  "explain": "Add the first term, one, to both sides.",
-                  "work": "\\(\\sum_{k=1}^{80}\\dfrac{1}{\\sqrt k}<2\\sqrt{80}-1\\approx16.89\\)"
+                  "explain": "Add the first term, which equals 1.",
+                  "work": "\\(\\sum_{k=1}^{80}\\dfrac{1}{\\sqrt k}\\lt2\\sqrt{80}-1\\approx16.89\\)"
                 },
                 {
-                  "explain": "Both bounds are now established, so the result follows.",
-                  "work": "\\(16<\\sum_{k=1}^{80}\\dfrac{1}{\\sqrt k}<17\\quad\\blacksquare\\)"
+                  "explain": "Put the two bounds together.",
+                  "work": "\\(16\\lt\\sum_{k=1}^{80}\\dfrac{1}{\\sqrt k}\\lt17\\quad\\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -22473,23 +22473,23 @@
           "hint": "Substitute n = k + 1 into every factor, including inside 2n − 1 and 2n + 1.",
           "steps": [
             {
-              "explain": "Call the given expression the statement to be proved for each n.",
-              "work": "\\(n(2n-1)(2n+1)\\ \\text{divisible by 3}\\)"
+              "explain": "The inductive step assumes the case \\(n=k\\) and proves the case \\(n=k+1\\).",
+              "work": "\\(n(2n-1)(2n+1),\\quad n=k+1\\)"
             },
             {
-              "explain": "The inductive step replaces n with the next integer k plus one.",
+              "explain": "Replace every \\(n\\) with \\(k+1\\).",
               "work": "\\((k+1)(2(k+1)-1)(2(k+1)+1)\\)"
             },
             {
-              "explain": "Simplify the middle factor of the new expression.",
-              "work": "\\(2(k+1)-1=2k+1\\)"
+              "explain": "Simplify the second bracket, expanding the 2 first.",
+              "work": "\\(2k+2-1=2k+1\\)"
             },
             {
-              "explain": "Simplify the last factor of the new expression.",
-              "work": "\\(2(k+1)+1=2k+3\\)"
+              "explain": "Simplify the third bracket in the same way.",
+              "work": "\\(2k+2+1=2k+3\\)"
             },
             {
-              "explain": "So we must show this product is divisible by three.",
+              "explain": "So this is the expression to prove divisible by 3.",
               "work": "\\((k+1)(2k+1)(2k+3)\\)"
             }
           ],
@@ -22523,32 +22523,32 @@
           "hint": "Check n = 1 and n = 2, assume true for all n ≤ k, then use a_{k+1} = a_k + a_{k−1}.",
           "steps": [
             {
-              "explain": "Check the first two terms directly against the bound.",
-              "work": "\\(a_{1}=1\\le\\dfrac74,\\qquad a_{2}=3\\le\\dfrac{49}{16}\\)"
+              "explain": "Each term uses the two before it, so use strong induction with two base cases.",
+              "work": "\\(a_1=1\\le\\dfrac{7}{4},\\quad a_2=3\\le\\dfrac{49}{16}\\)"
             },
             {
-              "explain": "Assume the bound is true for all terms up to k.",
-              "work": "\\(a_{k}\\le\\left(\\dfrac74\\right)^{k},\\quad a_{k-1}\\le\\left(\\dfrac74\\right)^{k-1}\\)"
+              "explain": "Assume the result holds for all \\(n\\le k\\) with \\(k\\ge2\\).",
+              "work": "\\(a_k\\le\\left(\\dfrac{7}{4}\\right)^k,\\quad a_{k-1}\\le\\left(\\dfrac{7}{4}\\right)^{k-1}\\)"
             },
             {
-              "explain": "Use the rule of the sequence for the next term.",
-              "work": "\\(a_{k+1}=a_{k}+a_{k-1}\\)"
+              "explain": "Use the recurrence and these two bounds.",
+              "work": "\\(a_{k+1}=a_k+a_{k-1}\\le\\left(\\dfrac{7}{4}\\right)^k+\\left(\\dfrac{7}{4}\\right)^{k-1}\\)"
             },
             {
-              "explain": "Replace each term with its bound from the assumption.",
-              "work": "\\(a_{k+1}\\le\\left(\\dfrac74\\right)^{k}+\\left(\\dfrac74\\right)^{k-1}\\)"
+              "explain": "Take out the common power of the fraction as a factor.",
+              "work": "\\(\\left(\\dfrac{7}{4}\\right)^{k-1}\\left(\\dfrac{7}{4}+1\\right)=\\left(\\dfrac{7}{4}\\right)^{k-1}\\times\\dfrac{11}{4}\\)"
             },
             {
-              "explain": "Take out the smaller power as a common factor.",
-              "work": "\\(=\\left(\\dfrac74\\right)^{k-1}\\left(\\dfrac74+1\\right)=\\left(\\dfrac74\\right)^{k-1}\\times\\dfrac{11}{4}\\)"
+              "explain": "Compare this number with seven quarters squared, using the same denominator.",
+              "work": "\\(\\dfrac{11}{4}=\\dfrac{44}{16}\\lt\\dfrac{49}{16}=\\left(\\dfrac{7}{4}\\right)^2\\)"
             },
             {
-              "explain": "Compare with the square of seven quarters in sixteenths.",
-              "work": "\\(\\dfrac{11}{4}=\\dfrac{44}{16}<\\dfrac{49}{16}=\\left(\\dfrac74\\right)^{2}\\)"
+              "explain": "So the bound holds for the next term.",
+              "work": "\\(a_{k+1}\\le\\left(\\dfrac{7}{4}\\right)^{k+1}\\)"
             },
             {
-              "explain": "So the bound holds for the next term, completing induction.",
-              "work": "\\(a_{k+1}<\\left(\\dfrac74\\right)^{k+1}\\quad\\blacksquare\\)"
+              "explain": "With both base cases, the result holds for every \\(n\\ge1\\) by induction.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "xp": 1,

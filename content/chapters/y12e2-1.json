@@ -164,24 +164,24 @@
           "hint": "Find z² (remember i² = −1) and the conjugate of w separately, then subtract.",
           "steps": [
             {
-              "explain": "Square z by expanding the bracket with the binomial rule.",
-              "work": "\\(z^{2}=(2-2i)^{2}=4-8i+4i^{2}\\)"
+              "explain": "Square \\(z\\) with the rule \\((a-b)^2=a^2-2ab+b^2\\).",
+              "work": "\\(z^2=(2-2i)^2=4-8i+4i^2\\)"
             },
             {
-              "explain": "Replace i squared by negative one and collect the real parts.",
-              "work": "\\(z^{2}=4-8i-4=-8i\\)"
+              "explain": "Replace \\(i^2\\) with \\(-1\\) and collect the real parts.",
+              "work": "\\(z^2=4-8i-4=-8i\\)"
             },
             {
-              "explain": "The conjugate changes only the sign of the imaginary part.",
-              "work": "\\(\\overline{w}=\\overline{-3+i}=-3-i\\)"
+              "explain": "The conjugate keeps the real part and changes the sign of the imaginary part.",
+              "work": "\\(\\overline{w}=-3-i\\)"
             },
             {
-              "explain": "Subtract the conjugate from the square, keeping brackets around it.",
-              "work": "\\(z^{2}-\\overline{w}=-8i-(-3-i)\\)"
+              "explain": "Subtract the conjugate, taking care with the two minus signs.",
+              "work": "\\(z^2-\\overline{w}=-8i-(-3-i)=-8i+3+i\\)"
             },
             {
-              "explain": "Remove the brackets and gather the like terms together.",
-              "work": "\\(=-8i+3+i=3-7i\\)"
+              "explain": "Collect the imaginary terms to give the final answer.",
+              "work": "\\(z^2-\\overline{w}=3-7i\\)"
             }
           ],
           "xp": 1,
@@ -227,27 +227,27 @@
               "hint": "Realise the denominator (multiply by 1 − i over 1 − i), then change the sign of the imaginary part.",
               "steps": [
                 {
-                  "explain": "Multiply top and bottom by the conjugate of the denominator.",
+                  "explain": "To remove \\(i\\) from the denominator, multiply top and bottom by its conjugate \\(1-i\\).",
                   "work": "\\(z=\\dfrac{2-3i}{1+i}\\times\\dfrac{1-i}{1-i}\\)"
                 },
                 {
-                  "explain": "Expand the numerator and use i squared equals negative one.",
-                  "work": "\\((2-3i)(1-i)=2-2i-3i+3i^{2}=-1-5i\\)",
+                  "explain": "Expand the numerator term by term.",
+                  "work": "\\((2-3i)(1-i)=2-2i-3i+3i^2=-1-5i\\)"
+                },
+                {
+                  "explain": "The denominator is a difference of squares.",
+                  "work": "\\((1+i)(1-i)=1-i^2=2\\)"
+                },
+                {
+                  "explain": "Divide both parts of the numerator by 2.",
+                  "work": "\\(z=-\\dfrac{1}{2}-\\dfrac{5}{2}i\\)"
+                },
+                {
+                  "explain": "The conjugate changes only the sign of the imaginary part, a reflection in the real axis.",
+                  "work": "\\(\\overline{z}=-\\dfrac{1}{2}+\\dfrac{5}{2}i\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 250\" width=\"260\" height=\"250\"><defs><marker id=\"ah64748b\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#64748b\"/></marker></defs><rect width=\"260\" height=\"250\" rx=\"8\" fill=\"white\"/><line x1=\"20.0\" y1=\"125.0\" x2=\"245.0\" y2=\"125.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><line x1=\"150.0\" y1=\"240.0\" x2=\"150.0\" y2=\"10.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><text x=\"243.0\" y=\"117.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"end\">Re</text><text x=\"156.0\" y=\"20.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"start\">Im</text><line x1=\"133.0\" y1=\"210.0\" x2=\"133.0\" y2=\"40.0\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><circle cx=\"133.0\" cy=\"210.0\" r=\"4\" fill=\"#64748b\"/><circle cx=\"133.0\" cy=\"40.0\" r=\"4.5\" fill=\"#2563eb\"/><text x=\"55.8\" y=\"214.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#64748b\" font-style=\"italic\">z</text><text x=\"62.8\" y=\"214.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13.0\" fill=\"#64748b\"> = −</text><text x=\"86.8\" y=\"207.5\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"9.4\" fill=\"#64748b\">1</text><text x=\"86.8\" y=\"218.9\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"9.4\" fill=\"#64748b\">2</text><line x1=\"85.8\" y1=\"210.1\" x2=\"93.0\" y2=\"210.1\" stroke=\"#64748b\" stroke-width=\"1.00\"/><text x=\"95.0\" y=\"214.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13.0\" fill=\"#64748b\"> − </text><text x=\"111.5\" y=\"207.5\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"9.4\" fill=\"#64748b\">5</text><text x=\"111.5\" y=\"218.9\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"9.4\" fill=\"#64748b\">2</text><line x1=\"110.5\" y1=\"210.1\" x2=\"117.8\" y2=\"210.1\" stroke=\"#64748b\" stroke-width=\"1.00\"/><text x=\"119.8\" y=\"214.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#64748b\" font-style=\"italic\">i</text><text x=\"55.8\" y=\"44.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#2563eb\" font-style=\"italic\">z</text><line x1=\"56.8\" y1=\"33.2\" x2=\"62.8\" y2=\"33.2\" stroke=\"#2563eb\" stroke-width=\"1.00\"/><text x=\"62.8\" y=\"44.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13.0\" fill=\"#2563eb\"> = −</text><text x=\"86.8\" y=\"37.5\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"9.4\" fill=\"#2563eb\">1</text><text x=\"86.8\" y=\"48.9\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"9.4\" fill=\"#2563eb\">2</text><line x1=\"85.8\" y1=\"40.1\" x2=\"93.0\" y2=\"40.1\" stroke=\"#2563eb\" stroke-width=\"1.00\"/><text x=\"95.0\" y=\"44.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13.0\" fill=\"#2563eb\"> + </text><text x=\"111.5\" y=\"37.5\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"9.4\" fill=\"#2563eb\">5</text><text x=\"111.5\" y=\"48.9\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"9.4\" fill=\"#2563eb\">2</text><line x1=\"110.5\" y1=\"40.1\" x2=\"117.8\" y2=\"40.1\" stroke=\"#2563eb\" stroke-width=\"1.00\"/><text x=\"119.8\" y=\"44.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#2563eb\" font-style=\"italic\">i</text><text x=\"156.0\" y=\"141.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"start\">O</text></svg>"
                   }
-                },
-                {
-                  "explain": "The denominator becomes a real number, the sum of two squares.",
-                  "work": "\\((1+i)(1-i)=1-i^{2}=2\\)"
-                },
-                {
-                  "explain": "Divide each part of the numerator by the real denominator.",
-                  "work": "\\(z=-\\dfrac12-\\dfrac52i\\)"
-                },
-                {
-                  "explain": "The question asks for the conjugate, so flip the imaginary sign.",
-                  "work": "\\(\\overline{z}=-\\dfrac12+\\dfrac52i\\)"
                 }
               ],
               "xp": 1,
@@ -280,23 +280,19 @@
               "hint": "|z| = √(x² + y²), or |2 − 3i| ÷ |1 + i|.",
               "steps": [
                 {
-                  "explain": "Use the value of z found by rationalising the denominator.",
-                  "work": "\\(z=-\\dfrac12-\\dfrac52i\\)"
+                  "explain": "Use the value of \\(z\\) from part (i) in \\(|x+iy|=\\sqrt{x^2+y^2}\\).",
+                  "work": "\\(|z|=\\sqrt{\\left(-\\dfrac{1}{2}\\right)^2+\\left(-\\dfrac{5}{2}\\right)^2}\\)"
                 },
                 {
-                  "explain": "The modulus is the square root of the sum of the squares.",
-                  "work": "\\(|z|=\\sqrt{\\left(-\\dfrac12\\right)^{2}+\\left(-\\dfrac52\\right)^{2}}\\)"
+                  "explain": "Square each part; the minus signs disappear.",
+                  "work": "\\(|z|=\\sqrt{\\dfrac{1}{4}+\\dfrac{25}{4}}=\\sqrt{\\dfrac{26}{4}}\\)"
                 },
                 {
-                  "explain": "Square each part and add the two fractions together.",
-                  "work": "\\(|z|=\\sqrt{\\dfrac14+\\dfrac{25}{4}}=\\sqrt{\\dfrac{26}{4}}\\)"
-                },
-                {
-                  "explain": "Take the square root of the denominator to simplify.",
+                  "explain": "Take the square root of the top and bottom separately.",
                   "work": "\\(|z|=\\dfrac{\\sqrt{26}}{2}\\)"
                 },
                 {
-                  "explain": "Check with the quotient rule for moduli, which must agree.",
+                  "explain": "Check with the rule that the modulus of a quotient is the quotient of the moduli.",
                   "work": "\\(\\dfrac{|2-3i|}{|1+i|}=\\dfrac{\\sqrt{13}}{\\sqrt2}=\\dfrac{\\sqrt{26}}{2}\\ \\checkmark\\)"
                 }
               ],
@@ -26802,31 +26798,27 @@
           "hint": "Rewrite as arg(z − (1 − i)) = −π/4: a ray from 1 − i at angle −π/4.",
           "steps": [
             {
-              "explain": "Move the constant to the other side of the equation.",
-              "work": "\\(\\arg(z+i-1)=-\\dfrac{\\pi}{4}\\)"
-            },
-            {
-              "explain": "Write the expression as z minus a fixed complex number.",
+              "explain": "Write the expression inside the argument as \\(z\\) minus a fixed number.",
               "work": "\\(z+i-1=z-(1-i)\\)"
             },
             {
-              "explain": "So this is a ray that starts at the point one minus i.",
-              "work": "\\(\\text{start }(1,-1)\\ \\text{(open circle)}\\)",
+              "explain": "Move \\(\\dfrac{\\pi}{4}\\) to the other side to find the angle.",
+              "work": "\\(\\arg\\left(z-(1-i)\\right)=-\\dfrac{\\pi}{4}\\)"
+            },
+            {
+              "explain": "This is a ray starting at the point \\((1,-1)\\), which is excluded because \\(\\arg0\\) is undefined.",
+              "work": "\\(\\text{open circle at }(1,-1)\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 230\" width=\"300\" height=\"230\"><defs><marker id=\"ah64748b\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#64748b\"/></marker><marker id=\"ah2563eb\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#2563eb\"/></marker></defs><rect width=\"300\" height=\"230\" rx=\"8\" fill=\"white\"/><line x1=\"14.0\" y1=\"115.0\" x2=\"286.0\" y2=\"115.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><line x1=\"150.0\" y1=\"220.0\" x2=\"150.0\" y2=\"12.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><text x=\"254.1\" y=\"131.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"12.0\" fill=\"#64748b\">Re(</text><text x=\"273.6\" y=\"131.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"13.4\" fill=\"#64748b\" font-style=\"italic\">z</text><text x=\"280.0\" y=\"131.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"12.0\" fill=\"#64748b\">)</text><text x=\"116.3\" y=\"22.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"12.0\" fill=\"#64748b\">Im(</text><text x=\"133.6\" y=\"22.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"13.4\" fill=\"#64748b\" font-style=\"italic\">z</text><text x=\"140.0\" y=\"22.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"12.0\" fill=\"#64748b\">)</text><text x=\"144.0\" y=\"130.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"end\">O</text><line x1=\"116.0\" y1=\"111.0\" x2=\"116.0\" y2=\"119.0\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"146.0\" y1=\"149.0\" x2=\"154.0\" y2=\"149.0\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"184.0\" y1=\"111.0\" x2=\"184.0\" y2=\"119.0\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"146.0\" y1=\"81.0\" x2=\"154.0\" y2=\"81.0\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"184.0\" y=\"107.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"middle\">1</text><text x=\"116.0\" y=\"107.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"middle\">−1</text><text x=\"158.0\" y=\"153.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"start\">−1</text><line x1=\"184.0\" y1=\"149.0\" x2=\"256.1\" y2=\"221.1\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\" marker-end=\"url(#ah2563eb)\"/><circle cx=\"184.0\" cy=\"149.0\" r=\"4\" fill=\"white\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><line x1=\"184.0\" y1=\"149.0\" x2=\"258.8\" y2=\"149.0\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"188.0\" y=\"139.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" text-anchor=\"start\">(1, −1)</text><text x=\"236.7\" y=\"170.1\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13.0\" fill=\"#dc2626\">−</text><text x=\"246.2\" y=\"163.5\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"9.4\" fill=\"#dc2626\">π</text><text x=\"246.8\" y=\"175.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"9.4\" fill=\"#dc2626\">4</text><line x1=\"245.2\" y1=\"166.2\" x2=\"253.7\" y2=\"166.2\" stroke=\"#dc2626\" stroke-width=\"1.00\"/></svg>"
               }
             },
             {
-              "explain": "The argument gives the direction, turned forty five degrees clockwise.",
-              "work": "\\(\\theta=-\\dfrac{\\pi}{4}\\)"
+              "explain": "An angle of \\(-\\dfrac{\\pi}{4}\\) points down and to the right from the starting point.",
+              "work": "\\(\\text{gradient}=-1\\)"
             },
             {
-              "explain": "A ray has one direction only, so it goes down and to the right.",
-              "work": "\\(y+1=-(x-1),\\quad x>1\\)"
-            },
-            {
-              "explain": "The diagram showing this ray is the one labelled B.",
-              "work": "\\(\\text{Answer: B}\\)"
+              "explain": "Only diagram B starts in the fourth quadrant and slopes downwards to the right.",
+              "work": "\\(\\text{B}\\)"
             }
           ],
           "xp": 1,
@@ -26879,38 +26871,34 @@
           "hint": "|z − i| is the distance from (0, 1); draw circles of radius 1 and 2 about that point, then keep y ≥ 0.",
           "steps": [
             {
-              "explain": "Each modulus condition describes a circle centred at the point i.",
-              "work": "\\(|z-i|=1:\\ x^{2}+(y-1)^{2}=1\\)",
+              "explain": "\\(|z-i|\\) is the distance from \\(z\\) to \\(i\\), so the condition describes a ring centred at \\((0,1)\\).",
+              "work": "\\(1\\le|z-i|\\le2\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 250\" width=\"320\" height=\"250\"><defs><marker id=\"ah64748b\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#64748b\"/></marker></defs><rect width=\"320\" height=\"250\" rx=\"8\" fill=\"white\"/><line x1=\"14.0\" y1=\"190.0\" x2=\"306.0\" y2=\"190.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><line x1=\"160.0\" y1=\"244.0\" x2=\"160.0\" y2=\"10.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><text x=\"304.0\" y=\"182.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"end\">Re</text><text x=\"166.0\" y=\"20.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"start\">Im</text><circle cx=\"160.0\" cy=\"146.0\" r=\"88.0\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"160.0\" cy=\"146.0\" r=\"44.0\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"160.0\" cy=\"146.0\" r=\"3\" fill=\"#2563eb\"/><text x=\"166.0\" y=\"150.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#2563eb\" text-anchor=\"start\">(0,1)</text></svg>"
               }
             },
             {
-              "explain": "The larger boundary circle has radius two about the same centre.",
-              "work": "\\(|z-i|=2:\\ x^{2}+(y-1)^{2}=4\\)"
+              "explain": "Write the two boundary circles in Cartesian form.",
+              "work": "\\(x^2+(y-1)^2=1,\\quad x^2+(y-1)^2=4\\)"
             },
             {
-              "explain": "Find where the outer circle crosses the real axis by putting y zero.",
-              "work": "\\(x^{2}+1=4,\\quad x=\\pm\\sqrt3\\)",
+              "explain": "Find where each circle meets the real axis by putting \\(y=0\\).",
+              "work": "\\(x^2+1=4\\Rightarrow x=\\pm\\sqrt3\\)\n\\(x^2+1=1\\Rightarrow x=0\\)"
+            },
+            {
+              "explain": "Find where each circle meets the imaginary axis by putting \\(x=0\\).",
+              "work": "\\((y-1)^2=4\\Rightarrow y=3\\text{ or }-1\\)\n\\((y-1)^2=1\\Rightarrow y=2\\text{ or }0\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 250\" width=\"320\" height=\"250\"><defs><marker id=\"ah64748b\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#64748b\"/></marker></defs><rect width=\"320\" height=\"250\" rx=\"8\" fill=\"white\"/><line x1=\"14.0\" y1=\"190.0\" x2=\"306.0\" y2=\"190.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><line x1=\"160.0\" y1=\"244.0\" x2=\"160.0\" y2=\"10.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><text x=\"304.0\" y=\"182.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"end\">Re</text><text x=\"166.0\" y=\"20.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"start\">Im</text><circle cx=\"160.0\" cy=\"146.0\" r=\"88.0\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"160.0\" cy=\"146.0\" r=\"44.0\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><circle cx=\"160.0\" cy=\"146.0\" r=\"3\" fill=\"#2563eb\"/><text x=\"166.0\" y=\"150.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#2563eb\" text-anchor=\"start\">(0,1)</text><circle cx=\"83.8\" cy=\"190.0\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"56.4\" y=\"208.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"12.0\" fill=\"#dc2626\">−</text><path d=\"M63.4 204.2L65.3 203.2L67.5 209.4L70.0 197.6L78.8 197.6\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.00\" stroke-linejoin=\"round\"/><text x=\"71.0\" y=\"208.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"12.0\" fill=\"#dc2626\">3</text><circle cx=\"236.2\" cy=\"190.0\" r=\"3.5\" fill=\"#dc2626\"/><path d=\"M240.2 204.2L242.1 203.2L244.3 209.4L246.8 197.6L255.6 197.6\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.00\" stroke-linejoin=\"round\"/><text x=\"247.8\" y=\"208.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"12.0\" fill=\"#dc2626\">3</text><circle cx=\"160.0\" cy=\"58.0\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"166.0\" y=\"52.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"12.0\" fill=\"#dc2626\">3</text><circle cx=\"160.0\" cy=\"102.0\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"166.0\" y=\"97.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"12.0\" fill=\"#dc2626\">2</text><circle cx=\"160.0\" cy=\"190.0\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"154.0\" y=\"206.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" text-anchor=\"end\">0</text><circle cx=\"160.0\" cy=\"234.0\" r=\"3.5\" fill=\"#64748b\"/><text x=\"166.0\" y=\"248.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"11.0\" fill=\"#64748b\">−1 (</text><text x=\"185.2\" y=\"248.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"12.3\" fill=\"#64748b\" font-style=\"italic\">y</text><text x=\"191.9\" y=\"248.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"11.0\" fill=\"#64748b\"> &lt; 0)</text></svg>"
               }
             },
             {
-              "explain": "Do the same for the inner circle, which only touches the axis.",
-              "work": "\\(x^{2}+1=1,\\quad x=0\\)"
+              "explain": "The condition \\(\\mathrm{Im}\\,z\\ge0\\) keeps only the part on or above the real axis, so \\(y=-1\\) is removed.",
+              "work": "\\(y\\ge0\\)"
             },
             {
-              "explain": "Find the intercepts on the imaginary axis by putting x equal zero.",
-              "work": "\\((y-1)^{2}=4,\\ y=3\\ \\text{or}\\ -1\\)"
-            },
-            {
-              "explain": "The inner circle meets the imaginary axis at these two heights.",
-              "work": "\\((y-1)^{2}=1,\\ y=2\\ \\text{or}\\ 0\\)"
-            },
-            {
-              "explain": "Only the part with non negative imaginary part is shaded here.",
-              "work": "\\(\\operatorname{Im}(z)\\ge0,\\ 1\\le|z-i|\\le2\\)",
+              "explain": "Shade the ring above the axis; every boundary is solid because each sign includes equality.",
+              "work": "\\(x=-\\sqrt3,0,\\sqrt3\\quad y=0,2,3\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 250\" width=\"320\" height=\"250\"><defs><clipPath id=\"up\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"190.0\"/></clipPath><marker id=\"ah64748b\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#64748b\"/></marker></defs><rect width=\"320\" height=\"250\" rx=\"8\" fill=\"white\"/><g clip-path=\"url(#up)\"><path d=\"M72.0 146.0a88 88 0 1 0 176 0a88 88 0 1 0 -176 0ZM116.0 146.0a44 44 0 1 1 88 0a44 44 0 1 1 -88 0Z\" fill=\"#93c5fd\" fill-opacity=\"0.55\" fill-rule=\"evenodd\"/></g><line x1=\"14.0\" y1=\"190.0\" x2=\"306.0\" y2=\"190.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><line x1=\"160.0\" y1=\"244.0\" x2=\"160.0\" y2=\"10.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><text x=\"304.0\" y=\"182.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"end\">Re</text><text x=\"166.0\" y=\"20.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"start\">Im</text><circle cx=\"160.0\" cy=\"146.0\" r=\"88.0\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><circle cx=\"160.0\" cy=\"146.0\" r=\"44.0\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><path d=\"M83.8 190.0A88 88 0 1 1 236.2 190.0\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><line x1=\"83.8\" y1=\"190.0\" x2=\"236.2\" y2=\"190.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"160.0\" cy=\"146.0\" r=\"3\" fill=\"#2563eb\"/><text x=\"166.0\" y=\"150.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"13.4\" fill=\"#2563eb\" font-style=\"italic\">i</text><circle cx=\"83.8\" cy=\"190.0\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"56.4\" y=\"208.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"12.0\" fill=\"#dc2626\">−</text><path d=\"M63.4 204.2L65.3 203.2L67.5 209.4L70.0 197.6L78.8 197.6\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.00\" stroke-linejoin=\"round\"/><text x=\"71.0\" y=\"208.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"12.0\" fill=\"#dc2626\">3</text><circle cx=\"236.2\" cy=\"190.0\" r=\"3.5\" fill=\"#dc2626\"/><path d=\"M240.2 204.2L242.1 203.2L244.3 209.4L246.8 197.6L255.6 197.6\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.00\" stroke-linejoin=\"round\"/><text x=\"247.8\" y=\"208.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"12.0\" fill=\"#dc2626\">3</text><circle cx=\"160.0\" cy=\"58.0\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"166.0\" y=\"52.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"12.0\" fill=\"#dc2626\">3</text><circle cx=\"160.0\" cy=\"102.0\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"166.0\" y=\"97.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"12.0\" fill=\"#dc2626\">2</text><circle cx=\"160.0\" cy=\"190.0\" r=\"3.5\" fill=\"#dc2626\"/><text x=\"154.0\" y=\"206.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" text-anchor=\"end\">0</text></svg>"
               }
@@ -26954,27 +26942,23 @@
               "hint": "|z| = 2 is a circle of radius 2 about O; 0 < θ < π/2 is the first quadrant.",
               "steps": [
                 {
-                  "explain": "The modulus condition means z lies on a circle of radius two.",
-                  "work": "\\(|z|=2\\ \\Leftrightarrow\\ x^{2}+y^{2}=4\\)",
-                  "figure": {
-                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"330\" height=\"230\"><defs><marker id=\"ah64748b\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#64748b\"/></marker></defs><rect width=\"330\" height=\"230\" rx=\"8\" fill=\"white\"/><line x1=\"14.0\" y1=\"140.0\" x2=\"318.0\" y2=\"140.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><line x1=\"130.0\" y1=\"226.0\" x2=\"130.0\" y2=\"10.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><text x=\"316.0\" y=\"132.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"end\">Re</text><text x=\"136.0\" y=\"20.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"start\">Im</text><circle cx=\"130.0\" cy=\"140.0\" r=\"92.0\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><text x=\"124.0\" y=\"156.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"end\">O</text><line x1=\"130.0\" y1=\"140.0\" x2=\"170.3\" y2=\"57.3\" stroke=\"#2563eb\" stroke-width=\"2.3\" stroke-linecap=\"round\"/><circle cx=\"170.3\" cy=\"57.3\" r=\"4\" fill=\"#2563eb\"/><text x=\"178.3\" y=\"51.3\" font-family=\"Times New Roman,Times,serif\" font-size=\"15.7\" fill=\"#2563eb\" font-style=\"italic\">z</text><text x=\"154.4\" y=\"125.3\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#dc2626\" font-style=\"italic\">θ</text><text x=\"142.2\" y=\"98.7\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\" text-anchor=\"end\">2</text><text x=\"226.0\" y=\"156.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"11.0\" fill=\"#64748b\">2</text><text x=\"21.5\" y=\"156.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"11.0\" fill=\"#64748b\">−2</text><text x=\"136.0\" y=\"42.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"11.0\" fill=\"#64748b\">2</text><text x=\"142.0\" y=\"42.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"12.3\" fill=\"#64748b\" font-style=\"italic\">i</text></svg>"
-                  }
+                  "explain": "\\(|z|=2\\) means \\(z\\) is two units from the origin, so it lies on this circle.",
+                  "work": "\\(x^2+y^2=4\\)"
                 },
                 {
-                  "explain": "Write z using its modulus and the given argument theta.",
-                  "work": "\\(z=2(\\cos\\theta+i\\sin\\theta)\\)"
-                },
-                {
-                  "explain": "Theta is between zero and a right angle, so z is first quadrant.",
-                  "work": "\\(0<\\theta<\\dfrac{\\pi}{2}\\)"
-                },
-                {
-                  "explain": "Mark the axis crossings of the circle at these four points.",
+                  "explain": "The circle crosses the axes at these points, which should be labelled.",
                   "work": "\\(\\pm2,\\ \\pm2i\\)"
                 },
                 {
-                  "explain": "Join z to the origin and label the angle with the real axis.",
-                  "work": "\\(\\angle(\\text{real axis},Oz)=\\theta\\)"
+                  "explain": "The given argument range places \\(z\\) in the first quadrant.",
+                  "work": "\\(0<\\theta<\\dfrac{\\pi}{2}\\)"
+                },
+                {
+                  "explain": "Join \\(O\\) to \\(z\\) and mark the angle from the positive real axis.",
+                  "work": "\\(z=2\\,\\mathrm{cis}\\,\\theta\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"330\" height=\"230\"><defs><marker id=\"ah64748b\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#64748b\"/></marker></defs><rect width=\"330\" height=\"230\" rx=\"8\" fill=\"white\"/><line x1=\"14.0\" y1=\"140.0\" x2=\"318.0\" y2=\"140.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><line x1=\"130.0\" y1=\"226.0\" x2=\"130.0\" y2=\"10.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><text x=\"316.0\" y=\"132.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"end\">Re</text><text x=\"136.0\" y=\"20.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"start\">Im</text><circle cx=\"130.0\" cy=\"140.0\" r=\"92.0\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><text x=\"124.0\" y=\"156.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"end\">O</text><line x1=\"130.0\" y1=\"140.0\" x2=\"170.3\" y2=\"57.3\" stroke=\"#2563eb\" stroke-width=\"2.3\" stroke-linecap=\"round\"/><circle cx=\"170.3\" cy=\"57.3\" r=\"4\" fill=\"#2563eb\"/><text x=\"178.3\" y=\"51.3\" font-family=\"Times New Roman,Times,serif\" font-size=\"15.7\" fill=\"#2563eb\" font-style=\"italic\">z</text><text x=\"154.4\" y=\"125.3\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#dc2626\" font-style=\"italic\">θ</text><text x=\"142.2\" y=\"98.7\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\" text-anchor=\"end\">2</text><text x=\"226.0\" y=\"156.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"11.0\" fill=\"#64748b\">2</text><text x=\"21.5\" y=\"156.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"11.0\" fill=\"#64748b\">−2</text><text x=\"136.0\" y=\"42.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"11.0\" fill=\"#64748b\">2</text><text x=\"142.0\" y=\"42.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"12.3\" fill=\"#64748b\" font-style=\"italic\">i</text></svg>"
+                  }
                 }
               ],
               "xp": 1,
@@ -27002,24 +26986,20 @@
               "hint": "arg(z²) = 2 arg z.",
               "steps": [
                 {
-                  "explain": "Write z in modulus argument form with radius two.",
-                  "work": "\\(z=2(\\cos\\theta+i\\sin\\theta)\\)"
+                  "explain": "Write \\(z\\) in modulus-argument form using the given information.",
+                  "work": "\\(z=2\\,\\mathrm{cis}\\,\\theta\\)"
                 },
                 {
                   "explain": "De Moivre's theorem squares the modulus and doubles the argument.",
-                  "work": "\\(z^{2}=2^{2}(\\cos2\\theta+i\\sin2\\theta)\\)"
+                  "work": "\\(z^2=4\\,\\mathrm{cis}\\,2\\theta\\)"
                 },
                 {
-                  "explain": "So the square has modulus four and a doubled angle.",
-                  "work": "\\(z^{2}=4(\\cos2\\theta+i\\sin2\\theta)\\)"
+                  "explain": "Check the range: the doubled angle is still a principal argument.",
+                  "work": "\\(0\\lt2\\theta\\lt\\pi\\)"
                 },
                 {
-                  "explain": "Theta is acute, so the doubled angle is still principal.",
-                  "work": "\\(0<2\\theta<\\pi\\)"
-                },
-                {
-                  "explain": "Read the argument directly from the polar form.",
-                  "work": "\\(\\arg z^{2}=2\\theta\\)"
+                  "explain": "So the argument of the square is this.",
+                  "work": "\\(\\arg z^2=2\\theta\\)"
                 }
               ],
               "xp": 1,
@@ -27052,27 +27032,27 @@
               "hint": "z + 2 is the diagonal of a rhombus with sides z and 2.",
               "steps": [
                 {
-                  "explain": "The point two on the real axis has the same length as z.",
+                  "explain": "Adding \\(z\\) and 2 as vectors makes a parallelogram with vertices \\(O,2,z+2,z\\).",
                   "work": "\\(|z|=|2|=2\\)"
                 },
                 {
-                  "explain": "Adding the two vectors therefore gives a rhombus as parallelogram.",
-                  "work": "\\(z+2=Oz+O2\\)",
+                  "explain": "Two adjacent sides are equal, so the parallelogram is a rhombus.",
+                  "work": "\\(\\text{rhombus}\\)"
+                },
+                {
+                  "explain": "In a rhombus the diagonal bisects the angle between the sides from \\(O\\).",
+                  "work": "\\(\\arg(z+2)=\\dfrac{0+\\theta}{2}\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"330\" height=\"230\"><defs><marker id=\"ah64748b\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#64748b\"/></marker><marker id=\"ahdc2626\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#dc2626\"/></marker></defs><rect width=\"330\" height=\"230\" rx=\"8\" fill=\"white\"/><line x1=\"14.0\" y1=\"140.0\" x2=\"318.0\" y2=\"140.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><line x1=\"130.0\" y1=\"226.0\" x2=\"130.0\" y2=\"10.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><text x=\"316.0\" y=\"132.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"end\">Re</text><text x=\"136.0\" y=\"20.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"start\">Im</text><circle cx=\"130.0\" cy=\"140.0\" r=\"92.0\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><text x=\"124.0\" y=\"156.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"end\">O</text><path d=\"M130.0 140.0L222.0 140.0L262.3 57.3L170.3 57.3Z\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linejoin=\"round\" fill-opacity=\"0.55\"/><line x1=\"130.0\" y1=\"140.0\" x2=\"262.3\" y2=\"57.3\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\" marker-end=\"url(#ahdc2626)\"/><circle cx=\"170.3\" cy=\"57.3\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"222.0\" cy=\"140.0\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"262.3\" cy=\"57.3\" r=\"4\" fill=\"#dc2626\"/><text x=\"156.9\" y=\"49.3\" font-family=\"Times New Roman,Times,serif\" font-size=\"15.7\" fill=\"#2563eb\" font-style=\"italic\">z</text><text x=\"224.0\" y=\"158.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\" text-anchor=\"start\">2</text><text x=\"270.3\" y=\"59.3\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#dc2626\" font-style=\"italic\">z</text><text x=\"277.3\" y=\"59.3\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13.0\" fill=\"#dc2626\"> + 2</text><text x=\"177.1\" y=\"122.9\" font-family=\"Times New Roman,Times,serif\" font-size=\"10.5\" fill=\"#dc2626\" font-style=\"italic\">θ</text><text x=\"177.7\" y=\"134.4\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"9.4\" fill=\"#dc2626\">2</text><line x1=\"176.1\" y1=\"125.5\" x2=\"184.6\" y2=\"125.5\" stroke=\"#dc2626\" stroke-width=\"1.00\"/><text x=\"161.7\" y=\"98.1\" font-family=\"Times New Roman,Times,serif\" font-size=\"10.5\" fill=\"#dc2626\" font-style=\"italic\">θ</text><text x=\"162.3\" y=\"109.6\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"9.4\" fill=\"#dc2626\">2</text><line x1=\"160.7\" y1=\"100.8\" x2=\"169.1\" y2=\"100.8\" stroke=\"#dc2626\" stroke-width=\"1.00\"/></svg>"
                   }
                 },
                 {
-                  "explain": "The diagonal of a rhombus bisects the angle between its sides.",
-                  "work": "\\(\\arg(z+2)=\\dfrac{0+\\theta}{2}\\)"
-                },
-                {
-                  "explain": "Simplify the average of the two arguments.",
+                  "explain": "Simplify to get the argument.",
                   "work": "\\(\\arg(z+2)=\\dfrac{\\theta}{2}\\)"
                 },
                 {
-                  "explain": "Check with half angle formulas, which confirm the same direction.",
-                  "work": "\\(z+2=4\\cos\\dfrac{\\theta}{2}\\left(\\cos\\dfrac{\\theta}{2}+i\\sin\\dfrac{\\theta}{2}\\right)\\)"
+                  "explain": "Check algebraically with the double angle formulas.",
+                  "work": "\\(z+2=2(1+\\cos\\theta)+2i\\sin\\theta=4\\cos\\dfrac{\\theta}{2}\\,\\mathrm{cis}\\,\\dfrac{\\theta}{2}\\ \\checkmark\\)"
                 }
               ],
               "xp": 1,
@@ -27105,26 +27085,26 @@
               "hint": "Triangle O, 2, z is isosceles with apex angle θ at O.",
               "steps": [
                 {
-                  "explain": "The points zero, two and z form an isosceles triangle.",
-                  "work": "\\(|z|=|2|=2\\)",
+                  "explain": "\\(z-2\\) is the vector from the point 2 to the point \\(z\\). The triangle \\(O,2,z\\) has two sides of length 2.",
+                  "work": "\\(\\angle\\text{at }O=\\theta\\)"
+                },
+                {
+                  "explain": "Its base angles are equal, so find the angle \\(\\beta\\) at the point 2.",
+                  "work": "\\(\\beta=\\dfrac{\\pi-\\theta}{2}\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"330\" height=\"230\"><defs><marker id=\"ah64748b\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#64748b\"/></marker><marker id=\"ahdc2626\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#dc2626\"/></marker></defs><rect width=\"330\" height=\"230\" rx=\"8\" fill=\"white\"/><line x1=\"14.0\" y1=\"140.0\" x2=\"318.0\" y2=\"140.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><line x1=\"130.0\" y1=\"226.0\" x2=\"130.0\" y2=\"10.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><text x=\"316.0\" y=\"132.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"end\">Re</text><text x=\"136.0\" y=\"20.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"start\">Im</text><circle cx=\"130.0\" cy=\"140.0\" r=\"92.0\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><text x=\"124.0\" y=\"156.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"end\">O</text><path d=\"M130.0 140.0L222.0 140.0L170.3 57.3Z\" fill=\"#e0e7ff\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linejoin=\"round\" fill-opacity=\"0.5\"/><line x1=\"222.0\" y1=\"140.0\" x2=\"170.3\" y2=\"57.3\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\" marker-end=\"url(#ahdc2626)\"/><line x1=\"222.0\" y1=\"140.0\" x2=\"277.2\" y2=\"140.0\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><circle cx=\"170.3\" cy=\"57.3\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"222.0\" cy=\"140.0\" r=\"4\" fill=\"#2563eb\"/><text x=\"156.9\" y=\"49.3\" font-family=\"Times New Roman,Times,serif\" font-size=\"15.7\" fill=\"#2563eb\" font-style=\"italic\">z</text><text x=\"228.0\" y=\"158.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\" text-anchor=\"start\">2</text><text x=\"145.3\" y=\"132.6\" font-family=\"Times New Roman,Times,serif\" font-size=\"13.4\" fill=\"#1e293b\" font-style=\"italic\">θ</text><text x=\"208.2\" y=\"82.7\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#dc2626\" font-style=\"italic\">z</text><text x=\"215.1\" y=\"82.7\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13.0\" fill=\"#dc2626\"> − 2</text><text x=\"198.7\" y=\"130.8\" font-family=\"Times New Roman,Times,serif\" font-size=\"13.4\" fill=\"#1e293b\" font-style=\"italic\">β</text><text x=\"240.0\" y=\"121.5\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"9.4\" fill=\"#dc2626\">π</text><text x=\"240.6\" y=\"132.9\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"9.4\" fill=\"#dc2626\">2</text><line x1=\"239.0\" y1=\"124.1\" x2=\"247.5\" y2=\"124.1\" stroke=\"#dc2626\" stroke-width=\"1.00\"/><text x=\"249.5\" y=\"128.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13.0\" fill=\"#dc2626\"> + </text><text x=\"266.0\" y=\"121.5\" font-family=\"Times New Roman,Times,serif\" font-size=\"10.5\" fill=\"#dc2626\" font-style=\"italic\">θ</text><text x=\"266.6\" y=\"132.9\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"9.4\" fill=\"#dc2626\">2</text><line x1=\"265.0\" y1=\"124.1\" x2=\"273.4\" y2=\"124.1\" stroke=\"#dc2626\" stroke-width=\"1.00\"/><text x=\"142.2\" y=\"98.7\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\">2</text></svg>"
                   }
                 },
                 {
-                  "explain": "The angle at the origin between the two sides is theta.",
-                  "work": "\\(\\text{apex angle}=\\theta\\)"
-                },
-                {
-                  "explain": "The other two angles are equal and fill the rest of pi.",
-                  "work": "\\(\\beta=\\dfrac{\\pi-\\theta}{2}=\\dfrac{\\pi}{2}-\\dfrac{\\theta}{2}\\)"
-                },
-                {
-                  "explain": "The vector z minus two points from two towards z.",
+                  "explain": "\\(\\beta\\) is measured from the direction pointing back to \\(O\\), which has argument \\(\\pi\\).",
                   "work": "\\(\\arg(z-2)=\\pi-\\beta\\)"
                 },
                 {
-                  "explain": "Substitute the base angle and simplify the expression.",
+                  "explain": "Substitute the value of \\(\\beta\\).",
+                  "work": "\\(\\arg(z-2)=\\pi-\\dfrac{\\pi}{2}+\\dfrac{\\theta}{2}\\)"
+                },
+                {
+                  "explain": "Simplify to the final form.",
                   "work": "\\(\\arg(z-2)=\\dfrac{\\pi}{2}+\\dfrac{\\theta}{2}\\)"
                 }
               ],
@@ -27158,27 +27138,27 @@
               "hint": "The diagonals z + 2 and z − 2 of the rhombus are perpendicular.",
               "steps": [
                 {
-                  "explain": "The modulus of a quotient equals the quotient of the moduli.",
-                  "work": "\\(\\left|\\dfrac{z-2}{z+2}\\right|=\\dfrac{|z-2|}{|z+2|}\\)"
-                },
-                {
-                  "explain": "The difference of the two arguments is a right angle.",
-                  "work": "\\(\\arg(z-2)-\\arg(z+2)=\\dfrac{\\pi}{2}\\)",
+                  "explain": "Subtract the two arguments from parts (A) and (B).",
+                  "work": "\\(\\left(\\dfrac{\\pi}{2}+\\dfrac{\\theta}{2}\\right)-\\dfrac{\\theta}{2}=\\dfrac{\\pi}{2}\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"330\" height=\"230\"><defs><marker id=\"ah64748b\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#64748b\"/></marker><marker id=\"ah2563eb\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#2563eb\"/></marker><marker id=\"ahdc2626\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#dc2626\"/></marker></defs><rect width=\"330\" height=\"230\" rx=\"8\" fill=\"white\"/><line x1=\"14.0\" y1=\"140.0\" x2=\"318.0\" y2=\"140.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><line x1=\"130.0\" y1=\"226.0\" x2=\"130.0\" y2=\"10.0\" stroke=\"#64748b\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><text x=\"316.0\" y=\"132.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"end\">Re</text><text x=\"136.0\" y=\"20.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"start\">Im</text><circle cx=\"130.0\" cy=\"140.0\" r=\"92.0\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><text x=\"124.0\" y=\"156.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"end\">O</text><path d=\"M130.0 140.0L222.0 140.0L262.3 57.3L170.3 57.3Z\" fill=\"#fef3c7\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linejoin=\"round\" fill-opacity=\"0.45\"/><line x1=\"130.0\" y1=\"140.0\" x2=\"262.3\" y2=\"57.3\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\" marker-end=\"url(#ah2563eb)\"/><line x1=\"222.0\" y1=\"140.0\" x2=\"170.3\" y2=\"57.3\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\" marker-end=\"url(#ahdc2626)\"/><path d=\"M203.8 93.9L199.0 86.3L191.4 91.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><circle cx=\"170.3\" cy=\"57.3\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"222.0\" cy=\"140.0\" r=\"4\" fill=\"#2563eb\"/><circle cx=\"262.3\" cy=\"57.3\" r=\"4\" fill=\"#2563eb\"/><text x=\"156.9\" y=\"49.3\" font-family=\"Times New Roman,Times,serif\" font-size=\"15.7\" fill=\"#2563eb\" font-style=\"italic\">z</text><text x=\"224.0\" y=\"158.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\" text-anchor=\"start\">2</text><text x=\"270.3\" y=\"59.3\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#2563eb\" font-style=\"italic\">z</text><text x=\"277.3\" y=\"59.3\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13.0\" fill=\"#2563eb\"> + 2</text><text x=\"179.3\" y=\"160.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#dc2626\" font-style=\"italic\">z</text><text x=\"186.2\" y=\"160.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13.0\" fill=\"#dc2626\"> − 2</text></svg>"
                   }
                 },
                 {
-                  "explain": "So the rhombus diagonals cross at right angles at their midpoints.",
-                  "work": "\\(\\text{diagonals are perpendicular}\\)"
+                  "explain": "So the diagonals \\(z+2\\) and \\(z-2\\) of the rhombus are perpendicular.",
+                  "work": "\\(\\text{right angle}\\)"
                 },
                 {
-                  "explain": "The half diagonals are the two legs of a right triangle.",
-                  "work": "\\(\\tan\\dfrac{\\theta}{2}=\\dfrac{\\dfrac12|z-2|}{\\dfrac12|z+2|}\\)"
+                  "explain": "The diagonals bisect each other, giving a right triangle with angle \\(\\dfrac{\\theta}{2}\\) at \\(O\\).",
+                  "work": "\\(\\tan\\dfrac{\\theta}{2}=\\dfrac{\\dfrac{1}{2}|z-2|}{\\dfrac{1}{2}|z+2|}\\)"
                 },
                 {
-                  "explain": "Cancel the halves to obtain the required modulus.",
+                  "explain": "The halves cancel, leaving the ratio that was asked for.",
                   "work": "\\(\\left|\\dfrac{z-2}{z+2}\\right|=\\tan\\dfrac{\\theta}{2}\\)"
+                },
+                {
+                  "explain": "Check using the moduli found algebraically in (A) and (B).",
+                  "work": "\\(\\dfrac{4\\sin\\dfrac{\\theta}{2}}{4\\cos\\dfrac{\\theta}{2}}=\\tan\\dfrac{\\theta}{2}\\ \\checkmark\\)"
                 }
               ],
               "xp": 1,

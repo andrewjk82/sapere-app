@@ -146,31 +146,31 @@
               "hint": "Equate the components of the two vector equations; solve j and k first, then check i.",
               "steps": [
                 {
-                  "explain": "Write the first tunnel as a line from the Blackheath end.",
-                  "work": "\\(r_{1}=(-9,15,7)+\\lambda(7,-5,-1)\\)",
-                  "figure": {
-                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 170\" width=\"360\" height=\"170\"><rect width=\"360\" height=\"170\" rx=\"8\" fill=\"white\"/><line x1=\"40.0\" y1=\"50.0\" x2=\"150.0\" y2=\"112.0\" stroke=\"#ea580c\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"320.0\" y1=\"122.0\" x2=\"150.0\" y2=\"112.0\" stroke=\"#7c3aed\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"40.0\" cy=\"50.0\" r=\"4.5\" fill=\"#ea580c\"/><circle cx=\"320.0\" cy=\"122.0\" r=\"4.5\" fill=\"#7c3aed\"/><circle cx=\"150.0\" cy=\"112.0\" r=\"5\" fill=\"#dc2626\"/><text x=\"34.0\" y=\"38.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#ea580c\" text-anchor=\"start\">Blackheath (−9, 15, 7)</text><text x=\"328.0\" y=\"144.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#7c3aed\" text-anchor=\"end\">Springwood (33, 5, −1)</text><text x=\"158.0\" y=\"100.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" text-anchor=\"start\">meet at (5, 5, 5)</text></svg>"
-                  }
+                  "explain": "Write each tunnel as a line: a starting point plus a multiple of its direction.",
+                  "work": "\\(r_1=\\begin{pmatrix}-9\\cr 15\\cr 7\\end{pmatrix}+\\lambda\\begin{pmatrix}7\\cr -5\\cr -1\\end{pmatrix},\\ r_2=\\begin{pmatrix}33\\cr 5\\cr -1\\end{pmatrix}+\\mu\\begin{pmatrix}-14\\cr 0\\cr 3\\end{pmatrix}\\)"
                 },
                 {
-                  "explain": "Write the second tunnel as a line from the Springwood end.",
-                  "work": "\\(r_{2}=(33,5,-1)+\\mu(-14,0,3)\\)"
+                  "explain": "If the tunnels meet, all three components are equal.",
+                  "work": "\\(-9+7\\lambda=33-14\\mu,\\quad15-5\\lambda=5,\\quad7-\\lambda=-1+3\\mu\\)"
                 },
                 {
-                  "explain": "Match the j components first, since only lambda appears.",
-                  "work": "\\(15-5\\lambda=5,\\quad\\lambda=2\\)"
+                  "explain": "The second equation contains only \\(\\lambda\\).",
+                  "work": "\\(5\\lambda=10\\Rightarrow\\lambda=2\\)"
                 },
                 {
-                  "explain": "Use the k components to find the other parameter.",
-                  "work": "\\(7-2=-1+3\\mu,\\quad\\mu=2\\)"
+                  "explain": "Put this into the third equation.",
+                  "work": "\\(5=-1+3\\mu\\Rightarrow\\mu=2\\)"
                 },
                 {
-                  "explain": "Check that the i components agree with both values.",
+                  "explain": "Check the first equation, which must also hold.",
                   "work": "\\(-9+14=5,\\quad33-28=5\\ \\checkmark\\)"
                 },
                 {
-                  "explain": "Substitute lambda to find the meeting point.",
-                  "work": "\\((-9+14,\\ 15-10,\\ 7-2)=(5,5,5)\\)"
+                  "explain": "Substitute \\(\\lambda=2\\) into the first line to find the point.",
+                  "work": "\\((-9+14,\\ 15-10,\\ 7-2)=(5,5,5)\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 170\" width=\"360\" height=\"170\"><rect width=\"360\" height=\"170\" rx=\"8\" fill=\"white\"/><line x1=\"40.0\" y1=\"50.0\" x2=\"150.0\" y2=\"112.0\" stroke=\"#ea580c\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"320.0\" y1=\"122.0\" x2=\"150.0\" y2=\"112.0\" stroke=\"#7c3aed\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"40.0\" cy=\"50.0\" r=\"4.5\" fill=\"#ea580c\"/><circle cx=\"320.0\" cy=\"122.0\" r=\"4.5\" fill=\"#7c3aed\"/><circle cx=\"150.0\" cy=\"112.0\" r=\"5\" fill=\"#dc2626\"/><text x=\"34.0\" y=\"38.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#ea580c\" text-anchor=\"start\">Blackheath (−9, 15, 7)</text><text x=\"328.0\" y=\"144.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#7c3aed\" text-anchor=\"end\">Springwood (33, 5, −1)</text><text x=\"158.0\" y=\"100.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" text-anchor=\"start\">meet at (5, 5, 5)</text></svg>"
+                  }
                 }
               ],
               "xp": 1,
@@ -197,27 +197,23 @@
               "hint": "Find each tunnel's length to (5, 5, 5), add them, then convert units (1 unit = 0.5 km).",
               "steps": [
                 {
-                  "explain": "Use the meeting point found to measure each tunnel length.",
-                  "work": "\\(P=(5,5,5)\\)"
-                },
-                {
                   "explain": "Find the distance from Blackheath to the meeting point.",
-                  "work": "\\(\\sqrt{14^{2}+10^{2}+2^{2}}=\\sqrt{300}\\approx17.32\\)"
+                  "work": "\\(\\sqrt{14^2+(-10)^2+(-2)^2}=\\sqrt{300}\\)"
                 },
                 {
-                  "explain": "Find the distance from Springwood to the meeting point.",
-                  "work": "\\(\\sqrt{28^{2}+0^{2}+6^{2}}=\\sqrt{820}\\approx28.64\\)"
+                  "explain": "Find the distance from Springwood to the same point.",
+                  "work": "\\(\\sqrt{(-28)^2+0^2+6^2}=\\sqrt{820}\\)"
                 },
                 {
-                  "explain": "Add the two lengths measured in grid units.",
-                  "work": "\\(\\sqrt{300}+\\sqrt{820}\\approx45.96\\)"
+                  "explain": "Add the two lengths in coordinate units.",
+                  "work": "\\(\\sqrt{300}+\\sqrt{820}\\approx17.32+28.64=45.96\\)"
                 },
                 {
-                  "explain": "Each unit is five hundred metres, so convert to kilometres.",
+                  "explain": "One unit is 500 metres, which is half a kilometre.",
                   "work": "\\(45.96\\times0.5\\approx22.98\\)"
                 },
                 {
-                  "explain": "Round to the nearest whole kilometre.",
+                  "explain": "Round to the nearest kilometre.",
                   "work": "\\(23\\ \\text{km}\\)"
                 }
               ],
@@ -20260,24 +20256,24 @@
               "hint": "AB = OB − OA (end minus start).",
               "steps": [
                 {
-                  "explain": "A vector between two points is the end minus the start.",
+                  "explain": "A vector from one point to another is the end minus the start.",
                   "work": "\\(\\overrightarrow{AB}=\\overrightarrow{OB}-\\overrightarrow{OA}\\)"
                 },
                 {
-                  "explain": "Subtract the components of A from those of B.",
+                  "explain": "Subtract the components for the first vector.",
                   "work": "\\(\\overrightarrow{AB}=(-5-3,\\ 11-2,\\ 6-9)\\)"
                 },
                 {
-                  "explain": "Simplify each of the three components.",
-                  "work": "\\(\\overrightarrow{AB}=(-8,9,-3)\\)"
+                  "explain": "Simplify each component.",
+                  "work": "\\(\\overrightarrow{AB}=(-8,\\ 9,\\ -3)\\)"
                 },
                 {
-                  "explain": "Do the same subtraction using the point C.",
+                  "explain": "Do the same from \\(A\\) to \\(C\\).",
                   "work": "\\(\\overrightarrow{AC}=(4-3,\\ 0-2,\\ -8-9)\\)"
                 },
                 {
-                  "explain": "Simplify these components to get the second vector.",
-                  "work": "\\(\\overrightarrow{AC}=(1,-2,-17)\\)"
+                  "explain": "Simplify the second vector.",
+                  "work": "\\(\\overrightarrow{AC}=(1,\\ -2,\\ -17)\\)"
                 }
               ],
               "xp": 1,
@@ -20310,27 +20306,27 @@
               "hint": "Use cos θ = (AB · AC) / (|AB||AC|).",
               "steps": [
                 {
-                  "explain": "The angle at A is between the two vectors from A.",
-                  "work": "\\(\\cos\\angle BAC=\\dfrac{AB\\cdot AC}{|AB|\\,|AC|}\\)"
+                  "explain": "The angle at \\(A\\) is between the two vectors that start at \\(A\\).",
+                  "work": "\\(\\cos\\angle BAC=\\dfrac{\\overrightarrow{AB}\\cdot\\overrightarrow{AC}}{|\\overrightarrow{AB}||\\overrightarrow{AC}|}\\)"
                 },
                 {
-                  "explain": "Multiply matching components and add the three products.",
-                  "work": "\\(AB\\cdot AC=-8-18+51=25\\)"
+                  "explain": "Multiply matching components and add.",
+                  "work": "\\((-8)(1)+(9)(-2)+(-3)(-17)=25\\)"
                 },
                 {
-                  "explain": "Find the length of each vector with Pythagoras.",
-                  "work": "\\(|AB|=\\sqrt{154},\\qquad|AC|=\\sqrt{294}\\)"
+                  "explain": "Find the length of each vector.",
+                  "work": "\\(|\\overrightarrow{AB}|=\\sqrt{154},\\quad|\\overrightarrow{AC}|=\\sqrt{294}\\)"
                 },
                 {
-                  "explain": "Substitute the values into the cosine formula.",
-                  "work": "\\(\\cos\\angle BAC=\\dfrac{25}{\\sqrt{154}\\sqrt{294}}\\approx0.1175\\)",
+                  "explain": "Substitute into the formula.",
+                  "work": "\\(\\cos\\angle BAC=\\dfrac{25}{\\sqrt{154}\\sqrt{294}}\\approx0.1175\\)"
+                },
+                {
+                  "explain": "Take the inverse cosine; a positive cosine gives an acute angle.",
+                  "work": "\\(\\angle BAC\\approx83.25^\\circ\\approx83^\\circ\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 195\" width=\"320\" height=\"195\"><rect width=\"320\" height=\"195\" rx=\"8\" fill=\"white\"/><path d=\"M60.0 160.0L77.7 16.1L260.0 160.0Z\" fill=\"#e0e7ff\" stroke=\"#475569\" stroke-width=\"2\" stroke-linejoin=\"round\" fill-opacity=\"0.45\"/><circle cx=\"60.0\" cy=\"160.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"77.7\" cy=\"16.1\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"260.0\" cy=\"160.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"52.0\" y=\"176.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"start\">A(3, 2, 9)</text><text x=\"87.7\" y=\"20.1\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"start\">B(−5, 11, 6)</text><text x=\"274.0\" y=\"178.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\">C(4, 0, −8)</text><text x=\"72.0\" y=\"148.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" text-anchor=\"start\">83.25°</text><path d=\"M31.0 84.2L32.8 83.2L35.1 89.5L37.6 77.6L59.8 77.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.00\" stroke-linejoin=\"round\"/><text x=\"38.6\" y=\"88.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"12.0\" fill=\"#2563eb\">154</text><path d=\"M145.1 174.2L146.9 173.2L149.2 179.4L151.7 167.6L173.9 167.6\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.00\" stroke-linejoin=\"round\"/><text x=\"152.7\" y=\"178.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"12.0\" fill=\"#2563eb\">294</text></svg>"
                   }
-                },
-                {
-                  "explain": "Take the inverse cosine and round to degrees.",
-                  "work": "\\(\\angle BAC\\approx83^{\\circ}\\)"
                 }
               ],
               "xp": 1,
@@ -20363,24 +20359,24 @@
               "hint": "Area = ½ |AB| |AC| sin∠BAC.",
               "steps": [
                 {
-                  "explain": "The area of a triangle uses two sides and their angle.",
-                  "work": "\\(\\text{Area}=\\dfrac12|AB|\\,|AC|\\sin\\angle BAC\\)"
+                  "explain": "The area uses two sides from \\(A\\) and the angle between them.",
+                  "work": "\\(\\text{Area}=\\dfrac{1}{2}|\\overrightarrow{AB}||\\overrightarrow{AC}|\\sin\\angle BAC\\)"
                 },
                 {
-                  "explain": "Find the sine from the cosine found before.",
-                  "work": "\\(\\sin\\angle BAC=\\sqrt{1-\\dfrac{625}{45276}}\\)"
+                  "explain": "Multiply the squared lengths, for use inside one square root.",
+                  "work": "\\(154\\times294=45276\\)"
                 },
                 {
-                  "explain": "Write it as one fraction under the root sign.",
-                  "work": "\\(\\sin\\angle BAC=\\sqrt{\\dfrac{44651}{45276}}\\)"
+                  "explain": "Find the sine exactly from the cosine of part (ii).",
+                  "work": "\\(\\sin\\angle BAC=\\sqrt{1-\\dfrac{625}{45276}}=\\sqrt{\\dfrac{44651}{45276}}\\)"
                 },
                 {
-                  "explain": "Substitute into the formula, and the lengths cancel.",
-                  "work": "\\(\\text{Area}=\\dfrac12\\sqrt{44651}\\)"
+                  "explain": "Substitute; the value 45276 cancels.",
+                  "work": "\\(\\text{Area}=\\dfrac{1}{2}\\sqrt{44651}\\)"
                 },
                 {
-                  "explain": "Evaluate and round to the nearest square unit.",
-                  "work": "\\(\\approx105.65\\approx106\\ \\text{units}^{2}\\)"
+                  "explain": "Evaluate and round the answer.",
+                  "work": "\\(\\approx105.65\\approx106\\ \\text{units}^2\\)"
                 }
               ],
               "xp": 1,
@@ -20555,26 +20551,26 @@
           "hint": "Use |a| = |b| and expand the dot product of the two diagonals.",
           "steps": [
             {
-              "explain": "A rhombus has all sides equal, so the vectors have equal length.",
-              "work": "\\(|a|=|b|\\)",
+              "explain": "A rhombus has equal sides, so the two vectors have equal length.",
+              "work": "\\(|a|=|b|\\)"
+            },
+            {
+              "explain": "The diagonals of the rhombus are the sum and the difference.",
+              "work": "\\(a+b,\\quad a-b\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 215\" width=\"320\" height=\"215\"><defs><marker id=\"ah475569\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#475569\"/></marker><marker id=\"ah2563eb\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#2563eb\"/></marker><marker id=\"ahdc2626\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#dc2626\"/></marker></defs><rect width=\"320\" height=\"215\" rx=\"8\" fill=\"white\"/><path d=\"M60.0 180.0L210.0 180.0L250.0 35.4L100.0 35.4Z\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\" fill-opacity=\"0.35\"/><line x1=\"60.0\" y1=\"180.0\" x2=\"100.0\" y2=\"35.4\" stroke=\"#475569\" stroke-width=\"2.4\" stroke-linecap=\"round\" marker-end=\"url(#ah475569)\"/><line x1=\"60.0\" y1=\"180.0\" x2=\"210.0\" y2=\"180.0\" stroke=\"#475569\" stroke-width=\"2.4\" stroke-linecap=\"round\" marker-end=\"url(#ah475569)\"/><text x=\"59.5\" y=\"107.7\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"15.0\" fill=\"#1e293b\" font-weight=\"bold\">a</text><text x=\"130.2\" y=\"200.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"15.0\" fill=\"#1e293b\" font-weight=\"bold\">b</text><line x1=\"60.0\" y1=\"180.0\" x2=\"250.0\" y2=\"35.4\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\" marker-end=\"url(#ah2563eb)\"/><line x1=\"210.0\" y1=\"180.0\" x2=\"100.0\" y2=\"35.4\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\" marker-end=\"url(#ahdc2626)\"/><text x=\"258.0\" y=\"51.4\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13.0\" fill=\"#2563eb\" font-weight=\"bold\">a</text><text x=\"265.6\" y=\"51.4\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13.0\" fill=\"#2563eb\"> + </text><text x=\"280.1\" y=\"51.4\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13.0\" fill=\"#2563eb\" font-weight=\"bold\">b</text><text x=\"61.6\" y=\"29.4\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13.0\" fill=\"#dc2626\" font-weight=\"bold\">a</text><text x=\"69.2\" y=\"29.4\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13.0\" fill=\"#dc2626\"> − </text><text x=\"83.7\" y=\"29.4\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13.0\" fill=\"#dc2626\" font-weight=\"bold\">b</text></svg>"
               }
             },
             {
-              "explain": "The two diagonals are the sum and difference of the sides.",
-              "work": "\\(a+b,\\qquad a-b\\)"
+              "explain": "Take the dot product of the diagonals and expand.",
+              "work": "\\((a+b)\\cdot(a-b)=a\\cdot a-a\\cdot b+b\\cdot a-b\\cdot b\\)"
             },
             {
-              "explain": "Expand the scalar product of the two diagonals.",
-              "work": "\\((a+b)\\cdot(a-b)=a\\cdot a-b\\cdot b\\)"
+              "explain": "The middle terms cancel because the dot product is commutative.",
+              "work": "\\(|a|^2-|b|^2\\)"
             },
             {
-              "explain": "Replace each self product by the length squared.",
-              "work": "\\(=|a|^{2}-|b|^{2}\\)"
-            },
-            {
-              "explain": "The lengths are equal, so the product is zero.",
+              "explain": "Equal lengths make this zero, so the diagonals are perpendicular.",
               "work": "\\((a+b)\\cdot(a-b)=0\\)"
             }
           ],
@@ -29056,37 +29052,37 @@
               "hint": "AC = c − a; N is ⅓ of the way from A to C; AB = OC = c.",
               "steps": [
                 {
-                  "explain": "Find AC by going back to O then out to C.",
-                  "work": "\\(\\overrightarrow{AC}=c-a\\)",
+                  "explain": "A vector between two points is the end minus the start.",
+                  "work": "\\(\\overrightarrow{AC}=\\mathbf c-\\mathbf a\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"330\" height=\"230\"><defs><marker id=\"ah475569\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#475569\"/></marker><marker id=\"ahdc2626\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#dc2626\"/></marker></defs><rect width=\"330\" height=\"230\" rx=\"8\" fill=\"white\"/><path d=\"M70.0 190.0L230.0 190.0L260.0 40.0L100.0 40.0Z\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linejoin=\"round\" fill-opacity=\"0.25\"/><line x1=\"70.0\" y1=\"190.0\" x2=\"100.0\" y2=\"40.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\" marker-end=\"url(#ah475569)\"/><line x1=\"70.0\" y1=\"190.0\" x2=\"230.0\" y2=\"190.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\" marker-end=\"url(#ah475569)\"/><line x1=\"100.0\" y1=\"40.0\" x2=\"230.0\" y2=\"190.0\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\" marker-end=\"url(#ah475569)\"/><circle cx=\"143.3\" cy=\"90.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"180.0\" cy=\"40.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"62.0\" y=\"204.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\">O</text><text x=\"236.0\" y=\"204.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"start\">C</text><text x=\"92.0\" y=\"36.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\">A</text><text x=\"266.0\" y=\"36.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"start\">B</text><text x=\"180.0\" y=\"31.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">M</text><text x=\"153.3\" y=\"88.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"start\">N</text><text x=\"67.0\" y=\"115.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"14.0\" fill=\"#1e293b\" font-weight=\"bold\">a</text><text x=\"146.0\" y=\"210.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"14.0\" fill=\"#1e293b\" font-weight=\"bold\">c</text><line x1=\"100.0\" y1=\"40.0\" x2=\"230.0\" y2=\"190.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\" marker-end=\"url(#ahdc2626)\"/><line x1=\"100.0\" y1=\"40.0\" x2=\"143.3\" y2=\"90.0\" stroke=\"#2563eb\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><text x=\"136.0\" y=\"47.5\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"9.4\" fill=\"#2563eb\">1</text><text x=\"136.0\" y=\"58.9\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"9.4\" fill=\"#2563eb\">3</text><line x1=\"135.0\" y1=\"50.1\" x2=\"142.2\" y2=\"50.1\" stroke=\"#2563eb\" stroke-width=\"1.00\"/><text x=\"144.2\" y=\"54.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13.0\" fill=\"#2563eb\"> of AC</text></svg>"
                   }
                 },
                 {
-                  "explain": "The ratio one to two makes AN a third of AC.",
-                  "work": "\\(\\overrightarrow{AN}=\\dfrac13(c-a)\\)",
+                  "explain": "The ratio \\(1:2\\) puts \\(N\\) one third of the way from \\(A\\) to \\(C\\).",
+                  "work": "\\(\\overrightarrow{AN}=\\dfrac{1}{3}(\\mathbf c-\\mathbf a)\\)"
+                },
+                {
+                  "explain": "Reach \\(N\\) by going to \\(A\\) first and then along to \\(N\\).",
+                  "work": "\\(\\overrightarrow{ON}=\\mathbf a+\\dfrac{1}{3}(\\mathbf c-\\mathbf a)=\\dfrac{1}{3}(2\\mathbf a+\\mathbf c)\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"330\" height=\"230\"><defs><marker id=\"ah475569\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#475569\"/></marker><marker id=\"ah2563eb\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#2563eb\"/></marker><marker id=\"ahdc2626\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#dc2626\"/></marker></defs><rect width=\"330\" height=\"230\" rx=\"8\" fill=\"white\"/><path d=\"M70.0 190.0L230.0 190.0L260.0 40.0L100.0 40.0Z\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linejoin=\"round\" fill-opacity=\"0.25\"/><line x1=\"70.0\" y1=\"190.0\" x2=\"100.0\" y2=\"40.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\" marker-end=\"url(#ah475569)\"/><line x1=\"70.0\" y1=\"190.0\" x2=\"230.0\" y2=\"190.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\" marker-end=\"url(#ah475569)\"/><line x1=\"100.0\" y1=\"40.0\" x2=\"230.0\" y2=\"190.0\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\" marker-end=\"url(#ah475569)\"/><circle cx=\"143.3\" cy=\"90.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"180.0\" cy=\"40.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"62.0\" y=\"204.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\">O</text><text x=\"236.0\" y=\"204.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"start\">C</text><text x=\"92.0\" y=\"36.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\">A</text><text x=\"266.0\" y=\"36.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"start\">B</text><text x=\"180.0\" y=\"31.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">M</text><text x=\"153.3\" y=\"88.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"start\">N</text><text x=\"67.0\" y=\"115.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"14.0\" fill=\"#1e293b\" font-weight=\"bold\">a</text><text x=\"146.0\" y=\"210.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"14.0\" fill=\"#1e293b\" font-weight=\"bold\">c</text><line x1=\"70.0\" y1=\"190.0\" x2=\"100.0\" y2=\"40.0\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\" marker-end=\"url(#ah2563eb)\"/><line x1=\"100.0\" y1=\"40.0\" x2=\"143.3\" y2=\"90.0\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\" marker-end=\"url(#ah2563eb)\"/><line x1=\"70.0\" y1=\"190.0\" x2=\"143.3\" y2=\"90.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\" marker-end=\"url(#ahdc2626)\"/></svg>"
                   }
                 },
                 {
-                  "explain": "Add AN to OA to reach the point N.",
-                  "work": "\\(\\overrightarrow{ON}=a+\\dfrac13(c-a)=\\dfrac13(2a+c)\\)"
-                },
-                {
-                  "explain": "M is the midpoint of AB, which is parallel to OC.",
-                  "work": "\\(\\overrightarrow{AM}=\\dfrac12c\\)"
-                },
-                {
-                  "explain": "Go from N to M through the point A.",
-                  "work": "\\(\\overrightarrow{NM}=\\dfrac12c-\\dfrac13(c-a)\\)",
+                  "explain": "\\(M\\) is the midpoint of \\(AB\\), and \\(\\overrightarrow{AB}=\\mathbf c\\) in a parallelogram.",
+                  "work": "\\(\\overrightarrow{AM}=\\dfrac{1}{2}\\mathbf c\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"330\" height=\"230\"><defs><marker id=\"ah475569\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#475569\"/></marker><marker id=\"ah2563eb\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#2563eb\"/></marker><marker id=\"ahdc2626\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#dc2626\"/></marker></defs><rect width=\"330\" height=\"230\" rx=\"8\" fill=\"white\"/><path d=\"M70.0 190.0L230.0 190.0L260.0 40.0L100.0 40.0Z\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linejoin=\"round\" fill-opacity=\"0.25\"/><line x1=\"70.0\" y1=\"190.0\" x2=\"100.0\" y2=\"40.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\" marker-end=\"url(#ah475569)\"/><line x1=\"70.0\" y1=\"190.0\" x2=\"230.0\" y2=\"190.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\" marker-end=\"url(#ah475569)\"/><line x1=\"100.0\" y1=\"40.0\" x2=\"230.0\" y2=\"190.0\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\" marker-end=\"url(#ah475569)\"/><circle cx=\"143.3\" cy=\"90.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"180.0\" cy=\"40.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"62.0\" y=\"204.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\">O</text><text x=\"236.0\" y=\"204.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"start\">C</text><text x=\"92.0\" y=\"36.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\">A</text><text x=\"266.0\" y=\"36.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"start\">B</text><text x=\"180.0\" y=\"31.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">M</text><text x=\"153.3\" y=\"88.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"start\">N</text><text x=\"67.0\" y=\"115.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"14.0\" fill=\"#1e293b\" font-weight=\"bold\">a</text><text x=\"146.0\" y=\"210.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"14.0\" fill=\"#1e293b\" font-weight=\"bold\">c</text><line x1=\"100.0\" y1=\"40.0\" x2=\"180.0\" y2=\"40.0\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\" marker-end=\"url(#ah2563eb)\"/><line x1=\"143.3\" y1=\"90.0\" x2=\"180.0\" y2=\"40.0\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\" marker-end=\"url(#ahdc2626)\"/><text x=\"119.1\" y=\"25.5\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"9.4\" fill=\"#2563eb\">1</text><text x=\"119.1\" y=\"36.9\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"9.4\" fill=\"#2563eb\">2</text><line x1=\"118.1\" y1=\"28.1\" x2=\"125.3\" y2=\"28.1\" stroke=\"#2563eb\" stroke-width=\"1.00\"/><text x=\"127.3\" y=\"32.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13.0\" fill=\"#2563eb\" font-weight=\"bold\">c</text></svg>"
                   }
                 },
                 {
-                  "explain": "Collect terms to write it in the simplest form.",
-                  "work": "\\(\\overrightarrow{NM}=\\dfrac16(2a+c)\\)"
+                  "explain": "Go from \\(N\\) back to \\(A\\) and then to \\(M\\).",
+                  "work": "\\(\\overrightarrow{NM}=\\dfrac{1}{2}\\mathbf c-\\dfrac{1}{3}(\\mathbf c-\\mathbf a)\\)"
+                },
+                {
+                  "explain": "Use the common denominator 6.",
+                  "work": "\\(\\overrightarrow{NM}=\\dfrac{3\\mathbf c-2\\mathbf c+2\\mathbf a}{6}=\\dfrac{1}{6}(2\\mathbf a+\\mathbf c)\\)"
                 }
               ],
               "xp": 1,
@@ -29119,27 +29115,23 @@
               "hint": "Show NM is a scalar multiple of ON and note they share the point N.",
               "steps": [
                 {
-                  "explain": "Use the two vectors found in the first part.",
-                  "work": "\\(\\overrightarrow{ON}=\\dfrac13(2a+c),\\quad\\overrightarrow{NM}=\\dfrac16(2a+c)\\)"
+                  "explain": "Write down the two vectors found in part (i).",
+                  "work": "\\(\\overrightarrow{ON}=\\dfrac{1}{3}(2\\mathbf a+\\mathbf c),\\quad\\overrightarrow{NM}=\\dfrac{1}{6}(2\\mathbf a+\\mathbf c)\\)"
                 },
                 {
-                  "explain": "Both are multiples of the same vector two a plus c.",
-                  "work": "\\(\\overrightarrow{NM}=\\dfrac12\\overrightarrow{ON}\\)",
+                  "explain": "The second is half of the first.",
+                  "work": "\\(\\overrightarrow{NM}=\\dfrac{1}{2}\\overrightarrow{ON}\\)"
+                },
+                {
+                  "explain": "A scalar multiple means the two vectors are parallel.",
+                  "work": "\\(\\overrightarrow{ON}\\parallel\\overrightarrow{NM}\\)"
+                },
+                {
+                  "explain": "They also share the point \\(N\\), so the three points lie on one line.",
+                  "work": "\\(O,N,M\\ \\text{collinear}\\quad\\blacksquare\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 230\" width=\"330\" height=\"230\"><defs><marker id=\"ah475569\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#475569\"/></marker><marker id=\"ahdc2626\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#dc2626\"/></marker></defs><rect width=\"330\" height=\"230\" rx=\"8\" fill=\"white\"/><path d=\"M70.0 190.0L230.0 190.0L260.0 40.0L100.0 40.0Z\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linejoin=\"round\" fill-opacity=\"0.25\"/><line x1=\"70.0\" y1=\"190.0\" x2=\"100.0\" y2=\"40.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\" marker-end=\"url(#ah475569)\"/><line x1=\"70.0\" y1=\"190.0\" x2=\"230.0\" y2=\"190.0\" stroke=\"#475569\" stroke-width=\"2.2\" stroke-linecap=\"round\" marker-end=\"url(#ah475569)\"/><line x1=\"100.0\" y1=\"40.0\" x2=\"230.0\" y2=\"190.0\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linecap=\"round\" marker-end=\"url(#ah475569)\"/><circle cx=\"143.3\" cy=\"90.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"180.0\" cy=\"40.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"62.0\" y=\"204.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\">O</text><text x=\"236.0\" y=\"204.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"start\">C</text><text x=\"92.0\" y=\"36.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\">A</text><text x=\"266.0\" y=\"36.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"start\">B</text><text x=\"180.0\" y=\"31.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">M</text><text x=\"153.3\" y=\"88.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"start\">N</text><text x=\"67.0\" y=\"115.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"14.0\" fill=\"#1e293b\" font-weight=\"bold\">a</text><text x=\"146.0\" y=\"210.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"14.0\" fill=\"#1e293b\" font-weight=\"bold\">c</text><line x1=\"70.0\" y1=\"190.0\" x2=\"180.0\" y2=\"40.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"70.0\" y1=\"190.0\" x2=\"143.3\" y2=\"90.0\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\" marker-end=\"url(#ahdc2626)\"/><line x1=\"143.3\" y1=\"90.0\" x2=\"180.0\" y2=\"40.0\" stroke=\"#dc2626\" stroke-width=\"2.8\" stroke-linecap=\"round\" marker-end=\"url(#ahdc2626)\"/></svg>"
                   }
-                },
-                {
-                  "explain": "A scalar multiple means that the vectors are parallel.",
-                  "work": "\\(\\overrightarrow{NM}\\parallel\\overrightarrow{ON}\\)"
-                },
-                {
-                  "explain": "They also share the point N, so they lie together.",
-                  "work": "\\(N\\ \\text{is common}\\)"
-                },
-                {
-                  "explain": "Therefore the three points lie on one straight line.",
-                  "work": "\\(O,N,M\\ \\text{collinear}\\quad\\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -29172,31 +29164,27 @@
           "hint": "Start from |c|² = c·c = (a − b)·(a − b) and use a·b = 0.",
           "steps": [
             {
-              "explain": "A right angle makes the scalar product of the legs zero.",
-              "work": "\\(a\\cdot b=|a||b|\\cos90^{\\circ}=0\\)",
+              "explain": "The right angle is between the two shorter sides, so their dot product is zero.",
+              "work": "\\(\\mathbf a\\cdot\\mathbf b=|\\mathbf a||\\mathbf b|\\cos90^\\circ=0\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 200\" width=\"260\" height=\"200\"><defs><marker id=\"ah2563eb\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#2563eb\"/></marker><marker id=\"ahdc2626\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#dc2626\"/></marker></defs><rect width=\"260\" height=\"200\" rx=\"8\" fill=\"white\"/><path d=\"M70.0 160.0L70.0 30.0L200.0 160.0Z\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"1.6\" stroke-linejoin=\"round\" fill-opacity=\"0.3\"/><line x1=\"70.0\" y1=\"160.0\" x2=\"70.0\" y2=\"90.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\" marker-end=\"url(#ah2563eb)\"/><line x1=\"70.0\" y1=\"160.0\" x2=\"140.0\" y2=\"160.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\" marker-end=\"url(#ah2563eb)\"/><line x1=\"200.0\" y1=\"160.0\" x2=\"130.0\" y2=\"90.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\" marker-end=\"url(#ahdc2626)\"/><path d=\"M70 148L82 148L82 160\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><text x=\"52.0\" y=\"100.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"14.0\" fill=\"#1e293b\" font-weight=\"bold\">a</text><text x=\"131.6\" y=\"180.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"14.0\" fill=\"#1e293b\" font-weight=\"bold\">b</text><text x=\"158.0\" y=\"78.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"14.0\" fill=\"#1e293b\" font-weight=\"bold\">c</text><text x=\"166.1\" y=\"78.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"14.0\" fill=\"#1e293b\"> = </text><text x=\"182.3\" y=\"78.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"14.0\" fill=\"#1e293b\" font-weight=\"bold\">a</text><text x=\"190.4\" y=\"78.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"14.0\" fill=\"#1e293b\"> − </text><text x=\"206.6\" y=\"78.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"14.0\" fill=\"#1e293b\" font-weight=\"bold\">b</text><text x=\"92.0\" y=\"138.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13.0\" fill=\"#dc2626\" font-weight=\"bold\">a</text><text x=\"99.5\" y=\"138.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13.0\" fill=\"#dc2626\"> · </text><text x=\"110.8\" y=\"138.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13.0\" fill=\"#dc2626\" font-weight=\"bold\">b</text><text x=\"119.1\" y=\"138.0\" font-family=\"Arial,Helvetica,sans-serif\" font-size=\"13.0\" fill=\"#dc2626\"> = 0</text></svg>"
               }
             },
             {
-              "explain": "The square of a length equals the self scalar product.",
-              "work": "\\(|c|^{2}=c\\cdot c\\)"
+              "explain": "The square of a length is the vector dotted with itself.",
+              "work": "\\(|\\mathbf c|^2=\\mathbf c\\cdot\\mathbf c\\)"
             },
             {
-              "explain": "Substitute the expression for the hypotenuse vector.",
-              "work": "\\(|c|^{2}=(a-b)\\cdot(a-b)\\)"
+              "explain": "Replace \\(\\mathbf c\\) with \\(\\mathbf a-\\mathbf b\\).",
+              "work": "\\(|\\mathbf c|^2=(\\mathbf a-\\mathbf b)\\cdot(\\mathbf a-\\mathbf b)\\)"
             },
             {
-              "explain": "Expand it using the distributive law for scalar products.",
-              "work": "\\(=a\\cdot a-2a\\cdot b+b\\cdot b\\)"
+              "explain": "Expand as with ordinary brackets.",
+              "work": "\\(\\mathbf a\\cdot\\mathbf a-2\\,\\mathbf a\\cdot\\mathbf b+\\mathbf b\\cdot\\mathbf b\\)"
             },
             {
-              "explain": "The middle term disappears because it equals zero.",
-              "work": "\\(=a\\cdot a+b\\cdot b\\)"
-            },
-            {
-              "explain": "This is Pythagoras theorem in terms of lengths.",
-              "work": "\\(|c|^{2}=|a|^{2}+|b|^{2}\\quad\\blacksquare\\)"
+              "explain": "The middle term is zero, leaving the theorem of Pythagoras.",
+              "work": "\\(|\\mathbf c|^2=|\\mathbf a|^2+|\\mathbf b|^2\\quad\\blacksquare\\)"
             }
           ],
           "xp": 1,
@@ -37463,27 +37451,23 @@
           "hint": "Write A and B as (x, y, z) first, then average each coordinate.",
           "steps": [
             {
-              "explain": "Read the coordinates of both points from the diagram.",
+              "explain": "Read the coordinates of the two points from the diagram.",
               "work": "\\(A=(0,5,20),\\quad B=(10,12,0)\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 250\" width=\"360\" height=\"250\"><defs><marker id=\"ah64748b\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#64748b\"/></marker></defs><rect width=\"360\" height=\"250\" rx=\"8\" fill=\"white\"/><line x1=\"150.0\" y1=\"160.0\" x2=\"72.0\" y2=\"219.8\" stroke=\"#64748b\" stroke-width=\"1.6\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><line x1=\"150.0\" y1=\"160.0\" x2=\"336.0\" y2=\"160.0\" stroke=\"#64748b\" stroke-width=\"1.6\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><line x1=\"150.0\" y1=\"160.0\" x2=\"150.0\" y2=\"20.5\" stroke=\"#64748b\" stroke-width=\"1.6\" stroke-linecap=\"round\" marker-end=\"url(#ah64748b)\"/><text x=\"58.0\" y=\"225.8\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#64748b\" font-style=\"italic\">x</text><text x=\"342.0\" y=\"165.0\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#64748b\" font-style=\"italic\">y</text><text x=\"157.0\" y=\"24.5\" font-family=\"Times New Roman,Times,serif\" font-size=\"14.6\" fill=\"#64748b\" font-style=\"italic\">z</text><text x=\"142.0\" y=\"154.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#64748b\" text-anchor=\"end\">O</text><line x1=\"210.0\" y1=\"36.0\" x2=\"210.0\" y2=\"160.0\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"150.0\" y2=\"36.0\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"234.0\" y1=\"206.0\" x2=\"90.0\" y2=\"206.0\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"234.0\" y1=\"206.0\" x2=\"294.0\" y2=\"160.0\" stroke=\"#64748b\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><text x=\"142.0\" y=\"40.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\">20</text><text x=\"210.0\" y=\"177.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">5</text><text x=\"298.0\" y=\"153.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"start\">12</text><text x=\"82.0\" y=\"210.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"end\">10</text><circle cx=\"210.0\" cy=\"36.0\" r=\"3.5\" fill=\"#1e293b\"/><circle cx=\"234.0\" cy=\"206.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"218.0\" y=\"32.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\" text-anchor=\"start\">A(0, 5, 20)</text><text x=\"224.0\" y=\"226.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\" text-anchor=\"start\">B(10, 12, 0)</text><line x1=\"210.0\" y1=\"36.0\" x2=\"234.0\" y2=\"206.0\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"222.0\" cy=\"121.0\" r=\"4.5\" fill=\"#dc2626\"/><text x=\"232.0\" y=\"123.0\" font-family=\"system-ui,-apple-system,Segoe UI,Arial,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#dc2626\" text-anchor=\"start\">M(5, 8.5, 10)</text></svg>"
               }
             },
             {
-              "explain": "The midpoint averages each coordinate of the end points.",
-              "work": "\\(M=\\dfrac12(A+B)\\)"
+              "explain": "The midpoint averages each coordinate separately.",
+              "work": "\\(M=\\left(\\dfrac{0+10}{2},\\ \\dfrac{5+12}{2},\\ \\dfrac{20+0}{2}\\right)\\)"
             },
             {
-              "explain": "Average the first coordinates of the two points.",
-              "work": "\\(\\dfrac{0+10}{2}=5\\)"
+              "explain": "Work out the three averages.",
+              "work": "\\(M=(5,\\ 8.5,\\ 10)\\)"
             },
             {
-              "explain": "Average the second coordinates of the two points.",
-              "work": "\\(\\dfrac{5+12}{2}=8.5\\)"
-            },
-            {
-              "explain": "Average the third coordinates to complete the point.",
-              "work": "\\(\\dfrac{20+0}{2}=10,\\qquad M=(5,8.5,10)\\)"
+              "explain": "Write this as a position vector, keeping the order of the coordinates.",
+              "work": "\\(5\\mathbf i+8.5\\mathbf j+10\\mathbf k\\)"
             }
           ],
           "xp": 1,
