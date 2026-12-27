@@ -16470,10 +16470,10 @@
                 },
                 {
                   "explain": "Write \\(\\dfrac{k}{n}\\) with \\(P\\) and \\(Q\\).",
-                  "work": "\\(\\dfrac{k}{n}=\\dfrac{Q}{\\sqrt{4P^2-Q^2}}=\\dfrac{1}{\\sqrt{4(P/Q)^2-1}}\\)"
+                  "work": "\\(\\dfrac{k}{n}=\\dfrac{Q}{\\sqrt{4P^2-Q^2}}=\\dfrac{1}{\\sqrt{4\\left(\\dfrac{P}{Q}\\right)^2-1}}\\)"
                 },
                 {
-                  "explain": "\\(\\alpha\\), \\(R\\) and \\(|x_1|/A\\) depend only on \\(\\dfrac{k}{n}\\), so for a given start \\(D\\) depends only on \\(\\dfrac{P}{Q}\\).",
+                  "explain": "\\(\\alpha\\), \\(R\\) and \\(\\dfrac{|x_1|}{A}\\) depend only on \\(\\dfrac{k}{n}\\), so for a given start \\(D\\) depends only on \\(\\dfrac{P}{Q}\\).",
                   "work": "\\(D=A\\,g\\left(\\dfrac{P}{Q}\\right)\\quad\\blacksquare\\)"
                 }
               ],
