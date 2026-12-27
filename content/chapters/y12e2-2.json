@@ -3299,7 +3299,7 @@
               "work": "\\(\\neg Q:\\ \\text{you have access},\\quad\\neg P:\\ \\text{you are permitted}\\)"
             },
             {
-              "explain": "Write the contrapositive in words.",
+              "explain": "Write the contrapositive statement out in plain words.",
               "work": "\\(\\text{If you have access, then you are permitted.}\\)"
             },
             {
@@ -3348,15 +3348,15 @@
                   "work": "\\(x^2-x>0\\ \\Rightarrow\\ x<0\\)"
                 },
                 {
-                  "explain": "Choose \\(x=2\\).",
+                  "explain": "Choose the value \\(x=2\\) to test the statement.",
                   "work": "\\(2^2-2=4-2=2\\)"
                 },
                 {
-                  "explain": "The \"if\" part is true.",
+                  "explain": "The \"if\" part of the statement is true for this value.",
                   "work": "\\(2>0\\ \\checkmark\\)"
                 },
                 {
-                  "explain": "The \"then\" part is false.",
+                  "explain": "The \"then\" part is false, so this is a counterexample.",
                   "work": "\\(2<0\\ \\text{is false}\\)"
                 },
                 {
@@ -3402,11 +3402,11 @@
                   "work": "\\(B\\Rightarrow A\\)"
                 },
                 {
-                  "explain": "Put \\(B\\) first.",
+                  "explain": "Put statement \\(B\\) first, because the converse swaps the order.",
                   "work": "\\(\\text{if }x<0\\)"
                 },
                 {
-                  "explain": "Put \\(A\\) second.",
+                  "explain": "Put statement \\(A\\) second to complete the converse.",
                   "work": "\\(x<0\\Rightarrow x^2-x>0\\)"
                 },
                 {
@@ -3457,7 +3457,7 @@
                   "work": "\\(-x>0\\)"
                 },
                 {
-                  "explain": "Add the two positive quantities.",
+                  "explain": "The sum of two positive quantities must itself be positive.",
                   "work": "\\(x^2+(-x)>0\\)"
                 },
                 {
@@ -6615,15 +6615,15 @@
               "work": "\\(\\forall x\\in R^+\\ \\to\\ \\exists x\\in R^+\\)"
             },
             {
-              "explain": "The second quantifier changes.",
+              "explain": "The second quantifier changes from \"there exists\" to \"for all\".",
               "work": "\\(\\exists y\\in R^+\\ \\to\\ \\forall y\\in R^+\\)"
             },
             {
-              "explain": "Negate the final statement.",
+              "explain": "Negate the final statement, so equals becomes not equals.",
               "work": "\\(\\neg(xy=1)\\ \\equiv\\ xy\\ne1\\)"
             },
             {
-              "explain": "Put the parts together.",
+              "explain": "Put the three parts together to write the negation.",
               "work": "\\(\\exists x\\in R^+:\\forall y\\in R^+,\\ xy\\ne1\\)"
             },
             {
@@ -11692,11 +11692,11 @@
               "work": "\\(\\dfrac{1}{p}-\\dfrac{1}{2q}=\\dfrac{2q-p}{2pq}=-\\dfrac{p-2q}{2pq}\\)"
             },
             {
-              "explain": "Cross-multiply. \\(p-2q\\ne0\\) and \\(pq>0\\).",
+              "explain": "Cross-multiply, which is safe since \\(p-2q\\ne0\\) and \\(pq>0\\).",
               "work": "\\(2pq=-(p-2q)^2\\)"
             },
             {
-              "explain": "Rearrange.",
+              "explain": "Rearrange the equation into the form shown below.",
               "work": "\\((p-2q)^2=-2pq\\)"
             },
             {
@@ -18961,7 +18961,7 @@
               "work": "\\((a+b)(a-b)^2>0\\)"
             },
             {
-              "explain": "Therefore the difference is positive.",
+              "explain": "Therefore the difference is positive, which proves the inequality.",
               "work": "\\(a^3+b^3>ab(a+b)\\quad\\blacksquare\\)"
             }
           ],
@@ -26379,7 +26379,7 @@
               "work": "\\(\\left|1+\\dfrac{i}{\\sqrt k}\\right|=\\sqrt{1+\\dfrac{1}{k}}\\)"
             },
             {
-              "explain": "Multiply under one square root.",
+              "explain": "Multiply the two surds together under a single square root.",
               "work": "\\(|z_{k+1}|=\\sqrt k\\sqrt{1+\\dfrac{1}{k}}=\\sqrt{k+1}\\)"
             },
             {

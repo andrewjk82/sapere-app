@@ -3181,11 +3181,11 @@
               "work": "\\(-i\\times a+(-i)\\times(-2ai)=-ai+2ai^2\\)"
             },
             {
-              "explain": "Use \\(i^2=-1\\) again.",
+              "explain": "Use \\(i^2=-1\\) once more to remove the remaining power.",
               "work": "\\(-ai+2a(-1)=-ai-2a\\)"
             },
             {
-              "explain": "Write the real part first.",
+              "explain": "Write the answer with the real part first, then the imaginary part.",
               "work": "\\(i^3w=-2a-ai\\)"
             },
             {
@@ -32328,11 +32328,11 @@
               "work": "\\(iz-i\\bar z=i\\left[(x+iy)-(x-iy)\\right]\\)"
             },
             {
-              "explain": "The \\(x\\) terms cancel.",
+              "explain": "The \\(x\\) terms cancel, leaving only the terms in \\(y\\).",
               "work": "\\(i(2iy)=2i^2y=-2y\\)"
             },
             {
-              "explain": "Use the given inequality.",
+              "explain": "Now apply the inequality that the question gives us.",
               "work": "\\(-2y>4\\)"
             },
             {
@@ -32387,7 +32387,7 @@
                   "work": "\\(\\sqrt{(x-1)^2+y^2}=4\\ \\Rightarrow\\ (x-1)^2+y^2=16\\)"
                 },
                 {
-                  "explain": "Compare with the circle \\((x-a)^2+(y-b)^2=r^2\\).",
+                  "explain": "Compare with \\((x-a)^2+(y-b)^2=r^2\\) to read off the circle.",
                   "work": "\\(\\text{centre }(1,0),\\quad r=4\\)"
                 },
                 {

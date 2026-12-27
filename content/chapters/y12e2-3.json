@@ -3583,7 +3583,7 @@
               "work": "\\(4+\\alpha=2\\ \\Rightarrow\\ \\alpha=-2\\)"
             },
             {
-              "explain": "List all three solutions.",
+              "explain": "List all three solutions of the cubic equation together.",
               "work": "\\(z=2+3i,\\ 2-3i,\\ -2\\)"
             },
             {
@@ -7964,7 +7964,7 @@
               "work": "\\(\\left(\\sqrt2e^{\\frac{\\pi}{4}i}\\right)^3=(\\sqrt2)^3e^{\\frac{3\\pi}{4}i}\\)"
             },
             {
-              "explain": "Simplify the modulus.",
+              "explain": "Simplify the modulus by cubing \\(\\sqrt2\\) exactly.",
               "work": "\\((\\sqrt2)^3=2\\sqrt2\\)"
             },
             {
@@ -7976,7 +7976,7 @@
               "work": "\\(\\cos\\dfrac{3\\pi}{4}=-\\dfrac{1}{\\sqrt2},\\quad\\sin\\dfrac{3\\pi}{4}=\\dfrac{1}{\\sqrt2}\\)"
             },
             {
-              "explain": "Multiply out; \\(2\\sqrt2\\times\\dfrac{1}{\\sqrt2}=2\\).",
+              "explain": "Multiply the modulus into both parts to get Cartesian form.",
               "work": "\\(-2+2i\\)"
             },
             {
@@ -8021,7 +8021,7 @@
               "hint": "Find the modulus and argument.",
               "steps": [
                 {
-                  "explain": "Find the modulus of \\(z=1+\\sqrt3i\\).",
+                  "explain": "Find the modulus of \\(z=1+\\sqrt3i\\) using Pythagoras.",
                   "work": "\\(r=\\sqrt{1^2+(\\sqrt3)^2}=\\sqrt4=2\\)"
                 },
                 {
@@ -8029,15 +8029,15 @@
                   "work": "\\(\\tan\\theta=\\dfrac{\\sqrt3}{1}\\)"
                 },
                 {
-                  "explain": "Solve for the angle.",
+                  "explain": "Solve for the angle in the first quadrant of the plane.",
                   "work": "\\(\\theta=\\dfrac{\\pi}{3}\\)"
                 },
                 {
-                  "explain": "Write in the form \\(r(\\cos\\theta+i\\sin\\theta)\\).",
+                  "explain": "Write the number in modulus-argument form using these two values.",
                   "work": "\\(z=2\\left(\\cos\\dfrac{\\pi}{3}+i\\sin\\dfrac{\\pi}{3}\\right)\\)"
                 },
                 {
-                  "explain": "Check by expanding.",
+                  "explain": "Expand the answer to check it returns the original number.",
                   "work": "\\(2\\left(\\dfrac{1}{2}+\\dfrac{\\sqrt3}{2}i\\right)=1+\\sqrt3i\\ \\checkmark\\)"
                 },
                 {
@@ -8092,7 +8092,7 @@
                   "work": "\\(64(1+0i)\\)"
                 },
                 {
-                  "explain": "State the value.",
+                  "explain": "State the value of \\(z^6\\) after using De Moivre's theorem.",
                   "work": "\\(z^6=64\\)"
                 },
                 {
@@ -8143,11 +8143,11 @@
                   "work": "\\(\\dfrac{n\\pi}{3}=k\\pi,\\quad k\\in Z\\)"
                 },
                 {
-                  "explain": "Make \\(n\\) the subject.",
+                  "explain": "Rearrange the condition so that \\(n\\) is the subject.",
                   "work": "\\(n=3k\\)"
                 },
                 {
-                  "explain": "Check with \\(n=3\\).",
+                  "explain": "Check the result by testing the value \\(n=3\\).",
                   "work": "\\(z^3=2^3(\\cos\\pi+i\\sin\\pi)=-8\\ \\checkmark\\)"
                 },
                 {
@@ -20073,7 +20073,7 @@
               "work": "\\(P=n\\times\\text{side}=2n\\sin\\dfrac{\\pi}{n}\\)"
             },
             {
-              "explain": "Check with a square, \\(n=4\\).",
+              "explain": "Check the formula on a square, where \\(n=4\\).",
               "work": "\\(8\\sin\\dfrac{\\pi}{4}=4\\sqrt2\\ \\checkmark\\)"
             },
             {
@@ -20134,7 +20134,7 @@
                   "work": "\\(e^{-\\frac{\\theta}{2}i}-e^{\\frac{\\theta}{2}i}=-2i\\sin\\dfrac{\\theta}{2}\\)"
                 },
                 {
-                  "explain": "Divide, using \\(\\dfrac{1}{-i}=i\\).",
+                  "explain": "Divide the two expressions, using \\(\\dfrac{1}{-i}=i\\).",
                   "work": "\\(\\dfrac{2\\cos\\dfrac{\\theta}{2}}{-2i\\sin\\dfrac{\\theta}{2}}=i\\cot\\dfrac{\\theta}{2}\\quad\\blacksquare\\)"
                 }
               ],
@@ -20168,11 +20168,11 @@
                   "work": "\\(\\dfrac{w-1}{w+1}=e^{i\\theta},\\quad\\theta=\\dfrac{2k\\pi}{8}=\\dfrac{k\\pi}{4}\\)"
                 },
                 {
-                  "explain": "Make \\(w\\) the subject: \\(w-1=e^{i\\theta}w+e^{i\\theta}\\).",
+                  "explain": "Rearrange so that all the terms in \\(w\\) are together.",
                   "work": "\\(w(1-e^{i\\theta})=1+e^{i\\theta}\\)"
                 },
                 {
-                  "explain": "Divide.",
+                  "explain": "Divide both sides by \\(1-e^{i\\theta}\\) to find \\(w\\).",
                   "work": "\\(w=\\dfrac{1+e^{i\\theta}}{1-e^{i\\theta}}\\)"
                 },
                 {
@@ -20180,7 +20180,7 @@
                   "work": "\\(w=i\\cot\\dfrac{\\theta}{2}\\)"
                 },
                 {
-                  "explain": "Substitute \\(\\theta=\\dfrac{k\\pi}{4}\\).",
+                  "explain": "Substitute \\(\\theta=\\dfrac{k\\pi}{4}\\) into the formula just found.",
                   "work": "\\(w=i\\cot\\dfrac{k\\pi}{8}\\)"
                 },
                 {
@@ -20244,7 +20244,7 @@
                   "work": "\\(z^3(z^6+z^3+1)-1(z^6+z^3+1)\\)"
                 },
                 {
-                  "explain": "Expand the first product.",
+                  "explain": "Expand the first product term by term and simplify.",
                   "work": "\\(z^9+z^6+z^3\\)"
                 },
                 {
@@ -20307,7 +20307,7 @@
                   "work": "\\((z-\\omega)(z-\\bar\\omega)=z^2-(\\omega+\\bar\\omega)z+\\omega\\bar\\omega\\)"
                 },
                 {
-                  "explain": "Use \\(\\omega+\\bar\\omega=2\\cos\\alpha\\) and \\(\\omega\\bar\\omega=1\\).",
+                  "explain": "Use the facts \\(\\omega+\\bar\\omega=2\\cos\\alpha\\) and \\(\\omega\\bar\\omega=1\\).",
                   "work": "\\(z^2-2z\\cos\\alpha+1\\)"
                 },
                 {
@@ -20361,7 +20361,7 @@
                   "work": "\\(\\prod2(\\cos\\theta-\\cos\\alpha)=8\\prod(\\cos\\theta-\\cos\\alpha)\\)"
                 },
                 {
-                  "explain": "Write it in full.",
+                  "explain": "Write the identity out in full with each factor shown.",
                   "work": "\\(2\\cos3\\theta+1=8\\left(\\cos\\theta-\\cos\\dfrac{2\\pi}{9}\\right)\\left(\\cos\\theta-\\cos\\dfrac{4\\pi}{9}\\right)\\left(\\cos\\theta-\\cos\\dfrac{8\\pi}{9}\\right)\\quad\\blacksquare\\)"
                 }
               ],

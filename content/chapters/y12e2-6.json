@@ -6042,7 +6042,7 @@
               "work": "\\(\\int(u-1)\\sqrt u\\,du\\)"
             },
             {
-              "explain": "Expand, using \\(u\\times u^{\\frac12}=u^{\\frac32}\\).",
+              "explain": "Expand the integrand, since \\(u\\times u^{1/2}=u^{3/2}\\).",
               "work": "\\(\\int\\left(u^{\\frac32}-u^{\\frac12}\\right)du\\)"
             },
             {
@@ -6050,7 +6050,7 @@
               "work": "\\(\\dfrac{2}{5}u^{\\frac52}-\\dfrac{2}{3}u^{\\frac32}+C\\)"
             },
             {
-              "explain": "Replace \\(u\\).",
+              "explain": "Replace \\(u\\) with \\(1+x\\) to return to \\(x\\).",
               "work": "\\(\\dfrac{2}{5}(1+x)^{\\frac52}-\\dfrac{2}{3}(1+x)^{\\frac32}+C\\)"
             },
             {
@@ -12710,11 +12710,11 @@
               "work": "\\(\\dfrac{x+7}{(x-2)(x+1)}=\\dfrac{A}{x-2}+\\dfrac{B}{x+1}\\ \\Rightarrow\\ x+7=A(x+1)+B(x-2)\\)"
             },
             {
-              "explain": "Put \\(x=2\\) to remove \\(B\\).",
+              "explain": "Choose \\(x=2\\) so that the term in \\(B\\) vanishes.",
               "work": "\\(9=3A\\ \\Rightarrow\\ A=3\\)"
             },
             {
-              "explain": "Put \\(x=-1\\) to remove \\(A\\).",
+              "explain": "Choose \\(x=-1\\) so that the term in \\(A\\) vanishes.",
               "work": "\\(6=-3B\\ \\Rightarrow\\ B=-2\\)"
             },
             {
@@ -12722,11 +12722,11 @@
               "work": "\\(\\int_0^1\\left(\\dfrac{3}{x-2}-\\dfrac{2}{x+1}\\right)dx=\\left[3\\ln|x-2|-2\\ln|x+1|\\right]_0^1\\)"
             },
             {
-              "explain": "At \\(x=1\\), using \\(\\ln1=0\\).",
+              "explain": "Evaluate at the upper limit, using the fact that \\(\\ln1=0\\).",
               "work": "\\(3\\ln1-2\\ln2=-2\\ln2\\)"
             },
             {
-              "explain": "At \\(x=0\\).",
+              "explain": "Now evaluate the expression at the lower limit \\(x=0\\).",
               "work": "\\(3\\ln2-2\\ln1=3\\ln2\\)"
             },
             {
@@ -31577,11 +31577,11 @@
                   "work": "\\(=2^k\\left[k(k-1)(k-2)\\cdots2\\cdot1\\right]\\)"
                 },
                 {
-                  "explain": "The bracket is \\(k!\\).",
+                  "explain": "The bracket is just \\(k!\\), which proves the formula.",
                   "work": "\\((2k)!!=2^k\\,k!\\quad\\blacksquare\\)"
                 },
                 {
-                  "explain": "Check with \\(k=3\\).",
+                  "explain": "Check the formula for the case \\(k=3\\) numerically.",
                   "work": "\\(6\\cdot4\\cdot2=48=2^3\\times3!\\ \\checkmark\\)"
                 }
               ],
@@ -31615,7 +31615,7 @@
                   "work": "\\((2k+1)!=\\left[(2k+1)(2k-1)\\cdots1\\right]\\times\\left[(2k)(2k-2)\\cdots2\\right]\\)"
                 },
                 {
-                  "explain": "Name the two groups.",
+                  "explain": "Split the factorial into its odd and even factors.",
                   "work": "\\((2k+1)!=(2k+1)!!\\times(2k)!!\\)"
                 },
                 {
@@ -31623,11 +31623,11 @@
                   "work": "\\((2k+1)!=(2k+1)!!\\times k!\\,2^k\\)"
                 },
                 {
-                  "explain": "Divide both sides by \\(k!\\,2^k\\).",
+                  "explain": "Divide both sides by \\(k!\\,2^k\\) to isolate the odd product.",
                   "work": "\\((2k+1)!!=\\dfrac{(2k+1)!}{k!\\,2^k}\\quad\\blacksquare\\)"
                 },
                 {
-                  "explain": "Check with \\(k=2\\).",
+                  "explain": "Check the formula for the case \\(k=2\\) numerically.",
                   "work": "\\(5\\cdot3\\cdot1=15=\\dfrac{120}{2\\times4}\\ \\checkmark\\)"
                 }
               ],
@@ -31665,7 +31665,7 @@
                   "work": "\\(I_m=(m-1)\\left(I_{m-2}-I_m\\right)\\)"
                 },
                 {
-                  "explain": "Solve for \\(I_m\\).",
+                  "explain": "Solve the equation for \\(I_m\\) to get the recurrence.",
                   "work": "\\(mI_m=(m-1)I_{m-2}\\ \\Rightarrow\\ I_m=\\dfrac{m-1}{m}I_{m-2}\\)"
                 },
                 {
@@ -31681,7 +31681,7 @@
                   "work": "\\((2n)!!=n!\\,2^n\\)"
                 },
                 {
-                  "explain": "Substitute both.",
+                  "explain": "Substitute both results to obtain the final formula.",
                   "work": "\\(I_{2n}=\\dfrac{(2n)!}{(n!)^2\\,2^{2n}}\\times\\dfrac{\\pi}{2}=\\dfrac{(2n)!\\,\\pi}{2^{2n+1}(n!)^2}\\quad\\blacksquare\\)"
                 }
               ],

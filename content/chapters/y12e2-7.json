@@ -1780,11 +1780,11 @@
                   "work": "\\(500\\sin30^\\circ=250\\)"
                 },
                 {
-                  "explain": "It also has friction.",
+                  "explain": "Friction also resists the motion, so calculate its size.",
                   "work": "\\(\\dfrac{1}{2}\\times250\\sqrt3=125\\sqrt3\\)"
                 },
                 {
-                  "explain": "Add all the resisting forces.",
+                  "explain": "Add all of the forces that resist the motion together.",
                   "work": "\\(150\\sqrt3+250+125\\sqrt3\\approx726\\ \\text{N}\\)"
                 },
                 {
@@ -1843,11 +1843,11 @@
                   "work": "\\(5m+\\dfrac{5\\sqrt3}{2}m=40.19\\)"
                 },
                 {
-                  "explain": "Add the coefficients.",
+                  "explain": "Collect the coefficients of the mass on one side.",
                   "work": "\\(9.330m=40.19\\)"
                 },
                 {
-                  "explain": "Solve.",
+                  "explain": "Divide to solve this equation for the mass \\(m\\).",
                   "work": "\\(m\\approx4.31\\ \\text{kg}\\)"
                 },
                 {
@@ -4018,15 +4018,15 @@
               "work": "\\(\\dfrac{dv}{dx}=3\\)"
             },
             {
-              "explain": "Integrate with respect to \\(x\\).",
+              "explain": "Integrate with respect to \\(x\\) to find the velocity.",
               "work": "\\(v=3x+C\\)"
             },
             {
-              "explain": "Use \\(v=4\\) when \\(x=2\\).",
+              "explain": "Use the condition \\(v=4\\) when \\(x=2\\) to find \\(C\\).",
               "work": "\\(4=6+C\\ \\Rightarrow\\ C=-2\\)"
             },
             {
-              "explain": "So the equation is this.",
+              "explain": "So the velocity equation is therefore the following.",
               "work": "\\(v=3x-2\\)"
             },
             {
@@ -16958,7 +16958,7 @@
                   "work": "\\(\\ddot x=-A\\dfrac{k}{m}\\cos\\left(\\sqrt{\\dfrac{k}{m}}\\,t\\right)\\)"
                 },
                 {
-                  "explain": "Recognise \\(x\\) inside this.",
+                  "explain": "Recognise the displacement \\(x\\) inside this expression.",
                   "work": "\\(\\ddot x=-\\dfrac{k}{m} x\\)"
                 },
                 {
@@ -16966,7 +16966,7 @@
                   "work": "\\(F=m\\ddot x\\)"
                 },
                 {
-                  "explain": "Substitute; the mass cancels.",
+                  "explain": "Substitute into Newton's law, and the mass cancels out.",
                   "work": "\\(F=m\\left(-\\dfrac{k}{m} x\\right)=-kx\\quad\\blacksquare\\)"
                 }
               ],
@@ -17008,7 +17008,7 @@
                   "work": "\\(\\dfrac{1}{2}kx^2=\\dfrac{1}{2}kA^2\\cos^2\\left(\\sqrt{\\dfrac{k}{m}}\\,t\\right)\\)"
                 },
                 {
-                  "explain": "Add them and use \\(\\sin^2\\theta+\\cos^2\\theta=1\\).",
+                  "explain": "Add the two energies, using \\(\\sin^2\\theta+\\cos^2\\theta=1\\).",
                   "work": "\\(M=\\dfrac{1}{2}kA^2\\)"
                 },
                 {
@@ -17054,7 +17054,7 @@
                   "work": "\\(\\sqrt{\\dfrac{k}{m}}\\,t=\\dfrac{\\pi}{2}\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute the values into the velocity expression found earlier.",
                   "work": "\\(v=-A\\sqrt{\\dfrac{k}{m}}\\)"
                 },
                 {
@@ -26464,7 +26464,7 @@
               "work": "\\(\\dfrac{dv}{dt}=-g-kv\\)"
             },
             {
-              "explain": "Separate the variables.",
+              "explain": "Separate the variables so each side has one letter.",
               "work": "\\(\\dfrac{dv}{g+kv}=-dt\\)"
             },
             {
@@ -26480,11 +26480,11 @@
               "work": "\\(\\ln(g+kv)-\\ln g=k(T-t)\\)"
             },
             {
-              "explain": "Take exponentials.",
+              "explain": "Take exponentials of both sides to remove the logarithm.",
               "work": "\\(\\dfrac{g+kv}{g}=e^{k(T-t)}\\)"
             },
             {
-              "explain": "Solve for \\(v\\).",
+              "explain": "Rearrange to make the velocity \\(v\\) the subject.",
               "work": "\\(v=\\dfrac{g}{k}\\left(e^{k(T-t)}-1\\right)\\)"
             },
             {
@@ -35649,7 +35649,7 @@
               "work": "\\(x=2\\pi\\sin4\\pi=0,\\quad y=2\\pi\\cos4\\pi=2\\pi\\)"
             },
             {
-              "explain": "Both features match, so \\(T=4\\pi\\).",
+              "explain": "Both features match this pair, so the period is \\(4\\pi\\).",
               "work": "\\(x=\\dfrac{t}{2}\\sin t,\\ y=\\dfrac{t}{2}\\cos t,\\ T=4\\pi\\)"
             },
             {
