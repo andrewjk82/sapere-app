@@ -3319,28 +3319,36 @@
           "hint": "Take tan of both sides and use tan(A − B) = (tan A − tan B)/(1 + tan A tan B).",
           "steps": [
             {
+              "explain": "Name the two angles so their tangents are simple.",
+              "work": "\\(A=\\tan^{-1}4x,\\quad B=\\tan^{-1}3x\\)\n\\(\\tan A=4x,\\quad\\tan B=3x\\)"
+            },
+            {
               "explain": "Take the tangent of both sides of the equation.",
-              "work": "\\(\\tan(\\tan^{-1}4x-\\tan^{-1}3x)=\\dfrac17\\)"
+              "work": "\\(\\tan(A-B)=\\dfrac{1}{7}\\)"
             },
             {
-              "explain": "Apply the difference formula for tangents.",
-              "work": "\\(\\dfrac{4x-3x}{1+12x^{2}}=\\dfrac17\\)"
+              "explain": "Use the difference formula for tangent.",
+              "work": "\\(\\dfrac{\\tan A-\\tan B}{1+\\tan A\\tan B}=\\dfrac{1}{7}\\)"
             },
             {
-              "explain": "Cross multiply to remove the fractions.",
-              "work": "\\(7x=1+12x^{2}\\)"
+              "explain": "Substitute the tangents.",
+              "work": "\\(\\dfrac{x}{1+12x^2}=\\dfrac{1}{7}\\)"
             },
             {
-              "explain": "Write as a quadratic equation in x.",
-              "work": "\\(12x^{2}-7x+1=0\\)"
+              "explain": "Cross-multiply and rearrange.",
+              "work": "\\(7x=1+12x^2\\)\n\\(12x^2-7x+1=0\\)"
             },
             {
-              "explain": "Factorise the quadratic.",
-              "work": "\\((4x-1)(3x-1)=0\\)"
+              "explain": "Factorise and solve each factor.",
+              "work": "\\((4x-1)(3x-1)=0\\)\n\\(x=\\dfrac{1}{4}\\ \\text{or}\\ x=\\dfrac{1}{3}\\)"
             },
             {
-              "explain": "Solve each factor, both values satisfy the original.",
-              "work": "\\(x=\\dfrac14\\ \\text{or}\\ \\dfrac13\\)"
+              "explain": "Check both, because taking tangents can add false roots.",
+              "work": "\\(x=\\dfrac{1}{4}:\\ \\tan^{-1}1-\\tan^{-1}\\dfrac{3}{4}\\approx0.142\\)\n\\(x=\\dfrac{1}{3}:\\ \\tan^{-1}\\dfrac{4}{3}-\\tan^{-1}1\\approx0.142\\)"
+            },
+            {
+              "explain": "The right side is also about \\(0.142\\), so both answers work.",
+              "work": "\\(x=\\dfrac{1}{4},\\ \\dfrac{1}{3}\\)"
             }
           ],
           "xp": 1,

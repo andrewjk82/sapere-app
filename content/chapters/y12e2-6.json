@@ -1562,24 +1562,28 @@
           "hint": "Let u = x⁴: then x⁸ = u² and x³ dx = ¼ du.",
           "steps": [
             {
-              "explain": "Let u equal x to the fourth power.",
-              "work": "\\(u=x^{4},\\quad du=4x^{3}dx\\)"
+              "explain": "The top is close to the derivative of \\(x^4\\), so substitute that.",
+              "work": "\\(u=x^4,\\qquad du=4x^3\\,dx\\)"
             },
             {
-              "explain": "Replace the numerator using this relation.",
-              "work": "\\(x^{3}dx=\\dfrac14du\\)"
+              "explain": "Rearrange for the top of the fraction.",
+              "work": "\\(x^3\\,dx=\\dfrac{1}{4}\\,du\\)"
             },
             {
-              "explain": "Rewrite the integral in terms of u.",
-              "work": "\\(\\dfrac14\\int\\dfrac{du}{u^{2}+3}\\)"
+              "explain": "Substitute into the integral, using \\(x^8=u^2\\).",
+              "work": "\\(\\dfrac{1}{4}\\int\\dfrac{du}{u^2+3}\\)"
             },
             {
-              "explain": "Use the standard inverse tangent result.",
-              "work": "\\(\\dfrac14\\times\\dfrac{1}{\\sqrt3}\\tan^{-1}\\dfrac{u}{\\sqrt3}\\)"
+              "explain": "Use the inverse tangent rule with this value of \\(a\\).",
+              "work": "\\(\\int\\dfrac{du}{u^2+a^2}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{u}{a},\\qquad a=\\sqrt3\\)"
             },
             {
-              "explain": "Return to x and add the constant.",
-              "work": "\\(\\dfrac{1}{4\\sqrt3}\\tan^{-1}\\dfrac{x^{4}}{\\sqrt3}+C\\)"
+              "explain": "Apply the rule.",
+              "work": "\\(\\dfrac{1}{4\\sqrt3}\\tan^{-1}\\dfrac{u}{\\sqrt3}+C\\)"
+            },
+            {
+              "explain": "Put \\(x^4\\) back in place of \\(u\\).",
+              "work": "\\(\\dfrac{1}{4\\sqrt3}\\tan^{-1}\\left(\\dfrac{x^4}{\\sqrt3}\\right)+C\\)"
             }
           ],
           "xp": 1,
@@ -1612,28 +1616,40 @@
           "hint": "With u = 1/x, x√(x²+2x−1) = √(1+2u−u²)/u²; then complete the square.",
           "steps": [
             {
-              "explain": "Differentiate the substitution to replace dx.",
-              "work": "\\(u=\\dfrac1x,\\quad dx=-\\dfrac{du}{u^{2}}\\)"
+              "explain": "Use the substitution and differentiate it.",
+              "work": "\\(u=\\dfrac{1}{x},\\qquad du=-\\dfrac{1}{x^2}\\,dx\\)"
             },
             {
-              "explain": "Change the limits to values of u.",
-              "work": "\\(x=1\\to u=1,\\quad x\\to\\infty\\Rightarrow u\\to0\\)"
+              "explain": "Rewrite \\(dx\\) in terms of \\(u\\).",
+              "work": "\\(dx=-\\dfrac{1}{u^2}\\,du\\)"
             },
             {
-              "explain": "Simplify the square root in terms of u.",
-              "work": "\\(\\sqrt{x^{2}+2x-1}=\\dfrac{\\sqrt{1+2u-u^{2}}}{u}\\)"
+              "explain": "Change the limits to values of \\(u\\).",
+              "work": "\\(x=1\\Rightarrow u=1,\\qquad x\\to\\infty\\Rightarrow u\\to0\\)"
             },
             {
-              "explain": "Substitute, so that the u factors cancel.",
-              "work": "\\(\\int_{0}^{1}\\dfrac{du}{\\sqrt{1+2u-u^{2}}}\\)"
+              "explain": "Rewrite the square root with a common denominator.",
+              "work": "\\(\\sqrt{x^2+2x-1}=\\dfrac{\\sqrt{1+2u-u^2}}{u}\\)"
+            },
+            {
+              "explain": "Multiply by \\(x\\) to get the whole denominator.",
+              "work": "\\(x\\sqrt{x^2+2x-1}=\\dfrac{\\sqrt{1+2u-u^2}}{u^2}\\)"
+            },
+            {
+              "explain": "Substitute everything; the powers of \\(u\\) cancel and the limits swap.",
+              "work": "\\(\\int_0^1\\dfrac{du}{\\sqrt{1+2u-u^2}}\\)"
             },
             {
               "explain": "Complete the square under the root.",
-              "work": "\\(\\int_{0}^{1}\\dfrac{du}{\\sqrt{2-(u-1)^{2}}}\\)"
+              "work": "\\(1+2u-u^2=2-(u-1)^2\\)"
             },
             {
-              "explain": "Integrate to an inverse sine and use the limits.",
-              "work": "\\(\\left[\\sin^{-1}\\dfrac{u-1}{\\sqrt2}\\right]_{0}^{1}=\\dfrac{\\pi}{4}\\)"
+              "explain": "This is an inverse sine integral.",
+              "work": "\\(\\left[\\sin^{-1}\\dfrac{u-1}{\\sqrt2}\\right]_0^1\\)"
+            },
+            {
+              "explain": "Evaluate at both limits.",
+              "work": "\\(\\sin^{-1}0-\\sin^{-1}\\left(-\\dfrac{1}{\\sqrt2}\\right)=\\dfrac{\\pi}{4}\\)"
             }
           ],
           "xp": 1,
@@ -19093,24 +19109,32 @@
           "hint": "Integration by parts with u = cos⁻¹x and v′ = 1.",
           "steps": [
             {
-              "explain": "Use parts with inverse cosine differentiated.",
-              "work": "\\(u=\\cos^{-1}x,\\quad v'=1,\\quad v=x\\)"
+              "explain": "Use integration by parts, choosing these two functions.",
+              "work": "\\(u=\\cos^{-1}x,\\qquad v'=1\\)"
             },
             {
-              "explain": "Differentiate the inverse cosine.",
-              "work": "\\(u'=-\\dfrac{1}{\\sqrt{1-x^{2}}}\\)"
+              "explain": "Differentiate one and integrate the other.",
+              "work": "\\(u'=-\\dfrac{1}{\\sqrt{1-x^2}},\\qquad v=x\\)"
             },
             {
-              "explain": "Apply the integration by parts formula.",
-              "work": "\\(x\\cos^{-1}x+\\int\\dfrac{x}{\\sqrt{1-x^{2}}}dx\\)"
+              "explain": "Apply the parts formula.",
+              "work": "\\(\\int uv'\\,dx=uv-\\int u'v\\,dx\\)"
             },
             {
-              "explain": "Integrate the remaining term by substitution.",
-              "work": "\\(\\int\\dfrac{x}{\\sqrt{1-x^{2}}}dx=-\\sqrt{1-x^{2}}\\)"
+              "explain": "Substitute, noting the two minus signs make a plus.",
+              "work": "\\(x\\cos^{-1}x+\\int\\dfrac{x}{\\sqrt{1-x^2}}\\,dx\\)"
             },
             {
-              "explain": "Combine the two pieces and add a constant.",
-              "work": "\\(x\\cos^{-1}x-\\sqrt{1-x^{2}}+C\\)"
+              "explain": "The derivative of the square root is the negative of this integrand.",
+              "work": "\\(\\dfrac{d}{dx}\\sqrt{1-x^2}=-\\dfrac{x}{\\sqrt{1-x^2}}\\)"
+            },
+            {
+              "explain": "So the remaining integral is found.",
+              "work": "\\(\\int\\dfrac{x}{\\sqrt{1-x^2}}\\,dx=-\\sqrt{1-x^2}\\)"
+            },
+            {
+              "explain": "Combine the parts and add the constant.",
+              "work": "\\(x\\cos^{-1}x-\\sqrt{1-x^2}+C\\)"
             }
           ],
           "xp": 1,
@@ -23651,24 +23675,32 @@
           "hint": "Write sec⁴x = (1 + tan²x) sec²x and let u = tan x.",
           "steps": [
             {
-              "explain": "Split the fourth power into two squares.",
-              "work": "\\(\\int\\sec^{2}x\\,\\sec^{2}x\\,dx\\)"
+              "explain": "Split off one factor of \\(\\sec^2x\\), the derivative of \\(\\tan x\\).",
+              "work": "\\(\\int\\sec^2x\\cdot\\sec^2x\\,dx\\)"
             },
             {
-              "explain": "Replace one square with tangent using an identity.",
-              "work": "\\(\\int(\\tan^{2}x+1)\\sec^{2}x\\,dx\\)"
+              "explain": "Replace the other factor using the identity.",
+              "work": "\\(\\sec^2x=1+\\tan^2x\\)"
             },
             {
-              "explain": "Let u be tangent, whose derivative is secant squared.",
-              "work": "\\(u=\\tan x,\\quad du=\\sec^{2}x\\,dx\\)"
+              "explain": "So the integral becomes this.",
+              "work": "\\(\\int(\\tan^2x+1)\\sec^2x\\,dx\\)"
             },
             {
-              "explain": "Integrate the polynomial in u.",
-              "work": "\\(\\int(u^{2}+1)du=\\dfrac{u^{3}}{3}+u+C\\)"
+              "explain": "Substitute \\(u\\) for tangent.",
+              "work": "\\(u=\\tan x,\\qquad du=\\sec^2x\\,dx\\)"
             },
             {
-              "explain": "Return to the variable x.",
-              "work": "\\(\\dfrac{\\tan^{3}x}{3}+\\tan x+C\\)"
+              "explain": "Integrate the polynomial.",
+              "work": "\\(\\int(u^2+1)\\,du=\\dfrac{u^3}{3}+u+C\\)"
+            },
+            {
+              "explain": "Put tangent back.",
+              "work": "\\(\\dfrac{\\tan^3x}{3}+\\tan x+C\\)"
+            },
+            {
+              "explain": "Check by differentiating.",
+              "work": "\\(\\tan^2x\\sec^2x+\\sec^2x=\\sec^4x\\ \\checkmark\\)"
             }
           ],
           "xp": 1,
@@ -26575,24 +26607,32 @@
               "hint": "Integrate by parts with u = xⁿ, v′ = e^(−x), then divide by n!.",
               "steps": [
                 {
-                  "explain": "Integrate by parts, lowering the power of x.",
-                  "work": "\\(\\int_{0}^{1}x^{n}e^{-x}dx=\\left[-x^{n}e^{-x}\\right]_{0}^{1}+n\\int_{0}^{1}x^{n-1}e^{-x}dx\\)"
+                  "explain": "Integrate by parts with these choices.",
+                  "work": "\\(u=x^n,\\qquad v'=e^{-x}\\)"
                 },
                 {
-                  "explain": "Evaluate the boundary term at both limits.",
-                  "work": "\\(=-\\dfrac1e+n\\int_{0}^{1}x^{n-1}e^{-x}dx\\)"
+                  "explain": "Differentiate and integrate.",
+                  "work": "\\(u'=nx^{n-1},\\qquad v=-e^{-x}\\)"
                 },
                 {
-                  "explain": "Divide every term by n factorial.",
-                  "work": "\\(I_{n}=-\\dfrac{1}{e\\,n!}+\\dfrac{1}{(n-1)!}\\int_{0}^{1}x^{n-1}e^{-x}dx\\)"
+                  "explain": "Apply the formula between 0 and 1.",
+                  "work": "\\(\\int_0^1x^ne^{-x}\\,dx=\\left[-x^ne^{-x}\\right]_0^1+n\\int_0^1x^{n-1}e^{-x}\\,dx\\)"
                 },
                 {
-                  "explain": "Recognise the last expression as the previous integral.",
-                  "work": "\\(I_{n}=-\\dfrac{1}{e\\,n!}+I_{n-1}\\)"
+                  "explain": "Evaluate the boundary term.",
+                  "work": "\\(\\left[-x^ne^{-x}\\right]_0^1=-\\dfrac{1}{e}\\)"
                 },
                 {
-                  "explain": "Rearrange and multiply by e to finish.",
-                  "work": "\\(\\dfrac{1}{n!}=e(I_{n-1}-I_{n})\\quad\\blacksquare\\)"
+                  "explain": "Divide both sides by \\(n!\\).",
+                  "work": "\\(I_n=-\\dfrac{1}{e\\,n!}+\\dfrac{1}{(n-1)!}\\int_0^1x^{n-1}e^{-x}\\,dx\\)"
+                },
+                {
+                  "explain": "The last part is exactly the previous term.",
+                  "work": "\\(I_n=-\\dfrac{1}{e\\,n!}+I_{n-1}\\)"
+                },
+                {
+                  "explain": "Rearrange and multiply by \\(e\\).",
+                  "work": "\\(I_{n-1}-I_n=\\dfrac{1}{e\\,n!}\\)\n\\(\\dfrac{1}{n!}=e(I_{n-1}-I_n)\\quad\\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -26620,28 +26660,32 @@
               "hint": "Use I_n = I_{n−1} − 1/(e·n!) repeatedly, starting from I₀ = 1 − 1/e.",
               "steps": [
                 {
-                  "explain": "Rearrange the result to step upward.",
-                  "work": "\\(I_{n}=I_{n-1}-\\dfrac{1}{e\\,n!}\\)"
+                  "explain": "Turn part (i) into a step-down rule.",
+                  "work": "\\(I_n=I_{n-1}-\\dfrac{1}{e\\,n!}\\)"
                 },
                 {
-                  "explain": "Evaluate the first integral directly.",
-                  "work": "\\(I_{0}=\\left[-e^{-x}\\right]_{0}^{1}=1-\\dfrac1e\\)"
+                  "explain": "Find the first value by direct integration.",
+                  "work": "\\(I_0=\\int_0^1e^{-x}\\,dx=1-\\dfrac{1}{e}\\)"
                 },
                 {
-                  "explain": "Use the rule for n equal one and two.",
-                  "work": "\\(I_{1}=1-\\dfrac2e,\\quad I_{2}=1-\\dfrac{5}{2e}\\)"
+                  "explain": "Apply the rule with \\(n=1\\).",
+                  "work": "\\(I_1=1-\\dfrac{1}{e}-\\dfrac{1}{e}=1-\\dfrac{2}{e}\\)"
                 },
                 {
-                  "explain": "Use the rule once more for three.",
-                  "work": "\\(I_{3}=1-\\dfrac{8}{3e}\\)"
+                  "explain": "Apply it with \\(n=2\\).",
+                  "work": "\\(I_2=1-\\dfrac{2}{e}-\\dfrac{1}{2e}=1-\\dfrac{5}{2e}\\)"
                 },
                 {
-                  "explain": "Apply it a last time for four.",
-                  "work": "\\(I_{4}=1-\\dfrac{8}{3e}-\\dfrac{1}{24e}\\)"
+                  "explain": "Apply it with \\(n=3\\).",
+                  "work": "\\(I_3=1-\\dfrac{5}{2e}-\\dfrac{1}{6e}=1-\\dfrac{8}{3e}\\)"
                 },
                 {
-                  "explain": "Combine over the common denominator.",
-                  "work": "\\(I_{4}=1-\\dfrac{65}{24e}\\)"
+                  "explain": "Apply it once more with \\(n=4\\).",
+                  "work": "\\(I_4=1-\\dfrac{8}{3e}-\\dfrac{1}{24e}\\)"
+                },
+                {
+                  "explain": "Combine the fractions over \\(24e\\).",
+                  "work": "\\(I_4=1-\\dfrac{65}{24e}\\)"
                 }
               ],
               "xp": 1,
