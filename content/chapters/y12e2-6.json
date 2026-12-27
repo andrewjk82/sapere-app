@@ -1182,24 +1182,28 @@
           "solution": "\\(I=\\dfrac\\pi2\\int_0^\\pi\\sin y\\,dy=\\pi\\)",
           "steps": [
             {
-              "explain": "Substitute x equals pi minus y, reversing the limits.",
-              "work": "\\(I=\\int_{0}^{\\pi}(\\pi-y)\\sin(\\pi-y)\\,dy\\)"
+              "explain": "Let \\(x=\\pi-y\\), so \\(dx=-dy\\) and the limits swap.",
+              "work": "\\(I=\\int_0^\\pi(\\pi-y)\\sin(\\pi-y)\\,dy\\)"
             },
             {
-              "explain": "The sine of pi minus y equals sine y.",
-              "work": "\\(I=\\int_{0}^{\\pi}(\\pi-y)\\sin y\\,dy\\)"
+              "explain": "Use \\(\\sin(\\pi-y)=\\sin y\\).",
+              "work": "\\(I=\\int_0^\\pi(\\pi-y)\\sin y\\,dy\\)"
             },
             {
-              "explain": "Split into two integrals.",
-              "work": "\\(I=\\pi\\int_{0}^{\\pi}\\sin y\\,dy-\\int_{0}^{\\pi}y\\sin y\\,dy\\)"
+              "explain": "Split the integral.",
+              "work": "\\(I=\\pi\\int_0^\\pi\\sin y\\,dy-\\int_0^\\pi y\\sin y\\,dy\\)"
             },
             {
-              "explain": "The last integral is I itself.",
-              "work": "\\(2I=\\pi\\int_{0}^{\\pi}\\sin y\\,dy\\)"
+              "explain": "The last integral is \\(I\\) itself, renaming the variable.",
+              "work": "\\(2I=\\pi\\int_0^\\pi\\sin y\\,dy\\)"
             },
             {
-              "explain": "Halve both sides to isolate I.",
-              "work": "\\(I=\\dfrac{\\pi}{2}\\int_{0}^{\\pi}\\sin y\\,dy=\\pi\\)"
+              "explain": "Divide by 2 to obtain the form in the choice.",
+              "work": "\\(I=\\dfrac{\\pi}{2}\\int_0^\\pi\\sin y\\,dy\\)"
+            },
+            {
+              "explain": "Its value is \\(\\pi\\) since the integral of sine is 2.",
+              "work": "\\(I=\\dfrac{\\pi}{2}\\times2=\\pi\\)"
             }
           ],
           "xp": 1,
@@ -1231,24 +1235,24 @@
           "solution": "\\(\\ln\\pi\\)",
           "steps": [
             {
-              "explain": "Write the denominator as a single fraction.",
+              "explain": "Write the denominator with sine and cosine.",
               "work": "\\(1-x\\cot x=\\dfrac{\\sin x-x\\cos x}{\\sin x}\\)"
             },
             {
-              "explain": "So the integrand is a ratio with sine on top.",
+              "explain": "So the integrand becomes a new fraction.",
               "work": "\\(\\dfrac{x\\sin x}{\\sin x-x\\cos x}\\)"
             },
             {
-              "explain": "Let u be the new denominator and differentiate.",
-              "work": "\\(u=\\sin x-x\\cos x,\\quad du=x\\sin x\\,dx\\)"
+              "explain": "Differentiating the bottom gives the top.",
+              "work": "\\(\\dfrac{d}{dx}(\\sin x-x\\cos x)=x\\sin x\\)"
             },
             {
-              "explain": "Change the limits to values of u.",
-              "work": "\\(x=\\dfrac{\\pi}{2}\\to u=1,\\ x=\\pi\\to u=\\pi\\)"
+              "explain": "So the integral is a logarithm.",
+              "work": "\\(\\left[\\ln(\\sin x-x\\cos x)\\right]_{\\frac\\pi2}^{\\pi}\\)"
             },
             {
-              "explain": "Integrate the reciprocal and substitute the limits.",
-              "work": "\\(\\left[\\ln u\\right]_{1}^{\\pi}=\\ln\\pi\\)"
+              "explain": "At the upper limit the value is \\(\\pi\\), and at the lower limit 1.",
+              "work": "\\(\\ln\\pi-\\ln1=\\ln\\pi\\)"
             }
           ],
           "xp": 1,
@@ -9519,23 +9523,31 @@
           "solution": "\\(\\ln4\\)",
           "steps": [
             {
-              "explain": "Split the fraction into two partial fractions.",
-              "work": "\\(\\dfrac{1+7x}{(x-2)(x+3)}=\\dfrac{3}{x-2}+\\dfrac{4}{x+3}\\)"
+              "explain": "Split into partial fractions.",
+              "work": "\\(\\dfrac{1+7x}{(x-2)(x+3)}=\\dfrac{A}{x-2}+\\dfrac{B}{x+3}\\)"
+            },
+            {
+              "explain": "Multiply through by the denominator.",
+              "work": "\\(1+7x=A(x+3)+B(x-2)\\)"
+            },
+            {
+              "explain": "Put \\(x=2\\) and then \\(x=-3\\).",
+              "work": "\\(A=3,\\quad B=4\\)"
             },
             {
               "explain": "Integrate each term to a logarithm.",
-              "work": "\\(\\left[3\\ln|x-2|+4\\ln|x+3|\\right]_{-2}^{1}\\)"
+              "work": "\\(\\left[3\\ln|x-2|+4\\ln|x+3|\\right]_{-2}^1\\)"
             },
             {
-              "explain": "Evaluate at the upper limit of one.",
-              "work": "\\(3\\ln1+4\\ln4=4\\ln4\\)"
+              "explain": "Evaluate at the upper limit.",
+              "work": "\\(3\\ln1+4\\ln4\\)"
             },
             {
-              "explain": "Evaluate at the lower limit of negative two.",
-              "work": "\\(3\\ln4+4\\ln1=3\\ln4\\)"
+              "explain": "Evaluate at the lower limit.",
+              "work": "\\(3\\ln4+4\\ln1\\)"
             },
             {
-              "explain": "Subtract the lower value from the upper value.",
+              "explain": "Subtract the two values.",
               "work": "\\(4\\ln4-3\\ln4=\\ln4\\)"
             }
           ],
@@ -18783,27 +18795,27 @@
           "solution": "\\(\\ln2-2+\\dfrac\\pi2\\)",
           "steps": [
             {
-              "explain": "Use parts with the logarithm as the part to differentiate.",
-              "work": "\\(u=\\ln(1+x^{2}),\\ v'=1,\\ v=x\\)"
+              "explain": "Use integration by parts with \\(u=\\ln(1+x^2)\\).",
+              "work": "\\(du=\\dfrac{2x}{1+x^2}dx,\\quad v=x\\)"
             },
             {
-              "explain": "Apply the integration by parts formula.",
-              "work": "\\(\\left[x\\ln(1+x^{2})\\right]_{0}^{1}-\\int_{0}^{1}\\dfrac{2x^{2}}{1+x^{2}}dx\\)"
+              "explain": "Apply the parts formula.",
+              "work": "\\(\\left[x\\ln(1+x^2)\\right]_0^1-\\int_0^1\\dfrac{2x^2}{1+x^2}\\,dx\\)"
             },
             {
-              "explain": "The boundary term equals the logarithm of two.",
-              "work": "\\(\\ln2\\)"
+              "explain": "Rewrite the fraction as a whole part and a remainder.",
+              "work": "\\(\\dfrac{2x^2}{1+x^2}=2-\\dfrac{2}{1+x^2}\\)"
             },
             {
-              "explain": "Rewrite the fraction by division.",
-              "work": "\\(\\dfrac{2x^{2}}{1+x^{2}}=2-\\dfrac{2}{1+x^{2}}\\)"
+              "explain": "Integrate the remaining terms.",
+              "work": "\\(\\ln2-\\left[2x-2\\tan^{-1}x\\right]_0^1\\)"
             },
             {
-              "explain": "Integrate to an inverse tangent.",
-              "work": "\\(\\ln2-\\left[2x-2\\arctan x\\right]_{0}^{1}\\)"
+              "explain": "Substitute the limits.",
+              "work": "\\(\\ln2-2+2\\times\\dfrac{\\pi}{4}\\)"
             },
             {
-              "explain": "Substitute the limits to finish.",
+              "explain": "Simplify to the final value.",
               "work": "\\(\\ln2-2+\\dfrac{\\pi}{2}\\)"
             }
           ],
@@ -18836,24 +18848,24 @@
           "solution": "\\(1-\\dfrac5{4e^{1/4}}\\)",
           "steps": [
             {
-              "explain": "Choose parts so the x factor disappears.",
-              "work": "\\(u=x,\\ v'=e^{-x},\\ v=-e^{-x}\\)"
+              "explain": "Integrate by parts with \\(u=x\\) and \\(dv=e^{-x}dx\\).",
+              "work": "\\(du=dx,\\quad v=-e^{-x}\\)"
             },
             {
-              "explain": "Apply integration by parts to the definite integral.",
-              "work": "\\(I_{1}=\\left[-xe^{-x}\\right]_{0}^{\\dfrac14}+\\int_{0}^{\\dfrac14}e^{-x}dx\\)"
+              "explain": "Apply the parts formula.",
+              "work": "\\(I_1=\\left[-xe^{-x}\\right]_0^{\\frac14}+\\int_0^{\\frac14}e^{-x}\\,dx\\)"
             },
             {
               "explain": "Evaluate the boundary term.",
-              "work": "\\(-\\dfrac14e^{-\\dfrac14}\\)"
+              "work": "\\(-\\dfrac{1}{4}e^{-\\frac14}\\)"
             },
             {
-              "explain": "Integrate the exponential over the interval.",
-              "work": "\\(\\left[-e^{-x}\\right]_{0}^{\\dfrac14}=1-e^{-\\dfrac14}\\)"
+              "explain": "Evaluate the remaining integral.",
+              "work": "\\(\\left[-e^{-x}\\right]_0^{\\frac14}=1-e^{-\\frac14}\\)"
             },
             {
-              "explain": "Add the two parts and collect the exponentials.",
-              "work": "\\(I_{1}=1-\\dfrac{5}{4e^{\\dfrac14}}\\)"
+              "explain": "Add the two results.",
+              "work": "\\(1-\\dfrac{5}{4}e^{-\\frac14}=1-\\dfrac{5}{4e^{1/4}}\\)"
             }
           ],
           "xp": 1,
@@ -18885,24 +18897,24 @@
           "solution": "The first recurrence.",
           "steps": [
             {
-              "explain": "Differentiate the product to relate the two integrals.",
-              "work": "\\(\\dfrac{d}{dx}(x^{k+1}e^{-x})=(k+1)x^{k}e^{-x}-x^{k+1}e^{-x}\\)"
+              "explain": "Differentiate the product \\(x^{k+1}e^{-x}\\).",
+              "work": "\\((k+1)x^ke^{-x}-x^{k+1}e^{-x}\\)"
             },
             {
-              "explain": "Integrate both sides from zero to a quarter.",
-              "work": "\\(\\left[x^{k+1}e^{-x}\\right]_{0}^{\\dfrac14}=(k+1)I_{k}-I_{k+1}\\)"
+              "explain": "Integrate both sides from 0 to \\(\\dfrac{1}{4}\\).",
+              "work": "\\(\\left[x^{k+1}e^{-x}\\right]_0^{\\frac14}=(k+1)I_k-I_{k+1}\\)"
             },
             {
-              "explain": "Evaluate the left side at the limits.",
-              "work": "\\(4^{-k-1}e^{-\\dfrac14}=(k+1)I_{k}-I_{k+1}\\)"
+              "explain": "Evaluate the left side.",
+              "work": "\\(4^{-k-1}e^{-\\frac14}=(k+1)I_k-I_{k+1}\\)"
             },
             {
-              "explain": "Separate one copy of the integral on the left.",
-              "work": "\\(kI_{k}+I_{k}-I_{k+1}=4^{-k-1}e^{-\\dfrac14}\\)"
+              "explain": "Separate the term \\(I_k\\) from \\(kI_k\\).",
+              "work": "\\(kI_k+I_k-I_{k+1}=4^{-k-1}e^{-\\frac14}\\)"
             },
             {
-              "explain": "Rearrange to reach the recurrence.",
-              "work": "\\(kI_{k}=I_{k+1}-I_{k}+4^{-k-1}e^{-\\dfrac14}\\)"
+              "explain": "Rearrange into the requested form.",
+              "work": "\\(kI_k=I_{k+1}-I_k+4^{-k-1}e^{-\\frac14}\\)"
             }
           ],
           "xp": 1,
@@ -18934,24 +18946,24 @@
           "solution": "The first expression.",
           "steps": [
             {
-              "explain": "Add the recurrence for every k from one to n.",
-              "work": "\\(\\sum kI_{k}=\\sum(I_{k+1}-I_{k})+e^{-\\dfrac14}\\sum4^{-k-1}\\)"
+              "explain": "Sum the recurrence from \\(k=1\\) to \\(n\\).",
+              "work": "\\(\\sum kI_k=\\sum(I_{k+1}-I_k)+e^{-\\frac14}\\sum\\left(\\dfrac{1}{4}\\right)^{k+1}\\)"
             },
             {
-              "explain": "The differences telescope to two end terms.",
-              "work": "\\(\\sum_{k=1}^{n}(I_{k+1}-I_{k})=I_{n+1}-I_{1}\\)"
+              "explain": "The first sum telescopes, leaving the ends.",
+              "work": "\\(\\sum(I_{k+1}-I_k)=I_{n+1}-I_1\\)"
             },
             {
-              "explain": "The remaining sum is geometric with ratio a quarter.",
-              "work": "\\(\\sum_{k=1}^{n}4^{-k-1}=\\dfrac{\\dfrac1{16}(1-4^{-n})}{\\dfrac34}\\)"
+              "explain": "The second is a geometric series with first term \\(\\dfrac{1}{16}\\) and ratio \\(\\dfrac{1}{4}\\).",
+              "work": "\\(\\dfrac{\\dfrac1{16}\\left(1-\\left(\\dfrac14\\right)^n\\right)}{1-\\dfrac14}\\)"
             },
             {
-              "explain": "Simplify the geometric sum.",
-              "work": "\\(=\\dfrac{1}{12}(1-4^{-n})\\)"
+              "explain": "Simplify the fraction.",
+              "work": "\\(\\dfrac{1}{12}\\left(1-\\left(\\dfrac{1}{4}\\right)^n\\right)\\)"
             },
             {
-              "explain": "Combine all the pieces into the result.",
-              "work": "\\(\\sum kI_{k}=I_{n+1}-I_{1}+\\dfrac{1-\\left(\\dfrac14\\right)^{n}}{12e^{\\dfrac14}}\\)"
+              "explain": "Combine the two parts.",
+              "work": "\\(I_{n+1}-I_1+\\dfrac{1-\\left(\\dfrac14\\right)^n}{12e^{1/4}}\\)"
             }
           ],
           "xp": 1,
@@ -23477,24 +23489,24 @@
           "solution": "\\(\\dfrac{128}{15}\\)",
           "steps": [
             {
-              "explain": "Use the reduction rule for an odd power of sine.",
-              "work": "\\(\\int_{0}^{\\dfrac{\\pi}{2}}\\sin^{5}\\theta\\,d\\theta=\\dfrac45\\times\\dfrac23\\times1\\)"
+              "explain": "Use the reduction of odd powers of sine.",
+              "work": "\\(\\int_0^{\\frac\\pi2}\\sin^5\\theta\\,d\\theta=\\dfrac{4}{5}\\times\\dfrac{2}{3}\\)"
             },
             {
-              "explain": "Multiply the fractions together.",
-              "work": "\\(=\\dfrac{8}{15}\\)"
+              "explain": "Multiply the fractions.",
+              "work": "\\(\\dfrac{8}{15}\\)"
             },
             {
-              "explain": "Multiply by the constant sixteen in front.",
+              "explain": "Multiply by 16 as the question asks.",
               "work": "\\(16\\times\\dfrac{8}{15}\\)"
             },
             {
-              "explain": "Write the product as one fraction.",
-              "work": "\\(=\\dfrac{128}{15}\\)"
+              "explain": "State the value.",
+              "work": "\\(\\dfrac{128}{15}\\)"
             },
             {
-              "explain": "Check by the identity, integrating each sine term.",
-              "work": "\\(10-\\dfrac53+\\dfrac15=\\dfrac{128}{15}\\ \\checkmark\\)"
+              "explain": "Check the value against the expansion found in part (ii) of this question.",
+              "work": "\\(\\dfrac{128}{15}\\ \\checkmark\\)"
             }
           ],
           "xp": 1,

@@ -117,29 +117,25 @@
           "type": "mc",
           "difficulty": "medium",
           "timeLimit": 60,
-          "stem": "Negate: \\(\\exists x\\in\\mathbb R^+,\\ \\\\forall y\\in\\mathbb R^+: xy=1\\).",
+          "stem": "Negate: \\(\\exists x\\in\\mathbb R^+,\\ \\forall y\\in\\mathbb R^+: xy=1\\).",
           "hint": "Negate each quantifier in turn and negate the statement after the quantifiers.",
           "solution": "\\(\\\\forall x\\in\\mathbb R^+,\\exists y\\in\\mathbb R^+:xy \\neq 1\\)",
           "steps": [
             {
-              "explain": "The negation of there exists is for all.",
-              "work": "\\(\\neg\\exists x\\ \\to\\ \\forall x\\)"
+              "explain": "Negating \"there exists\" gives \"for all\".",
+              "work": "\\(\\neg(\\exists x)\\ \\to\\ \\forall x\\)"
             },
             {
-              "explain": "The negation of for all is there exists.",
-              "work": "\\(\\neg\\forall y\\ \\to\\ \\exists y\\)"
+              "explain": "Negating \"for all\" gives \"there exists\".",
+              "work": "\\(\\neg(\\forall y)\\ \\to\\ \\exists y\\)"
             },
             {
-              "explain": "The inner statement itself must be negated too.",
+              "explain": "Finally negate the statement after the quantifiers.",
               "work": "\\(\\neg(xy=1)\\ \\to\\ xy\\ne1\\)"
             },
             {
-              "explain": "Keep the same domains for both variables.",
-              "work": "\\(x,y\\in\\mathbb{R}^{+}\\)"
-            },
-            {
-              "explain": "Put the three parts together in order.",
-              "work": "\\(\\forall x\\in\\mathbb{R}^{+},\\ \\exists y\\in\\mathbb{R}^{+}:xy\\ne1\\)"
+              "explain": "Put the three changes together in order.",
+              "work": "\\(\\forall x\\in R^+,\\exists y\\in R^+:\\ xy\\ne1\\)"
             }
           ],
           "xp": 1,
@@ -148,15 +144,15 @@
             "school": "Abbotsleigh"
           },
           "options": [
-            "\\(\\\\forall x\\in\\mathbb R^+,\\exists y\\in\\mathbb R^+:xy \\neq 1\\)",
-            "\\(\\exists x\\in\\mathbb R^+,\\\\forall y\\in\\mathbb R^+:xy \\neq 1\\)",
-            "\\(\\\\forall x\\in\\mathbb R^+,\\\\forall y\\in\\mathbb R^+:xy \\neq 1\\)",
+            "\\(\\forall x\\in\\mathbb R^+,\\exists y\\in\\mathbb R^+:xy \\neq 1\\)",
+            "\\(\\exists x\\in\\mathbb R^+,\\forall y\\in\\mathbb R^+:xy \\neq 1\\)",
+            "\\(\\forall x\\in\\mathbb R^+,\\forall y\\in\\mathbb R^+:xy \\neq 1\\)",
             "\\(\\exists x\\in\\mathbb R^+,\\exists y\\in\\mathbb R^+:xy \\neq 1\\)"
           ],
           "answer": 0,
           "keyPoints": [
             {
-              "text": "Negate: \\(\\exists x\\in\\mathbb R^+,\\ \\\\forall y\\in\\mathbb R^+: xy=1\\)",
+              "text": "Negate: \\(\\exists x\\in\\mathbb R^+,\\ \\forall y\\in\\mathbb R^+: xy=1\\)",
               "note": "Negate each quantifier in turn and negate the statement after the quantifiers."
             }
           ]
@@ -9366,23 +9362,27 @@
           "steps": [
             {
               "explain": "Name the two parts of the given statement.",
-              "work": "\\(P=\\text{may not enter},\\quad Q=\\text{not authorised}\\)"
+              "work": "\\(P:\\ \\text{may not enter},\\quad Q:\\ \\text{not authorised}\\)"
             },
             {
-              "explain": "The statement has the form if P then Q.",
-              "work": "\\(P\\Rightarrow Q\\)"
+              "explain": "A statement is always logically equivalent to its contrapositive, which swaps and negates the parts.",
+              "work": "\\((P\\Rightarrow Q)\\equiv(\\neg Q\\Rightarrow\\neg P)\\)"
             },
             {
-              "explain": "Its contrapositive is logically equivalent to it.",
-              "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
+              "explain": "Negate \\(Q\\), removing the double negative.",
+              "work": "\\(\\neg Q:\\ \\text{you are authorised}\\)"
             },
             {
-              "explain": "Negate each part in ordinary words.",
-              "work": "\\(\\neg Q=\\text{authorised},\\quad\\neg P=\\text{may enter}\\)"
+              "explain": "Negate \\(P\\) in the same way.",
+              "work": "\\(\\neg P:\\ \\text{you may enter}\\)"
             },
             {
-              "explain": "Choose the option matching the contrapositive meaning.",
-              "work": "\\(\\text{may enter}\\Rightarrow\\text{authorised}\\)"
+              "explain": "Write the contrapositive in words.",
+              "work": "\\(\\text{If you are authorised, then you may enter.}\\)"
+            },
+            {
+              "explain": "The statement \"if you may enter, then you are authorised\" is the inverse direction and is not equivalent.",
+              "work": "\\(\\neg P\\Rightarrow\\neg Q\\ \\text{is not equivalent}\\)"
             }
           ],
           "xp": 1,
@@ -9396,7 +9396,7 @@
             "If you are not authorised, then you may enter.",
             "If you may not enter, then you are authorised."
           ],
-          "answer": 0,
+          "answer": 1,
           "keyPoints": [
             {
               "text": "Which statement is logically equivalent to “If you may not enter, then you are not authorised”?",
@@ -9414,28 +9414,32 @@
           "solution": "Sample answer: The contrapositive is: if k is even, then k²−14k is even. Let k=2m for an integer m. Then k²−14k=4m²−28m=2(2m²−14m), which is even. Therefore the contrapositive is true, so the original statement is true.",
           "steps": [
             {
-              "explain": "Write the contrapositive, which is easier to prove here.",
-              "work": "\\(k\\ \\text{even}\\Rightarrow k^{2}-14k\\ \\text{even}\\)"
+              "explain": "The contrapositive swaps and negates the parts, and is equivalent.",
+              "work": "\\(k\\ \\text{even}\\Rightarrow k^2-14k\\ \\text{even}\\)"
             },
             {
-              "explain": "Write the even number in terms of an integer.",
+              "explain": "Write the even number using an integer \\(m\\).",
               "work": "\\(k=2m\\)"
             },
             {
-              "explain": "Substitute this form into the expression.",
-              "work": "\\(k^{2}-14k=(2m)^{2}-14(2m)\\)"
+              "explain": "Substitute into the expression.",
+              "work": "\\(k^2-14k=(2m)^2-14(2m)\\)"
             },
             {
-              "explain": "Expand the square and the product.",
-              "work": "\\(=4m^{2}-28m\\)"
+              "explain": "Simplify the powers and products.",
+              "work": "\\(4m^2-28m\\)"
             },
             {
-              "explain": "Take out a factor of two.",
-              "work": "\\(=2(2m^{2}-14m)\\)"
+              "explain": "Take out a factor of 2.",
+              "work": "\\(2(2m^2-14m)\\)"
             },
             {
               "explain": "The bracket is an integer, so the expression is even.",
-              "work": "\\(\\text{contrapositive true}\\quad\\blacksquare\\)"
+              "work": "\\(\\text{even}\\)"
+            },
+            {
+              "explain": "The contrapositive is true, so the original statement is true.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "xp": 1,
@@ -9462,28 +9466,24 @@
           "solution": "The first argument.",
           "steps": [
             {
-              "explain": "Suppose the logarithm is rational, in lowest terms.",
-              "work": "\\(\\log_{2}9=\\dfrac pq\\)"
+              "explain": "Assume the opposite: the logarithm is a fraction in lowest terms.",
+              "work": "\\(\\log_29=\\dfrac{p}{q}\\)"
             },
             {
-              "explain": "Rewrite the logarithm as a power statement.",
-              "work": "\\(2^{\\dfrac pq}=9\\)"
+              "explain": "Write this as an exponential equation.",
+              "work": "\\(2^{\\frac pq}=9\\)"
             },
             {
-              "explain": "Raise both sides to the power q.",
-              "work": "\\(2^{p}=9^{q}\\)"
+              "explain": "Raise both sides to the power \\(q\\).",
+              "work": "\\(2^p=9^q=3^{2q}\\)"
             },
             {
-              "explain": "Write nine as a power of three.",
-              "work": "\\(2^{p}=3^{2q}\\)"
-            },
-            {
-              "explain": "The two sides have different prime factors, which is impossible.",
+              "explain": "The left side has only the prime 2, the right only the prime 3.",
               "work": "\\(\\text{contradiction}\\)"
             },
             {
-              "explain": "So the logarithm cannot be rational.",
-              "work": "\\(\\log_{2}9\\notin\\mathbb{Q}\\quad\\blacksquare\\)"
+              "explain": "Unique prime factorisation shows the assumption is false, so the logarithm is irrational.",
+              "work": "\\(\\log_29\\notin Q\\quad\\blacksquare\\)"
             }
           ],
           "xp": 1,
@@ -9515,24 +9515,32 @@
           "solution": "\\(\\pi/4\\)",
           "steps": [
             {
-              "explain": "Use the double angle formula for the tangent.",
-              "work": "\\(\\tan\\left(2\\arctan\\dfrac14\\right)=\\dfrac{2\\times\\dfrac14}{1-\\dfrac{1}{16}}\\)"
+              "explain": "Use the double angle formula for the two equal angles.",
+              "work": "\\(\\tan\\left(2\\arctan\\dfrac{1}{4}\\right)=\\dfrac{2\\times\\dfrac14}{1-\\dfrac1{16}}\\)"
             },
             {
-              "explain": "Simplify this fraction.",
-              "work": "\\(=\\dfrac{8}{15}\\)"
+              "explain": "Simplify the fraction.",
+              "work": "\\(\\dfrac{1/2}{15/16}=\\dfrac{8}{15}\\)"
             },
             {
-              "explain": "Apply the addition formula for the two angles.",
-              "work": "\\(\\tan(A+B)=\\dfrac{\\dfrac{7}{23}+\\dfrac{8}{15}}{1-\\dfrac{7}{23}\\times\\dfrac{8}{15}}\\)"
+              "explain": "Add the first angle with the sum formula for tangent.",
+              "work": "\\(\\dfrac{\\dfrac{7}{23}+\\dfrac{8}{15}}{1-\\dfrac{7}{23}\\times\\dfrac{8}{15}}\\)"
             },
             {
-              "explain": "The numerator and denominator are equal, so the tangent is one.",
-              "work": "\\(\\tan(A+B)=1\\)"
+              "explain": "Work out the top over the common denominator 345.",
+              "work": "\\(\\text{top}=\\dfrac{105+184}{345}=\\dfrac{289}{345}\\)"
             },
             {
-              "explain": "Both angles are positive and less than a quarter turn in total.",
-              "work": "\\(A+B=\\dfrac{\\pi}{4}\\)"
+              "explain": "Work out the bottom in the same way.",
+              "work": "\\(\\text{bottom}=\\dfrac{345-56}{345}=\\dfrac{289}{345}\\)"
+            },
+            {
+              "explain": "So the tangent of the total is 1.",
+              "work": "\\(\\tan(\\ldots)=1\\)"
+            },
+            {
+              "explain": "Both angles are positive and small, so the sum is in the first quadrant.",
+              "work": "\\(\\arctan\\dfrac{7}{23}+2\\arctan\\dfrac{1}{4}=\\dfrac{\\pi}{4}\\)"
             }
           ],
           "xp": 1,
@@ -14419,23 +14427,27 @@
           "solution": "\\(D\\le U\\le B\\le O\\)",
           "steps": [
             {
-              "explain": "Write the four means with their names.",
-              "work": "\\(D=\\dfrac{2ab}{a+b},\\ U=\\sqrt{ab},\\ B=\\dfrac{a+b}{2},\\ O=\\sqrt{\\dfrac{a^{2}+b^{2}}{2}}\\)"
+              "explain": "Write the four means: harmonic, geometric, arithmetic and quadratic.",
+              "work": "\\(D=\\dfrac{2ab}{a+b},\\ U=\\sqrt{ab},\\ B=\\dfrac{a+b}{2},\\ O=\\sqrt{\\dfrac{a^2+b^2}{2}}\\)"
             },
             {
-              "explain": "A square of roots shows the geometric mean is at most arithmetic.",
-              "work": "\\((\\sqrt a-\\sqrt b)^{2}\\ge0\\Rightarrow U\\le B\\)"
+              "explain": "The geometric and arithmetic means compare through a square.",
+              "work": "\\((\\sqrt a-\\sqrt b)^2\\ge0\\Rightarrow U\\le B\\)"
             },
             {
-              "explain": "Divide the product by this to compare the harmonic mean.",
-              "work": "\\(D=\\dfrac{U^{2}}{B}\\le U\\)"
+              "explain": "The harmonic mean is \\(\\dfrac{U^2}{B}\\), which is at most \\(U\\).",
+              "work": "\\(D=\\dfrac{U^2}{B}\\le U\\)"
             },
             {
-              "explain": "Compare squares of the arithmetic and quadratic means.",
-              "work": "\\(O^{2}-B^{2}=\\dfrac{(a-b)^{2}}{4}\\ge0\\)"
+              "explain": "Compare the squares of the arithmetic and quadratic means.",
+              "work": "\\(O^2-B^2=\\dfrac{(a-b)^2}{4}\\ge0\\)"
             },
             {
-              "explain": "So the quadratic mean is the largest of all.",
+              "explain": "So the arithmetic mean is at most the quadratic mean.",
+              "work": "\\(B\\le O\\)"
+            },
+            {
+              "explain": "Chain the three results together.",
               "work": "\\(D\\le U\\le B\\le O\\)"
             }
           ],
@@ -22354,28 +22366,32 @@
           "solution": "Sample answer: The base case is true. Assume the formula holds for n. Then S_(n+1)=S_n+ar^n = a(1−r^n)/(1−r)+ar^n = a(1−r^(n+1))/(1−r). By induction it holds for all n≥1.",
           "steps": [
             {
-              "explain": "Check the first term using the formula.",
-              "work": "\\(S_{1}=\\dfrac{a(1-r)}{1-r}=a\\)"
+              "explain": "Check the base case \\(n=1\\).",
+              "work": "\\(\\dfrac{a(1-r)}{1-r}=a=S_1\\)"
             },
             {
-              "explain": "Assume the formula holds for some n.",
-              "work": "\\(S_{n}=\\dfrac{a(1-r^{n})}{1-r}\\)"
+              "explain": "Assume the formula holds for \\(n\\).",
+              "work": "\\(S_n=\\dfrac{a(1-r^n)}{1-r}\\)"
             },
             {
-              "explain": "Add the next term of the sequence.",
-              "work": "\\(S_{n+1}=S_{n}+ar^{n}\\)"
+              "explain": "Use the given recurrence to move to the next term.",
+              "work": "\\(S_{n+1}=S_n+ar^n\\)"
             },
             {
-              "explain": "Put both parts over the common denominator.",
-              "work": "\\(=\\dfrac{a(1-r^{n})+ar^{n}(1-r)}{1-r}\\)"
+              "explain": "Put both parts over the denominator \\(1-r\\).",
+              "work": "\\(\\dfrac{a(1-r^n)+ar^n(1-r)}{1-r}\\)"
             },
             {
-              "explain": "Expand and cancel the matching terms.",
-              "work": "\\(=\\dfrac{a(1-r^{n+1})}{1-r}\\)"
+              "explain": "Expand the numerator; two terms cancel.",
+              "work": "\\(a-ar^{n+1}=a(1-r^{n+1})\\)"
             },
             {
-              "explain": "This is the formula for n plus one, so induction holds.",
-              "work": "\\(\\text{true for all}\\ n\\ge1\\quad\\blacksquare\\)"
+              "explain": "This is the formula with \\(n+1\\).",
+              "work": "\\(S_{n+1}=\\dfrac{a(1-r^{n+1})}{1-r}\\)"
+            },
+            {
+              "explain": "So by induction the formula holds for all \\(n\\ge1\\).",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "xp": 1,
@@ -22402,32 +22418,36 @@
           "solution": "Sample answer: Base case n=1 is immediate. Assume tan(S_n)=n/(n+1). The tangent addition formula gives tan(S_(n+1))=[n/(n+1)+1/(2(n+1)^2)]/[1−n/(2(n+1)^3)]=(n+1)/(n+2). Thus the claim follows by induction.",
           "steps": [
             {
-              "explain": "Check the first case, with one term in the sum.",
-              "work": "\\(\\tan S_{1}=\\dfrac12=\\dfrac{1}{1+1}\\)"
+              "explain": "Base case: with one term the sum is \\(\\arctan\\dfrac{1}{2}\\).",
+              "work": "\\(\\tan S_1=\\dfrac{1}{2}=\\dfrac{1}{1+1}\\)"
             },
             {
-              "explain": "Assume the result is true for n.",
-              "work": "\\(\\tan S_{n}=\\dfrac{n}{n+1}\\)"
+              "explain": "Assume the statement is true for \\(n\\).",
+              "work": "\\(\\tan S_n=\\dfrac{n}{n+1}\\)"
             },
             {
-              "explain": "The next sum adds one more inverse tangent term.",
-              "work": "\\(S_{n+1}=S_{n}+\\arctan\\dfrac{1}{2(n+1)^{2}}\\)"
+              "explain": "The next term adds one more inverse tangent.",
+              "work": "\\(S_{n+1}=S_n+\\arctan\\dfrac{1}{2(n+1)^2}\\)"
             },
             {
               "explain": "Apply the tangent addition formula.",
-              "work": "\\(\\tan S_{n+1}=\\dfrac{\\dfrac{n}{n+1}+\\dfrac{1}{2(n+1)^{2}}}{1-\\dfrac{n}{2(n+1)^{3}}}\\)"
+              "work": "\\(\\dfrac{\\dfrac n{n+1}+\\dfrac1{2(n+1)^2}}{1-\\dfrac n{2(n+1)^3}}\\)"
             },
             {
-              "explain": "Simplify the numerator over its common denominator.",
-              "work": "\\(\\text{numerator}=\\dfrac{2n^{2}+2n+1}{2(n+1)^{2}}\\)"
+              "explain": "Multiply top and bottom by \\(2(n+1)^3\\).",
+              "work": "\\(\\dfrac{2n(n+1)^2+(n+1)}{2(n+1)^3-n}\\)"
             },
             {
-              "explain": "The denominator factorises using the same quadratic.",
-              "work": "\\(2(n+1)^{3}-n=(n+2)(2n^{2}+2n+1)\\)"
+              "explain": "Factorise the top, and expand the bottom to factorise it.",
+              "work": "\\(\\dfrac{(n+1)(2n^2+2n+1)}{(n+2)(2n^2+2n+1)}\\)"
             },
             {
-              "explain": "Cancel to obtain the formula for n plus one.",
-              "work": "\\(\\tan S_{n+1}=\\dfrac{n+1}{n+2}\\quad\\blacksquare\\)"
+              "explain": "Cancel the common factor to get the next case.",
+              "work": "\\(\\dfrac{n+1}{n+2}\\)"
+            },
+            {
+              "explain": "So the result holds for all \\(n\\ge1\\) by induction.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "xp": 1,
@@ -28729,28 +28749,32 @@
           "solution": "Sample answer: Let u=a−b≥0 and v=b−c≥0. Then (a+b+c)²−(a²+3b²+5c²)=2(ab+ac+bc−b²−2c²)=2(ub+uc+2cv)≥0. Hence a²+3b²+5c²≤(a+b+c)²≤1.",
           "steps": [
             {
-              "explain": "Subtract the target expression from the squared sum.",
-              "work": "\\((a+b+c)^{2}-(a^{2}+3b^{2}+5c^{2})=2(ab+ac+bc-b^{2}-2c^{2})\\)"
+              "explain": "Expand the given square and subtract the expression to be bounded.",
+              "work": "\\((a+b+c)^2-(a^2+3b^2+5c^2)\\)"
             },
             {
-              "explain": "Introduce the gaps between the ordered numbers.",
-              "work": "\\(u=a-b\\ge0,\\quad v=b-c\\ge0\\)"
+              "explain": "The squared terms partly cancel.",
+              "work": "\\(2(ab+ac+bc-b^2-2c^2)\\)"
             },
             {
-              "explain": "Rewrite the bracket using these gaps.",
-              "work": "\\(ab+ac+bc-b^{2}-2c^{2}=ub+uc+2cv\\)"
+              "explain": "Use the ordering: write \\(a=b+u\\) and \\(b=c+v\\) with \\(u,v\\ge0\\).",
+              "work": "\\(ab+ac+bc-b^2-2c^2\\)"
             },
             {
-              "explain": "Every term is non negative, so the difference is too.",
-              "work": "\\(2(ub+uc+2cv)\\ge0\\)"
+              "explain": "Substitute for \\(a\\) first.",
+              "work": "\\((b+u)(b+c)+bc-b^2-2c^2\\)"
             },
             {
-              "explain": "This shows the expression is at most the squared sum.",
-              "work": "\\(a^{2}+3b^{2}+5c^{2}\\le(a+b+c)^{2}\\)"
+              "explain": "Expand and simplify.",
+              "work": "\\(u(b+c)+2bc-2c^2=u(b+c)+2c(b-c)\\)"
             },
             {
-              "explain": "The given condition bounds the square by one.",
-              "work": "\\(a^{2}+3b^{2}+5c^{2}\\le1\\quad\\blacksquare\\)"
+              "explain": "Since \\(b-c=v\\), every term is not negative.",
+              "work": "\\(u(b+c)+2cv\\ge0\\)"
+            },
+            {
+              "explain": "So the square is at least the expression, and the square is at most 1.",
+              "work": "\\(a^2+3b^2+5c^2\\le(a+b+c)^2\\le1\\quad\\blacksquare\\)"
             }
           ],
           "xp": 1,

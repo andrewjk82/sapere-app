@@ -18,24 +18,20 @@
           "solution": "\\(i\\)",
           "steps": [
             {
-              "explain": "Powers of i repeat every four, so divide the index by four.",
+              "explain": "Powers of \\(i\\) repeat in a cycle of length four: \\(i,-1,-i,1\\).",
+              "work": "\\(i^4=1\\)"
+            },
+            {
+              "explain": "Divide the exponent by 4 and keep the remainder.",
               "work": "\\(2025=4\\times506+1\\)"
             },
             {
-              "explain": "Split the power into a multiple of four and a remainder.",
-              "work": "\\(i^{2025}=(i^{4})^{506}\\times i\\)"
+              "explain": "Split the power using index laws.",
+              "work": "\\(i^{2025}=(i^4)^{506}\\times i\\)"
             },
             {
-              "explain": "The fourth power of i equals one.",
-              "work": "\\(i^{4}=1\\)"
-            },
-            {
-              "explain": "Raising one to any power still gives one.",
-              "work": "\\((1)^{506}\\times i=i\\)"
-            },
-            {
-              "explain": "So only the remainder of the index matters.",
-              "work": "\\(i^{2025}=i\\)"
+              "explain": "Replace \\(i^4\\) with 1 to get the value.",
+              "work": "\\(1^{506}\\times i=i\\)"
             }
           ],
           "xp": 1,
@@ -67,24 +63,20 @@
           "solution": "\\(4-3i\\)",
           "steps": [
             {
-              "explain": "Subtract the second number from the first, part by part.",
-              "work": "\\(z_{1}-z_{2}=(-1-5i)-(2-i)\\)"
+              "explain": "Subtract the real parts and the imaginary parts separately.",
+              "work": "\\(z_1-z_2=(-1-2)+(-5-(-1))i\\)"
             },
             {
-              "explain": "Combine the real parts and the imaginary parts.",
-              "work": "\\(z_{1}-z_{2}=-3-4i\\)"
+              "explain": "Simplify each part.",
+              "work": "\\(z_1-z_2=-3-4i\\)"
             },
             {
-              "explain": "Multiply this difference by i.",
-              "work": "\\(i(-3-4i)=-3i-4i^{2}\\)"
+              "explain": "Multiply every term by \\(i\\).",
+              "work": "\\(i(-3-4i)=-3i-4i^2\\)"
             },
             {
-              "explain": "Replace i squared by negative one.",
-              "work": "\\(=-3i+4\\)"
-            },
-            {
-              "explain": "Write the answer with the real part first.",
-              "work": "\\(i(z_{1}-z_{2})=4-3i\\)"
+              "explain": "Replace \\(i^2\\) with \\(-1\\) and write the real part first.",
+              "work": "\\(=4-3i\\)"
             }
           ],
           "xp": 1,
@@ -116,23 +108,23 @@
           "solution": "\\(\\dfrac{(2a-b)+(a+2b)i}{5}\\)",
           "steps": [
             {
-              "explain": "Multiply top and bottom by the conjugate of the denominator.",
+              "explain": "To remove \\(i\\) from the bottom, multiply by the conjugate \\(2+i\\).",
               "work": "\\(\\dfrac{(a+ib)(2+i)}{(2-i)(2+i)}\\)"
             },
             {
-              "explain": "Expand the numerator with each term times each term.",
-              "work": "\\((a+ib)(2+i)=2a+ai+2bi+bi^{2}\\)"
+              "explain": "Expand the numerator term by term.",
+              "work": "\\(2a+ai+2bi+bi^2\\)"
             },
             {
-              "explain": "Replace i squared and collect like terms.",
-              "work": "\\(=(2a-b)+(a+2b)i\\)"
+              "explain": "Replace \\(i^2\\) with \\(-1\\) and group real and imaginary parts.",
+              "work": "\\((2a-b)+(a+2b)i\\)"
             },
             {
-              "explain": "The denominator is the sum of two squares.",
+              "explain": "The denominator is a sum of two squares.",
               "work": "\\((2-i)(2+i)=4+1=5\\)"
             },
             {
-              "explain": "Put the numerator over this real denominator.",
+              "explain": "Write the simplified fraction.",
               "work": "\\(\\dfrac{(2a-b)+(a+2b)i}{5}\\)"
             }
           ],
@@ -6457,24 +6449,20 @@
           "solution": "\\(z=-3\\) or \\(z=-2-5i\\)",
           "steps": [
             {
-              "explain": "Look for two factors whose roots add to the given coefficient.",
-              "work": "\\((z+3)(z+2+5i)\\)"
+              "explain": "Look for two numbers with sum \\(5+5i\\) and product \\(6+15i\\).",
+              "work": "\\(3+(2+5i)=5+5i\\)"
             },
             {
-              "explain": "Expand the product to confirm it matches.",
-              "work": "\\(=z^{2}+(5+5i)z+(6+15i)\\)"
+              "explain": "Check the product of these two numbers.",
+              "work": "\\(3(2+5i)=6+15i\\)"
             },
             {
-              "explain": "The product of zero means one factor is zero.",
-              "work": "\\(z+3=0\\ \\text{or}\\ z+2+5i=0\\)"
+              "explain": "So the quadratic factorises with these numbers.",
+              "work": "\\((z+3)(z+2+5i)=0\\)"
             },
             {
-              "explain": "Solve the first factor.",
-              "work": "\\(z=-3\\)"
-            },
-            {
-              "explain": "Solve the second factor to get the other root.",
-              "work": "\\(z=-2-5i\\)"
+              "explain": "Set each factor to zero and solve.",
+              "work": "\\(z=-3,\\quad z=-2-5i\\)"
             }
           ],
           "xp": 1,
@@ -22164,28 +22152,32 @@
           "solution": "\\(|\\alpha|:|\\beta|=\\sqrt{10}:2\\)",
           "steps": [
             {
-              "explain": "Let d stand for the vector from alpha to beta.",
-              "work": "\\(d=\\beta-\\alpha,\\quad\\gamma-\\alpha=(1-i)d\\)"
+              "explain": "Let the side from \\(\\alpha\\) to \\(\\beta\\) be \\(d\\) and use the given ratio.",
+              "work": "\\(\\beta=\\alpha+d,\\quad\\gamma=\\alpha+(1-i)d\\)"
             },
             {
-              "explain": "Use the condition that the three numbers add to zero.",
+              "explain": "Use the condition that the three vertices add to zero.",
+              "work": "\\(\\alpha+(\\alpha+d)+\\alpha+(1-i)d=0\\)"
+            },
+            {
+              "explain": "Collect the terms.",
               "work": "\\(3\\alpha+(2-i)d=0\\)"
             },
             {
-              "explain": "Solve for alpha in terms of d.",
+              "explain": "Solve for \\(\\alpha\\).",
               "work": "\\(\\alpha=-\\dfrac{2-i}{3}d\\)"
             },
             {
-              "explain": "Find beta by adding d to alpha.",
+              "explain": "Then find \\(\\beta\\).",
               "work": "\\(\\beta=\\alpha+d=\\dfrac{1+i}{3}d\\)"
             },
             {
-              "explain": "Take moduli; the common factor cancels in the ratio.",
-              "work": "\\(|\\alpha|:|\\beta|=|2-i|:|1+i|\\)"
+              "explain": "Take moduli; the common factor \\(\\dfrac{|d|}{3}\\) cancels.",
+              "work": "\\(|\\alpha|:|\\beta|=|2-i|:|1+i|=\\sqrt5:\\sqrt2\\)"
             },
             {
-              "explain": "Evaluate both moduli with Pythagoras.",
-              "work": "\\(=\\sqrt5:\\sqrt2=\\sqrt{10}:2\\)"
+              "explain": "Multiply both parts by \\(\\sqrt2\\) to match the choice.",
+              "work": "\\(\\sqrt{10}:2\\)"
             }
           ],
           "xp": 1,
@@ -26735,31 +26727,37 @@
           "solution": "The two exterior rays on \\(y=x+1\\): \\(x<-1\\) or \\(x>0\\), excluding \\(z=-1\\) and \\(z=i\\).",
           "steps": [
             {
-              "explain": "Write z as x plus iy and find both vectors.",
-              "work": "\\(z-i=(x,y-1),\\quad z+1=(x+1,y)\\)"
+              "explain": "Write \\(z=x+iy\\) and form the vectors from the fixed points \\(i\\) and \\(-1\\).",
+              "work": "\\(z-i=(x,\\,y-1),\\quad z+1=(x+1,\\,y)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100%\" viewBox=\"0 0 360 240\"><line x1=\"30\" y1=\"170\" x2=\"320\" y2=\"170\" stroke=\"#64748b\"/><line x1=\"140\" y1=\"225\" x2=\"140\" y2=\"25\" stroke=\"#64748b\"/><path d=\"M45 220L95 170\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\"/><path d=\"M140 125L240 25\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\"/><path d=\"M95 170L140 125\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-dasharray=\"5 5\"/><circle cx=\"95\" cy=\"170\" r=\"5\" fill=\"white\" stroke=\"#dc2626\" stroke-width=\"3\"/><circle cx=\"140\" cy=\"125\" r=\"5\" fill=\"white\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"82\" y=\"192\">−1</text><text x=\"148\" y=\"125\">i</text><text x=\"300\" y=\"190\">Re</text><text x=\"146\" y=\"40\">Im</text><text x=\"185\" y=\"72\" fill=\"#2563eb\">y=x+1 rays</text><text x=\"102\" y=\"220\" fill=\"#64748b\">excluded segment</text></svg>"
+              }
             },
             {
-              "explain": "Equal arguments mean the two vectors are parallel.",
+              "explain": "Equal arguments need parallel vectors, so their cross product is zero.",
               "work": "\\(xy-(y-1)(x+1)=0\\)"
             },
             {
-              "explain": "Expand to get the line on which z must lie.",
-              "work": "\\(y=x+1\\)"
-            },
-            {
-              "explain": "They must also point the same way, so the scalar product is positive.",
-              "work": "\\(x(x+1)+(y-1)y=2x(x+1)>0\\)"
-            },
-            {
-              "explain": "This holds only outside the interval between negative one and zero.",
-              "work": "\\(x<-1\\ \\text{or}\\ x>0\\)"
-            },
-            {
-              "explain": "The points negative one and i are excluded from the locus.",
-              "work": "\\(\\text{two open rays on}\\ y=x+1\\)",
+              "explain": "Expand and simplify to find the line.",
+              "work": "\\(y=x+1\\)",
               "figure": {
-                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" viewBox=\"0 0 360 240\"><line x1=\"30\" y1=\"170\" x2=\"320\" y2=\"170\" stroke=\"#64748b\"/><line x1=\"140\" y1=\"225\" x2=\"140\" y2=\"25\" stroke=\"#64748b\"/><path d=\"M45 220L95 170\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\"/><path d=\"M140 125L240 25\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\"/><path d=\"M95 170L140 125\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-dasharray=\"5 5\"/><circle cx=\"95\" cy=\"170\" r=\"5\" fill=\"white\" stroke=\"#dc2626\" stroke-width=\"3\"/><circle cx=\"140\" cy=\"125\" r=\"5\" fill=\"white\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"82\" y=\"192\">−1</text><text x=\"148\" y=\"125\">i</text><text x=\"300\" y=\"190\">Re</text><text x=\"146\" y=\"40\">Im</text><text x=\"185\" y=\"72\" fill=\"#2563eb\">y=x+1 rays</text><text x=\"102\" y=\"220\" fill=\"#64748b\">excluded segment</text></svg>"
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100%\" viewBox=\"0 0 360 240\"><line x1=\"30\" y1=\"170\" x2=\"320\" y2=\"170\" stroke=\"#64748b\"/><line x1=\"140\" y1=\"225\" x2=\"140\" y2=\"25\" stroke=\"#64748b\"/><path d=\"M45 220L95 170\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\"/><path d=\"M140 125L240 25\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\"/><path d=\"M95 170L140 125\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-dasharray=\"5 5\"/><circle cx=\"95\" cy=\"170\" r=\"5\" fill=\"white\" stroke=\"#dc2626\" stroke-width=\"3\"/><circle cx=\"140\" cy=\"125\" r=\"5\" fill=\"white\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"82\" y=\"192\">−1</text><text x=\"148\" y=\"125\">i</text><text x=\"300\" y=\"190\">Re</text><text x=\"146\" y=\"40\">Im</text><text x=\"185\" y=\"72\" fill=\"#2563eb\">y=x+1 rays</text><text x=\"102\" y=\"220\" fill=\"#64748b\">excluded segment</text></svg>"
               }
+            },
+            {
+              "explain": "The vectors must also point the same way, so their dot product is positive.",
+              "work": "\\(x(x+1)+(y-1)y=2x(x+1)\\gt0\\)"
+            },
+            {
+              "explain": "This holds outside the interval between the two points.",
+              "work": "\\(x\\lt-1\\ \\text{or}\\ x\\gt0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100%\" viewBox=\"0 0 360 240\"><line x1=\"30\" y1=\"170\" x2=\"320\" y2=\"170\" stroke=\"#64748b\"/><line x1=\"140\" y1=\"225\" x2=\"140\" y2=\"25\" stroke=\"#64748b\"/><path d=\"M45 220L95 170\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\"/><path d=\"M140 125L240 25\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\"/><path d=\"M95 170L140 125\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-dasharray=\"5 5\"/><circle cx=\"95\" cy=\"170\" r=\"5\" fill=\"white\" stroke=\"#dc2626\" stroke-width=\"3\"/><circle cx=\"140\" cy=\"125\" r=\"5\" fill=\"white\" stroke=\"#dc2626\" stroke-width=\"3\"/><text x=\"82\" y=\"192\">−1</text><text x=\"148\" y=\"125\">i</text><text x=\"300\" y=\"190\">Re</text><text x=\"146\" y=\"40\">Im</text><text x=\"185\" y=\"72\" fill=\"#2563eb\">y=x+1 rays</text><text x=\"102\" y=\"220\" fill=\"#64748b\">excluded segment</text></svg>"
+              }
+            },
+            {
+              "explain": "The endpoints \\(-1\\) and \\(i\\) are excluded as one argument is undefined.",
+              "work": "\\(\\text{two exterior rays}\\)"
             }
           ],
           "xp": 1,
