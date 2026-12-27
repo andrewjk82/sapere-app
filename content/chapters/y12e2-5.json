@@ -1952,11 +1952,11 @@
               "work": "\\(=-\\ln|1-t|+c\\)"
             },
             {
-              "explain": "Return to \\(x\\).",
+              "explain": "Replace \\(t\\) with \\(\\tan\\dfrac{x}{2}\\) to return to the variable \\(x\\).",
               "work": "\\(=-\\ln\\left|1-\\tan\\dfrac{x}{2}\\right|+c\\)"
             },
             {
-              "explain": "Check by differentiating, with \\(\\dfrac{dt}{dx}=\\dfrac{1+t^2}{2}\\).",
+              "explain": "Differentiate the answer to check it, using \\(\\dfrac{dt}{dx}=\\dfrac{1+t^2}{2}\\).",
               "work": "\\(\\dfrac{d}{dx}\\left[-\\ln(1-t)\\right]=\\dfrac{1}{1-t}\\times\\dfrac{1+t^2}{2}=\\dfrac{1+t^2}{2-2t}=\\dfrac{1}{1+\\cos x-\\sin x}\\ \\checkmark\\)"
             },
             {

@@ -4992,7 +4992,7 @@
               "work": "\\(u=\\tan^{-1}x,\\quad du=\\dfrac{dx}{1+x^2}\\)"
             },
             {
-              "explain": "Change the lower limit.",
+              "explain": "Find the new lower limit by substituting \\(x=0\\) into \\(u\\).",
               "work": "\\(x=0\\ \\Rightarrow\\ u=\\tan^{-1}0=0\\)"
             },
             {
@@ -12101,7 +12101,7 @@
               "work": "\\(4=0-0+b(1+1)=2b\\ \\Rightarrow\\ b=2\\)"
             },
             {
-              "explain": "State the values.",
+              "explain": "Read off the values of \\(a\\) and \\(b\\) from the result.",
               "work": "\\(a=1,\\quad b=2\\)"
             },
             {
@@ -17168,11 +17168,11 @@
               "work": "\\(\\int\\dfrac{x}{1+x^2}\\,dx=\\dfrac{1}{2}\\int\\dfrac{2x}{1+x^2}\\,dx=\\dfrac{1}{2}\\ln(1+x^2)\\)"
             },
             {
-              "explain": "Substitute the limits. \\(\\ln1=0\\).",
+              "explain": "Substitute both limits, using the fact that \\(\\ln1=0\\).",
               "work": "\\(\\left[\\dfrac{1}{2}\\ln(1+x^2)\\right]_0^1=\\dfrac{1}{2}\\ln2-\\dfrac{1}{2}\\ln1=\\dfrac{1}{2}\\ln2\\)"
             },
             {
-              "explain": "Add the two parts.",
+              "explain": "Add the results of the two separate integrals together.",
               "work": "\\(\\dfrac{\\pi}{4}+\\dfrac{1}{2}\\ln2\\)"
             },
             {
@@ -21034,7 +21034,7 @@
               "work": "\\(u=\\ln x,\\ dv=x^2\\,dx\\ \\Rightarrow\\ du=\\dfrac{dx}{x},\\ v=\\dfrac{x^3}{3}\\)"
             },
             {
-              "explain": "Substitute into the formula.",
+              "explain": "Now substitute these choices into the integration by parts formula.",
               "work": "\\(\\int x^2\\ln x\\,dx=\\dfrac{x^3}{3}\\ln x-\\int\\dfrac{x^3}{3}\\times\\dfrac{1}{x}\\,dx\\)"
             },
             {
@@ -21046,7 +21046,7 @@
               "work": "\\(\\left(\\dfrac{8}{3}\\ln2-\\dfrac{8}{9}\\right)-\\left(0-\\dfrac{1}{9}\\right)\\)"
             },
             {
-              "explain": "Combine the fractions.",
+              "explain": "Write both fractions over one denominator and combine them.",
               "work": "\\(=\\dfrac{8}{3}\\ln2-\\dfrac{7}{9}\\)"
             },
             {
@@ -30544,7 +30544,7 @@
               "work": "\\(x^2=4-(4-x^2)\\)"
             },
             {
-              "explain": "Expand inside the integral.",
+              "explain": "Rewrite one factor of the integrand so it splits into two terms.",
               "work": "\\(x^2(4-x^2)^{n-1}=4(4-x^2)^{n-1}-(4-x^2)^n\\)"
             },
             {
@@ -30590,15 +30590,15 @@
               "work": "\\(I_0=\\int_0^2(4-x^2)^0\\,dx=\\int_0^21\\,dx=2\\)"
             },
             {
-              "explain": "Put \\(n=1\\) in \\(I_n=\\dfrac{8n}{2n+1}I_{n-1}\\).",
+              "explain": "Set \\(n=1\\) in the reduction formula to find \\(I_1\\).",
               "work": "\\(I_1=\\dfrac{8\\times1}{3}\\times I_0=\\dfrac{8}{3}\\times2=\\dfrac{16}{3}\\)"
             },
             {
-              "explain": "Put \\(n=2\\).",
+              "explain": "Now set \\(n=2\\) and use the value of \\(I_1\\).",
               "work": "\\(I_2=\\dfrac{8\\times2}{5}\\times I_1=\\dfrac{16}{5}\\times\\dfrac{16}{3}=\\dfrac{256}{15}\\)"
             },
             {
-              "explain": "Put \\(n=3\\).",
+              "explain": "Finally set \\(n=3\\) and use the value of \\(I_2\\).",
               "work": "\\(I_3=\\dfrac{8\\times3}{7}\\times I_2=\\dfrac{24}{7}\\times\\dfrac{256}{15}=\\dfrac{6144}{105}\\)"
             },
             {
@@ -30606,7 +30606,7 @@
               "work": "\\(I_3=\\dfrac{2048}{35}\\)"
             },
             {
-              "explain": "Check \\(I_1\\) by integrating directly.",
+              "explain": "As a check, integrate \\(I_1\\) directly and compare the results.",
               "work": "\\(\\left[4x-\\dfrac{x^3}{3}\\right]_0^2=8-\\dfrac{8}{3}=\\dfrac{16}{3}\\ \\checkmark\\)"
             },
             {
@@ -37791,11 +37791,11 @@
               "work": "\\(u=a-x,\\quad du=-dx\\ \\Rightarrow\\ dx=-du\\)"
             },
             {
-              "explain": "Change the limits.",
+              "explain": "Change both limits from values of \\(x\\) to values of \\(u\\).",
               "work": "\\(x=0\\Rightarrow u=a,\\qquad x=a\\Rightarrow u=0\\)"
             },
             {
-              "explain": "Substitute into the right side.",
+              "explain": "Substitute \\(x=a-u\\) and \\(dx=-du\\) into the right-hand side.",
               "work": "\\(\\int_0^af(a-x)\\,dx=\\int_a^0f(u)(-du)\\)"
             },
             {
@@ -37843,11 +37843,11 @@
               "work": "\\(1+\\dfrac{1-\\tan x}{1+\\tan x}=\\dfrac{(1+\\tan x)+(1-\\tan x)}{1+\\tan x}\\)"
             },
             {
-              "explain": "The \\(\\tan x\\) terms cancel.",
+              "explain": "The \\(\\tan x\\) terms cancel when the two parts are added.",
               "work": "\\(=\\dfrac{2}{1+\\tan x}\\)"
             },
             {
-              "explain": "Substitute back into the integral.",
+              "explain": "Put this simplified expression back inside the logarithm of the integral.",
               "work": "\\(\\int_0^{\\frac{\\pi}{4}}\\ln(1+\\tan x)\\,dx=\\int_0^{\\frac{\\pi}{4}}\\ln\\left(\\dfrac{2}{1+\\tan x}\\right)dx\\quad\\blacksquare\\)"
             }
           ],
@@ -37941,11 +37941,11 @@
               "work": "\\(F(1)=\\lim_{t\\to\\infty}\\int_0^te^{-x}\\,dx\\)"
             },
             {
-              "explain": "Integrate, using \\(\\int e^{-x}dx=-e^{-x}\\).",
+              "explain": "Integrate the exponential, remembering that \\(\\int e^{-x}dx=-e^{-x}\\).",
               "work": "\\(=\\lim_{t\\to\\infty}\\left[-e^{-x}\\right]_0^t\\)"
             },
             {
-              "explain": "Substitute the limits; \\(e^0=1\\).",
+              "explain": "Substitute the upper and lower limits, noting that \\(e^0=1\\).",
               "work": "\\(=\\lim_{t\\to\\infty}\\left(-e^{-t}-(-1)\\right)=\\lim_{t\\to\\infty}(1-e^{-t})\\)"
             },
             {
@@ -37953,7 +37953,7 @@
               "work": "\\(e^{-t}\\to0\\)"
             },
             {
-              "explain": "So the limit is 1.",
+              "explain": "As \\(t\\) grows, \\(e^{-t}\\) vanishes, so the limit equals 1.",
               "work": "\\(F(1)=1\\quad\\blacksquare\\)"
             }
           ],
@@ -37987,7 +37987,7 @@
           "hint": "Apply \\(F(p+1)=pF(p)\\) repeatedly starting from \\(F(1)=1\\) and look for the pattern \\(1,1,2,6,24,\\dots\\) (factorials).",
           "steps": [
             {
-              "explain": "Start from the known value.",
+              "explain": "Start from the value of \\(F(1)\\) that was just proved.",
               "work": "\\(F(1)=1\\)"
             },
             {
@@ -37995,7 +37995,7 @@
               "work": "\\(F(2)=1\\times F(1)=1,\\quad F(3)=2\\times F(2)=2\\)"
             },
             {
-              "explain": "Continue with \\(p=3\\) and \\(p=4\\).",
+              "explain": "Use the recurrence again with \\(p=3\\) and then \\(p=4\\).",
               "work": "\\(F(4)=3\\times F(3)=6,\\quad F(5)=4\\times F(4)=24\\)"
             },
             {

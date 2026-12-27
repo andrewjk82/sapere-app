@@ -2810,7 +2810,7 @@
               "work": "\\(z\\bar z=(a+ib)(a-ib)=a^2-(ib)^2\\)"
             },
             {
-              "explain": "Use \\(i^2=-1\\).",
+              "explain": "Expand the product, remembering that \\(i^2=-1\\).",
               "work": "\\(a^2-i^2b^2=a^2+b^2\\)"
             },
             {
@@ -14797,7 +14797,7 @@
               "work": "\\(|z|=\\sqrt{a^2+b^2}=|\\bar z|\\)"
             },
             {
-              "explain": "Substitute. \\(|z|\\ne0\\) because \\(b\\ne0\\).",
+              "explain": "The moduli are equal, and \\(|z|\\ne0\\) since \\(b\\ne0\\).",
               "work": "\\(\\left|\\dfrac{\\bar z}{z}\\right|=\\dfrac{|z|}{|z|}=1\\)"
             },
             {
@@ -14847,7 +14847,7 @@
               "work": "\\(\\arg1=0\\ \\Rightarrow\\ \\arg\\dfrac{1}{z}=-\\arg z\\)"
             },
             {
-              "explain": "Add \\(\\arg z\\) to this.",
+              "explain": "Now add \\(\\arg z\\) to the argument just found.",
               "work": "\\(\\arg z+\\arg\\dfrac{1}{z}=\\arg z+(-\\arg z)=0\\)"
             },
             {
@@ -31242,7 +31242,7 @@
               "work": "\\(-2x+2t=0\\ \\Rightarrow\\ t=x\\)"
             },
             {
-              "explain": "Now the real part.",
+              "explain": "Next, compare the real parts of both sides.",
               "work": "\\(x^2+y^2+2y+2t=0\\)"
             },
             {
@@ -31379,7 +31379,7 @@
               "work": "\\(v-u=(-2-1)+(6-2)i=-3+4i\\)"
             },
             {
-              "explain": "Find its modulus.",
+              "explain": "The modulus is found using Pythagoras on the components.",
               "work": "\\(|v-u|=\\sqrt{(-3)^2+4^2}=\\sqrt{9+16}=\\sqrt{25}=5\\)"
             },
             {

@@ -9076,11 +9076,11 @@
               "work": "\\(v^2=n^2a^2\\ \\Rightarrow\\ v_{\\max}=an\\)"
             },
             {
-              "explain": "Substitute the values.",
+              "explain": "Substitute the values of the amplitude and \\(n\\) into the formula.",
               "work": "\\(v_{\\max}=6\\times\\dfrac{\\pi}{3}=2\\pi\\)"
             },
             {
-              "explain": "State the unit.",
+              "explain": "Give the maximum speed together with its correct unit.",
               "work": "\\(v_{\\max}=2\\pi\\ \\text{cm s}^{-1}\\approx6.3\\ \\text{cm s}^{-1}\\)"
             },
             {
@@ -9126,7 +9126,7 @@
               "work": "\\(v^2=18-8(x^2-4x)\\)"
             },
             {
-              "explain": "Complete the square: \\(x^2-4x=(x-2)^2-4\\).",
+              "explain": "Complete the square on the terms in \\(x\\) to find the form.",
               "work": "\\(v^2=18-8(x-2)^2+32=50-8(x-2)^2\\)"
             },
             {
@@ -9134,11 +9134,11 @@
               "work": "\\(v^2=8\\left[\\dfrac{25}{4}-(x-2)^2\\right]\\ \\Rightarrow\\ n^2=8\\)"
             },
             {
-              "explain": "Take the positive square root.",
+              "explain": "The value of \\(n\\) is positive, so take the positive root.",
               "work": "\\(n=\\sqrt8=2\\sqrt2\\)"
             },
             {
-              "explain": "Use \\(T=\\dfrac{2\\pi}{n}\\).",
+              "explain": "The period of simple harmonic motion is \\(T=\\dfrac{2\\pi}{n}\\).",
               "work": "\\(T=\\dfrac{2\\pi}{2\\sqrt2}=\\dfrac{\\pi}{\\sqrt2}\\approx2.22\\ \\text{s}\\)"
             },
             {
@@ -15905,11 +15905,11 @@
               "work": "\\(\\dfrac{1}{2}v^2=\\dfrac{1}{2}(18+32x-8x^2)\\)"
             },
             {
-              "explain": "Halve each term.",
+              "explain": "Divide every term by 2 to isolate \\(\\dfrac12v^2\\).",
               "work": "\\(\\dfrac{1}{2}v^2=9+16x-4x^2\\)"
             },
             {
-              "explain": "Differentiate with respect to \\(x\\).",
+              "explain": "Acceleration equals the derivative of \\(\\dfrac12v^2\\) with respect to \\(x\\).",
               "work": "\\(\\ddot x=\\dfrac{d}{dx}(9+16x-4x^2)=16-8x\\)"
             },
             {
@@ -15955,11 +15955,11 @@
               "work": "\\(\\ddot x=\\dfrac{d}{dx}\\left(\\dfrac{1}{2}v^2\\right)=16-8x=-8(x-2)\\)"
             },
             {
-              "explain": "Set it equal to zero.",
+              "explain": "The centre of motion is where the acceleration equals zero.",
               "work": "\\(-8(x-2)=0\\)"
             },
             {
-              "explain": "Solve for \\(x\\).",
+              "explain": "Solve this linear equation to find the value of \\(x\\).",
               "work": "\\(x=2\\)"
             },
             {
@@ -15967,7 +15967,7 @@
               "work": "\\(v^2=50-8(x-2)^2,\\ \\text{maximum at }x=2\\ \\checkmark\\)"
             },
             {
-              "explain": "State the centre of motion.",
+              "explain": "This value of \\(x\\) is therefore the centre of the motion.",
               "work": "\\(x=2\\)"
             },
             {
@@ -21932,7 +21932,7 @@
               "work": "\\(\\sqrt v=\\dfrac{t+2}{2}\\)"
             },
             {
-              "explain": "Square both sides.",
+              "explain": "Square both sides to express \\(v\\) in terms of \\(t\\).",
               "work": "\\(v=\\left(\\dfrac{t+2}{2}\\right)^2\\)"
             },
             {
@@ -25695,11 +25695,11 @@
               "work": "\\(m\\ddot x=mg-mkv^2\\)"
             },
             {
-              "explain": "Every term contains \\(m\\).",
+              "explain": "The mass \\(m\\) appears in every term of this equation.",
               "work": "\\(m\\ddot x=m(g-kv^2)\\)"
             },
             {
-              "explain": "Divide both sides by \\(m\\).",
+              "explain": "Dividing both sides by \\(m\\) gives the required equation of motion.",
               "work": "\\(\\ddot x=g-kv^2\\quad\\blacksquare\\)"
             }
           ],
@@ -25741,7 +25741,7 @@
               "work": "\\(0=g-kW^2\\)"
             },
             {
-              "explain": "Make \\(W^2\\) the subject.",
+              "explain": "Rearrange to make the terminal velocity squared, \\(W^2\\), the subject.",
               "work": "\\(kW^2=g\\ \\Rightarrow\\ W^2=\\dfrac{g}{k}\\)"
             },
             {
@@ -25789,7 +25789,7 @@
               "work": "\\(\\dfrac{dv}{dt}=g-kv^2=k(W^2-v^2)\\)"
             },
             {
-              "explain": "Separate the variables.",
+              "explain": "Collect \\(v\\) terms on one side and \\(t\\) terms on the other.",
               "work": "\\(\\int\\dfrac{dv}{W^2-v^2}=\\int k\\,dt\\)"
             },
             {
@@ -25809,7 +25809,7 @@
               "work": "\\(\\dfrac{W+v}{W-v}=e^{2kWt}\\)"
             },
             {
-              "explain": "Multiply by \\(W-v\\) and expand.",
+              "explain": "Multiply both sides by \\(W-v\\) and then expand the right side.",
               "work": "\\(W+v=We^{2kWt}-ve^{2kWt}\\)"
             },
             {
@@ -25849,7 +25849,7 @@
               "work": "\\(v\\dfrac{dv}{dx}=g-kv^2\\)"
             },
             {
-              "explain": "Separate the variables.",
+              "explain": "Collect \\(v\\) terms on the left and \\(x\\) terms on the right.",
               "work": "\\(\\int\\dfrac{v}{g-kv^2}\\,dv=\\int dx\\)"
             },
             {
@@ -25857,19 +25857,19 @@
               "work": "\\(-\\dfrac{1}{2k}\\int\\dfrac{-2kv}{g-kv^2}\\,dv=x+C\\)"
             },
             {
-              "explain": "Integrate as a logarithm.",
+              "explain": "Integrate both sides, and the left side gives a logarithm.",
               "work": "\\(-\\dfrac{1}{2k}\\ln|g-kv^2|=x+C\\)"
             },
             {
-              "explain": "Use \\(x=0\\) when \\(v=0\\).",
+              "explain": "The particle starts from rest, so \\(v=0\\) when \\(x=0\\).",
               "work": "\\(C=-\\dfrac{1}{2k}\\ln g\\)"
             },
             {
-              "explain": "Make \\(x\\) the subject.",
+              "explain": "Rearrange the equation so that \\(x\\) is the subject.",
               "work": "\\(x=\\dfrac{1}{2k}\\ln g-\\dfrac{1}{2k}\\ln|g-kv^2|\\)"
             },
             {
-              "explain": "Combine with \\(\\ln A-\\ln B=\\ln\\dfrac{A}{B}\\).",
+              "explain": "Combine the two logarithms using \\(\\ln A-\\ln B=\\ln\\dfrac{A}{B}\\).",
               "work": "\\(x=\\dfrac{1}{2k}\\log_e\\left|\\dfrac{g}{g-kv^2}\\right|\\quad\\blacksquare\\)"
             }
           ],
@@ -30397,11 +30397,11 @@
               "work": "\\(y=-H\\quad\\text{when}\\quad t=T\\)"
             },
             {
-              "explain": "Substitute these values.",
+              "explain": "Put these two expressions into the equation for the height.",
               "work": "\\(-H=-\\dfrac{1}{2}gT^2\\)"
             },
             {
-              "explain": "Multiply both sides by \\(-1\\).",
+              "explain": "Multiply both sides by \\(-1\\) to make \\(H\\) positive.",
               "work": "\\(H=\\dfrac{1}{2}gT^2\\quad\\blacksquare\\)"
             }
           ],
@@ -30441,7 +30441,7 @@
               "work": "\\(V\\sin\\alpha\\times\\dfrac{T}{\\cos\\alpha}-\\dfrac{1}{2}g\\dfrac{T^2}{\\cos^2\\alpha}=-\\dfrac{1}{2}gT^2\\)"
             },
             {
-              "explain": "Use \\(\\dfrac{\\sin\\alpha}{\\cos\\alpha}=\\tan\\alpha\\) and \\(\\dfrac{1}{\\cos^2\\alpha}=\\sec^2\\alpha\\).",
+              "explain": "Replace the ratios with \\(\\tan\\alpha\\) and \\(\\sec^2\\alpha\\) in the equation.",
               "work": "\\(VT\\tan\\alpha-\\dfrac{1}{2}gT^2\\sec^2\\alpha=-\\dfrac{1}{2}gT^2\\)"
             },
             {
@@ -30449,7 +30449,7 @@
               "work": "\\(VT\\tan\\alpha=\\dfrac{1}{2}gT^2(\\sec^2\\alpha-1)\\)"
             },
             {
-              "explain": "Use the identity \\(\\sec^2\\alpha-1=\\tan^2\\alpha\\).",
+              "explain": "Use the identity \\(\\sec^2\\alpha-1=\\tan^2\\alpha\\) to simplify.",
               "work": "\\(VT\\tan\\alpha=\\dfrac{1}{2}gT^2\\tan^2\\alpha\\)"
             },
             {
@@ -30457,7 +30457,7 @@
               "work": "\\(V=\\dfrac{1}{2}gT\\tan\\alpha\\)"
             },
             {
-              "explain": "Make \\(\\tan\\alpha\\) the subject.",
+              "explain": "Finally, rearrange the equation so that \\(\\tan\\alpha\\) is the subject.",
               "work": "\\(\\tan\\alpha=\\dfrac{2V}{gT}\\quad\\blacksquare\\)"
             }
           ],
