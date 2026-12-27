@@ -2323,24 +2323,24 @@
               "hint": "Divide top and bottom by \\(\\cos^2x\\).",
               "steps": [
                 {
-                  "explain": "Divide top and bottom by cosine squared.",
-                  "work": "\\(\\dfrac{\\tan x\\sec^{2}x}{\\dfrac{7\\sin^{2}x}{\\cos^{2}x}+5}\\)"
+                  "explain": "Divide the top and bottom of the left side by \\(\\cos^2x\\).",
+                  "work": "\\(\\dfrac{\\tan x}{7\\sin^2x+5\\cos^2x}=\\dfrac{\\dfrac{\\tan x}{\\cos^2x}}{\\dfrac{7\\sin^2x}{\\cos^2x}+\\dfrac{5\\cos^2x}{\\cos^2x}}\\)"
                 },
                 {
-                  "explain": "The numerator becomes tangent times secant squared.",
-                  "work": "\\(\\dfrac{\\tan x}{\\cos^{2}x}=\\tan x\\sec^{2}x\\)"
+                  "explain": "The top: \\(\\dfrac{1}{\\cos^2x}=\\sec^2x\\).",
+                  "work": "\\(\\tan x\\sec^2x\\)"
                 },
                 {
-                  "explain": "The first term becomes seven tangent squared.",
-                  "work": "\\(\\dfrac{7\\sin^{2}x}{\\cos^{2}x}=7\\tan^{2}x\\)"
+                  "explain": "The first bottom term.",
+                  "work": "\\(\\dfrac{7\\sin^2x}{\\cos^2x}=7\\tan^2x\\)"
                 },
                 {
-                  "explain": "So the fraction takes the required form.",
-                  "work": "\\(\\dfrac{\\tan x\\sec^{2}x}{7\\tan^{2}x+5}\\)"
+                  "explain": "The second bottom term.",
+                  "work": "\\(\\dfrac{5\\cos^2x}{\\cos^2x}=5\\)"
                 },
                 {
-                  "explain": "This equals the right side as required.",
-                  "work": "\\(\\blacksquare\\)"
+                  "explain": "Put them together.",
+                  "work": "\\(\\dfrac{\\tan x\\sec^2x}{7\\tan^2x+5}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -2369,24 +2369,28 @@
               "hint": "After substituting, the numerator is a multiple of the derivative of the denominator.",
               "steps": [
                 {
-                  "explain": "Let s be tangent and change limits.",
-                  "work": "\\(s=\\tan x,\\ ds=\\sec^{2}x\\,dx,\\ 0\\to\\sqrt3\\)"
+                  "explain": "Use part (i) and let \\(s=\\tan x\\), so \\(ds=\\sec^2x\\,dx\\).",
+                  "work": "\\(\\int_0^{\\frac{\\pi}{3}}\\dfrac{\\tan x\\sec^2x}{7\\tan^2x+5}\\,dx\\)"
                 },
                 {
-                  "explain": "Rewrite the integral in terms of s.",
-                  "work": "\\(\\int_{0}^{\\sqrt3}\\dfrac{s}{7s^{2}+5}ds\\)"
+                  "explain": "Change the limits.",
+                  "work": "\\(x=0\\Rightarrow s=0,\\quad x=\\dfrac{\\pi}{3}\\Rightarrow s=\\sqrt3\\)"
                 },
                 {
-                  "explain": "Recognise the numerator as derivative over fourteen.",
-                  "work": "\\(\\dfrac1{14}\\left[\\ln(7s^{2}+5)\\right]_{0}^{\\sqrt3}\\)"
+                  "explain": "Rewrite in \\(s\\).",
+                  "work": "\\(\\int_0^{\\sqrt3}\\dfrac{s}{7s^2+5}\\,ds\\)"
                 },
                 {
-                  "explain": "Substitute both limits into this logarithm.",
-                  "work": "\\(\\dfrac1{14}(\\ln26-\\ln5)\\)"
+                  "explain": "The derivative of the bottom is \\(14s\\).",
+                  "work": "\\(\\dfrac{1}{14}\\left[\\ln(7s^2+5)\\right]_0^{\\sqrt3}\\)"
                 },
                 {
-                  "explain": "Combine the logarithms into one term.",
-                  "work": "\\(\\dfrac1{14}\\ln\\dfrac{26}{5}\\)"
+                  "explain": "Substitute.",
+                  "work": "\\(\\dfrac{1}{14}(\\ln26-\\ln5)\\)"
+                },
+                {
+                  "explain": "Combine.",
+                  "work": "\\(\\dfrac{1}{14}\\ln\\dfrac{26}{5}\\)"
                 },
                 {
                   "explain": "Why not the other options?",
