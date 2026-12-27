@@ -3211,7 +3211,7 @@
               "work": "\\((x-2)^2+1=0\\)"
             },
             {
-              "explain": "Solve.",
+              "explain": "Solve the quadratic equation using the quadratic formula.",
               "work": "\\(x=2\\pm i\\)"
             },
             {
@@ -3270,7 +3270,7 @@
               "work": "\\(\\text{zeros: }a,a,b,b,\\alpha,\\bar\\alpha\\)"
             },
             {
-              "explain": "Count them.",
+              "explain": "Count the total number of roots from each factor.",
               "work": "\\(2+2+1+1=6\\)"
             },
             {
@@ -3327,15 +3327,15 @@
                   "work": "\\((a^2+b^2)(4a^2+b^2)=85\\)"
                 },
                 {
-                  "explain": "Substitute \\(a=2\\).",
+                  "explain": "Substitute \\(a=2\\) into the product and expand it.",
                   "work": "\\((4+b^2)(16+b^2)=85\\ \\Rightarrow\\ b^4+20b^2-21=0\\)"
                 },
                 {
-                  "explain": "Factorise; \\(b^2\\) is positive.",
+                  "explain": "Factorise the quadratic, remembering that \\(b^2\\) is positive.",
                   "work": "\\((b^2-1)(b^2+21)=0\\ \\Rightarrow\\ b^2=1\\)"
                 },
                 {
-                  "explain": "\\(b>0\\).",
+                  "explain": "Take the positive value, since we are told \\(b>0\\).",
                   "work": "\\(b=1\\)"
                 },
                 {
@@ -3382,11 +3382,11 @@
                   "work": "\\(x^2-4x+5\\)"
                 },
                 {
-                  "explain": "For \\(4\\pm i\\).",
+                  "explain": "Form the quadratic for the pair of roots \\(4\\pm i\\).",
                   "work": "\\(x^2-8x+17\\)"
                 },
                 {
-                  "explain": "Multiply the factors.",
+                  "explain": "Multiply the two quadratic factors to form the polynomial.",
                   "work": "\\(P(x)=(x^2-4x+5)(x^2-8x+17)\\)"
                 },
                 {
@@ -3454,19 +3454,19 @@
                   "work": "\\(5-4p+3q-4q+2+4p=0\\ \\Rightarrow\\ q=7\\)"
                 },
                 {
-                  "explain": "Put \\(P''(-1)=0\\).",
+                  "explain": "Use the condition \\(P''(-1)=0\\) to get an equation.",
                   "work": "\\(-20+12p-6q+4q-2=0\\ \\Rightarrow\\ 12p=2q+22=36\\)"
                 },
                 {
-                  "explain": "Solve.",
+                  "explain": "Solve this equation to find the value of \\(p\\).",
                   "work": "\\(p=3\\)"
                 },
                 {
-                  "explain": "Put \\(P(-1)=0\\).",
+                  "explain": "Use the condition \\(P(-1)=0\\) to find a link for \\(r\\).",
                   "work": "\\(-1+p-q+(2q-1)-4p+r=0\\ \\Rightarrow\\ r=3p-q+2\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute the known values to find the constant \\(r\\).",
                   "work": "\\(r=9-7+2=4\\)"
                 },
                 {
@@ -3517,11 +3517,11 @@
                   "work": "\\((-1)^3\\beta\\gamma=-4\\ \\Rightarrow\\ \\beta\\gamma=4\\)"
                 },
                 {
-                  "explain": "Substitute \\(\\gamma=-\\beta\\).",
+                  "explain": "Substitute \\(\\gamma=-\\beta\\) into the product of the roots.",
                   "work": "\\(-\\beta^2=4\\ \\Rightarrow\\ \\beta=\\pm2i\\)"
                 },
                 {
-                  "explain": "Check the factorisation.",
+                  "explain": "Check the factorisation by expanding it back to \\(P(x)\\).",
                   "work": "\\((x+1)^3(x^2+4)=P(x)\\ \\checkmark\\)"
                 },
                 {
@@ -7720,7 +7720,7 @@
           "hint": "Add the indices, then write \\(i\\) in exponential form.",
           "steps": [
             {
-              "explain": "Multiplying powers adds the exponents.",
+              "explain": "Multiplying powers of \\(e\\) means adding their exponents together.",
               "work": "\\(e^{i\\theta}e^{2i\\theta}=e^{3i\\theta}\\)"
             },
             {
@@ -7728,11 +7728,11 @@
               "work": "\\(i=e^{\\left(\\frac{\\pi}{2}+2k\\pi\\right)i}\\)"
             },
             {
-              "explain": "Equate the arguments.",
+              "explain": "Equate the arguments, allowing for extra full turns of \\(2\\pi\\).",
               "work": "\\(3\\theta=\\dfrac{\\pi}{2}+2k\\pi\\)"
             },
             {
-              "explain": "Divide by 3.",
+              "explain": "Divide every term by 3 to solve for \\(\\theta\\).",
               "work": "\\(\\theta=\\dfrac{\\pi}{6}+\\dfrac{2k\\pi}{3}\\)"
             },
             {
@@ -12388,15 +12388,15 @@
                   "work": "\\(z^{-n}=\\cos n\\theta-i\\sin n\\theta\\)"
                 },
                 {
-                  "explain": "Subtract.",
+                  "explain": "Subtract the two expressions from De Moivre's theorem.",
                   "work": "\\(z^n-z^{-n}=(\\cos n\\theta+i\\sin n\\theta)-(\\cos n\\theta-i\\sin n\\theta)\\)"
                 },
                 {
-                  "explain": "The cosines cancel.",
+                  "explain": "The cosine terms cancel, leaving only the sine terms.",
                   "work": "\\(=2i\\sin n\\theta\\)"
                 },
                 {
-                  "explain": "So the result holds.",
+                  "explain": "So the required result holds for every integer \\(n\\).",
                   "work": "\\(z^n-\\dfrac{1}{z^n}=2i\\sin n\\theta\\quad\\blacksquare\\)"
                 }
               ],
@@ -12434,7 +12434,7 @@
                   "work": "\\(z^5-5z^3+10z-\\dfrac{10}{z}+\\dfrac{5}{z^3}-\\dfrac{1}{z^5}\\)"
                 },
                 {
-                  "explain": "Pair the fifth powers.",
+                  "explain": "Pair the two fifth powers together in the expansion.",
                   "work": "\\(z^5-\\dfrac{1}{z^5}\\)"
                 },
                 {
@@ -12476,11 +12476,11 @@
                   "work": "\\((2i\\sin\\theta)^5=2i\\sin5\\theta-10i\\sin3\\theta+20i\\sin\\theta\\)"
                 },
                 {
-                  "explain": "\\((2i)^5=32i\\).",
+                  "explain": "Use the fact that \\((2i)^5=32i\\) on the left side.",
                   "work": "\\(32i\\sin^5\\theta=2i(\\sin5\\theta-5\\sin3\\theta+10\\sin\\theta)\\)"
                 },
                 {
-                  "explain": "Divide by \\(32i\\).",
+                  "explain": "Divide both sides by \\(32i\\) to isolate \\(\\sin^5\\theta\\).",
                   "work": "\\(\\sin^5\\theta=\\dfrac{1}{16}(\\sin5\\theta-5\\sin3\\theta+10\\sin\\theta)\\)"
                 },
                 {
@@ -12488,7 +12488,7 @@
                   "work": "\\(-\\dfrac{\\cos5\\theta}{5}+\\dfrac{5\\cos3\\theta}{3}-10\\cos\\theta\\)"
                 },
                 {
-                  "explain": "Include the factor and constant.",
+                  "explain": "Integrate each term and include the constant of integration.",
                   "work": "\\(\\dfrac{1}{16}\\left(-\\dfrac{\\cos5\\theta}{5}+\\dfrac{5\\cos3\\theta}{3}-10\\cos\\theta\\right)+c\\)"
                 },
                 {
@@ -19767,7 +19767,7 @@
                   "work": "\\(z=\\dfrac{1\\pm\\sqrt{1-4}}{2}\\)"
                 },
                 {
-                  "explain": "Simplify.",
+                  "explain": "Simplify the expression for the two roots of \\(z\\).",
                   "work": "\\(z=\\dfrac{1\\pm\\sqrt3i}{2}\\)"
                 },
                 {
@@ -19817,7 +19817,7 @@
                   "work": "\\(\\omega^3+1=0\\)"
                 },
                 {
-                  "explain": "Factorise.",
+                  "explain": "Factorise the sum of cubes into two factors.",
                   "work": "\\((\\omega+1)(\\omega^2-\\omega+1)=0\\)"
                 },
                 {
@@ -19829,7 +19829,7 @@
                   "work": "\\(\\omega^2-\\omega+1=0\\)"
                 },
                 {
-                  "explain": "Rearrange.",
+                  "explain": "Rearrange the second factor to reach the required identity.",
                   "work": "\\(\\omega^2=\\omega-1\\quad\\blacksquare\\)"
                 }
               ],
@@ -19859,7 +19859,7 @@
               "hint": "Use part (ii) to replace \\(1-\\omega\\) by a single power of \\(\\omega\\).",
               "steps": [
                 {
-                  "explain": "Rearrange part (ii).",
+                  "explain": "Rearrange the identity from part (ii) for \\(1-\\omega\\).",
                   "work": "\\(1-\\omega=-\\omega^2\\)"
                 },
                 {
@@ -19871,11 +19871,11 @@
                   "work": "\\(\\omega^{12}=(\\omega^3)^4\\)"
                 },
                 {
-                  "explain": "Use \\(\\omega^3=-1\\).",
+                  "explain": "Use the fact that \\(\\omega^3=-1\\) to simplify the powers.",
                   "work": "\\((-1)^4\\)"
                 },
                 {
-                  "explain": "State the value.",
+                  "explain": "State the value of the expression found from this.",
                   "work": "\\(1\\)"
                 },
                 {

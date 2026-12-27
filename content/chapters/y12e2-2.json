@@ -2948,7 +2948,7 @@
               "work": "\\(A=\\sim P\\)"
             },
             {
-              "explain": "Identify \\(B\\).",
+              "explain": "Identify which statement plays the role of \\(B\\).",
               "work": "\\(B=Q\\)"
             },
             {
@@ -11592,11 +11592,11 @@
               "work": "\\(x\\ \\text{even}\\ \\Rightarrow\\ x^2-6x+5\\ \\text{odd}\\)"
             },
             {
-              "explain": "Let \\(x\\) be even.",
+              "explain": "Assume \\(x\\) is even, so we can write \\(x=2k\\).",
               "work": "\\(x=2k,\\quad k\\in Z\\)"
             },
             {
-              "explain": "Substitute.",
+              "explain": "Substitute \\(x=2k\\) into the quadratic expression and expand.",
               "work": "\\(x^2-6x+5=4k^2-12k+5\\)"
             },
             {
@@ -18745,11 +18745,11 @@
               "work": "\\((a+b)\\left(\\dfrac{1}{a}+\\dfrac{1}{b}\\right)\\ge2\\sqrt{ab}\\times\\dfrac{2}{\\sqrt{ab}}\\)"
             },
             {
-              "explain": "The square roots cancel.",
+              "explain": "The square roots cancel when the two terms are multiplied.",
               "work": "\\(2\\times2=4\\)"
             },
             {
-              "explain": "So the result holds.",
+              "explain": "Therefore the required inequality holds for all positive values.",
               "work": "\\((a+b)\\left(\\dfrac{1}{a}+\\dfrac{1}{b}\\right)\\ge4\\quad\\blacksquare\\)"
             }
           ],
@@ -26092,23 +26092,23 @@
           "hint": "The base case is \\(n=0\\). In the step, start from the recursion for \\(a_{k+1}\\).",
           "steps": [
             {
-              "explain": "Base case \\(n=0\\).",
+              "explain": "Check the base case \\(n=0\\) by substituting into the formula.",
               "work": "\\(\\dfrac{0\\times1\\times1}{2}=0=a_0\\ \\checkmark\\)"
             },
             {
-              "explain": "Assume true for \\(n=k\\).",
+              "explain": "Assume the formula is true for the value \\(n=k\\).",
               "work": "\\(a_k=\\dfrac{k(k+1)(2k+1)}{2}\\)"
             },
             {
-              "explain": "Use the recursion with \\(n=k+1\\).",
+              "explain": "Use the recursive definition with \\(n=k+1\\) to continue.",
               "work": "\\(a_{k+1}=a_k+3(k+1)^2\\)"
             },
             {
-              "explain": "Substitute and take out \\(\\dfrac{k+1}{2}\\).",
+              "explain": "Substitute the assumption and take out the factor \\(\\dfrac{k+1}{2}\\).",
               "work": "\\(\\dfrac{k+1}{2}\\left[k(2k+1)+6(k+1)\\right]\\)"
             },
             {
-              "explain": "Expand and factorise.",
+              "explain": "Expand the bracket and factorise it into two linear factors.",
               "work": "\\(\\dfrac{k+1}{2}(2k^2+7k+6)=\\dfrac{(k+1)(k+2)(2k+3)}{2}\\)"
             },
             {
@@ -26142,7 +26142,7 @@
           "hint": "Odd integers go up in steps of 2, so prove \\(k\\Rightarrow k+2\\).",
           "steps": [
             {
-              "explain": "Base case \\(n=1\\).",
+              "explain": "Check the base case \\(n=1\\) by adding the three numbers.",
               "work": "\\(4+5+6=15\\ \\checkmark\\)"
             },
             {

@@ -9475,7 +9475,7 @@
           "hint": "Rewrite \\(\\sin^2t\\) with a double angle to find the period and the range. Distance is not displacement.",
           "steps": [
             {
-              "explain": "Use \\(\\sin^2t=\\dfrac{1}{2}(1-\\cos2t)\\).",
+              "explain": "Use the identity \\(\\sin^2t=\\dfrac12(1-\\cos2t)\\) to rewrite \\(x\\).",
               "work": "\\(x=2+2(1-\\cos2t)=4-2\\cos2t\\)"
             },
             {
@@ -9486,7 +9486,7 @@
               }
             },
             {
-              "explain": "The period is this.",
+              "explain": "Find the period from the coefficient of \\(t\\).",
               "work": "\\(T=\\dfrac{2\\pi}{2}=\\pi\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 120\" width=\"100%\" height=\"auto\" style=\"max-width:420px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"70.0\" x2=\"383.6\" y2=\"70.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"390.0,70.0 382.0,73.2 382.0,66.8\" fill=\"#94a3b8\"/><line x1=\"30.0\" y1=\"65.0\" x2=\"30.0\" y2=\"75.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"95.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">0</text><line x1=\"85.0\" y1=\"65.0\" x2=\"85.0\" y2=\"75.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"85.0\" y=\"95.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><line x1=\"140.0\" y1=\"65.0\" x2=\"140.0\" y2=\"75.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"140.0\" y=\"95.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><line x1=\"195.0\" y1=\"65.0\" x2=\"195.0\" y2=\"75.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"195.0\" y=\"95.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><line x1=\"250.0\" y1=\"65.0\" x2=\"250.0\" y2=\"75.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"250.0\" y=\"95.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4</text><line x1=\"305.0\" y1=\"65.0\" x2=\"305.0\" y2=\"75.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"305.0\" y=\"95.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">5</text><line x1=\"360.0\" y1=\"65.0\" x2=\"360.0\" y2=\"75.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"360.0\" y=\"95.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">6</text><text x=\"396.0\" y=\"74.0\" text-anchor=\"start\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><line x1=\"140.0\" y1=\"70.0\" x2=\"360.0\" y2=\"70.0\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"140.0\" cy=\"70.0\" r=\"6\" fill=\"#16a34a\"/><circle cx=\"360.0\" cy=\"70.0\" r=\"6\" fill=\"#dc2626\"/><text x=\"250.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#7c3aed\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">centre 4</text><circle cx=\"250.0\" cy=\"70.0\" r=\"3.5\" fill=\"#7c3aed\"/><line x1=\"140.0\" y1=\"45.0\" x2=\"353.6\" y2=\"45.0\" stroke=\"#16a34a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"360.0,45.0 352.0,48.2 352.0,41.8\" fill=\"#16a34a\"/><line x1=\"360.0\" y1=\"30.0\" x2=\"146.4\" y2=\"30.0\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"140.0,30.0 148.0,26.8 148.0,33.2\" fill=\"#dc2626\"/><text x=\"250.0\" y=\"20.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 m + 4 m = 8 m each period</text></svg>"
@@ -9497,7 +9497,7 @@
               "work": "\\(4+4=8\\ \\text{m}\\)"
             },
             {
-              "explain": "\\(2\\pi\\) seconds is two periods.",
+              "explain": "The time \\(2\\pi\\) contains two full periods of motion.",
               "work": "\\(2\\times8=16\\ \\text{m}\\)"
             },
             {
@@ -16412,11 +16412,11 @@
                   "work": "\\(P^2=n^2+k^2\\)"
                 },
                 {
-                  "explain": "Differentiate with the product rule.",
+                  "explain": "Differentiate the displacement using the product rule.",
                   "work": "\\(\\dot x=-Ae^{-kt}(k\\cos nt+n\\sin nt)\\)"
                 },
                 {
-                  "explain": "Differentiate again.",
+                  "explain": "Differentiate once more, again using the product rule.",
                   "work": "\\(\\ddot x=Ae^{-kt}\\left[(k^2-n^2)\\cos nt+2kn\\sin nt\\right]\\)"
                 },
                 {
@@ -16424,7 +16424,7 @@
                   "work": "\\(-P^2x-Q\\dot x=Ae^{-kt}\\left[-(n^2+k^2)\\cos nt+2k(k\\cos nt+n\\sin nt)\\right]\\)"
                 },
                 {
-                  "explain": "Simplify.",
+                  "explain": "Simplify by collecting the sine and cosine terms.",
                   "work": "\\(Ae^{-kt}\\left[(k^2-n^2)\\cos nt+2kn\\sin nt\\right]\\)"
                 },
                 {
@@ -16465,7 +16465,7 @@
                   }
                 },
                 {
-                  "explain": "Divide by \\(n\\cos nt\\).",
+                  "explain": "Divide both sides by \\(n\\cos nt\\) to find \\(\\tan nt\\).",
                   "work": "\\(\\tan nt=-\\dfrac{k}{n}\\)"
                 },
                 {
@@ -16473,11 +16473,11 @@
                   "work": "\\(nt_1=\\pi-\\alpha\\)"
                 },
                 {
-                  "explain": "Substitute into \\(x\\).",
+                  "explain": "Substitute this time back into the expression for \\(x\\).",
                   "work": "\\(x_1=Ae^{-\\frac{k(\\pi-\\alpha)}{n}}\\cos(\\pi-\\alpha)\\)"
                 },
                 {
-                  "explain": "\\(\\cos(\\pi-\\alpha)=-\\cos\\alpha\\); split the exponential.",
+                  "explain": "Use \\(\\cos(\\pi-\\alpha)=-\\cos\\alpha\\) and split the exponential factor.",
                   "work": "\\(x_1=-Ae^{\\frac{k\\alpha}{n}}\\cos\\alpha\\times e^{-\\frac{k\\pi}{n}}\\quad\\blacksquare\\)"
                 }
               ],
@@ -16529,7 +16529,7 @@
                   "work": "\\(D=A+2\\sum_{r=1}^{\\infty}|x_r|\\)"
                 },
                 {
-                  "explain": "Sum the geometric series.",
+                  "explain": "Add the terms using the formula for a geometric series.",
                   "work": "\\(D=A+\\dfrac{2|x_1|}{1-R}\\)"
                 },
                 {
@@ -26293,15 +26293,15 @@
                   "work": "\\(\\ddot y=0\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute the terminal velocity into the equation of motion.",
                   "work": "\\(0=10m-mkv_T\\)"
                 },
                 {
-                  "explain": "Divide by \\(m\\).",
+                  "explain": "Divide every term by the mass \\(m\\) to simplify.",
                   "work": "\\(0=10-kv_T\\)"
                 },
                 {
-                  "explain": "Solve.",
+                  "explain": "Solve this equation to find the terminal velocity \\(v_T\\).",
                   "work": "\\(v_T=\\dfrac{10}{k}\\)"
                 },
                 {
@@ -26344,11 +26344,11 @@
                   "work": "\\(v\\dfrac{dv}{dy}=10-kv\\)"
                 },
                 {
-                  "explain": "Separate the variables.",
+                  "explain": "Separate the variables so each side has one letter.",
                   "work": "\\(dy=\\dfrac{v}{10-kv}\\,dv\\)"
                 },
                 {
-                  "explain": "Rewrite the fraction.",
+                  "explain": "Rewrite the fraction so that it can be integrated.",
                   "work": "\\(\\dfrac{v}{10-kv}=-\\dfrac{1}{k}+\\dfrac{10}{k}\\times\\dfrac{1}{10-kv}\\)"
                 },
                 {
@@ -26360,7 +26360,7 @@
                   "work": "\\(C=\\dfrac{20}{k^2}+\\dfrac{10}{k^2}\\ln10\\)"
                 },
                 {
-                  "explain": "Combine the terms.",
+                  "explain": "Combine all the terms to reach the required result.",
                   "work": "\\(y=\\dfrac{1}{k^2}\\left(20-kv+10\\ln\\left|\\dfrac{10}{10-kv}\\right|\\right)\\quad\\blacksquare\\)"
                 }
               ],
@@ -26394,23 +26394,23 @@
                   "work": "\\(v=\\dfrac{3}{4}\\times\\dfrac{20}{k}=\\dfrac{15}{k}\\)"
                 },
                 {
-                  "explain": "So \\(kv=15\\).",
+                  "explain": "Rearrange the condition to find the value of \\(kv\\).",
                   "work": "\\(10-kv=-5\\)"
                 },
                 {
-                  "explain": "Substitute \\(y=50\\) into part (α).",
+                  "explain": "Substitute \\(y=50\\) into the formula from part (α).",
                   "work": "\\(50=\\dfrac{1}{k^2}\\left(20-15+10\\ln\\left|\\dfrac{10}{-5}\\right|\\right)\\)"
                 },
                 {
-                  "explain": "Simplify inside.",
+                  "explain": "Simplify inside the logarithm and the bracket.",
                   "work": "\\(50k^2=5+10\\ln2\\)"
                 },
                 {
-                  "explain": "Solve for \\(k^2\\).",
+                  "explain": "Solve the equation to find the value of \\(k^2\\).",
                   "work": "\\(k^2=\\dfrac{5+10\\ln2}{50}\\approx0.2386\\)"
                 },
                 {
-                  "explain": "Take the positive root.",
+                  "explain": "Take the positive square root, since \\(k\\) is positive.",
                   "work": "\\(k\\approx0.49\\)"
                 },
                 {

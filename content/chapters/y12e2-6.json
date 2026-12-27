@@ -5806,19 +5806,19 @@
               "work": "\\(x=u^2,\\quad dx=2u\\,du\\)"
             },
             {
-              "explain": "Rewrite the integral.",
+              "explain": "Rewrite the whole integral in terms of \\(u\\).",
               "work": "\\(\\int\\dfrac{u}{1+u^2}\\times2u\\,du=\\int\\dfrac{2u^2}{1+u^2}\\,du\\)"
             },
             {
-              "explain": "Write \\(2u^2=2(1+u^2)-2\\).",
+              "explain": "Write \\(2u^2\\) as \\(2(1+u^2)-2\\) to split the fraction.",
               "work": "\\(\\int\\left(2-\\dfrac{2}{1+u^2}\\right)du\\)"
             },
             {
-              "explain": "Integrate.",
+              "explain": "Integrate each term separately using standard results.",
               "work": "\\(2u-2\\tan^{-1}u+c\\)"
             },
             {
-              "explain": "Replace \\(u\\).",
+              "explain": "Replace \\(u\\) with \\(\\sqrt x\\) to return to \\(x\\).",
               "work": "\\(2\\sqrt x-2\\tan^{-1}\\sqrt x+c\\)"
             },
             {
@@ -5863,7 +5863,7 @@
               "hint": "Call the integral \\(I\\), substitute and find \\(I\\) again on the right.",
               "steps": [
                 {
-                  "explain": "Let \\(x=\\pi-u\\).",
+                  "explain": "Let \\(x=\\pi-u\\) and change the limits accordingly.",
                   "work": "\\(dx=-du,\\quad x:0\\to\\pi\\ \\text{gives}\\ u:\\pi\\to0\\)"
                 },
                 {
@@ -5879,7 +5879,7 @@
                   "work": "\\(I=\\pi\\int_0^\\pi f(\\sin x)\\,dx-I\\)"
                 },
                 {
-                  "explain": "Solve for \\(I\\).",
+                  "explain": "Solve the resulting equation to make \\(I\\) the subject.",
                   "work": "\\(I=\\dfrac{\\pi}{2}\\int_0^\\pi f(\\sin x)\\,dx\\quad\\blacksquare\\)"
                 }
               ],
@@ -5921,15 +5921,15 @@
                   "work": "\\(J=\\int_{-1}^1\\dfrac{1-u^2}{1+u^2}\\,du\\)"
                 },
                 {
-                  "explain": "Rewrite the fraction.",
+                  "explain": "Rewrite the fraction so it splits into simpler terms.",
                   "work": "\\(\\dfrac{1-u^2}{1+u^2}=-1+\\dfrac{2}{1+u^2}\\)"
                 },
                 {
-                  "explain": "Integrate and substitute.",
+                  "explain": "Integrate and substitute the limits from \\(-1\\) to 1.",
                   "work": "\\(J=\\left[-u+2\\tan^{-1}u\\right]_{-1}^1=\\pi-2\\)"
                 },
                 {
-                  "explain": "Multiply by \\(1+\\pi\\).",
+                  "explain": "Multiply by \\(1+\\pi\\) to obtain the required result.",
                   "work": "\\((1+\\pi)(\\pi-2)\\)"
                 },
                 {
@@ -12526,23 +12526,23 @@
               "hint": "Clear the denominators and substitute \\(x=1\\) first.",
               "steps": [
                 {
-                  "explain": "Multiply both sides by \\((x^2+2)(x-1)\\).",
+                  "explain": "Multiply both sides by \\((x^2+2)(x-1)\\) to clear fractions.",
                   "work": "\\(5x^2-x+5=(Ax+B)(x-1)+C(x^2+2)\\)"
                 },
                 {
-                  "explain": "Put \\(x=1\\).",
+                  "explain": "Put \\(x=1\\) so that only \\(C\\) remains.",
                   "work": "\\(9=3C\\ \\Rightarrow\\ C=3\\)"
                 },
                 {
-                  "explain": "Compare the \\(x^2\\) coefficients.",
+                  "explain": "Compare the coefficients of \\(x^2\\) on both sides.",
                   "work": "\\(5=A+C\\ \\Rightarrow\\ A=2\\)"
                 },
                 {
-                  "explain": "Compare the constants.",
+                  "explain": "Compare the constant terms to find the value of \\(B\\).",
                   "work": "\\(5=-B+2C\\ \\Rightarrow\\ B=1\\)"
                 },
                 {
-                  "explain": "Check the \\(x\\) coefficient.",
+                  "explain": "Check the coefficient of \\(x\\) to confirm the values.",
                   "work": "\\(B-A=1-2=-1\\ \\checkmark\\)"
                 },
                 {
@@ -12593,11 +12593,11 @@
                   "work": "\\(\\dfrac{1}{\\sqrt2}\\tan^{-1}\\dfrac{x}{\\sqrt2}\\)"
                 },
                 {
-                  "explain": "The third is a logarithm.",
+                  "explain": "The third term integrates to give a logarithm.",
                   "work": "\\(3\\ln|x-1|\\)"
                 },
                 {
-                  "explain": "Add them with the constant.",
+                  "explain": "Add all the integrals together with the constant.",
                   "work": "\\(\\ln(x^2+2)+\\dfrac{1}{\\sqrt2}\\tan^{-1}\\dfrac{x}{\\sqrt2}+3\\ln|x-1|+c\\)"
                 },
                 {
@@ -21362,15 +21362,15 @@
               "work": "\\(du=\\dfrac{2\\ln x}{x}\\,dx\\)"
             },
             {
-              "explain": "Integrate \\(dv\\).",
+              "explain": "Integrate \\(dv\\) to find the function \\(v\\).",
               "work": "\\(v=x\\)"
             },
             {
-              "explain": "Apply the formula.",
+              "explain": "Apply the integration by parts formula with these choices.",
               "work": "\\(x(\\ln x)^2-\\int x\\times\\dfrac{2\\ln x}{x}\\,dx\\)"
             },
             {
-              "explain": "The \\(x\\) cancels.",
+              "explain": "The factor \\(x\\) cancels, leaving a simpler integral.",
               "work": "\\(x(\\ln x)^2-2\\int\\ln x\\,dx\\)"
             },
             {
@@ -21419,19 +21419,19 @@
                   "work": "\\(du=dx,\\quad v=\\sin x\\)"
                 },
                 {
-                  "explain": "Apply the formula.",
+                  "explain": "Apply the integration by parts formula to the integral.",
                   "work": "\\(\\int x\\cos x\\,dx=x\\sin x-\\int\\sin x\\,dx\\)"
                 },
                 {
-                  "explain": "Integrate the remaining term.",
+                  "explain": "Integrate the remaining term, which is a standard result.",
                   "work": "\\(\\int\\sin x\\,dx=-\\cos x\\)"
                 },
                 {
-                  "explain": "Watch the double minus.",
+                  "explain": "Be careful with the double negative sign here.",
                   "work": "\\(x\\sin x+\\cos x+c\\)"
                 },
                 {
-                  "explain": "Check by differentiating.",
+                  "explain": "Differentiate the answer to check it gives the integrand.",
                   "work": "\\(\\sin x+x\\cos x-\\sin x=x\\cos x\\ \\checkmark\\)"
                 },
                 {
@@ -21470,23 +21470,23 @@
               "hint": "Complete the square in the denominator.",
               "steps": [
                 {
-                  "explain": "Complete the square.",
+                  "explain": "Complete the square in the denominator of the integrand.",
                   "work": "\\(x^2+4x+8=(x+2)^2+4\\)"
                 },
                 {
-                  "explain": "This is the form \\(u^2+a^2\\).",
+                  "explain": "This now matches the standard form \\(u^2+a^2\\).",
                   "work": "\\(u=x+2,\\ a=2\\)"
                 },
                 {
-                  "explain": "Use the inverse tangent integral.",
+                  "explain": "Use the inverse tangent integral for this standard form.",
                   "work": "\\(\\int\\dfrac{du}{u^2+a^2}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{u}{a}\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute \\(u=x+2\\) and \\(a=2\\) into the formula.",
                   "work": "\\(\\dfrac{1}{2}\\tan^{-1}\\dfrac{x+2}{2}\\)"
                 },
                 {
-                  "explain": "Add the constant.",
+                  "explain": "Add the constant of integration to complete the answer.",
                   "work": "\\(\\dfrac{1}{2}\\tan^{-1}\\dfrac{x+2}{2}+c\\)"
                 },
                 {
@@ -24744,15 +24744,15 @@
               "work": "\\(du=2\\sec^22x\\,dx\\)"
             },
             {
-              "explain": "Rewrite.",
+              "explain": "Rewrite the integral in terms of the new variable.",
               "work": "\\(\\int u^4\\times\\dfrac{1}{2}\\,du\\)"
             },
             {
-              "explain": "Integrate.",
+              "explain": "Integrate the power using the usual power rule.",
               "work": "\\(\\dfrac{1}{2}\\times\\dfrac{u^5}{5}=\\dfrac{u^5}{10}\\)"
             },
             {
-              "explain": "Replace \\(u\\).",
+              "explain": "Replace \\(u\\) with \\(\\tan 2x\\) to return to \\(x\\).",
               "work": "\\(\\dfrac{1}{10}\\tan^52x\\)"
             },
             {
@@ -31341,11 +31341,11 @@
                   "work": "\\(I_n=n\\left(\\left[x^{n-1}\\sin x\\right]_0^{\\frac{\\pi}{2}}-(n-1)\\int_0^{\\frac{\\pi}{2}}x^{n-2}\\sin x\\,dx\\right)\\)"
                 },
                 {
-                  "explain": "Evaluate the bracket at \\(\\dfrac{\\pi}{2}\\).",
+                  "explain": "Evaluate the bracket at the upper limit \\(\\dfrac{\\pi}{2}\\).",
                   "work": "\\(\\left(\\dfrac{\\pi}{2}\\right)^{n-1}\\)"
                 },
                 {
-                  "explain": "Name the last integral \\(I_{n-2}\\).",
+                  "explain": "Recognise the last integral as \\(I_{n-2}\\) to finish.",
                   "work": "\\(I_n=n\\left(\\dfrac{\\pi}{2}\\right)^{n-1}-n(n-1)I_{n-2}\\quad\\blacksquare\\)"
                 }
               ],
@@ -31379,19 +31379,19 @@
                   "work": "\\(I_0=\\int_0^{\\frac{\\pi}{2}}\\sin x\\,dx\\)"
                 },
                 {
-                  "explain": "Evaluate.",
+                  "explain": "Calculate the first integral \\(I_0\\) directly from its definition.",
                   "work": "\\(I_0=\\left[-\\cos x\\right]_0^{\\frac{\\pi}{2}}=1\\)"
                 },
                 {
-                  "explain": "Put \\(n=2\\).",
+                  "explain": "Use the reduction formula with \\(n=2\\) next.",
                   "work": "\\(I_2=2\\left(\\dfrac{\\pi}{2}\\right)^1-2(1)I_0\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute the value of \\(I_0\\) into the formula.",
                   "work": "\\(I_2=\\pi-2\\times1\\)"
                 },
                 {
-                  "explain": "State the value.",
+                  "explain": "State the value of the integral that was required.",
                   "work": "\\(\\pi-2\\)"
                 },
                 {

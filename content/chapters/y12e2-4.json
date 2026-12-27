@@ -9364,7 +9364,7 @@
           "hint": "Equate the components. Solve two equations, then test the third.",
           "steps": [
             {
-              "explain": "Equate the three components.",
+              "explain": "Equate the three components of the two vector lines.",
               "work": "\\(2+4\\lambda=4-5\\mu,\\ -1-2\\lambda=-3+3\\mu,\\ -5-5\\lambda=3+\\mu\\)"
             },
             {
@@ -9372,7 +9372,7 @@
               "work": "\\(\\lambda=1-\\dfrac{3\\mu}{2}\\)"
             },
             {
-              "explain": "Substitute into the first.",
+              "explain": "Substitute one variable into the first equation and solve.",
               "work": "\\(2+4-6\\mu=4-5\\mu\\ \\Rightarrow\\ \\mu=2,\\ \\lambda=-2\\)"
             },
             {
@@ -14036,19 +14036,19 @@
                   "work": "\\(B=(-2-q,\\ 4+2q,\\ 1+2q)\\)"
                 },
                 {
-                  "explain": "\\(\\overrightarrow{AB}=B-A\\). First component.",
+                  "explain": "The vector \\(\\overrightarrow{AB}\\) is \\(B-A\\), so subtract first components.",
                   "work": "\\(-2-q+p\\)"
                 },
                 {
-                  "explain": "Second component.",
+                  "explain": "Now subtract the second components in the same way.",
                   "work": "\\(4+2q-5-4p=-1+2q-4p\\)"
                 },
                 {
-                  "explain": "Third component.",
+                  "explain": "Then subtract the third components of the two points.",
                   "work": "\\(1+2q-4-3p=-3+2q-3p\\)"
                 },
                 {
-                  "explain": "Write as a column vector.",
+                  "explain": "Write the three results together as a column vector.",
                   "work": "\\(\\begin{bmatrix}-2-q+p\\cr -1+2q-4p\\cr -3+2q-3p\\end{bmatrix}\\)"
                 },
                 {
@@ -14091,7 +14091,7 @@
                   "work": "\\((2+q-p)+(-4+8q-16p)+(-9+6q-9p)=0\\)"
                 },
                 {
-                  "explain": "Simplify.",
+                  "explain": "Simplify the dot product into a linear equation.",
                   "work": "\\(15q-26p=11\\)"
                 },
                 {
@@ -14099,18 +14099,18 @@
                   "work": "\\((2+q-p)+(-2+4q-8p)+(-6+4q-6p)=0\\ \\Rightarrow\\ 9q-15p=6\\)"
                 },
                 {
-                  "explain": "Solve simultaneously.",
+                  "explain": "Solve the two linear equations simultaneously for \\(p\\) and \\(q\\).",
                   "work": "\\(p=-1,\\ q=-1\\)"
                 },
                 {
-                  "explain": "Substitute into \\(\\overrightarrow{AB}\\).",
+                  "explain": "Substitute these values into the vector \\(\\overrightarrow{AB}\\).",
                   "work": "\\(\\overrightarrow{AB}=(-2,1,-2)\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 215\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"190.0\" x2=\"300.0\" y2=\"150.0\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"30.0\" x2=\"280.0\" y2=\"95.0\" stroke=\"#d97706\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><text x=\"294.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r₁</text><text x=\"290.0\" y=\"85.0\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r₂</text><line x1=\"151.5\" y1=\"172.0\" x2=\"173.1\" y2=\"70.1\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"174.4,63.8 175.9,72.3 169.6,71.0\" fill=\"#dc2626\"/><circle cx=\"151.5\" cy=\"172.0\" r=\"5\" fill=\"#2563eb\"/><circle cx=\"174.4\" cy=\"63.8\" r=\"5\" fill=\"#d97706\"/><text x=\"147.5\" y=\"194.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"178.4\" y=\"52.8\" text-anchor=\"middle\" fill=\"#d97706\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"15\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"172.9\" y=\"121.9\" text-anchor=\"start\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">|AB| = 3</text><polygon points=\"151.5,172.0 160.4,170.7 162.3,161.9 153.4,163.2\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"174.4,63.8 183.0,66.4 181.2,75.2 172.5,72.6\" fill=\"none\" fill-opacity=\"1\" stroke=\"#475569\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/></svg>"
                   }
                 },
                 {
-                  "explain": "Find the length.",
+                  "explain": "Find the length of the vector using Pythagoras.",
                   "work": "\\(|\\overrightarrow{AB}|=\\sqrt{4+1+4}=3\\)"
                 },
                 {
@@ -14168,7 +14168,7 @@
                   "work": "\\([3,\\infty)\\)"
                 },
                 {
-                  "explain": "State the range.",
+                  "explain": "State the range of lengths that are possible.",
                   "work": "\\(|\\overrightarrow{AB}|\\ge3\\)"
                 },
                 {
@@ -24293,19 +24293,19 @@
           "hint": "Use \\(\\cos\\theta=\\dfrac{a\\cdot b}{|a||b|}\\). A negative dot product means the angle is obtuse.",
           "steps": [
             {
-              "explain": "Use \\(\\cos\\theta=\\dfrac{a\\cdot b}{|a||b|}\\). Dot product.",
+              "explain": "Use \\(\\cos\\theta=\\dfrac{a\\cdot b}{|a||b|}\\) and first find the dot product.",
               "work": "\\(2-6-1=-5\\)"
             },
             {
-              "explain": "Length of the first vector.",
+              "explain": "Find the length of the first vector from its components.",
               "work": "\\(|a|=\\sqrt{4+9+1}=\\sqrt{14}\\)"
             },
             {
-              "explain": "Length of the second.",
+              "explain": "Find the length of the second vector in the same way.",
               "work": "\\(|b|=\\sqrt{1+4+1}=\\sqrt6\\)"
             },
             {
-              "explain": "Substitute.",
+              "explain": "Substitute the dot product and lengths into the formula.",
               "work": "\\(\\cos\\theta=\\dfrac{-5}{\\sqrt{84}}\\approx-0.5455\\)"
             },
             {
@@ -24352,19 +24352,19 @@
               "work": "\\((-2)(4)+\\lambda\\times\\lambda+(2\\lambda)(-1)=0\\)"
             },
             {
-              "explain": "Simplify.",
+              "explain": "Simplify the dot product into a standard quadratic in \\(\\lambda\\).",
               "work": "\\(\\lambda^2-2\\lambda-8=0\\)"
             },
             {
-              "explain": "Factorise.",
+              "explain": "Factorise the quadratic into two linear factors.",
               "work": "\\((\\lambda-4)(\\lambda+2)=0\\)"
             },
             {
-              "explain": "Solve.",
+              "explain": "Solve each factor to find the values of \\(\\lambda\\).",
               "work": "\\(\\lambda=4\\ \\text{or}\\ -2\\)"
             },
             {
-              "explain": "Check \\(\\lambda=4\\).",
+              "explain": "Check the value \\(\\lambda=4\\) by substituting it back.",
               "work": "\\(-8+16-8=0\\ \\checkmark\\)"
             },
             {
@@ -32605,15 +32605,15 @@
                   "work": "\\(\\overrightarrow{BQ}=\\dfrac{1}{2}\\overrightarrow{BC}\\)"
                 },
                 {
-                  "explain": "Use position vectors.",
+                  "explain": "Write the vector using the position vectors of the points.",
                   "work": "\\((\\underset{\\sim}{b}-\\underset{\\sim}{a})+\\dfrac{1}{2}(\\underset{\\sim}{c}-\\underset{\\sim}{b})\\)"
                 },
                 {
-                  "explain": "Expand.",
+                  "explain": "Expand the brackets to separate every term.",
                   "work": "\\(\\underset{\\sim}{b}-\\underset{\\sim}{a}+\\dfrac{1}{2}\\underset{\\sim}{c}-\\dfrac{1}{2}\\underset{\\sim}{b}\\)"
                 },
                 {
-                  "explain": "Collect.",
+                  "explain": "Collect the like terms to reach the required form.",
                   "work": "\\(\\dfrac{1}{2}(\\underset{\\sim}{c}+\\underset{\\sim}{b})-\\underset{\\sim}{a}\\quad\\blacksquare\\)"
                 }
               ],
@@ -32650,7 +32650,7 @@
                   }
                 },
                 {
-                  "explain": "The other two.",
+                  "explain": "Write the other two medians in the same pattern.",
                   "work": "\\(\\overrightarrow{BR}=\\dfrac{1}{2}(\\underset{\\sim}{c}+\\underset{\\sim}{a})-\\underset{\\sim}{b},\\quad\\overrightarrow{CP}=\\dfrac{1}{2}(\\underset{\\sim}{a}+\\underset{\\sim}{b})-\\underset{\\sim}{c}\\)"
                 },
                 {
@@ -32658,11 +32658,11 @@
                   "work": "\\(\\dfrac{1}{2}(2\\underset{\\sim}{a}+2\\underset{\\sim}{b}+2\\underset{\\sim}{c})=\\underset{\\sim}{a}+\\underset{\\sim}{b}+\\underset{\\sim}{c}\\)"
                 },
                 {
-                  "explain": "Subtract the three vertices.",
+                  "explain": "Add the three vectors and subtract the three vertices.",
                   "work": "\\((\\underset{\\sim}{a}+\\underset{\\sim}{b}+\\underset{\\sim}{c})-(\\underset{\\sim}{a}+\\underset{\\sim}{b}+\\underset{\\sim}{c})\\)"
                 },
                 {
-                  "explain": "So the sum is zero.",
+                  "explain": "All terms cancel, so the sum is the zero vector.",
                   "work": "\\(\\underset{\\sim}{0}\\quad\\blacksquare\\)"
                 }
               ],
