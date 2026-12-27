@@ -10221,8 +10221,8 @@
               "work": "\\(v=8\\cos\\left(2t-\\dfrac{\\pi}{5}\\right)\\)"
             },
             {
-              "explain": "Velocity is smallest when cosine is \\(-1\\).",
-              "work": "\\(v_{\\min}=-8\\)"
+              "explain": "Velocity is smallest when the cosine equals \\(-1\\).",
+              "work": "\\(\\cos\\left(2t-\\dfrac{\\pi}{5}\\right)=-1,\\quad v_{\\min}=-8\\)"
             },
             {
               "explain": "The first such angle is a half turn.",
@@ -26811,6 +26811,10 @@
                 {
                   "explain": "Divide every term by the mass of fifty.",
                   "work": "\\(\\dfrac{dv}{dt}=g-0.001v\\)"
+                },
+                {
+                  "explain": "Separate the variables before integrating both sides.",
+                  "work": "\\(dt=\\dfrac{dv}{g-0.001v}\\)"
                 },
                 {
                   "explain": "Separate the variables and integrate both sides.",

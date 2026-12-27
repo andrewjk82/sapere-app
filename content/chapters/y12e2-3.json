@@ -4190,7 +4190,7 @@
                 },
                 {
                   "explain": "The two real roots give the other factor.",
-                  "work": "\\((z-4)(z+2)\\)"
+                  "work": "\\((z-4)(z+2)=z^2-2z-8\\)"
                 },
                 {
                   "explain": "Expand this product into a quadratic.",
@@ -4203,6 +4203,10 @@
                 {
                   "explain": "Check the constant term of this product.",
                   "work": "\\(10\\times(-8)=-80\\)"
+                },
+                {
+                  "explain": "Check the coefficient of \\(z^3\\) against the original polynomial.",
+                  "work": "\\(-6+(-2)=-8\\ \\checkmark\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -16353,6 +16357,10 @@
                 {
                   "explain": "The other roots form two pairs of conjugates.",
                   "work": "\\(\\mathrm{cis}\\left(\\pm\\dfrac{\\pi}{5}\\right),\\quad\\mathrm{cis}\\left(\\pm\\dfrac{3\\pi}{5}\\right)\\)"
+                },
+                {
+                  "explain": "A conjugate pair of factors always multiplies to a real quadratic.",
+                  "work": "\\((z-e^{i\\theta})(z-e^{-i\\theta})=z^2-2\\cos\\theta\\,z+1,\\quad\\theta=\\dfrac{\\pi}{5},\\ \\dfrac{3\\pi}{5}\\)"
                 },
                 {
                   "explain": "Each pair gives one quadratic with real coefficients.",

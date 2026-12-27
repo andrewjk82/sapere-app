@@ -288,6 +288,27 @@ reasoning-blueprint layer (DNA-generic warmup pools + question-specific
 pre-steps) — kept as a skill rather than inline here since it only
 applies to that specific workflow.
 
+## Writing and editing steps: one checklist (2026-12-28)
+
+Applies to **creating and editing** any `steps`, every time, without being asked. It adds to the section below.
+
+**Content of each solution**
+1. Every calculation is on screen: formula in general form → substitution → each intermediate line → result. A line like "Multiply moduli" must show the multiplication itself.
+2. Every `explain` says what and why (rule, theorem, where each number comes from). Accuracy and completeness matter; step count alone does not. No filler steps.
+3. A "Hence" / later sub-part names the earlier part it uses and writes the borrowed result.
+4. A highlighted figure on each step that uses a side, angle, region or point.
+5. Plain, grammatical sentences a student understands. Note printed-paper errors in the steps; keep the question word for word.
+
+**Editing an existing solution**
+6. Start from the fullest earlier version (check `git log -p`), never from a shortened one. Keep its calculations, explanations, figures and checks; only add or correct.
+7. Never write `explain`/`work` with an automatic padding script.
+
+**Before commit (all four)**
+8. `npm run content:validate` — includes `stepsRegression.mjs`, which fails an edit that loses a calculation or figure. Commit nothing while it fails. A deliberate removal goes in `tools/content/steps-exceptions.json` with a reason.
+9. `lintQuestion.mjs` on the ids touched.
+10. Render a sample **old next to new** (Playwright), read it, and fix anything the new one dropped. The automatic check only catches gross loss.
+11. Show the teacher that before/after image, and say what was not checked.
+
 ## Step-by-step solutions are always written in full detail (2026-12-25)
 
 Standing rule for EVERY question you add or edit, never needs to be repeated. `steps` must let a student follow alone:

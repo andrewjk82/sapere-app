@@ -119,6 +119,8 @@ preference takes precedence.
 
 ### Structure: full detail, minimum 5 steps
 
+**Creating or editing: follow CLAUDE.md "Writing and editing steps: one checklist" (all 11 points).**
+
 Follow CLAUDE.md "Step-by-step solutions are always written in full detail": one idea / one algebra line per step, never skip,
 minimum 5 steps (excluding "Why not the others"). `npm run content:validate` fails short new solutions.
 

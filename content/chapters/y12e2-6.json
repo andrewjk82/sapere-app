@@ -93,8 +93,8 @@
                   "work": "\\(10=2+4\\lambda\\)"
                 },
                 {
-                  "explain": "Solve this equation to find the parameter.",
-                  "work": "\\(\\lambda=2\\)"
+                  "explain": "Subtract two from both sides, then divide by four.",
+                  "work": "\\(4\\lambda=8\\ \\Rightarrow\\ \\lambda=2\\)"
                 },
                 {
                   "explain": "Check the second component with this parameter.",
@@ -2187,7 +2187,7 @@
               "solution": "\\(4\\ln2-2\\)",
               "steps": [
                 {
-                  "explain": "Use the same substitution and change the limits.",
+                  "explain": "Use the substitution \\(u=x^2-4\\) from part (i) and change the limits.",
                   "work": "\\(x=\\sqrt5\\Rightarrow u=1,\\quad x=\\sqrt8\\Rightarrow u=4\\)"
                 },
                 {
@@ -21781,6 +21781,10 @@
               "work": "\\(I=2e^x\\sin x-\\int2e^x\\sin x\\,dx\\)"
             },
             {
+              "explain": "Parts on this integral brings the original integral back.",
+              "work": "\\(\\int2e^x\\sin x\\,dx=-2e^x\\cos x+\\int2e^x\\cos x\\,dx\\)"
+            },
+            {
               "explain": "Use parts again on the new integral.",
               "work": "\\(\\int2e^x\\sin x\\,dx=-2e^x\\cos x+I\\)"
             },
@@ -25186,8 +25190,8 @@
               "work": "\\(-2+\\dfrac{4\\sqrt3}{\\sqrt3+1}\\)"
             },
             {
-              "explain": "Rationalise the denominator to finish off.",
-              "work": "\\(4-2\\sqrt3\\)"
+              "explain": "Rationalise the denominator, then add the two terms together.",
+              "work": "\\(-2+\\dfrac{4\\sqrt3(\\sqrt3-1)}{2}=-2+6-2\\sqrt3=4-2\\sqrt3\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -27466,7 +27470,7 @@
               "solution": "\\(\\dfrac{16}{105}\\)",
               "steps": [
                 {
-                  "explain": "Start from the value of the first integral.",
+                  "explain": "Start from the value of \\(I_0\\), then use the recurrence proved in the previous part.",
                   "work": "\\(I_0=\\dfrac{2}{3}\\)"
                 },
                 {
@@ -32485,8 +32489,8 @@
                   "work": "\\(I_0=\\int e^x\\,dx=e^x\\)"
                 },
                 {
-                  "explain": "Apply the reduction formula with \\(n=1\\).",
-                  "work": "\\(I_1=xe^x-e^x\\)"
+                  "explain": "Apply the reduction formula from part (i) with \\(n=1\\).",
+                  "work": "\\(I_1=xe^x-I_0=xe^x-e^x\\)"
                 },
                 {
                   "explain": "Apply it again with the value two.",
@@ -33291,8 +33295,8 @@
               "hint": "Which \\(n\\) gives \\(x^6\\)?",
               "steps": [
                 {
-                  "explain": "The required integral is the case \\(n=3\\).",
-                  "work": "\\(x^6=x^{2\\times3}\\)"
+                  "explain": "Use the reduction formula from part (ii), with the power written as \\(2n\\).",
+                  "work": "\\(x^6=x^{2n}\\ \\Rightarrow\\ 2n=6,\\quad n=3\\)"
                 },
                 {
                   "explain": "Start from the value of \\(I_0\\).",

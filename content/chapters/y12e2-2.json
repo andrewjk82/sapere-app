@@ -667,7 +667,7 @@
             },
             {
               "explain": "The difference is positive, so the inequality is true.",
-              "work": "\\(x-y=1>0\\)"
+              "work": "\\(x-y=1>0\\ \\Rightarrow\\ x>y\\)"
             },
             {
               "explain": "This choice works for every real number \\(y\\).",
@@ -19424,7 +19424,7 @@
                 },
                 {
                   "explain": "The square root simplifies because each is positive.",
-                  "work": "\\((a+b)(a+c)(b+c)\\ge8abc\\ \\blacksquare\\)"
+                  "work": "\\((a+b)(a+c)(b+c)\\ge8\\sqrt{a^2b^2c^2}=8abc\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -30971,6 +30971,10 @@
             {
               "explain": "Both sides are non-negative, so square them.",
               "work": "\\((x-2)^2>x\\)"
+            },
+            {
+              "explain": "Expand the square on the left side.",
+              "work": "\\(x^2-4x+4>x\\)"
             },
             {
               "explain": "Expand and move everything to one side.",
