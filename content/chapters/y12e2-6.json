@@ -741,24 +741,24 @@
           "hint": "Rationalise the denominator first.",
           "steps": [
             {
-              "explain": "Multiply by the conjugate of the denominator.",
-              "work": "\\(\\dfrac{\\sqrt{2+x}-\\sqrt x}{(2+x)-x}\\)"
+              "explain": "Multiply top and bottom by the conjugate of the denominator.",
+              "work": "\\(\\dfrac{1}{\\sqrt{2+x}+\\sqrt x}\\times\\dfrac{\\sqrt{2+x}-\\sqrt x}{\\sqrt{2+x}-\\sqrt x}\\)"
             },
             {
-              "explain": "Simplify the denominator to two.",
-              "work": "\\(\\dfrac12(\\sqrt{2+x}-\\sqrt x)\\)"
+              "explain": "The denominator becomes a difference of two squares.",
+              "work": "\\(=\\dfrac{\\sqrt{2+x}-\\sqrt x}{(2+x)-x}\\)"
             },
             {
-              "explain": "Integrate each power.",
-              "work": "\\(\\dfrac12\\left[\\dfrac23(2+x)^{\\dfrac32}-\\dfrac23x^{\\dfrac32}\\right]\\)"
+              "explain": "Simplify the denominator, which leaves only the number 2.",
+              "work": "\\(=\\dfrac{1}{2}\\left(\\sqrt{2+x}-\\sqrt x\\right)\\)"
             },
             {
-              "explain": "Simplify the constant factors.",
-              "work": "\\(\\dfrac13\\left[(2+x)^{\\dfrac32}-x^{\\dfrac32}\\right]\\)"
+              "explain": "Integrate each square root as a power of one half.",
+              "work": "\\(\\dfrac{1}{2}\\left[\\dfrac{2}{3}(2+x)^{\\frac{3}{2}}-\\dfrac{2}{3}x^{\\frac{3}{2}}\\right]+C\\)"
             },
             {
-              "explain": "Add the constant of integration.",
-              "work": "\\(+C\\)"
+              "explain": "Multiply the half through the bracket to simplify.",
+              "work": "\\(=\\dfrac{1}{3}\\left[(2+x)^{\\frac{3}{2}}-x^{\\frac{3}{2}}\\right]+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -6101,24 +6101,24 @@
           "hint": "Which part of the integrand has a derivative that also appears? Change the limits too.",
           "steps": [
             {
-              "explain": "Let u equal the natural logarithm.",
-              "work": "\\(u=\\ln x\\)"
+              "explain": "Let \\(u\\) be the logarithm, since its derivative appears.",
+              "work": "\\(u=\\log_ex\\)"
             },
             {
-              "explain": "Differentiate to get du.",
-              "work": "\\(du=\\dfrac{dx}{x}\\)"
+              "explain": "Differentiate the substitution to replace the other factor.",
+              "work": "\\(du=\\dfrac{1}{x}\\,dx\\)"
             },
             {
-              "explain": "Change the lower limit.",
-              "work": "\\(x=1\\to u=0\\)"
+              "explain": "Change the lower limit from \\(x\\) to \\(u\\).",
+              "work": "\\(x=1\\ \\Rightarrow\\ u=\\log_e1=0\\)"
             },
             {
-              "explain": "Change the upper limit.",
-              "work": "\\(x=e^{5}\\to u=5\\)"
+              "explain": "Change the upper limit in the same way.",
+              "work": "\\(x=e^5\\ \\Rightarrow\\ u=\\log_ee^5=5\\)"
             },
             {
-              "explain": "Rewrite the integral in u.",
-              "work": "\\(\\int_{0}^{5}u^{5}du\\)"
+              "explain": "Rewrite the whole integral in terms of \\(u\\).",
+              "work": "\\(\\int_1^{e^5}(\\log_ex)^5\\,\\dfrac{dx}{x}=\\int_0^5u^5\\,du\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -6156,24 +6156,24 @@
           "hint": "Substitute for the bracket.",
           "steps": [
             {
-              "explain": "Let u be one plus the logarithm.",
-              "work": "\\(u=1+\\ln x\\)"
+              "explain": "Let \\(u\\) be the bracket being raised to the power.",
+              "work": "\\(u=1+\\log_ex\\)"
             },
             {
-              "explain": "Differentiate to get du.",
-              "work": "\\(du=\\dfrac{dx}{x}\\)"
+              "explain": "Differentiate, and notice this factor is already present.",
+              "work": "\\(du=\\dfrac{1}{x}\\,dx\\)"
             },
             {
-              "explain": "Rewrite the integral in u.",
-              "work": "\\(\\int u^{6}du\\)"
+              "explain": "Rewrite the whole integral using the new variable.",
+              "work": "\\(\\int u^6\\,du\\)"
             },
             {
-              "explain": "Integrate using the power rule.",
-              "work": "\\(\\dfrac{u^{7}}{7}+C\\)"
+              "explain": "Integrate with the power rule for this new variable.",
+              "work": "\\(=\\dfrac{u^7}{7}+C\\)"
             },
             {
-              "explain": "Return to the variable x.",
-              "work": "\\(\\dfrac{(1+\\ln x)^{7}}{7}+C\\)"
+              "explain": "Replace \\(u\\) with the original expression in \\(x\\).",
+              "work": "\\(=\\dfrac{(1+\\log_ex)^7}{7}+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -12784,32 +12784,36 @@
           "hint": "Split into partial fractions with a linear numerator over the quadratic.",
           "steps": [
             {
-              "explain": "Write the integrand as partial fractions.",
-              "work": "\\(\\dfrac{Ax+B}{1+5x^{2}}+\\dfrac{C}{1+10x}\\)"
+              "explain": "Split the integrand using a linear top over the quadratic.",
+              "work": "\\(\\dfrac{2-x}{(1+5x^2)(1+10x)}=\\dfrac{Ax+B}{1+5x^2}+\\dfrac{C}{1+10x}\\)"
             },
             {
-              "explain": "Multiply through by the denominator.",
-              "work": "\\(2-x=(Ax+B)(1+10x)+C(1+5x^{2})\\)"
+              "explain": "Multiply both sides by the whole denominator.",
+              "work": "\\(2-x=(Ax+B)(1+10x)+C(1+5x^2)\\)"
             },
             {
-              "explain": "Put x equal to negative one tenth.",
-              "work": "\\(\\dfrac{21}{10}=\\dfrac{21}{20}C,\\quad C=2\\)"
+              "explain": "Choose \\(x=-\\dfrac{1}{10}\\), which removes the first term.",
+              "work": "\\(2+\\dfrac{1}{10}=C\\left(1+\\dfrac{5}{100}\\right)\\)\n\\(\\dfrac{21}{10}=\\dfrac{21}{20}C\\ \\Rightarrow\\ C=2\\)"
             },
             {
-              "explain": "Compare constants and squared terms.",
-              "work": "\\(B=0,\\quad A=-1\\)"
+              "explain": "Put \\(x=0\\) to find the value of \\(B\\).",
+              "work": "\\(2=B+C\\ \\Rightarrow\\ B=0\\)"
             },
             {
-              "explain": "Integrate both fractions with logarithms.",
-              "work": "\\(\\left[-\\dfrac1{10}\\ln(1+5x^{2})+\\dfrac15\\ln(1+10x)\\right]_{0}^{1}\\)"
+              "explain": "Compare the coefficients of \\(x^2\\) to find \\(A\\).",
+              "work": "\\(0=10A+5C\\ \\Rightarrow\\ A=-1\\)"
             },
             {
-              "explain": "Substitute the limits.",
-              "work": "\\(-\\dfrac1{10}\\ln6+\\dfrac15\\ln11\\)"
+              "explain": "Integrate each fraction, giving two natural logarithms.",
+              "work": "\\(\\int_0^1\\left(\\dfrac{-x}{1+5x^2}+\\dfrac{2}{1+10x}\\right)dx=\\left[-\\dfrac{1}{10}\\ln(1+5x^2)+\\dfrac{1}{5}\\ln(1+10x)\\right]_0^1\\)"
             },
             {
-              "explain": "Combine into one logarithm.",
-              "work": "\\(\\dfrac1{10}\\ln\\dfrac{121}{6}\\quad\\blacksquare\\)"
+              "explain": "Substitute the limits, noting that both logs vanish at zero.",
+              "work": "\\(=-\\dfrac{1}{10}\\ln6+\\dfrac{1}{5}\\ln11\\)"
+            },
+            {
+              "explain": "Write both terms with the same coefficient and combine.",
+              "work": "\\(=\\dfrac{1}{10}\\left(\\ln121-\\ln6\\right)=\\dfrac{1}{10}\\ln\\dfrac{121}{6}\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -17519,28 +17523,28 @@
           "hint": "Make the derivative of the denominator appear in the numerator, then complete the square.",
           "steps": [
             {
-              "explain": "Split the numerator into derivative and constant.",
+              "explain": "The derivative of the denominator is \\(2x+10\\), so split.",
               "work": "\\(2x+7=(2x+10)-3\\)"
             },
             {
-              "explain": "Write two separate integrals.",
-              "work": "\\(\\int\\dfrac{2x+10}{x^{2}+10x+29}dx-\\int\\dfrac{3}{x^{2}+10x+29}dx\\)"
+              "explain": "Write the integral as two separate simpler integrals.",
+              "work": "\\(\\int\\dfrac{2x+10}{x^2+10x+29}\\,dx-\\int\\dfrac{3}{x^2+10x+29}\\,dx\\)"
             },
             {
-              "explain": "Complete the square in the denominator.",
-              "work": "\\(x^{2}+10x+29=(x+5)^{2}+2^{2}\\)"
+              "explain": "Complete the square in the denominator of the second.",
+              "work": "\\(x^2+10x+29=(x+5)^2+2^2\\)"
             },
             {
-              "explain": "The first integral is a logarithm.",
-              "work": "\\(\\ln(x^{2}+10x+29)\\)"
+              "explain": "The first integral is the logarithm of the denominator.",
+              "work": "\\(\\ln(x^2+10x+29)\\)"
             },
             {
-              "explain": "The second is an inverse tangent.",
-              "work": "\\(\\dfrac32\\tan^{-1}\\dfrac{x+5}{2}\\)"
+              "explain": "The second integral uses the inverse tangent formula.",
+              "work": "\\(3\\times\\dfrac{1}{2}\\tan^{-1}\\dfrac{x+5}{2}\\)"
             },
             {
-              "explain": "Combine the two results.",
-              "work": "\\(\\ln(x^{2}+10x+29)-\\dfrac32\\tan^{-1}\\dfrac{x+5}{2}+C\\)"
+              "explain": "Subtract the second result from the first one.",
+              "work": "\\(\\ln(x^2+10x+29)-\\dfrac{3}{2}\\tan^{-1}\\dfrac{x+5}{2}+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -21623,28 +21627,28 @@
           "hint": "Apply parts twice; the original integral comes back.",
           "steps": [
             {
-              "explain": "Name the integral I for parts.",
-              "work": "\\(I=\\int e^{x}\\cos10x\\,dx\\)"
+              "explain": "Give the integral a name so it can reappear.",
+              "work": "\\(I=\\int e^x\\cos10x\\,dx\\)"
             },
             {
-              "explain": "Integrate by parts once.",
-              "work": "\\(I=e^{x}\\cos10x+10\\int e^{x}\\sin10x\\,dx\\)"
+              "explain": "Use parts with the cosine differentiated the first time.",
+              "work": "\\(I=e^x\\cos10x+10\\int e^x\\sin10x\\,dx\\)"
             },
             {
-              "explain": "Integrate by parts a second time.",
-              "work": "\\(\\int e^{x}\\sin10x\\,dx=e^{x}\\sin10x-10I\\)"
+              "explain": "Use parts again, now differentiating the sine factor.",
+              "work": "\\(\\int e^x\\sin10x\\,dx=e^x\\sin10x-10\\int e^x\\cos10x\\,dx\\)"
             },
             {
-              "explain": "Substitute back into the first line.",
-              "work": "\\(I=e^{x}\\cos10x+10e^{x}\\sin10x-100I\\)"
+              "explain": "Substitute this back, and the original integral reappears.",
+              "work": "\\(I=e^x\\cos10x+10e^x\\sin10x-100I\\)"
             },
             {
-              "explain": "Collect the terms in I.",
-              "work": "\\(101I=e^{x}(\\cos10x+10\\sin10x)\\)"
+              "explain": "Collect the terms in \\(I\\) on one side.",
+              "work": "\\(101I=e^x\\cos10x+10e^x\\sin10x\\)"
             },
             {
-              "explain": "Divide by one hundred and one.",
-              "work": "\\(I=\\dfrac{e^{x}(\\cos10x+10\\sin10x)}{101}+C\\)"
+              "explain": "Divide by 101 and add the constant of integration.",
+              "work": "\\(I=\\dfrac{e^x(\\cos10x+10\\sin10x)}{101}+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -24823,28 +24827,28 @@
           "hint": "For an odd power of sine, keep one \\(\\sin x\\) and change the rest into cosines.",
           "steps": [
             {
-              "explain": "Separate one factor of sine.",
-              "work": "\\(\\int\\sin^{2}x\\sin x\\,dx\\)"
+              "explain": "Split off one factor of sine from the cube.",
+              "work": "\\(\\int\\sin^3x\\,dx=\\int\\sin^2x\\sin x\\,dx\\)"
             },
             {
-              "explain": "Use the identity for sine squared.",
-              "work": "\\(\\int(1-\\cos^{2}x)\\sin x\\,dx\\)"
+              "explain": "Use the Pythagorean identity to change the squared sine.",
+              "work": "\\(=\\int(1-\\cos^2x)\\sin x\\,dx\\)"
             },
             {
-              "explain": "Substitute u equals cosine.",
-              "work": "\\(du=-\\sin x\\,dx\\)"
+              "explain": "Substitute \\(u\\) for cosine and differentiate it.",
+              "work": "\\(u=\\cos x,\\qquad du=-\\sin x\\,dx\\)"
             },
             {
-              "explain": "Rewrite in terms of u.",
-              "work": "\\(\\int(u^{2}-1)du\\)"
+              "explain": "Rewrite the integral completely in terms of \\(u\\).",
+              "work": "\\(=-\\int(1-u^2)\\,du=\\int(u^2-1)\\,du\\)"
             },
             {
-              "explain": "Integrate the polynomial.",
-              "work": "\\(\\dfrac{u^{3}}{3}-u+C\\)"
+              "explain": "Integrate each term using the usual power rule.",
+              "work": "\\(=\\dfrac{u^3}{3}-u+C\\)"
             },
             {
-              "explain": "Replace u with cosine.",
-              "work": "\\(\\dfrac13\\cos^{3}x-\\cos x+C\\)"
+              "explain": "Replace \\(u\\) with cosine to finish the answer.",
+              "work": "\\(=\\dfrac{1}{3}\\cos^3x-\\cos x+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -24882,28 +24886,28 @@
           "hint": "Sine has an odd power, so save one \\(\\sin x\\).",
           "steps": [
             {
-              "explain": "Separate a single factor of sine.",
-              "work": "\\(\\int\\sin^{2}x\\cos^{2}x\\sin x\\,dx\\)"
+              "explain": "The sine power is odd, so save one factor.",
+              "work": "\\(\\int\\sin^2x\\cos^2x\\sin x\\,dx\\)"
             },
             {
-              "explain": "Replace sine squared using the identity.",
-              "work": "\\(\\int(1-\\cos^{2}x)\\cos^{2}x\\sin x\\,dx\\)"
+              "explain": "Change the remaining squared sine into cosines.",
+              "work": "\\(\\int(1-\\cos^2x)\\cos^2x\\sin x\\,dx\\)"
             },
             {
-              "explain": "Substitute u equals cosine.",
-              "work": "\\(du=-\\sin x\\,dx\\)"
+              "explain": "Substitute \\(u\\) for cosine and differentiate it.",
+              "work": "\\(u=\\cos x,\\qquad du=-\\sin x\\,dx\\)"
             },
             {
-              "explain": "Expand and write in u.",
-              "work": "\\(-\\int(u^{2}-u^{4})du\\)"
+              "explain": "Rewrite the integral and expand the bracket.",
+              "work": "\\(-\\int(u^2-u^4)\\,du\\)"
             },
             {
-              "explain": "Integrate each term.",
-              "work": "\\(-\\dfrac{u^{3}}{3}+\\dfrac{u^{5}}{5}+C\\)"
+              "explain": "Integrate each power of \\(u\\) with the power rule.",
+              "work": "\\(=-\\dfrac{u^3}{3}+\\dfrac{u^5}{5}+C\\)"
             },
             {
-              "explain": "Return to cosine.",
-              "work": "\\(\\dfrac{\\cos^{5}x}{5}-\\dfrac{\\cos^{3}x}{3}+C\\)"
+              "explain": "Replace \\(u\\) with cosine to finish the answer.",
+              "work": "\\(=\\dfrac{\\cos^5x}{5}-\\dfrac{\\cos^3x}{3}+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -31772,24 +31776,24 @@
               "hint": "What happens to a number between 0 and 1 when you raise its power?",
               "steps": [
                 {
-                  "explain": "On this interval cosine is between zero and one.",
+                  "explain": "On the open interval cosine lies strictly between these bounds.",
                   "work": "\\(0<\\cos\\theta<1\\)"
                 },
                 {
-                  "explain": "Higher powers of such a number are smaller.",
-                  "work": "\\(\\cos^{n}\\theta<\\cos^{n-1}\\theta<\\cos^{n-2}\\theta\\)"
+                  "explain": "Each extra factor of cosine therefore makes the value smaller.",
+                  "work": "\\(\\cos^{n-1}\\theta=\\cos^{n-2}\\theta\\cos\\theta<\\cos^{n-2}\\theta\\)"
                 },
                 {
-                  "explain": "Integrate over the same interval.",
-                  "work": "\\(\\int_{0}^{\\dfrac{\\pi}{2}}\\)"
+                  "explain": "The same argument applies to the next higher power.",
+                  "work": "\\(\\cos^n\\theta<\\cos^{n-1}\\theta\\)"
                 },
                 {
-                  "explain": "The inequality is preserved by integration.",
-                  "work": "\\(I_{n}<I_{n-1}<I_{n-2}\\)"
+                  "explain": "So the three integrands are ordered inside the interval.",
+                  "work": "\\(\\cos^n\\theta<\\cos^{n-1}\\theta<\\cos^{n-2}\\theta\\)"
                 },
                 {
-                  "explain": "This explains the chain of inequalities.",
-                  "work": "\\(\\text{shown}\\quad\\blacksquare\\)"
+                  "explain": "Integrating over the same interval keeps this order.",
+                  "work": "\\(I_n<I_{n-1}<I_{n-2}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -31818,28 +31822,32 @@
               "hint": "Split off one \\(\\cos\\theta\\) and integrate by parts.",
               "steps": [
                 {
-                  "explain": "Separate one factor of cosine.",
-                  "work": "\\(I_{n}=\\int_{0}^{\\dfrac{\\pi}{2}}\\cos^{n-1}\\theta\\cos\\theta\\,d\\theta\\)"
+                  "explain": "Split off one factor of cosine from the power.",
+                  "work": "\\(I_n=\\int_0^{\\frac{\\pi}{2}}\\cos^{n-1}\\theta\\cos\\theta\\,d\\theta\\)"
                 },
                 {
-                  "explain": "Choose parts for integration.",
+                  "explain": "Choose the parts so that the power gets differentiated.",
                   "work": "\\(u=\\cos^{n-1}\\theta,\\quad dv=\\cos\\theta\\,d\\theta\\)"
                 },
                 {
-                  "explain": "The boundary term is zero at both ends.",
-                  "work": "\\(I_{n}=(n-1)\\int_{0}^{\\dfrac{\\pi}{2}}\\cos^{n-2}\\theta\\sin^{2}\\theta\\,d\\theta\\)"
+                  "explain": "Apply the integration by parts formula over the limits.",
+                  "work": "\\(I_n=\\left[\\cos^{n-1}\\theta\\sin\\theta\\right]_0^{\\frac{\\pi}{2}}+(n-1)\\int_0^{\\frac{\\pi}{2}}\\cos^{n-2}\\theta\\sin^2\\theta\\,d\\theta\\)"
                 },
                 {
-                  "explain": "Use the identity for sine squared.",
-                  "work": "\\(I_{n}=(n-1)(I_{n-2}-I_{n})\\)"
+                  "explain": "The bracket is zero at both ends of the interval.",
+                  "work": "\\(\\left[\\cos^{n-1}\\theta\\sin\\theta\\right]_0^{\\frac{\\pi}{2}}=0\\)"
                 },
                 {
-                  "explain": "Collect the terms in I n.",
-                  "work": "\\(nI_{n}=(n-1)I_{n-2}\\)"
+                  "explain": "Replace \\(\\sin^2\\theta\\) and separate the two integrals.",
+                  "work": "\\(I_n=(n-1)(I_{n-2}-I_n)\\)"
                 },
                 {
-                  "explain": "Divide by n to finish.",
-                  "work": "\\(I_{n}=\\dfrac{n-1}{n}I_{n-2}\\quad\\blacksquare\\)"
+                  "explain": "Collect the terms in \\(I_n\\) on the left.",
+                  "work": "\\(nI_n=(n-1)I_{n-2}\\)"
+                },
+                {
+                  "explain": "Divide by \\(n\\) to obtain the reduction formula.",
+                  "work": "\\(I_n=\\dfrac{n-1}{n}I_{n-2}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -31868,24 +31876,28 @@
               "hint": "Use (i) and (ii) together.",
               "steps": [
                 {
-                  "explain": "Use the reduction formula as a ratio.",
-                  "work": "\\(\\dfrac{I_{n}}{I_{n-2}}=1-\\dfrac{1}{n}\\to1\\)"
+                  "explain": "Divide the result of part (ii) by \\(I_{n-2}\\).",
+                  "work": "\\(\\dfrac{I_n}{I_{n-2}}=\\dfrac{n-1}{n}=1-\\dfrac{1}{n}\\)"
                 },
                 {
-                  "explain": "The previous ordering traps the next ratio.",
-                  "work": "\\(\\dfrac{I_{n}}{I_{n-2}}<\\dfrac{I_{n}}{I_{n-1}}<1\\)"
+                  "explain": "This ratio approaches 1 as \\(n\\) becomes very large.",
+                  "work": "\\(\\lim_{n\\to\\infty}\\dfrac{I_n}{I_{n-2}}=1\\)"
                 },
                 {
-                  "explain": "The squeeze theorem gives the limit.",
-                  "work": "\\(\\dfrac{I_{n}}{I_{n-1}}\\to1\\)"
+                  "explain": "Part (i) traps the neighbouring ratio between two values.",
+                  "work": "\\(\\dfrac{I_n}{I_{n-2}}<\\dfrac{I_n}{I_{n-1}}<1\\)"
                 },
                 {
-                  "explain": "Both sequences are positive and decreasing.",
-                  "work": "\\(I_{n}>0\\)"
+                  "explain": "The squeeze theorem forces the middle ratio to 1.",
+                  "work": "\\(\\lim_{n\\to\\infty}\\dfrac{I_n}{I_{n-1}}=1\\)"
                 },
                 {
-                  "explain": "Therefore their limits are equal.",
-                  "work": "\\(\\lim I_{n}=\\lim I_{n-1}\\quad\\blacksquare\\)"
+                  "explain": "The sequence is positive and decreasing, so it converges.",
+                  "work": "\\(I_n>0,\\quad I_n<I_{n-1}\\)"
+                },
+                {
+                  "explain": "Therefore the two limits must be equal to each other.",
+                  "work": "\\(\\lim_{n\\to\\infty}I_n=\\lim_{n\\to\\infty}I_{n-1}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -31914,24 +31926,28 @@
               "hint": "Show that the product stays the same when \\(n\\) goes down by 1.",
               "steps": [
                 {
-                  "explain": "Multiply the reduction formula by n and the next term.",
-                  "work": "\\(nI_{n}I_{n-1}=(n-1)I_{n-2}I_{n-1}\\)"
+                  "explain": "Substitute the formula from part (ii) for \\(I_n\\).",
+                  "work": "\\(nI_nI_{n-1}=(n-1)I_{n-2}I_{n-1}\\)"
                 },
                 {
-                  "explain": "Rearrange the order of the factors.",
-                  "work": "\\(=(n-1)I_{n-1}I_{n-2}\\)"
+                  "explain": "Reorder to show the same pattern one step lower.",
+                  "work": "\\(nI_nI_{n-1}=(n-1)I_{n-1}I_{n-2}\\)"
                 },
                 {
-                  "explain": "Repeating this steps down to one.",
-                  "work": "\\(=1\\times I_{1}I_{0}\\)"
+                  "explain": "Repeating this step goes all the way down to 1.",
+                  "work": "\\(nI_nI_{n-1}=1\\times I_1\\times I_0\\)"
                 },
                 {
-                  "explain": "Evaluate the two starting integrals.",
-                  "work": "\\(I_{0}=\\dfrac{\\pi}{2},\\quad I_{1}=1\\)"
+                  "explain": "Evaluate the first of the two starting integrals.",
+                  "work": "\\(I_0=\\int_0^{\\frac{\\pi}{2}}1\\,d\\theta=\\dfrac{\\pi}{2}\\)"
                 },
                 {
-                  "explain": "Substitute these values.",
-                  "work": "\\(nI_{n}I_{n-1}=\\dfrac{\\pi}{2}\\quad\\blacksquare\\)"
+                  "explain": "Evaluate the second starting integral in the same way.",
+                  "work": "\\(I_1=\\int_0^{\\frac{\\pi}{2}}\\cos\\theta\\,d\\theta=1\\)"
+                },
+                {
+                  "explain": "Multiply these values to complete the required proof.",
+                  "work": "\\(nI_nI_{n-1}=\\dfrac{\\pi}{2}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -31960,24 +31976,24 @@
               "hint": "Use part (iv) with \\(n=11\\).",
               "steps": [
                 {
-                  "explain": "Apply the product formula with n equal eleven.",
-                  "work": "\\(11I_{11}I_{10}=\\dfrac{\\pi}{2}\\)"
+                  "explain": "Use part (iv) with the value \\(n=11\\).",
+                  "work": "\\(11\\times I_{11}\\times I_{10}=\\dfrac{\\pi}{2}\\)"
                 },
                 {
-                  "explain": "Make the tenth integral the subject.",
+                  "explain": "Make the unknown integral the subject of the equation.",
                   "work": "\\(I_{10}=\\dfrac{\\pi}{22I_{11}}\\)"
                 },
                 {
-                  "explain": "Substitute the given value.",
-                  "work": "\\(I_{10}=\\dfrac{693\\pi}{22\\times256}\\)"
+                  "explain": "Substitute the given value of the eleventh integral.",
+                  "work": "\\(I_{10}=\\dfrac{\\pi}{22}\\times\\dfrac{693}{256}\\)"
                 },
                 {
-                  "explain": "Simplify the numbers.",
-                  "work": "\\(\\dfrac{693}{22}=\\dfrac{63}{2}\\)"
+                  "explain": "Cancel the common factor of 11 from both.",
+                  "work": "\\(=\\dfrac{\\pi}{2}\\times\\dfrac{63}{256}\\)"
                 },
                 {
-                  "explain": "State the value of the integral.",
-                  "work": "\\(\\dfrac{63\\pi}{512}\\)"
+                  "explain": "Multiply the denominators to obtain the final value.",
+                  "work": "\\(=\\dfrac{63\\pi}{512}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -32015,24 +32031,24 @@
               "hint": "For large \\(n\\), \\(I_n\\) and \\(I_{n-1}\\) are nearly equal.",
               "steps": [
                 {
-                  "explain": "For large n neighbouring integrals are almost equal.",
+                  "explain": "By part (iii), neighbouring integrals are almost equal here.",
                   "work": "\\(I_{2020}\\approx I_{2021}\\)"
                 },
                 {
-                  "explain": "Use the product formula with this.",
-                  "work": "\\(2021I_{2021}^{2}\\approx\\dfrac{\\pi}{2}\\)"
+                  "explain": "Use part (iv) with the value \\(n=2021\\).",
+                  "work": "\\(2021\\,I_{2021}I_{2020}=\\dfrac{\\pi}{2}\\)"
                 },
                 {
-                  "explain": "Solve for the square.",
-                  "work": "\\(I_{2021}^{2}\\approx\\dfrac{\\pi}{4042}\\)"
+                  "explain": "Replace the neighbour to get an equation in one unknown.",
+                  "work": "\\(2021\\,I_{2021}^2\\approx\\dfrac{\\pi}{2}\\)"
                 },
                 {
-                  "explain": "Take the positive square root.",
+                  "explain": "Take the positive square root, since the integral is positive.",
                   "work": "\\(I_{2021}\\approx\\sqrt{\\dfrac{\\pi}{4042}}\\)"
                 },
                 {
-                  "explain": "Evaluate to four significant figures.",
-                  "work": "\\(0.02788\\)"
+                  "explain": "Evaluate this and round to four significant figures.",
+                  "work": "\\(I_{2021}\\approx0.02788\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -38318,24 +38334,28 @@
           "hint": "The limits are symmetric, so test each integrand for being odd or even, and check its sign.",
           "steps": [
             {
-              "explain": "Odd functions integrate to zero on symmetric limits.",
-              "work": "\\(f(-x)=-f(x)\\Rightarrow\\int_{-a}^{a}f=0\\)"
+              "explain": "An odd function integrates to zero over symmetric limits.",
+              "work": "\\(f(-x)=-f(x)\\ \\Rightarrow\\ \\int_{-a}^{a}f(x)\\,dx=0\\)"
             },
             {
-              "explain": "Rule out the odd integrands.",
-              "work": "\\(\\text{integral}=0\\)"
+              "explain": "In option C an odd cube meets an even bracket.",
+              "work": "\\(x^3(5+\\cos x)\\ \\text{is odd},\\ \\text{integral}=0\\)"
             },
             {
-              "explain": "A negative integrand gives a negative value.",
-              "work": "\\(e^{-x^{2}}-2\\le-1<0\\)"
+              "explain": "In option D the inverse tangent of a cube is odd.",
+              "work": "\\(\\tan^{-1}(x^3)\\ \\text{is odd},\\ \\text{integral}=0\\)"
             },
             {
-              "explain": "Check the product of odd functions.",
-              "work": "\\(x^{5}\\sin x\\ge0\\)"
+              "explain": "In option A the exponential never exceeds the value 1.",
+              "work": "\\(e^{-x^2}-2\\le-1<0\\)"
             },
             {
-              "explain": "It is positive except at zero.",
-              "work": "\\(\\int_{-\\dfrac{\\pi}{2}}^{\\dfrac{\\pi}{2}}x^{5}\\sin x\\,dx>0\\)"
+              "explain": "In option B both factors always have the same sign.",
+              "work": "\\(x^5\\sin x\\ge0\\quad\\text{on }\\left[-\\dfrac{\\pi}{2},\\dfrac{\\pi}{2}\\right]\\)"
+            },
+            {
+              "explain": "So only option B has a positive value of integral.",
+              "work": "\\(\\int_{-\\frac{\\pi}{2}}^{\\frac{\\pi}{2}}x^5\\sin x\\,dx>0\\)"
             },
             {
               "explain": "Why are the other options wrong?",

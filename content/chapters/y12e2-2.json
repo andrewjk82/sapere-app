@@ -11754,24 +11754,24 @@
           "hint": "The contrapositive swaps the two parts and negates both.",
           "steps": [
             {
-              "explain": "Name the two parts of the statement.",
-              "work": "\\(P:\\ x\\ \\text{even},\\quad Q:\\ 5x-11\\ \\text{odd}\\)"
+              "explain": "Name the two statements that appear inside the implication.",
+              "work": "\\(P:\\ x\\ \\text{is even},\\qquad Q:\\ 5x-11\\ \\text{is odd}\\)"
             },
             {
-              "explain": "The contrapositive negates and swaps them.",
-              "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
+              "explain": "The contrapositive swaps the statements and negates both of them.",
+              "work": "\\((P\\Rightarrow Q)\\ \\equiv\\ (\\neg Q\\Rightarrow\\neg P)\\)"
             },
             {
-              "explain": "Negate the second part, odd becomes even.",
-              "work": "\\(\\neg Q:\\ 5x-11\\ \\text{even}\\)"
+              "explain": "Negate \\(Q\\), since an integer that is not odd is even.",
+              "work": "\\(\\neg Q:\\ 5x-11\\ \\text{is even}\\)"
             },
             {
-              "explain": "Negate the first part, even becomes odd.",
-              "work": "\\(\\neg P:\\ x\\ \\text{odd}\\)"
+              "explain": "Negate \\(P\\) in the same way for an integer.",
+              "work": "\\(\\neg P:\\ x\\ \\text{is odd}\\)"
             },
             {
-              "explain": "Join them in order.",
-              "work": "\\(\\text{If }5x-11\\ \\text{is even then }x\\ \\text{is odd}\\)"
+              "explain": "Put the two negations together in the correct order.",
+              "work": "\\(\\text{If }5x-11\\ \\text{is even, then }x\\ \\text{is odd}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -19019,28 +19019,32 @@
           "hint": "Look at squares such as \\((ac-bd)^2\\). Is the bracket real or purely imaginary?",
           "steps": [
             {
-              "explain": "Products of a real and imaginary number are imaginary.",
-              "work": "\\(ac,\\ bd\\ \\text{purely imaginary}\\)"
+              "explain": "A real number times an imaginary number is purely imaginary.",
+              "work": "\\(ac,\\ bd\\ \\text{are purely imaginary}\\)"
             },
             {
-              "explain": "The square of an imaginary number is not positive.",
-              "work": "\\((ac-bd)^{2}\\le0\\)"
+              "explain": "The difference of two imaginary numbers is also imaginary.",
+              "work": "\\(ac-bd\\ \\text{is purely imaginary}\\)"
             },
             {
-              "explain": "Expand this square for the first inequality.",
-              "work": "\\(a^{2}c^{2}+b^{2}d^{2}\\le2abcd\\)"
+              "explain": "The square of a purely imaginary number is never positive.",
+              "work": "\\((ac-bd)^2\\le0\\)"
             },
             {
-              "explain": "The product ab and cd are real and imaginary squared.",
-              "work": "\\((ab-cd)^{2}\\ge0\\)"
+              "explain": "Expand the square and move the middle term across.",
+              "work": "\\(a^2c^2-2abcd+b^2d^2\\le0\\)\n\\(a^2c^2+b^2d^2\\le2abcd\\)"
             },
             {
-              "explain": "Expand the second square.",
-              "work": "\\(a^{2}b^{2}+c^{2}d^{2}\\ge2abcd\\)"
+              "explain": "Now pair \\(a\\) with \\(b\\), and \\(c\\) with \\(d\\).",
+              "work": "\\(ab\\ \\text{is real},\\qquad cd\\ \\text{is real}\\)"
             },
             {
-              "explain": "These two match one option exactly.",
-              "work": "\\(\\text{both inequalities}\\)"
+              "explain": "The square of a real number is never negative.",
+              "work": "\\((ab-cd)^2\\ge0\\)"
+            },
+            {
+              "explain": "Expand this square to obtain the second inequality needed.",
+              "work": "\\(a^2b^2+c^2d^2\\ge2abcd\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -19084,24 +19088,28 @@
               "hint": "Rewrite both sides with cosines of \\(a+b\\) and \\(a-b\\).",
               "steps": [
                 {
-                  "explain": "Rewrite the square of sine using double angles.",
-                  "work": "\\(\\sin^{2}\\dfrac{a+b}{2}=\\dfrac{1-\\cos(a+b)}{2}\\)"
+                  "explain": "Use the double angle formula to rewrite the right side.",
+                  "work": "\\(\\sin^2\\dfrac{a+b}{2}=\\dfrac{1-\\cos(a+b)}{2}\\)"
                 },
                 {
-                  "explain": "Rewrite the product as a difference of cosines.",
+                  "explain": "Use the product-to-sum formula on the left side.",
                   "work": "\\(\\sin a\\sin b=\\dfrac{\\cos(a-b)-\\cos(a+b)}{2}\\)"
                 },
                 {
-                  "explain": "Subtract the second from the first.",
-                  "work": "\\(\\sin^{2}\\dfrac{a+b}{2}-\\sin a\\sin b=\\dfrac{1-\\cos(a-b)}{2}\\)"
+                  "explain": "Subtract the left side from the right side.",
+                  "work": "\\(\\sin^2\\dfrac{a+b}{2}-\\sin a\\sin b=\\dfrac{1-\\cos(a+b)-\\cos(a-b)+\\cos(a+b)}{2}\\)"
                 },
                 {
-                  "explain": "Use the double angle identity again.",
-                  "work": "\\(=\\sin^{2}\\dfrac{a-b}{2}\\)"
+                  "explain": "The two \\(\\cos(a+b)\\) terms cancel each other out.",
+                  "work": "\\(=\\dfrac{1-\\cos(a-b)}{2}\\)"
                 },
                 {
-                  "explain": "A square is never negative, so it holds.",
-                  "work": "\\(\\ge0\\quad\\blacksquare\\)"
+                  "explain": "Use the double angle formula again to get a square.",
+                  "work": "\\(=\\sin^2\\dfrac{a-b}{2}\\)"
+                },
+                {
+                  "explain": "A square is never negative, which proves the inequality.",
+                  "work": "\\(\\sin a\\sin b\\le\\sin^2\\dfrac{a+b}{2}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -19130,24 +19138,24 @@
               "hint": "Apply part (i) twice.",
               "steps": [
                 {
-                  "explain": "Apply part one to both pairs of angles.",
-                  "work": "\\(\\sin a\\sin b\\le\\sin^{2}\\dfrac{a+b}{2},\\quad\\sin c\\sin d\\le\\sin^{2}\\dfrac{c+d}{2}\\)"
+                  "explain": "Apply part (i) to the first pair of angles.",
+                  "work": "\\(\\sin a\\sin b\\le\\sin^2\\dfrac{a+b}{2}\\)"
                 },
                 {
-                  "explain": "Multiply these two inequalities together.",
-                  "work": "\\(\\sin a\\sin b\\sin c\\sin d\\le\\left[\\sin\\dfrac{a+b}{2}\\sin\\dfrac{c+d}{2}\\right]^{2}\\)"
+                  "explain": "Apply part (i) to the second pair of angles.",
+                  "work": "\\(\\sin c\\sin d\\le\\sin^2\\dfrac{c+d}{2}\\)"
                 },
                 {
-                  "explain": "Apply part one to the two averages.",
-                  "work": "\\(\\sin\\dfrac{a+b}{2}\\sin\\dfrac{c+d}{2}\\le\\sin^{2}\\dfrac{a+b+c+d}{4}\\)"
+                  "explain": "All terms are positive, so the inequalities can be multiplied.",
+                  "work": "\\(\\sin a\\sin b\\sin c\\sin d\\le\\left[\\sin\\dfrac{a+b}{2}\\sin\\dfrac{c+d}{2}\\right]^2\\)"
                 },
                 {
-                  "explain": "Square this result and combine.",
-                  "work": "\\(\\sin a\\sin b\\sin c\\sin d\\le\\sin^{4}\\dfrac{a+b+c+d}{4}\\)"
+                  "explain": "Apply part (i) once more to the two averages.",
+                  "work": "\\(\\sin\\dfrac{a+b}{2}\\sin\\dfrac{c+d}{2}\\le\\sin^2\\dfrac{a+b+c+d}{4}\\)"
                 },
                 {
-                  "explain": "This proves the required inequality.",
-                  "work": "\\(\\text{shown}\\quad\\blacksquare\\)"
+                  "explain": "Square both positive sides and join the two inequalities.",
+                  "work": "\\(\\sin a\\sin b\\sin c\\sin d\\le\\sin^4\\dfrac{a+b+c+d}{4}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -19176,24 +19184,28 @@
               "hint": "Choose \\(d\\) so that the four-term average is the three-term average.",
               "steps": [
                 {
-                  "explain": "Choose d as the average of the three angles.",
+                  "explain": "Choose \\(d\\) to be the average of the other three angles.",
                   "work": "\\(d=\\dfrac{a+b+c}{3}\\)"
                 },
                 {
-                  "explain": "Then the average of all four equals d.",
-                  "work": "\\(\\dfrac{a+b+c+d}{4}=d\\)"
+                  "explain": "Then the average of all four angles equals \\(d\\).",
+                  "work": "\\(\\dfrac{a+b+c+d}{4}=\\dfrac{3d+d}{4}=d\\)"
                 },
                 {
-                  "explain": "Substitute into the result of part two.",
-                  "work": "\\(\\sin a\\sin b\\sin c\\sin d\\le\\sin^{4}d\\)"
+                  "explain": "An average of angles with positive sine keeps sine positive here.",
+                  "work": "\\(\\sin d>0\\)"
                 },
                 {
-                  "explain": "Divide both sides by the positive sine.",
-                  "work": "\\(\\sin a\\sin b\\sin c\\le\\sin^{3}d\\)"
+                  "explain": "Substitute this into the inequality from part (ii).",
+                  "work": "\\(\\sin a\\sin b\\sin c\\sin d\\le\\sin^4d\\)"
                 },
                 {
-                  "explain": "Replace d with its value.",
-                  "work": "\\(\\sin a\\sin b\\sin c\\le\\sin^{3}\\dfrac{a+b+c}{3}\\quad\\blacksquare\\)"
+                  "explain": "Divide both sides by the positive number \\(\\sin d\\).",
+                  "work": "\\(\\sin a\\sin b\\sin c\\le\\sin^3d\\)"
+                },
+                {
+                  "explain": "Replace \\(d\\) to reach the required result.",
+                  "work": "\\(\\sin a\\sin b\\sin c\\le\\sin^3\\dfrac{a+b+c}{3}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -26475,28 +26487,36 @@
               "hint": "For the step, show \\(3k^3>(k+1)^3\\) when \\(k\\ge4\\).",
               "steps": [
                 {
-                  "explain": "Check the statement for n equal four.",
-                  "work": "\\(3^{4}=81>64=4^{3}\\)"
+                  "explain": "Check the base case by putting \\(n=4\\) into both sides.",
+                  "work": "\\(3^4=81>64=4^3\\)"
                 },
                 {
-                  "explain": "Assume the statement holds for n equal k.",
-                  "work": "\\(3^{k}>k^{3}\\)"
+                  "explain": "Assume the result is true for some integer \\(k\\ge4\\).",
+                  "work": "\\(3^k>k^3\\)"
                 },
                 {
-                  "explain": "Multiply by three for the next power.",
-                  "work": "\\(3^{k+1}>3k^{3}\\)"
+                  "explain": "Multiply both sides by 3 to reach the next power.",
+                  "work": "\\(3^{k+1}>3k^3\\)"
                 },
                 {
-                  "explain": "Compare with the cube of the next integer.",
-                  "work": "\\(3k^{3}-(k+1)^{3}=2k^{3}-3k^{2}-3k-1\\)"
+                  "explain": "It now suffices to compare this with \\((k+1)^3\\).",
+                  "work": "\\(3k^3-(k+1)^3=2k^3-3k^2-3k-1\\)"
                 },
                 {
-                  "explain": "Write it as positive terms for k at least four.",
-                  "work": "\\(=(k-1)^{3}+k(k^{2}-6)>0\\)"
+                  "explain": "Regroup the difference so that its sign is clear.",
+                  "work": "\\(=(k-1)^3+k(k^2-6)\\)"
                 },
                 {
-                  "explain": "Therefore the statement holds for all such n.",
-                  "work": "\\(3^{k+1}>(k+1)^{3}\\quad\\blacksquare\\)"
+                  "explain": "Both terms are positive whenever \\(k\\) is at least 4.",
+                  "work": "\\(3k^3>(k+1)^3\\)"
+                },
+                {
+                  "explain": "Combine this with the inequality from the assumption step.",
+                  "work": "\\(3^{k+1}>(k+1)^3\\)"
+                },
+                {
+                  "explain": "By induction the result holds for every integer \\(n\\ge4\\).",
+                  "work": "\\(3^n>n^3\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -26525,24 +26545,24 @@
               "hint": "Which root of both sides turns \\(3^n\\) into the cube root of 3?",
               "steps": [
                 {
-                  "explain": "Start with the result from part one.",
-                  "work": "\\(3^{n}>n^{3}\\)"
+                  "explain": "Start from the inequality that was proved in part (i).",
+                  "work": "\\(3^n>n^3\\)"
                 },
                 {
-                  "explain": "Raise both sides to the power one over three n.",
-                  "work": "\\((3^{n})^{\\dfrac{1}{3n}}>(n^{3})^{\\dfrac{1}{3n}}\\)"
+                  "explain": "Both sides are positive, so take the same positive power.",
+                  "work": "\\(\\left(3^n\\right)^{\\frac{1}{3n}}>\\left(n^3\\right)^{\\frac{1}{3n}}\\)"
                 },
                 {
-                  "explain": "Multiply the exponents on each side.",
-                  "work": "\\(3^{\\dfrac13}>n^{\\dfrac{1}{n}}\\)"
+                  "explain": "Multiply the indices on the left side of the inequality.",
+                  "work": "\\(n\\times\\dfrac{1}{3n}=\\dfrac{1}{3}\\)"
                 },
                 {
-                  "explain": "Write these as roots.",
-                  "work": "\\(\\sqrt[3]{3}>\\sqrt[n]{n}\\)"
+                  "explain": "Multiply the indices on the right side as well.",
+                  "work": "\\(3\\times\\dfrac{1}{3n}=\\dfrac{1}{n}\\)"
                 },
                 {
-                  "explain": "This holds for every n at least four.",
-                  "work": "\\(\\text{shown}\\quad\\blacksquare\\)"
+                  "explain": "Write the simplified powers and then use root notation.",
+                  "work": "\\(3^{\\frac{1}{3}}>n^{\\frac{1}{n}}\\)\n\\(\\sqrt[3]{3}>\\sqrt[n]{n}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -30714,24 +30734,24 @@
               "hint": "Differentiate, then use \\(x>8\\) on the denominator.",
               "steps": [
                 {
-                  "explain": "Differentiate the square root using the chain rule.",
+                  "explain": "Write the square root as a power of a half.",
+                  "work": "\\(f(x)=(1+x)^{\\frac{1}{2}}\\)"
+                },
+                {
+                  "explain": "Differentiate using the chain rule on this power.",
                   "work": "\\(f'(x)=\\dfrac{1}{2\\sqrt{1+x}}\\)"
                 },
                 {
-                  "explain": "For x greater than eight, one plus x exceeds nine.",
-                  "work": "\\(1+x>9\\)"
+                  "explain": "Use the condition \\(x>8\\) to bound the square root.",
+                  "work": "\\(1+x>9\\ \\Rightarrow\\ \\sqrt{1+x}>3\\)"
                 },
                 {
-                  "explain": "Take the square root of both sides.",
-                  "work": "\\(\\sqrt{1+x}>3\\)"
-                },
-                {
-                  "explain": "Double this to get the denominator bound.",
+                  "explain": "Double both sides to match the whole denominator.",
                   "work": "\\(2\\sqrt{1+x}>6\\)"
                 },
                 {
-                  "explain": "Take reciprocals to finish.",
-                  "work": "\\(f'(x)<\\dfrac16\\quad\\blacksquare\\)"
+                  "explain": "A larger positive denominator gives a smaller fraction overall.",
+                  "work": "\\(f'(x)<\\dfrac{1}{6}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -30760,24 +30780,28 @@
               "hint": "Compare the two functions at \\(x=8\\) and their gradients.",
               "steps": [
                 {
-                  "explain": "Define the line on the right hand side.",
+                  "explain": "Define the right side as a second function of \\(x\\).",
                   "work": "\\(g(x)=3+\\dfrac{x-8}{6}\\)"
                 },
                 {
-                  "explain": "Both functions agree at x equal eight.",
-                  "work": "\\(f(8)=3=g(8)\\)"
+                  "explain": "Evaluate the first function at the starting point.",
+                  "work": "\\(f(8)=\\sqrt9=3\\)"
                 },
                 {
-                  "explain": "Find the gradient of the line.",
-                  "work": "\\(g'(x)=\\dfrac16\\)"
+                  "explain": "Evaluate the second function at the same point.",
+                  "work": "\\(g(8)=3+0=3\\)"
                 },
                 {
-                  "explain": "The curve has a smaller gradient beyond eight.",
-                  "work": "\\(f'(x)<g'(x)\\)"
+                  "explain": "Differentiate the linear function to find its gradient.",
+                  "work": "\\(g'(x)=\\dfrac{1}{6}\\)"
                 },
                 {
-                  "explain": "So the curve stays below the line.",
-                  "work": "\\(\\sqrt{1+x}\\le3+\\dfrac{x-8}{6}\\quad\\blacksquare\\)"
+                  "explain": "Part (i) shows that \\(f\\) increases more slowly than \\(g\\).",
+                  "work": "\\(f'(x)<g'(x)\\quad(x>8)\\)"
+                },
+                {
+                  "explain": "Both start equal, so \\(f\\) can never overtake \\(g\\).",
+                  "work": "\\(\\sqrt{1+x}\\le3+\\dfrac{x-8}{6}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [

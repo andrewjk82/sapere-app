@@ -3460,28 +3460,28 @@
           "hint": "Write \\(x\\) and \\(y\\) separately in terms of \\(\\lambda\\), then remove \\(\\lambda\\).",
           "steps": [
             {
-              "explain": "Read the point and direction from the equation.",
-              "work": "\\(x=1-3\\lambda,\\quad y=5+2\\lambda\\)"
+              "explain": "Read the two component equations from the vector equation.",
+              "work": "\\(x=1-3\\lambda\\)\n\\(y=5+2\\lambda\\)"
             },
             {
-              "explain": "Solve the first equation for the parameter.",
+              "explain": "Make the parameter the subject of the first equation.",
               "work": "\\(\\lambda=\\dfrac{1-x}{3}\\)"
             },
             {
-              "explain": "Substitute into the second equation.",
-              "work": "\\(y=5+\\dfrac{2(1-x)}{3}\\)"
+              "explain": "Substitute this expression into the second equation.",
+              "work": "\\(y=5+2\\left(\\dfrac{1-x}{3}\\right)\\)"
             },
             {
-              "explain": "Multiply both sides by three.",
-              "work": "\\(3y=17-2x\\)"
+              "explain": "Multiply every term by 3 to clear the fraction.",
+              "work": "\\(3y=15+2-2x=17-2x\\)"
             },
             {
-              "explain": "Rearrange into general form.",
+              "explain": "Collect all the terms on one side of the equation.",
               "work": "\\(2x+3y-17=0\\)"
             },
             {
-              "explain": "Check with the given point.",
-              "work": "\\(2+15-17=0\\ \\checkmark\\)"
+              "explain": "Check with the known point on the line.",
+              "work": "\\(2(1)+3(5)-17=0\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -9505,24 +9505,24 @@
               "hint": "Find \\(A\\) and \\(C\\) first.",
               "steps": [
                 {
-                  "explain": "Put the parameters equal to zero.",
-                  "work": "\\(A=(-1,5,-1),\\quad C=(-3,1,5)\\)"
+                  "explain": "Read the two points from the values \\(\\lambda=0\\) and \\(\\mu=0\\).",
+                  "work": "\\(A=(-1,5,-1),\\qquad C=(-3,1,5)\\)"
                 },
                 {
-                  "explain": "Subtract A from C.",
-                  "work": "\\(\\overrightarrow{AC}=(-2,-4,6)\\)"
+                  "explain": "The vector between them is end point minus start point.",
+                  "work": "\\(\\overrightarrow{AC}=(-3+1,\\ 1-5,\\ 5+1)=(-2,-4,6)\\)"
                 },
                 {
-                  "explain": "Square each component and add them.",
-                  "work": "\\(4+16+36=56\\)"
+                  "explain": "Use the length formula with all three components.",
+                  "work": "\\(|\\overrightarrow{AC}|=\\sqrt{(-2)^2+(-4)^2+6^2}\\)"
                 },
                 {
-                  "explain": "Take the square root.",
-                  "work": "\\(\\sqrt{56}\\)"
+                  "explain": "Add the three squares under the square root sign.",
+                  "work": "\\(=\\sqrt{4+16+36}=\\sqrt{56}\\)"
                 },
                 {
-                  "explain": "Simplify the surd.",
-                  "work": "\\(2\\sqrt{14}\\)"
+                  "explain": "Take out the square factor to simplify the surd.",
+                  "work": "\\(=\\sqrt{4\\times14}=2\\sqrt{14}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -9560,24 +9560,24 @@
               "hint": "Equate the components and check all three.",
               "steps": [
                 {
-                  "explain": "Equate the middle components of the lines.",
-                  "work": "\\(5-2\\lambda=1,\\quad\\lambda=2\\)"
+                  "explain": "The second components involve only one of the unknown parameters.",
+                  "work": "\\(5-2\\lambda=1\\ \\Rightarrow\\ \\lambda=2\\)"
                 },
                 {
-                  "explain": "Equate the third components.",
-                  "work": "\\(-1+\\lambda=5-\\mu,\\quad\\mu=4\\)"
+                  "explain": "Equate the first components to find the other parameter.",
+                  "work": "\\(-1+\\lambda=-3+\\mu\\)"
                 },
                 {
-                  "explain": "Check the first components agree.",
-                  "work": "\\(-1+2=-3+4=1\\)"
+                  "explain": "Substitute the value of \\(\\lambda\\) into this equation.",
+                  "work": "\\(-1+2=-3+\\mu\\ \\Rightarrow\\ \\mu=4\\)"
                 },
                 {
-                  "explain": "Substitute lambda into the first line.",
-                  "work": "\\(B=(1,1,1)\\)"
+                  "explain": "Check the third components, which must also agree exactly.",
+                  "work": "\\(-1+2=1,\\qquad5-4=1\\)"
                 },
                 {
-                  "explain": "The lines meet at this point.",
-                  "work": "\\(B=(1,1,1)\\quad\\blacksquare\\)"
+                  "explain": "All three agree, so the lines meet at one point.",
+                  "work": "\\(B=(1,1,1)\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -9606,24 +9606,24 @@
               "hint": "Use the direction vectors.",
               "steps": [
                 {
-                  "explain": "The angle between lines uses their directions.",
-                  "work": "\\((1,-2,1),\\ (1,0,-1)\\)"
+                  "explain": "The angle between lines comes from their direction vectors.",
+                  "work": "\\(\\mathbf d_1=(1,-2,1),\\qquad\\mathbf d_2=(1,0,-1)\\)"
                 },
                 {
-                  "explain": "Take the scalar product of the directions.",
-                  "work": "\\(1\\times1+0+1\\times(-1)\\)"
+                  "explain": "Take the dot product by multiplying matching components.",
+                  "work": "\\(\\mathbf d_1\\cdot\\mathbf d_2=(1)(1)+(-2)(0)+(1)(-1)\\)"
                 },
                 {
-                  "explain": "Evaluate the result.",
-                  "work": "\\(=0\\)"
+                  "explain": "Add the three products to evaluate the dot product.",
+                  "work": "\\(=1+0-1=0\\)"
                 },
                 {
-                  "explain": "A zero product means a right angle.",
+                  "explain": "Both direction vectors are non-zero, so cosine must vanish.",
                   "work": "\\(\\cos\\theta=0\\)"
                 },
                 {
-                  "explain": "State the size of the angle.",
-                  "work": "\\(\\theta=90^{\\circ}\\)"
+                  "explain": "A zero cosine means that the lines are perpendicular.",
+                  "work": "\\(\\theta=90^\\circ\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -9661,36 +9661,40 @@
               "hint": "The angle at \\(B\\) is a right angle and the kite splits into two equal triangles.",
               "steps": [
                 {
-                  "explain": "A kite splits into two equal triangles.",
-                  "work": "\\(\\text{Area}=2\\times\\text{Area of }ABC\\)",
+                  "explain": "A kite has two pairs of equal adjacent sides.",
+                  "work": "\\(AB=AD,\\qquad CB=CD\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 315\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"60.0,150.0 150.0,45.0 240.0,150.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polygon points=\"60.0,150.0 150.0,285.0 240.0,150.0\" fill=\"#bbf7d0\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"35.0\" y1=\"179.0\" x2=\"175.0\" y2=\"16.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"265.0\" y1=\"179.0\" x2=\"125.0\" y2=\"16.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"60.0,150.0 150.0,45.0 240.0,150.0 150.0,285.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><line x1=\"150.0\" y1=\"45.0\" x2=\"150.0\" y2=\"285.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><polyline points=\"141.0,55.5 150.5,64.0 159.0,55.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"32.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"46.0\" y=\"153.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"255.0\" y=\"153.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"150.0\" y=\"303.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"28.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">L₁</text><text x=\"272.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">L₂</text></svg>"
                   }
                 },
                 {
-                  "explain": "Find the first side length.",
-                  "work": "\\(|AB|=\\sqrt{24}\\)",
+                  "explain": "So the diagonal \\(BD\\) is crossed by the axis \\(AC\\).",
+                  "work": "\\(\\text{Area}=2\\times\\text{Area of }\\triangle ABC\\)"
+                },
+                {
+                  "explain": "Find the first side using points \\(A\\) and \\(B\\).",
+                  "work": "\\(\\overrightarrow{AB}=(2,-4,2),\\qquad|AB|=\\sqrt{24}\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 315\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"60.0,150.0 150.0,45.0 240.0,150.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polygon points=\"60.0,150.0 150.0,285.0 240.0,150.0\" fill=\"#bbf7d0\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"35.0\" y1=\"179.0\" x2=\"175.0\" y2=\"16.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"265.0\" y1=\"179.0\" x2=\"125.0\" y2=\"16.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"60.0,150.0 150.0,45.0 240.0,150.0 150.0,285.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><line x1=\"150.0\" y1=\"45.0\" x2=\"150.0\" y2=\"285.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><polyline points=\"141.0,55.5 150.5,64.0 159.0,55.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"32.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"46.0\" y=\"153.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"255.0\" y=\"153.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"150.0\" y=\"303.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"28.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">L₁</text><text x=\"272.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">L₂</text><text x=\"84.0\" y=\"93.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√24</text><text x=\"220.0\" y=\"93.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√32</text><text x=\"84.0\" y=\"230.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√24</text><text x=\"220.0\" y=\"230.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√32</text></svg>"
                   }
                 },
                 {
-                  "explain": "Find the second side length.",
-                  "work": "\\(|BC|=\\sqrt{32}\\)",
+                  "explain": "Find the second side using points \\(B\\) and \\(C\\).",
+                  "work": "\\(\\overrightarrow{BC}=(-4,0,4),\\qquad|BC|=\\sqrt{32}\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 315\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"60.0,150.0 150.0,45.0 240.0,150.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polygon points=\"60.0,150.0 150.0,285.0 240.0,150.0\" fill=\"#bbf7d0\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"35.0\" y1=\"179.0\" x2=\"175.0\" y2=\"16.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"265.0\" y1=\"179.0\" x2=\"125.0\" y2=\"16.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"60.0,150.0 150.0,45.0 240.0,150.0 150.0,285.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><line x1=\"150.0\" y1=\"45.0\" x2=\"150.0\" y2=\"285.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><polyline points=\"141.0,55.5 150.5,64.0 159.0,55.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"32.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"46.0\" y=\"153.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"255.0\" y=\"153.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"150.0\" y=\"303.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"28.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">L₁</text><text x=\"272.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">L₂</text><text x=\"84.0\" y=\"93.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√24</text><text x=\"220.0\" y=\"93.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√32</text><text x=\"84.0\" y=\"230.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√24</text><text x=\"220.0\" y=\"230.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√32</text></svg>"
                   }
                 },
                 {
-                  "explain": "The angle at B is a right angle.",
-                  "work": "\\(\\text{Area}=2\\times\\dfrac12\\sqrt{24}\\sqrt{32}\\)",
+                  "explain": "Part (iii) shows the triangle has a right angle at \\(B\\).",
+                  "work": "\\(\\text{Area}=2\\times\\dfrac{1}{2}\\times\\sqrt{24}\\times\\sqrt{32}\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 315\" width=\"100%\" height=\"auto\" style=\"max-width:320px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"60.0,150.0 150.0,45.0 240.0,150.0\" fill=\"#fde68a\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polygon points=\"60.0,150.0 150.0,285.0 240.0,150.0\" fill=\"#bbf7d0\" fill-opacity=\"1\" stroke=\"none\" stroke-width=\"0\" stroke-linejoin=\"round\"/><line x1=\"35.0\" y1=\"179.0\" x2=\"175.0\" y2=\"16.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"265.0\" y1=\"179.0\" x2=\"125.0\" y2=\"16.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><polygon points=\"60.0,150.0 150.0,45.0 240.0,150.0 150.0,285.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><line x1=\"150.0\" y1=\"45.0\" x2=\"150.0\" y2=\"285.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><polyline points=\"141.0,55.5 150.5,64.0 159.0,55.0\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"150.0\" y=\"32.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"46.0\" y=\"153.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"255.0\" y=\"153.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"150.0\" y=\"303.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"28.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">L₁</text><text x=\"272.0\" y=\"192.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">L₂</text><text x=\"84.0\" y=\"93.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√24</text><text x=\"220.0\" y=\"93.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√32</text><text x=\"84.0\" y=\"230.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√24</text><text x=\"220.0\" y=\"230.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"13\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√32</text></svg>"
                   }
                 },
                 {
-                  "explain": "Simplify the product of surds.",
-                  "work": "\\(\\sqrt{768}=16\\sqrt3\\quad\\blacksquare\\)"
+                  "explain": "Multiply the surds and take out the square factor.",
+                  "work": "\\(=\\sqrt{768}=\\sqrt{256\\times3}=16\\sqrt3\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -24683,24 +24687,24 @@
               "hint": "A unit vector has length 1.",
               "steps": [
                 {
-                  "explain": "Square each component of p.",
-                  "work": "\\(\\left(\\dfrac23\\right)^{2}+\\left(\\dfrac13\\right)^{2}+\\left(\\dfrac23\\right)^{2}\\)"
+                  "explain": "A unit vector is one whose length equals exactly 1.",
+                  "work": "\\(|\\underset{\\sim}{p}|=\\sqrt{x^2+y^2+z^2}\\)"
                 },
                 {
-                  "explain": "Add the three squared terms.",
-                  "work": "\\(\\dfrac49+\\dfrac19+\\dfrac49=1\\)"
+                  "explain": "Substitute the three components of the vector into this.",
+                  "work": "\\(|\\underset{\\sim}{p}|=\\sqrt{\\left(\\dfrac{2}{3}\\right)^2+\\left(\\dfrac{1}{3}\\right)^2+\\left(\\dfrac{2}{3}\\right)^2}\\)"
                 },
                 {
-                  "explain": "Take the square root for the length.",
-                  "work": "\\(|p|=\\sqrt1\\)"
+                  "explain": "Square each component of the vector separately.",
+                  "work": "\\(=\\sqrt{\\dfrac{4}{9}+\\dfrac{1}{9}+\\dfrac{4}{9}}\\)"
                 },
                 {
-                  "explain": "The length of p equals one.",
-                  "work": "\\(|p|=1\\)"
+                  "explain": "Add the fractions, which share the same denominator.",
+                  "work": "\\(=\\sqrt{\\dfrac{9}{9}}\\)"
                 },
                 {
-                  "explain": "So p is a unit vector.",
-                  "work": "\\(\\text{shown}\\quad\\blacksquare\\)"
+                  "explain": "The length is 1, so it is a unit vector.",
+                  "work": "\\(|\\underset{\\sim}{p}|=1\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -24729,24 +24733,24 @@
               "hint": "Perpendicular vectors have a dot product of zero. Check all three pairs.",
               "steps": [
                 {
-                  "explain": "Take the scalar product of p and q.",
-                  "work": "\\(\\dfrac{-2-2+4}{9}=0\\)"
+                  "explain": "Perpendicular non-zero vectors have a dot product of zero.",
+                  "work": "\\(\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}=0\\)"
                 },
                 {
-                  "explain": "Take the scalar product of q and r.",
-                  "work": "\\(\\dfrac{-2+4-2}{9}=0\\)"
+                  "explain": "Test the first pair by multiplying matching components.",
+                  "work": "\\(\\underset{\\sim}{p}\\cdot\\underset{\\sim}{q}=\\dfrac{-2-2+4}{9}=0\\)"
                 },
                 {
-                  "explain": "Take the scalar product of p and r.",
-                  "work": "\\(\\dfrac{4-2-2}{9}=0\\)"
+                  "explain": "Test the second pair in the same way.",
+                  "work": "\\(\\underset{\\sim}{q}\\cdot\\underset{\\sim}{r}=\\dfrac{-2+4-2}{9}=0\\)"
                 },
                 {
-                  "explain": "All three products are zero.",
-                  "work": "\\(p\\cdot q=q\\cdot r=p\\cdot r=0\\)"
+                  "explain": "Test the third and final pair of vectors.",
+                  "work": "\\(\\underset{\\sim}{p}\\cdot\\underset{\\sim}{r}=\\dfrac{4-2-2}{9}=0\\)"
                 },
                 {
-                  "explain": "So the vectors are mutually perpendicular.",
-                  "work": "\\(\\text{shown}\\quad\\blacksquare\\)"
+                  "explain": "All three products vanish, which proves the statement.",
+                  "work": "\\(\\underset{\\sim}{p}\\perp\\underset{\\sim}{q},\\ \\underset{\\sim}{q}\\perp\\underset{\\sim}{r},\\ \\underset{\\sim}{p}\\perp\\underset{\\sim}{r}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -24775,24 +24779,24 @@
               "hint": "Add matching components.",
               "steps": [
                 {
-                  "explain": "Add the i components of the three vectors.",
-                  "work": "\\(\\dfrac23-\\dfrac13+\\dfrac23=1\\)"
+                  "explain": "Vectors are added one component at a time.",
+                  "work": "\\(\\underset{\\sim}{s}=\\underset{\\sim}{p}+\\underset{\\sim}{q}+\\underset{\\sim}{r}\\)"
                 },
                 {
-                  "explain": "Add the j components.",
-                  "work": "\\(\\dfrac13-\\dfrac23-\\dfrac23=-1\\)"
+                  "explain": "Add the three coefficients of the first unit vector.",
+                  "work": "\\(\\dfrac{2}{3}-\\dfrac{1}{3}+\\dfrac{2}{3}=1\\)"
                 },
                 {
-                  "explain": "Add the k components.",
-                  "work": "\\(\\dfrac23+\\dfrac23-\\dfrac13=1\\)"
+                  "explain": "Add the three coefficients of the second unit vector.",
+                  "work": "\\(\\dfrac{1}{3}-\\dfrac{2}{3}-\\dfrac{2}{3}=-1\\)"
                 },
                 {
-                  "explain": "Put the components together.",
-                  "work": "\\(s=(1,-1,1)\\)"
+                  "explain": "Add the three coefficients of the third unit vector.",
+                  "work": "\\(\\dfrac{2}{3}+\\dfrac{2}{3}-\\dfrac{1}{3}=1\\)"
                 },
                 {
-                  "explain": "Write it with unit vectors.",
-                  "work": "\\(s=i-j+k\\quad\\blacksquare\\)"
+                  "explain": "Put the three totals together as one vector.",
+                  "work": "\\(\\underset{\\sim}{s}=\\underset{\\sim}{i}-\\underset{\\sim}{j}+\\underset{\\sim}{k}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -24821,24 +24825,24 @@
               "hint": "Use that \\(p\\), \\(q\\), \\(r\\) are perpendicular unit vectors.",
               "steps": [
                 {
-                  "explain": "Write s as the sum of the three vectors.",
-                  "work": "\\(s=p+q+r\\)"
+                  "explain": "Write both vectors in terms of the three perpendicular vectors.",
+                  "work": "\\(\\underset{\\sim}{s}\\cdot\\underset{\\sim}{t}=(\\underset{\\sim}{p}+\\underset{\\sim}{q}+\\underset{\\sim}{r})\\cdot\\left(\\dfrac{2}{\\sqrt3}\\underset{\\sim}{p}-\\sqrt3\\underset{\\sim}{q}+\\dfrac{1}{\\sqrt3}\\underset{\\sim}{r}\\right)\\)"
                 },
                 {
-                  "explain": "Only matching terms survive since they are perpendicular.",
-                  "work": "\\(s\\cdot t=\\dfrac{2}{\\sqrt3}|p|^{2}-\\sqrt3|q|^{2}+\\dfrac{1}{\\sqrt3}|r|^{2}\\)"
+                  "explain": "All cross terms vanish because the vectors are perpendicular.",
+                  "work": "\\(\\underset{\\sim}{p}\\cdot\\underset{\\sim}{q}=\\underset{\\sim}{q}\\cdot\\underset{\\sim}{r}=\\underset{\\sim}{p}\\cdot\\underset{\\sim}{r}=0\\)"
                 },
                 {
-                  "explain": "All three vectors have unit length.",
-                  "work": "\\(\\dfrac{2}{\\sqrt3}-\\sqrt3+\\dfrac{1}{\\sqrt3}\\)"
+                  "explain": "Each vector dotted with itself equals 1, being unit length.",
+                  "work": "\\(\\underset{\\sim}{s}\\cdot\\underset{\\sim}{t}=\\dfrac{2}{\\sqrt3}-\\sqrt3+\\dfrac{1}{\\sqrt3}\\)"
                 },
                 {
-                  "explain": "Combine the fractions.",
-                  "work": "\\(\\dfrac{3}{\\sqrt3}-\\sqrt3\\)"
+                  "explain": "Add the two fractions that share a denominator.",
+                  "work": "\\(=\\dfrac{3}{\\sqrt3}-\\sqrt3\\)"
                 },
                 {
-                  "explain": "Simplify to zero.",
-                  "work": "\\(=0\\)"
+                  "explain": "Simplify the first term to finish the calculation.",
+                  "work": "\\(=\\sqrt3-\\sqrt3=0\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -24887,28 +24891,28 @@
           "hint": "Set the dot product equal to zero.",
           "steps": [
             {
-              "explain": "Perpendicular vectors have a zero scalar product.",
-              "work": "\\(a\\cdot b=0\\)"
+              "explain": "Perpendicular vectors must have a dot product of zero.",
+              "work": "\\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=0\\)"
             },
             {
-              "explain": "Multiply matching components.",
-              "work": "\\(6(1-4p)+p(p+3)-13\\times6=0\\)"
+              "explain": "Multiply the matching components of the two vectors.",
+              "work": "\\(6(1-4p)+p(p+3)+(-13)(6)=0\\)"
             },
             {
-              "explain": "Expand the brackets.",
-              "work": "\\(6-24p+p^{2}+3p-78=0\\)"
+              "explain": "Expand each of the brackets in the equation.",
+              "work": "\\(6-24p+p^2+3p-78=0\\)"
             },
             {
-              "explain": "Collect like terms.",
-              "work": "\\(p^{2}-21p-72=0\\)"
+              "explain": "Collect the like terms into a standard quadratic.",
+              "work": "\\(p^2-21p-72=0\\)"
             },
             {
-              "explain": "Factorise the quadratic.",
+              "explain": "Factorise using numbers that multiply to \\(-72\\).",
               "work": "\\((p-24)(p+3)=0\\)"
             },
             {
-              "explain": "Solve for p.",
-              "work": "\\(p=24\\ \\text{or}\\ -3\\)"
+              "explain": "Set each factor to zero to solve for \\(p\\).",
+              "work": "\\(p=24\\ \\text{or}\\ p=-3\\)"
             },
             {
               "explain": "Why are the other options wrong?",
