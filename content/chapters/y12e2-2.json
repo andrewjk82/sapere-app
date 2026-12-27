@@ -603,24 +603,28 @@
           "hint": "Logically equivalent = contrapositive.",
           "steps": [
             {
-              "explain": "Name the two parts of the slogan.",
+              "explain": "Name the two parts of the slogan in the question.",
               "work": "\\(P:\\ \\text{strong swimmer},\\quad Q:\\ \\text{unlikely to drown}\\)"
             },
             {
-              "explain": "The statement is an implication.",
+              "explain": "The slogan therefore has the form of an implication.",
               "work": "\\(P\\Rightarrow Q\\)"
             },
             {
-              "explain": "Its contrapositive is logically equivalent.",
-              "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
+              "explain": "Only the contrapositive is always equivalent to an implication.",
+              "work": "\\(P\\Rightarrow Q\\ \\equiv\\ \\neg Q\\Rightarrow\\neg P\\)"
             },
             {
-              "explain": "Negate both parts in words.",
-              "work": "\\(\\text{likely to drown}\\Rightarrow\\text{not strong swimmer}\\)"
+              "explain": "Negate the conclusion \\(Q\\) to get the new condition.",
+              "work": "\\(\\neg Q:\\ \\text{likely to drown}\\)"
             },
             {
-              "explain": "The converse is not equivalent, so reject it.",
-              "work": "\\(Q\\Rightarrow P\\)"
+              "explain": "Negate the condition \\(P\\) to get the new conclusion.",
+              "work": "\\(\\neg P:\\ \\text{not a strong swimmer}\\)"
+            },
+            {
+              "explain": "Join them in order, which matches the chosen option.",
+              "work": "\\(\\text{If likely to drown, then not a strong swimmer}\\)"
             }
           ],
           "xp": 1,
@@ -6152,28 +6156,32 @@
           "hint": "Test each statement with a counterexample; watch the order of ∀ and ∃.",
           "steps": [
             {
-              "explain": "Test a statement with x equal to zero.",
-              "work": "\\(0\\times y=0\\ne10\\)"
+              "explain": "Test option A, which claims every \\(x\\) has a matching \\(y\\).",
+              "work": "\\(x=0:\\ 0\\times y=0\\ne10\\)"
             },
             {
-              "explain": "This disproves statements needing a product of ten.",
-              "work": "\\(xy=10\\)"
+              "explain": "One counterexample is enough, so option A is false.",
+              "work": "\\(\\text{A is false}\\)"
             },
             {
-              "explain": "Now test the statement with a square.",
-              "work": "\\(y=x^{2}\\)"
+              "explain": "Test option B by choosing \\(y\\) to depend on \\(x\\).",
+              "work": "\\(y=x^2\\in\\mathbb R\\)"
             },
             {
-              "explain": "Every real x has a real square.",
-              "work": "\\(x^{2}\\in\\mathbb{R}\\)"
+              "explain": "This works for every real \\(x\\), so option B is true.",
+              "work": "\\(\\text{B is true}\\)"
             },
             {
-              "explain": "So that existence statement is true.",
-              "work": "\\(\\forall x\\ \\exists y:\\ y=x^{2}\\)"
+              "explain": "Option C needs one \\(x\\) that works for every \\(y\\).",
+              "work": "\\(y=0:\\ x\\times0=0\\ne10\\)"
             },
             {
-              "explain": "Another option fails when y is zero.",
-              "work": "\\(x\\times0=0\\ne10\\)"
+              "explain": "Option D needs every \\(y\\) to equal the single number \\(x^2\\).",
+              "work": "\\(y=x^2+1\\ne x^2\\)"
+            },
+            {
+              "explain": "So only option B is true among the four statements.",
+              "work": "\\(\\text{B}\\)"
             }
           ],
           "xp": 1,
@@ -9824,28 +9832,32 @@
           "hint": "Assume log₅14 = p/q and rewrite as 14^q = 5^p.",
           "steps": [
             {
-              "explain": "Suppose the logarithm is rational in lowest terms.",
-              "work": "\\(\\log_{5}14=\\dfrac pq,\\quad p,q\\in\\mathbb{Z}^{+}\\)"
+              "explain": "Assume the opposite, that the logarithm is a rational number.",
+              "work": "\\(\\log_514=\\dfrac{p}{q},\\quad p,q\\in\\mathbb Z\\)"
             },
             {
-              "explain": "Rewrite this in index form.",
-              "work": "\\(5^{\\dfrac pq}=14\\)"
+              "explain": "Since \\(14>5\\), both integers can be taken as positive.",
+              "work": "\\(\\log_514>0\\ \\Rightarrow\\ p,q>0\\)"
             },
             {
-              "explain": "Raise both sides to the power q.",
-              "work": "\\(5^{p}=14^{q}\\)"
+              "explain": "Rewrite the logarithm statement in index form with base 5.",
+              "work": "\\(5^{\\frac{p}{q}}=14\\)"
             },
             {
-              "explain": "The left side is odd and ends in five.",
-              "work": "\\(5^{p}\\ \\text{is odd}\\)"
+              "explain": "Raise both sides to the power \\(q\\) to clear fractions.",
+              "work": "\\(5^p=14^q\\)"
             },
             {
-              "explain": "The right side is even, which is impossible.",
-              "work": "\\(14^{q}\\ \\text{is even}\\)"
+              "explain": "The left side is a product of odd numbers.",
+              "work": "\\(5^p\\ \\text{is odd}\\)"
             },
             {
-              "explain": "So the logarithm must be irrational.",
-              "work": "\\(\\log_{5}14\\notin\\mathbb{Q}\\quad\\blacksquare\\)"
+              "explain": "The right side is a product containing even numbers.",
+              "work": "\\(14^q\\ \\text{is even}\\)"
+            },
+            {
+              "explain": "An odd number cannot equal an even number, a contradiction.",
+              "work": "\\(\\log_514\\ \\text{is irrational}\\quad\\blacksquare\\)"
             }
           ],
           "xp": 1,
@@ -14959,23 +14971,23 @@
               "hint": "Start from (√p − √q)² ≥ 0.",
               "steps": [
                 {
-                  "explain": "A square of a real number is never negative.",
-                  "work": "\\((\\sqrt p-\\sqrt q)^{2}\\ge0\\)"
+                  "explain": "The square of any real number can never be negative.",
+                  "work": "\\(\\left(\\sqrt p-\\sqrt q\\right)^2\\ge0\\)"
                 },
                 {
-                  "explain": "Expand the left side of the inequality.",
+                  "explain": "Both square roots are real because \\(p\\) and \\(q\\) are positive.",
+                  "work": "\\(p>0,\\quad q>0\\)"
+                },
+                {
+                  "explain": "Expand the square using the binomial pattern carefully.",
+                  "work": "\\((\\sqrt p)^2-2\\sqrt p\\sqrt q+(\\sqrt q)^2\\ge0\\)"
+                },
+                {
+                  "explain": "Simplify each term in the expanded expression.",
                   "work": "\\(p-2\\sqrt{pq}+q\\ge0\\)"
                 },
                 {
-                  "explain": "Add twice the root to both sides.",
-                  "work": "\\(p+q\\ge2\\sqrt{pq}\\)"
-                },
-                {
-                  "explain": "Equality holds only when both are equal.",
-                  "work": "\\(p=q\\)"
-                },
-                {
-                  "explain": "This proves the required inequality.",
+                  "explain": "Add \\(2\\sqrt{pq}\\) to both sides to finish.",
                   "work": "\\(p+q\\ge2\\sqrt{pq}\\quad\\blacksquare\\)"
                 }
               ],
@@ -15004,27 +15016,31 @@
               "hint": "1/p + 1/q = 1/(pq); use (i) to bound pq.",
               "steps": [
                 {
-                  "explain": "Add the two fractions with a common denominator.",
-                  "work": "\\(\\dfrac{1}{p}+\\dfrac{1}{q}=\\dfrac{p+q}{pq}\\)"
+                  "explain": "Add the two fractions using the common denominator \\(pq\\).",
+                  "work": "\\(\\dfrac{1}{p}+\\dfrac{1}{q}=\\dfrac{q+p}{pq}\\)"
                 },
                 {
-                  "explain": "Use that the sum is one.",
-                  "work": "\\(=\\dfrac{1}{pq}\\)"
+                  "explain": "Use the given condition that the sum equals 1.",
+                  "work": "\\(\\dfrac{p+q}{pq}=\\dfrac{1}{pq}\\)"
                 },
                 {
-                  "explain": "Apply the previous result with sum one.",
+                  "explain": "Put \\(p+q=1\\) into the result from part (i).",
                   "work": "\\(1\\ge2\\sqrt{pq}\\)"
                 },
                 {
-                  "explain": "Square to bound the product.",
-                  "work": "\\(pq\\le\\dfrac14\\)"
+                  "explain": "Divide by 2 to bound the square root.",
+                  "work": "\\(\\sqrt{pq}\\le\\dfrac{1}{2}\\)"
                 },
                 {
-                  "explain": "Take reciprocals, reversing the inequality.",
+                  "explain": "Square both positive sides to bound the product.",
+                  "work": "\\(pq\\le\\dfrac{1}{4}\\)"
+                },
+                {
+                  "explain": "Taking reciprocals of positive numbers reverses the inequality.",
                   "work": "\\(\\dfrac{1}{pq}\\ge4\\)"
                 },
                 {
-                  "explain": "So the required bound holds.",
+                  "explain": "Therefore the required inequality for the fractions follows.",
                   "work": "\\(\\dfrac{1}{p}+\\dfrac{1}{q}\\ge4\\quad\\blacksquare\\)"
                 }
               ],
@@ -23057,28 +23073,44 @@
           "hint": "Rewrite the assumption as (k+1)^(k−1)/k^k < 1 and use it to bound (k+1)^(k+1)/(k+2)^k from below.",
           "steps": [
             {
-              "explain": "Check the statement for n equal two.",
-              "work": "\\(2^{3}=8>2\\times3=6\\)"
+              "explain": "Check the base case \\(n=2\\) by computing both sides.",
+              "work": "\\(2^3=8,\\quad2\\times3^1=6,\\quad8>6\\)"
             },
             {
-              "explain": "Assume it is true for n equal k.",
+              "explain": "Assume the statement is true for some integer \\(n=k\\ge2\\).",
               "work": "\\(k^{k+1}>k(k+1)^{k-1}\\)"
             },
             {
-              "explain": "Divide by k to get a useful ratio.",
-              "work": "\\(\\dfrac{(k+1)^{k-1}}{k^{k}}<1\\)"
+              "explain": "Divide both sides by \\(k\\), which is positive.",
+              "work": "\\(k^k>(k+1)^{k-1}\\)"
             },
             {
-              "explain": "We must show this for the next case.",
-              "work": "\\(\\dfrac{(k+1)^{k+1}}{(k+2)^{k}}>1\\)"
+              "explain": "Divide by \\(k^k\\) to get a fraction less than 1.",
+              "work": "\\(\\dfrac{(k+1)^{k-1}}{k^k}<1\\)"
             },
             {
-              "explain": "Multiply by the fraction smaller than one.",
-              "work": "\\(\\dfrac{(k+1)^{k+1}}{(k+2)^{k}}>\\dfrac{(k+1)^{2k}}{[k(k+2)]^{k}}\\)"
+              "explain": "We must prove the statement for the next integer \\(k+1\\).",
+              "work": "\\((k+1)^{k+2}>(k+1)(k+2)^k\\)"
             },
             {
-              "explain": "Write the base as one plus a positive term.",
-              "work": "\\(\\left(1+\\dfrac{1}{k^{2}+2k}\\right)^{k}>1\\quad\\blacksquare\\)"
+              "explain": "Dividing by \\((k+1)(k+2)^k\\) gives an equivalent goal.",
+              "work": "\\(\\dfrac{(k+1)^{k+1}}{(k+2)^k}>1\\)"
+            },
+            {
+              "explain": "Multiplying by the fraction below 1 makes the quantity smaller.",
+              "work": "\\(\\dfrac{(k+1)^{k+1}}{(k+2)^k}>\\dfrac{(k+1)^{k+1}}{(k+2)^k}\\times\\dfrac{(k+1)^{k-1}}{k^k}\\)"
+            },
+            {
+              "explain": "Combine the powers of \\(k+1\\) and of the denominator.",
+              "work": "\\(=\\dfrac{(k+1)^{2k}}{\\left[k(k+2)\\right]^k}=\\left(\\dfrac{k^2+2k+1}{k^2+2k}\\right)^k\\)"
+            },
+            {
+              "explain": "The fraction inside is greater than 1, so its power is too.",
+              "work": "\\(\\left(1+\\dfrac{1}{k^2+2k}\\right)^k>1\\)"
+            },
+            {
+              "explain": "By induction the statement holds for all integers \\(n\\ge2\\).",
+              "work": "\\(n^{n+1}>n(n+1)^{n-1}\\quad\\blacksquare\\)"
             }
           ],
           "xp": 1,
