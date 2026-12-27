@@ -1004,24 +1004,24 @@
           "hint": "Replace cos x and dx.",
           "steps": [
             {
-              "explain": "Write cosine and dx using the substitution.",
-              "work": "\\(\\cos x=\\dfrac{1-t^{2}}{1+t^{2}},\\ dx=\\dfrac{2\\,dt}{1+t^{2}}\\)"
+              "explain": "Use the t-formulae with \\(t=\\tan\\dfrac{x}{2}\\).",
+              "work": "\\(\\cos x=\\dfrac{1-t^2}{1+t^2},\\quad dx=\\dfrac{2\\,dt}{1+t^2}\\)"
             },
             {
-              "explain": "Simplify one plus cosine of x here.",
-              "work": "\\(1+\\cos x=\\dfrac{2}{1+t^{2}}\\)"
+              "explain": "Simplify the denominator.",
+              "work": "\\(1+\\cos x=\\dfrac{1+t^2+1-t^2}{1+t^2}=\\dfrac{2}{1+t^2}\\)"
             },
             {
-              "explain": "Change the limits of integration to t.",
-              "work": "\\(x:0\\to\\dfrac{\\pi}{2},\\ t:0\\to1\\)"
+              "explain": "Change the limits.",
+              "work": "\\(x=0\\Rightarrow t=0,\\quad x=\\dfrac{\\pi}{2}\\Rightarrow t=\\tan\\dfrac{\\pi}{4}=1\\)"
             },
             {
-              "explain": "Divide dx by the simplified denominator.",
-              "work": "\\(\\dfrac{2\\,dt}{1+t^{2}}\\times\\dfrac{1+t^{2}}{2}\\)"
+              "explain": "Substitute into the integral.",
+              "work": "\\(\\int_0^1\\dfrac{1+t^2}{2}\\times\\dfrac{2}{1+t^2}\\,dt\\)"
             },
             {
-              "explain": "This reduces to the simple integral.",
-              "work": "\\(\\int_{0}^{1}dt\\)"
+              "explain": "The factors cancel.",
+              "work": "\\(\\int_0^1dt\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -3179,28 +3179,24 @@
               "hint": "Expand both compound angles.",
               "steps": [
                 {
-                  "explain": "Expand the first sine using compound formula.",
-                  "work": "\\((\\sin a\\cos nt+\\cos a\\sin nt)\\sin b\\)"
+                  "explain": "Expand the first term with \\(\\sin(A+B)\\).",
+                  "work": "\\(\\sin(a+nt)\\sin b=(\\sin a\\cos nt+\\cos a\\sin nt)\\sin b\\)"
                 },
                 {
-                  "explain": "Expand the second sine using compound formula.",
-                  "work": "\\(\\sin a(\\sin b\\cos nt-\\cos b\\sin nt)\\)"
+                  "explain": "Expand the second with \\(\\sin(A-B)\\).",
+                  "work": "\\(\\sin a\\sin(b-nt)=\\sin a(\\sin b\\cos nt-\\cos b\\sin nt)\\)"
                 },
                 {
-                  "explain": "Subtract the second expansion from the first.",
-                  "work": "\\(\\sin nt(\\cos a\\sin b+\\sin a\\cos b)\\)"
+                  "explain": "Subtract; the \\(\\sin a\\sin b\\cos nt\\) terms cancel.",
+                  "work": "\\(f(t)=\\cos a\\sin b\\sin nt+\\sin a\\cos b\\sin nt\\)"
                 },
                 {
-                  "explain": "The cosine nt terms cancel each other.",
-                  "work": "\\(\\sin a\\sin b\\cos nt-\\sin a\\sin b\\cos nt\\)"
+                  "explain": "Take out \\(\\sin nt\\).",
+                  "work": "\\(f(t)=\\sin nt(\\sin a\\cos b+\\cos a\\sin b)\\)"
                 },
                 {
-                  "explain": "Recognise the bracket as a compound sine.",
-                  "work": "\\(\\sin(a+b)\\sin nt\\)"
-                },
-                {
-                  "explain": "This proves the identity as required.",
-                  "work": "\\(\\blacksquare\\)"
+                  "explain": "The bracket is \\(\\sin(a+b)\\).",
+                  "work": "\\(f(t)=\\sin(a+b)\\sin nt\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -3229,24 +3225,28 @@
               "hint": "Cross multiply and use part (i).",
               "steps": [
                 {
-                  "explain": "Cross multiply the equation to compare.",
+                  "explain": "Cross-multiply the equation.",
                   "work": "\\(\\sin(a+nt)\\sin b=\\sin a\\sin(b-nt)\\)"
                 },
                 {
-                  "explain": "This means the function f is zero.",
+                  "explain": "Move to one side: this is \\(f(t)=0\\).",
                   "work": "\\(f(t)=0\\)"
                 },
                 {
-                  "explain": "Use the factorised form from part one.",
+                  "explain": "Use part (i).",
                   "work": "\\(\\sin(a+b)\\sin nt=0\\)"
                 },
                 {
-                  "explain": "The first factor is nonzero here.",
+                  "explain": "\\(0<a+b<\\pi\\), so \\(\\sin(a+b)\\ne0\\).",
                   "work": "\\(\\sin nt=0\\)"
                 },
                 {
-                  "explain": "Solve for all possible values of t.",
-                  "work": "\\(t=\\dfrac{k\\pi}{n}\\)"
+                  "explain": "Solve.",
+                  "work": "\\(nt=k\\pi\\ \\Rightarrow\\ t=\\dfrac{k\\pi}{n},\\ k\\in Z\\)"
+                },
+                {
+                  "explain": "Check the denominator: \\(\\sin(b-k\\pi)=\\pm\\sin b\\ne0\\).",
+                  "work": "\\(\\text{valid for every }k\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",

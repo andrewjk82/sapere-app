@@ -9384,24 +9384,24 @@
           "hint": "Substitute for the logarithm.",
           "steps": [
             {
-              "explain": "Let u equal the natural logarithm.",
-              "work": "\\(u=\\ln x\\)"
+              "explain": "The derivative of \\(\\ln x\\) is \\(\\dfrac{1}{x}\\), which appears in the integrand.",
+              "work": "\\(u=\\ln x,\\quad du=\\dfrac{dx}{x}\\)"
             },
             {
-              "explain": "Differentiate to find the differential du.",
-              "work": "\\(du=\\dfrac{dx}{x}\\)"
+              "explain": "Rewrite the integral.",
+              "work": "\\(\\int\\dfrac{1}{\\ln x}\\times\\dfrac{dx}{x}=\\int\\dfrac{du}{u}\\)"
             },
             {
-              "explain": "Rewrite the integral in terms of u.",
-              "work": "\\(\\int\\dfrac{du}{u}\\)"
-            },
-            {
-              "explain": "Integrate to obtain a logarithm form.",
+              "explain": "Integrate.",
               "work": "\\(\\ln|u|+C\\)"
             },
             {
-              "explain": "Return to x to write answer.",
+              "explain": "Replace \\(u\\).",
               "work": "\\(\\ln|\\ln x|+C\\)"
+            },
+            {
+              "explain": "Check by the chain rule.",
+              "work": "\\(\\dfrac{d}{dx}\\ln|\\ln x|=\\dfrac{1}{x\\ln x}\\ \\checkmark\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -9439,24 +9439,24 @@
           "hint": "Express everything with u.",
           "steps": [
             {
-              "explain": "Differentiate the substitution to find du.",
-              "work": "\\(du=\\dfrac{x\\,dx}{\\sqrt{x^{2}-4}}\\)"
+              "explain": "Differentiate \\(u=\\sqrt{x^2-4}\\).",
+              "work": "\\(du=\\dfrac{x\\,dx}{\\sqrt{x^2-4}}\\)"
             },
             {
-              "explain": "Rewrite the integrand using this differential.",
-              "work": "\\(\\dfrac{dx}{x\\sqrt{x^{2}-4}}=\\dfrac{du}{x^{2}}\\)"
+              "explain": "Multiply top and bottom of the integrand by \\(x\\) to use this.",
+              "work": "\\(\\int\\dfrac{x\\,dx}{x^2\\sqrt{x^2-4}}=\\int\\dfrac{du}{x^2}\\)"
             },
             {
-              "explain": "Express x squared in terms of u.",
-              "work": "\\(x^{2}=u^{2}+4\\)"
+              "explain": "Express \\(x^2\\) with \\(u\\).",
+              "work": "\\(u^2=x^2-4\\ \\Rightarrow\\ x^2=u^2+4\\)"
             },
             {
-              "explain": "The integral becomes a standard form.",
-              "work": "\\(\\int\\dfrac{du}{u^{2}+4}\\)"
+              "explain": "The integral becomes standard.",
+              "work": "\\(\\int\\dfrac{du}{u^2+4}=\\dfrac{1}{2}\\tan^{-1}\\dfrac{u}{2}+C\\)"
             },
             {
-              "explain": "Integrate using inverse tangent and return.",
-              "work": "\\(\\dfrac12\\tan^{-1}\\dfrac{\\sqrt{x^{2}-4}}{2}+C\\)"
+              "explain": "Replace \\(u\\).",
+              "work": "\\(\\dfrac{1}{2}\\tan^{-1}\\dfrac{\\sqrt{x^2-4}}{2}+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -15191,23 +15191,23 @@
               "hint": "Substitute special values.",
               "steps": [
                 {
-                  "explain": "Multiply both sides by the denominator.",
-                  "work": "\\(1=ax(x-1)+b(x-1)+cx^{2}\\)"
+                  "explain": "Multiply both sides by \\(x^2(x-1)\\).",
+                  "work": "\\(1=ax(x-1)+b(x-1)+cx^2\\)"
                 },
                 {
-                  "explain": "Substitute x equal zero to find b.",
-                  "work": "\\(1=-b,\\ b=-1\\)"
+                  "explain": "Put \\(x=0\\).",
+                  "work": "\\(1=-b\\ \\Rightarrow\\ b=-1\\)"
                 },
                 {
-                  "explain": "Substitute x equal one to find c.",
+                  "explain": "Put \\(x=1\\).",
                   "work": "\\(1=c\\)"
                 },
                 {
-                  "explain": "Compare the coefficients of x squared.",
-                  "work": "\\(a+c=0,\\ a=-1\\)"
+                  "explain": "Compare the coefficients of \\(x^2\\).",
+                  "work": "\\(a+c=0\\ \\Rightarrow\\ a=-1\\)"
                 },
                 {
-                  "explain": "State the three constants found above.",
+                  "explain": "State the values.",
                   "work": "\\(a=-1,\\ b=-1,\\ c=1\\)"
                 },
                 {
@@ -15246,24 +15246,24 @@
               "hint": "Integrate term by term.",
               "steps": [
                 {
-                  "explain": "Use the partial fractions from part one.",
-                  "work": "\\(\\int\\left(-\\dfrac{1}{x}-\\dfrac1{x^{2}}+\\dfrac{1}{x-1}\\right)dx\\)"
+                  "explain": "Replace the fraction with its partial fractions.",
+                  "work": "\\(\\int\\left(-\\dfrac{1}{x}-\\dfrac{1}{x^2}+\\dfrac{1}{x-1}\\right)dx\\)"
                 },
                 {
-                  "explain": "Integrate each of the three terms.",
-                  "work": "\\(-\\ln|x|+\\dfrac{1}{x}+\\ln|x-1|+C\\)"
+                  "explain": "Integrate the first term.",
+                  "work": "\\(-\\ln|x|\\)"
                 },
                 {
-                  "explain": "Combine the two logarithms into one.",
-                  "work": "\\(\\ln\\left|\\dfrac{x-1}{x}\\right|\\)"
+                  "explain": "The second term is a power: \\(-x^{-2}\\) integrates to \\(x^{-1}\\).",
+                  "work": "\\(\\int-\\dfrac{dx}{x^2}=\\dfrac{1}{x}\\)"
                 },
                 {
-                  "explain": "Write the final simplest form here.",
+                  "explain": "The third term.",
+                  "work": "\\(\\ln|x-1|\\)"
+                },
+                {
+                  "explain": "Combine the logarithms.",
                   "work": "\\(\\ln\\left|\\dfrac{x-1}{x}\\right|+\\dfrac{1}{x}+C\\)"
-                },
-                {
-                  "explain": "Check by differentiating each term again.",
-                  "work": "\\(\\dfrac{1}{x^{2}(x-1)}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -18715,24 +18715,24 @@
           "hint": "Complete the square.",
           "steps": [
             {
-              "explain": "Complete the square in the denominator.",
-              "work": "\\(x^{2}+6x+13=(x+3)^{2}+4\\)"
+              "explain": "Complete the square.",
+              "work": "\\(x^2+6x+13=(x+3)^2+4\\)"
             },
             {
-              "explain": "Let u equal x plus three.",
-              "work": "\\(\\int\\dfrac{du}{u^{2}+2^{2}}\\)"
+              "explain": "Write 4 as a square.",
+              "work": "\\((x+3)^2+2^2\\)"
             },
             {
-              "explain": "Apply the inverse tangent formula here.",
-              "work": "\\(\\dfrac{1}{a}\\tan^{-1}\\dfrac{u}{a}\\)"
+              "explain": "Use \\(\\int\\dfrac{du}{u^2+a^2}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{u}{a}\\).",
+              "work": "\\(u=x+3,\\quad a=2\\)"
             },
             {
-              "explain": "Use a equal to two in formula.",
-              "work": "\\(\\dfrac12\\tan^{-1}\\dfrac{u}{2}\\)"
+              "explain": "Substitute.",
+              "work": "\\(\\dfrac{1}{2}\\tan^{-1}\\dfrac{x+3}{2}+C\\)"
             },
             {
-              "explain": "Return to x and add constant.",
-              "work": "\\(\\dfrac12\\tan^{-1}\\dfrac{x+3}{2}+C\\)"
+              "explain": "Check by differentiating.",
+              "work": "\\(\\dfrac{1}{2}\\times\\dfrac{\\dfrac12}{1+\\dfrac{(x+3)^2}{4}}=\\dfrac{1}{(x+3)^2+4}\\ \\checkmark\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -23417,24 +23417,24 @@
           "hint": "By parts twice.",
           "steps": [
             {
-              "explain": "Integrate by parts with u as square.",
-              "work": "\\(-x^{2}\\cos x+\\int2x\\cos x\\,dx\\)"
+              "explain": "Use parts with \\(u=x^2\\), \\(dv=\\sin x\\,dx\\), so \\(v=-\\cos x\\).",
+              "work": "\\(I=-x^2\\cos x+\\int2x\\cos x\\,dx\\)"
             },
             {
-              "explain": "Integrate the new integral by parts.",
+              "explain": "Use parts again with \\(u=2x\\), \\(dv=\\cos x\\,dx\\).",
               "work": "\\(\\int2x\\cos x\\,dx=2x\\sin x-\\int2\\sin x\\,dx\\)"
             },
             {
-              "explain": "Evaluate the last simple integral here.",
-              "work": "\\(2x\\sin x+2\\cos x\\)"
+              "explain": "Integrate the last part.",
+              "work": "\\(=2x\\sin x+2\\cos x\\)"
             },
             {
-              "explain": "Substitute this back into first line.",
-              "work": "\\(-x^{2}\\cos x+2x\\sin x+2\\cos x\\)"
+              "explain": "Combine.",
+              "work": "\\(I=-x^2\\cos x+2x\\sin x+2\\cos x+C\\)"
             },
             {
-              "explain": "Add the constant of integration.",
-              "work": "\\(-x^{2}\\cos x+2x\\sin x+2\\cos x+C\\)"
+              "explain": "Check by differentiating: the extra terms cancel.",
+              "work": "\\(I'=x^2\\sin x\\ \\checkmark\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -26388,24 +26388,24 @@
           "hint": "Test parity, sign and size.",
           "steps": [
             {
-              "explain": "Check each option by comparing the integrands.",
-              "work": "\\(0\\le x\\le1\\)"
+              "explain": "Test each statement. The first has an odd function over a symmetric interval.",
+              "work": "\\(\\int_{-3}^3x^3e^{-x^2}\\,dx=0\\quad\\text{true}\\)"
             },
             {
-              "explain": "On this interval higher powers are smaller.",
-              "work": "\\(x^{5}\\le x^{4}\\)"
+              "explain": "The second has an even function.",
+              "work": "\\(\\int_{-4}^4=2\\int_0^4\\quad\\text{true}\\)"
             },
             {
-              "explain": "So the larger integral has lower power.",
-              "work": "\\(\\int_{0}^{1}x^{4}dx=\\dfrac15\\)"
+              "explain": "The third: the left side is positive and the right side is zero.",
+              "work": "\\(\\int_0^\\pi\\sin4\\theta\\,d\\theta=0\\quad\\text{true}\\)"
             },
             {
-              "explain": "Compute the other integral for comparison.",
-              "work": "\\(\\int_{0}^{1}x^{5}dx=\\dfrac16\\)"
+              "explain": "The fourth: evaluate both.",
+              "work": "\\(\\int_0^1x^4\\,dx=\\dfrac{1}{5},\\quad\\int_0^1x^5\\,dx=\\dfrac{1}{6}\\)"
             },
             {
-              "explain": "The claim one fifth below sixth is false.",
-              "work": "\\(\\dfrac15<\\dfrac16\\ \\text{false}\\)"
+              "explain": "The claim is \\(\\dfrac{1}{5}<\\dfrac{1}{6}\\), which is false.",
+              "work": "\\(\\text{the false statement}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -26449,24 +26449,24 @@
               "hint": "Reverse the variable.",
               "steps": [
                 {
-                  "explain": "Make the substitution u equals a minus x.",
-                  "work": "\\(u=a-x,\\ du=-dx\\)"
+                  "explain": "Let \\(u=a-x\\) in the right side.",
+                  "work": "\\(x=a-u,\\quad dx=-du\\)"
                 },
                 {
-                  "explain": "Change limits to match the variable.",
-                  "work": "\\(x:0\\to a,\\ u:a\\to0\\)"
+                  "explain": "Change the limits.",
+                  "work": "\\(x=0\\Rightarrow u=a,\\quad x=a\\Rightarrow u=0\\)"
                 },
                 {
-                  "explain": "Rewrite the integral in terms of u.",
-                  "work": "\\(\\int_{a}^{0}f(a-u)(-du)\\)"
+                  "explain": "Substitute.",
+                  "work": "\\(\\int_0^af(a-x)\\,dx=\\int_a^0f(u)(-du)\\)"
                 },
                 {
-                  "explain": "Swap limits to remove the minus sign.",
-                  "work": "\\(\\int_{0}^{a}f(a-u)du\\)"
+                  "explain": "The minus sign reverses the limits.",
+                  "work": "\\(=\\int_0^af(u)\\,du\\)"
                 },
                 {
-                  "explain": "Rename the variable to finish proof.",
-                  "work": "\\(\\int_{0}^{a}f(a-x)dx\\quad\\blacksquare\\)"
+                  "explain": "The variable name does not affect a definite integral.",
+                  "work": "\\(\\int_0^af(x)\\,dx=\\int_0^af(a-x)\\,dx\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -26495,24 +26495,24 @@
               "hint": "Add the two forms.",
               "steps": [
                 {
-                  "explain": "Call the integral I and use part one.",
-                  "work": "\\(I=\\int_{0}^{a}f(a-x)dx\\)"
+                  "explain": "Let \\(I=\\int_0^af(x)\\,dx\\). By part (i) it also equals the integral of \\(f(a-x)\\).",
+                  "work": "\\(I=\\int_0^af(a-x)\\,dx\\)"
                 },
                 {
-                  "explain": "Add this to the original integral.",
-                  "work": "\\(2I=\\int_{0}^{a}\\left(f(x)+f(a-x)\\right)dx\\)"
+                  "explain": "Add the two forms.",
+                  "work": "\\(2I=\\int_0^a\\left[f(x)+f(a-x)\\right]dx\\)"
                 },
                 {
-                  "explain": "Use the given property of the function.",
-                  "work": "\\(2I=\\int_{0}^{a}f(a)dx\\)"
+                  "explain": "Use the given property.",
+                  "work": "\\(2I=\\int_0^af(a)\\,dx\\)"
                 },
                 {
-                  "explain": "The integrand is now a constant.",
+                  "explain": "\\(f(a)\\) is a constant.",
                   "work": "\\(2I=a\\,f(a)\\)"
                 },
                 {
-                  "explain": "Divide both sides by two here.",
-                  "work": "\\(I=\\dfrac a2f(a)\\quad\\blacksquare\\)"
+                  "explain": "Halve.",
+                  "work": "\\(I=\\dfrac{a}{2}f(a)\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -35693,24 +35693,32 @@
               "hint": "Split off sec squared.",
               "steps": [
                 {
-                  "explain": "Integrate by parts with these choices.",
-                  "work": "\\(u=\\sec^{n-2}\\theta,\\ dv=\\sec^{2}\\theta\\,d\\theta\\)"
+                  "explain": "Split \\(\\sec^n\\theta=\\sec^{n-2}\\theta\\sec^2\\theta\\) and use parts.",
+                  "work": "\\(u=\\sec^{n-2}\\theta,\\quad dv=\\sec^2\\theta\\,d\\theta,\\quad v=\\tan\\theta\\)"
                 },
                 {
-                  "explain": "Apply the integration by parts formula.",
-                  "work": "\\(\\left[\\sec^{n-2}\\theta\\tan\\theta\\right]_{0}^{\\dfrac{\\pi}{4}}-(n-2)\\int\\sec^{n-2}\\theta\\tan^{2}\\theta\\,d\\theta\\)"
+                  "explain": "Differentiate \\(u\\) with the chain rule.",
+                  "work": "\\(du=(n-2)\\sec^{n-2}\\theta\\tan\\theta\\,d\\theta\\)"
                 },
                 {
-                  "explain": "Replace tangent squared using the identity.",
-                  "work": "\\((\\sqrt2)^{n-2}-(n-2)(I_{n}-I_{n-2})\\)"
+                  "explain": "Apply the formula.",
+                  "work": "\\(I_n=\\left[\\sec^{n-2}\\theta\\tan\\theta\\right]_0^{\\frac{\\pi}{4}}-(n-2)\\int_0^{\\frac{\\pi}{4}}\\sec^{n-2}\\theta\\tan^2\\theta\\,d\\theta\\)"
                 },
                 {
-                  "explain": "Collect the terms involving I n.",
-                  "work": "\\((n-1)I_{n}=(n-2)I_{n-2}+(\\sqrt2)^{n-2}\\)"
+                  "explain": "At the limits, \\(\\sec\\dfrac{\\pi}{4}=\\sqrt2\\) and \\(\\tan\\dfrac{\\pi}{4}=1\\).",
+                  "work": "\\(\\left[\\ \\right]=(\\sqrt2)^{n-2}\\)"
                 },
                 {
-                  "explain": "Divide to make I n subject.",
-                  "work": "\\(\\blacksquare\\)"
+                  "explain": "Use \\(\\tan^2\\theta=\\sec^2\\theta-1\\).",
+                  "work": "\\(I_n=(\\sqrt2)^{n-2}-(n-2)(I_n-I_{n-2})\\)"
+                },
+                {
+                  "explain": "Collect the \\(I_n\\) terms.",
+                  "work": "\\((n-1)I_n=(n-2)I_{n-2}+(\\sqrt2)^{n-2}\\)"
+                },
+                {
+                  "explain": "Divide by \\(n-1\\).",
+                  "work": "\\(I_n=\\dfrac{1}{n-1}\\left[(n-2)I_{n-2}+(\\sqrt2)^{n-2}\\right]\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -35739,24 +35747,24 @@
               "hint": "Use the formula with n equal to four.",
               "steps": [
                 {
-                  "explain": "Find I two as the starting value.",
-                  "work": "\\(I_{2}=\\left[\\tan\\theta\\right]_{0}^{\\dfrac{\\pi}{4}}=1\\)"
+                  "explain": "We need \\(I_4\\), which the formula links to \\(I_2\\).",
+                  "work": "\\(I_2=\\int_0^{\\frac{\\pi}{4}}\\sec^2\\theta\\,d\\theta=\\left[\\tan\\theta\\right]_0^{\\frac{\\pi}{4}}=1\\)"
                 },
                 {
-                  "explain": "Apply the formula with n equal four.",
-                  "work": "\\(I_{4}=\\dfrac13\\left(2I_{2}+(\\sqrt2)^{2}\\right)\\)"
+                  "explain": "Put \\(n=4\\) in the reduction formula.",
+                  "work": "\\(I_4=\\dfrac{1}{3}\\left[2I_2+(\\sqrt2)^2\\right]\\)"
                 },
                 {
-                  "explain": "Substitute the value of I two.",
-                  "work": "\\(\\dfrac13(2\\times1+2)\\)"
+                  "explain": "Substitute.",
+                  "work": "\\(I_4=\\dfrac{1}{3}(2+2)\\)"
                 },
                 {
-                  "explain": "Simplify the expression inside bracket.",
-                  "work": "\\(\\dfrac13\\times4\\)"
+                  "explain": "Simplify.",
+                  "work": "\\(I_4=\\dfrac{4}{3}\\)"
                 },
                 {
-                  "explain": "State the value of the integral.",
-                  "work": "\\(\\dfrac43\\)"
+                  "explain": "State the value.",
+                  "work": "\\(\\int_0^{\\frac{\\pi}{4}}\\sec^4\\theta\\,d\\theta=\\dfrac{4}{3}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",

@@ -6108,24 +6108,28 @@
           "hint": "Conjugates are zeros too. Use the sum.",
           "steps": [
             {
-              "explain": "Real coefficients mean conjugates are also zeros.",
-              "work": "\\(a\\pm bi,\\ a\\pm2bi\\)"
+              "explain": "The coefficients are real, so the non-real zeros come in conjugate pairs.",
+              "work": "\\(a\\pm bi,\\quad a\\pm2bi\\)"
             },
             {
-              "explain": "The sum of all zeros equals four.",
-              "work": "\\(4a=4,\\ a=1\\)"
+              "explain": "The sum of the zeros is \\(-\\dfrac{-4}{1}=4\\).",
+              "work": "\\(2a+2a=4\\ \\Rightarrow\\ a=1\\)"
             },
             {
-              "explain": "The product of all zeros equals ten.",
-              "work": "\\((1+b^{2})(1+4b^{2})=10\\)"
+              "explain": "The product of the zeros is the constant term, 10.",
+              "work": "\\((a^2+b^2)(a^2+4b^2)=10\\)"
             },
             {
-              "explain": "Expand and solve for b squared here.",
-              "work": "\\(4b^{4}+5b^{2}-9=0,\\ b^{2}=1\\)"
+              "explain": "Substitute \\(a=1\\) and expand.",
+              "work": "\\((1+b^2)(1+4b^2)=10\\ \\Rightarrow\\ 4b^4+5b^2-9=0\\)"
             },
             {
-              "explain": "Substitute b to list all four zeros.",
-              "work": "\\(1\\pm i,\\ 1\\pm2i\\)"
+              "explain": "Factorise; \\(b^2\\) is positive.",
+              "work": "\\((b^2-1)(4b^2+9)=0\\ \\Rightarrow\\ b^2=1\\)"
+            },
+            {
+              "explain": "List the zeros.",
+              "work": "\\(1\\pm i,\\quad1\\pm2i\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -15278,23 +15282,23 @@
           "hint": "The first seven terms form a geometric series.",
           "steps": [
             {
-              "explain": "Seventh roots of unity satisfy this factorisation.",
-              "work": "\\((w-1)(1+w+\\cdots+w^{6})=0\\)"
+              "explain": "Factorise \\(w^7-1\\).",
+              "work": "\\(w^7-1=(w-1)(1+w+w^2+\\dots+w^6)=0\\)"
             },
             {
-              "explain": "Since w is complex, it is not one.",
-              "work": "\\(1+w+\\cdots+w^{6}=0\\)"
+              "explain": "Take \\(w\\) to be a non-real root (the intended case), so \\(w-1\\ne0\\).",
+              "work": "\\(1+w+w^2+\\dots+w^6=0\\)"
             },
             {
-              "explain": "The last term equals one by definition.",
-              "work": "\\(w^{7}=1\\)"
+              "explain": "The expression has one more term, \\(w^7\\).",
+              "work": "\\(w^7=1\\)"
             },
             {
-              "explain": "Add the last term to the sum.",
-              "work": "\\(0+1\\)"
+              "explain": "Add.",
+              "work": "\\(1+w+\\dots+w^7=0+1\\)"
             },
             {
-              "explain": "So the whole expression equals one.",
+              "explain": "State the value.",
               "work": "\\(1\\)"
             },
             {
