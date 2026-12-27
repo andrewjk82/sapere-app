@@ -10083,24 +10083,24 @@
           "hint": "Differentiate \\(x=2\\sin nt\\).",
           "steps": [
             {
-              "explain": "The angular frequency uses the period.",
-              "work": "\\(n=\\dfrac{2\\pi}{3}\\)"
+              "explain": "The period gives the value of the constant \\(n\\).",
+              "work": "\\(T=\\dfrac{2\\pi}{n}=3\\ \\Rightarrow\\ n=\\dfrac{2\\pi}{3}\\)"
             },
             {
-              "explain": "Write the displacement with amplitude two.",
+              "explain": "Choose a sine form that starts at the centre.",
               "work": "\\(x=2\\sin\\dfrac{2\\pi t}{3}\\)"
             },
             {
-              "explain": "Differentiate to get velocity.",
+              "explain": "The amplitude appears as the number in front.",
+              "work": "\\(a=2\\)"
+            },
+            {
+              "explain": "Differentiate the displacement to obtain the velocity.",
               "work": "\\(v=2\\times\\dfrac{2\\pi}{3}\\cos\\dfrac{2\\pi t}{3}\\)"
             },
             {
-              "explain": "Multiply the constants together.",
+              "explain": "Simplify the constant to match the given option.",
               "work": "\\(v=\\dfrac{4\\pi}{3}\\cos\\dfrac{2\\pi t}{3}\\)"
-            },
-            {
-              "explain": "This matches one option.",
-              "work": "\\(\\dfrac{4\\pi}{3}\\cos\\dfrac{2\\pi}{3}t\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -17640,24 +17640,24 @@
               "hint": "Differentiate twice.",
               "steps": [
                 {
-                  "explain": "Differentiate the displacement once.",
+                  "explain": "Differentiate the displacement once to get velocity.",
                   "work": "\\(\\dot x=3\\sqrt2\\cos\\left(3t-\\dfrac{\\pi}{4}\\right)+9\\cos3t\\)"
                 },
                 {
-                  "explain": "Differentiate again for acceleration.",
+                  "explain": "Differentiate again to get the acceleration.",
                   "work": "\\(\\ddot x=-9\\sqrt2\\sin\\left(3t-\\dfrac{\\pi}{4}\\right)-27\\sin3t\\)"
                 },
                 {
-                  "explain": "Take out a factor of negative nine.",
+                  "explain": "Take out a common factor of negative nine.",
                   "work": "\\(\\ddot x=-9\\left[\\sqrt2\\sin\\left(3t-\\dfrac{\\pi}{4}\\right)+3\\sin3t\\right]\\)"
                 },
                 {
-                  "explain": "The bracket is the displacement.",
+                  "explain": "The bracket is exactly the original displacement.",
                   "work": "\\(\\ddot x=-9x\\)"
                 },
                 {
-                  "explain": "This is the form for simple harmonic motion.",
-                  "work": "\\(\\text{proved}\\quad\\blacksquare\\)"
+                  "explain": "This has the form for simple harmonic motion.",
+                  "work": "\\(\\ddot x=-n^2x,\\quad n=3\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -17686,23 +17686,23 @@
               "hint": "Combine into \\(a\\sin3t-b\\cos3t\\).",
               "steps": [
                 {
-                  "explain": "Expand the first term with the difference formula.",
+                  "explain": "Expand the first term using a compound angle.",
                   "work": "\\(\\sqrt2\\sin\\left(3t-\\dfrac{\\pi}{4}\\right)=\\sin3t-\\cos3t\\)"
                 },
                 {
-                  "explain": "Add the second sine term.",
+                  "explain": "Add the second sine term to this expression.",
                   "work": "\\(x=4\\sin3t-\\cos3t\\)"
                 },
                 {
-                  "explain": "Combine into a single wave amplitude.",
-                  "work": "\\(\\sqrt{16+1}=\\sqrt{17}\\)"
+                  "explain": "The amplitude comes from both of the coefficients.",
+                  "work": "\\(R=\\sqrt{4^2+(-1)^2}=\\sqrt{17}\\)"
                 },
                 {
-                  "explain": "The frequency is three.",
+                  "explain": "The coefficient of \\(t\\) gives the value \\(n\\).",
                   "work": "\\(n=3\\)"
                 },
                 {
-                  "explain": "Find the period from this.",
+                  "explain": "Use the period formula to finish the question.",
                   "work": "\\(T=\\dfrac{2\\pi}{3}\\)"
                 },
                 {
@@ -17741,24 +17741,24 @@
               "hint": "Set \\(x=0\\).",
               "steps": [
                 {
-                  "explain": "The particle is at the origin when x is zero.",
+                  "explain": "At the origin the displacement equals zero.",
+                  "work": "\\(4\\sin3t-\\cos3t=0\\)"
+                },
+                {
+                  "explain": "Rearrange so the two functions are separated.",
                   "work": "\\(4\\sin3t=\\cos3t\\)"
                 },
                 {
-                  "explain": "Divide both sides by cosine.",
-                  "work": "\\(\\tan3t=\\dfrac14\\)"
+                  "explain": "Divide by cosine to obtain a tangent equation.",
+                  "work": "\\(\\tan3t=\\dfrac{1}{4}\\)"
                 },
                 {
-                  "explain": "Take the inverse tangent.",
-                  "work": "\\(3t=\\tan^{-1}\\dfrac14\\)"
+                  "explain": "Take the first positive angle that satisfies this.",
+                  "work": "\\(3t=\\tan^{-1}\\dfrac{1}{4}\\)"
                 },
                 {
-                  "explain": "Divide by three for the first time.",
-                  "work": "\\(t=\\dfrac13\\tan^{-1}\\dfrac14\\)"
-                },
-                {
-                  "explain": "Evaluate the value.",
-                  "work": "\\(t\\approx0.082\\ \\text{s}\\)"
+                  "explain": "Divide by three and evaluate the time.",
+                  "work": "\\(t=\\dfrac{1}{3}\\tan^{-1}\\dfrac{1}{4}\\approx0.082\\ \\text{s}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -27130,24 +27130,28 @@
               "hint": "Use \\(v\\dfrac{dv}{dy}\\).",
               "steps": [
                 {
-                  "explain": "Write acceleration in terms of height.",
-                  "work": "\\(v\\dfrac{dv}{dy}=-\\dfrac{100+v^{2}}{10}\\)"
+                  "explain": "Upwards, both gravity and resistance act downwards.",
+                  "work": "\\(v\\dfrac{dv}{dy}=-\\dfrac{100+v^2}{10}\\)"
                 },
                 {
-                  "explain": "Separate the variables.",
-                  "work": "\\(\\dfrac{v\\,dv}{100+v^{2}}=-\\dfrac{dy}{10}\\)"
+                  "explain": "Separate the variables, putting velocity on one side.",
+                  "work": "\\(\\dfrac{v\\,dv}{100+v^2}=-\\dfrac{dy}{10}\\)"
                 },
                 {
-                  "explain": "Integrate both sides.",
-                  "work": "\\(\\dfrac12\\ln(100+v^{2})=-\\dfrac y{10}+C\\)"
+                  "explain": "Integrate both sides, noting the logarithm pattern.",
+                  "work": "\\(\\dfrac{1}{2}\\ln(100+v^2)=-\\dfrac{y}{10}+C\\)"
                 },
                 {
-                  "explain": "Use speed eight at height zero.",
-                  "work": "\\(\\ln\\dfrac{100+v^{2}}{164}=-\\dfrac y5\\)"
+                  "explain": "Use the initial speed of 8 at the origin.",
+                  "work": "\\(C=\\dfrac{1}{2}\\ln164\\)"
                 },
                 {
-                  "explain": "Make v squared the subject.",
-                  "work": "\\(v^{2}=164e^{-\\dfrac y5}-100\\quad\\blacksquare\\)"
+                  "explain": "Combine the logarithms and double the equation.",
+                  "work": "\\(\\ln\\dfrac{100+v^2}{164}=-\\dfrac{y}{5}\\)"
+                },
+                {
+                  "explain": "Exponentiate and make \\(v^2\\) the subject.",
+                  "work": "\\(v^2=164e^{-\\frac y5}-100\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -27176,24 +27180,24 @@
               "hint": "\\(v=0\\) at the top.",
               "steps": [
                 {
-                  "explain": "The highest point has zero velocity.",
+                  "explain": "At the greatest height the velocity is zero.",
                   "work": "\\(v=0\\)"
                 },
                 {
-                  "explain": "Substitute into the result.",
-                  "work": "\\(0=164e^{-\\dfrac y5}-100\\)"
+                  "explain": "Substitute into the result from part (i).",
+                  "work": "\\(0=164e^{-\\frac y5}-100\\)"
                 },
                 {
-                  "explain": "Solve for the exponential.",
-                  "work": "\\(e^{-\\dfrac y5}=\\dfrac{100}{164}\\)"
+                  "explain": "Make the exponential the subject of the equation.",
+                  "work": "\\(e^{-\\frac y5}=\\dfrac{100}{164}\\)"
                 },
                 {
-                  "explain": "Take logarithms of both sides.",
-                  "work": "\\(y=5\\ln1.64\\)"
+                  "explain": "Take logarithms of both sides of this.",
+                  "work": "\\(-\\dfrac{y}{5}=\\ln\\dfrac{100}{164}\\)"
                 },
                 {
-                  "explain": "Evaluate to two decimals.",
-                  "work": "\\(y\\approx2.47\\ \\text{m}\\)"
+                  "explain": "Solve for the height and evaluate it.",
+                  "work": "\\(y=5\\ln1.64\\approx2.47\\ \\text{m}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -27231,24 +27235,24 @@
               "hint": "Use \\(\\dfrac{dv}{dt}\\).",
               "steps": [
                 {
-                  "explain": "Write acceleration in terms of time.",
-                  "work": "\\(\\dfrac{dv}{dt}=-\\dfrac{100+v^{2}}{10}\\)"
+                  "explain": "Time is needed, so write acceleration with time.",
+                  "work": "\\(\\dfrac{dv}{dt}=-\\dfrac{100+v^2}{10}\\)"
                 },
                 {
-                  "explain": "Separate the variables.",
-                  "work": "\\(dt=-\\dfrac{10\\,dv}{100+v^{2}}\\)"
+                  "explain": "Separate the variables so velocity is alone.",
+                  "work": "\\(dt=-\\dfrac{10\\,dv}{100+v^2}\\)"
                 },
                 {
-                  "explain": "Integrate from eight to zero.",
+                  "explain": "Integrate from the launch to the highest point.",
+                  "work": "\\(t=10\\int_0^8\\dfrac{dv}{100+v^2}\\)"
+                },
+                {
+                  "explain": "Use the inverse tangent form with constant ten.",
                   "work": "\\(t=10\\times\\dfrac{1}{10}\\tan^{-1}\\dfrac{8}{10}\\)"
                 },
                 {
-                  "explain": "Simplify the constant factor.",
-                  "work": "\\(t=\\tan^{-1}\\dfrac45\\)"
-                },
-                {
-                  "explain": "Evaluate in radians.",
-                  "work": "\\(t\\approx0.675\\ \\text{s}\\)"
+                  "explain": "Simplify to give the time taken to rise.",
+                  "work": "\\(t=\\tan^{-1}\\dfrac{4}{5}\\approx0.675\\ \\text{s}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -27286,24 +27290,24 @@
               "hint": "Resistance now acts upwards.",
               "steps": [
                 {
-                  "explain": "Going down, gravity acts in the motion direction.",
-                  "work": "\\(\\text{down positive}\\)"
+                  "explain": "Take downwards as positive for the falling ball.",
+                  "work": "\\(\\text{down is positive}\\)"
                 },
                 {
-                  "explain": "Resistance opposes the velocity, so it acts upward.",
-                  "work": "\\(-\\dfrac{v^{2}}{5}\\)"
+                  "explain": "Gravity now acts in the direction of motion.",
+                  "work": "\\(+20\\)"
                 },
                 {
-                  "explain": "Newton's law for two kilograms.",
-                  "work": "\\(2\\ddot y=20-\\dfrac{v^{2}}{5}\\)"
+                  "explain": "Resistance opposes the motion, so it points upwards.",
+                  "work": "\\(-\\dfrac{v^2}{5}\\)"
                 },
                 {
-                  "explain": "Divide by the mass.",
-                  "work": "\\(\\ddot y=10-\\dfrac{v^{2}}{10}\\)"
+                  "explain": "Apply Newton's second law with a mass of two.",
+                  "work": "\\(2\\ddot y=20-\\dfrac{v^2}{5}\\)"
                 },
                 {
-                  "explain": "State the equation of motion.",
-                  "work": "\\(\\ddot y=10-\\dfrac{v^{2}}{10}\\)"
+                  "explain": "Divide every term of the equation by two.",
+                  "work": "\\(\\ddot y=10-\\dfrac{v^2}{10}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -27341,28 +27345,28 @@
               "hint": "Fall the maximum height from rest.",
               "steps": [
                 {
-                  "explain": "Write acceleration with respect to height fallen.",
-                  "work": "\\(v\\dfrac{dv}{dy}=\\dfrac{100-v^{2}}{10}\\)"
+                  "explain": "Use the displacement form of the acceleration here.",
+                  "work": "\\(v\\dfrac{dv}{dy}=\\dfrac{100-v^2}{10}\\)"
                 },
                 {
-                  "explain": "Integrate from rest at the top.",
-                  "work": "\\(y=5\\ln\\dfrac{100}{100-v^{2}}\\)"
+                  "explain": "Separate and integrate from rest at the top.",
+                  "work": "\\(y=5\\ln\\dfrac{100}{100-v^2}\\)"
                 },
                 {
-                  "explain": "The ball falls the same height it rose.",
-                  "work": "\\(5\\ln\\dfrac{100}{100-v^{2}}=5\\ln1.64\\)"
+                  "explain": "The fall distance equals the maximum height found.",
+                  "work": "\\(5\\ln1.64=5\\ln\\dfrac{100}{100-v^2}\\)"
                 },
                 {
-                  "explain": "Equate the arguments.",
-                  "work": "\\(\\dfrac{100}{100-v^{2}}=1.64\\)"
+                  "explain": "Equate what is inside the two logarithms.",
+                  "work": "\\(\\dfrac{100}{100-v^2}=1.64\\)"
                 },
                 {
-                  "explain": "Solve for the square of speed.",
-                  "work": "\\(v^{2}=\\dfrac{1600}{41}\\)"
+                  "explain": "Solve this equation for the square of speed.",
+                  "work": "\\(v^2=\\dfrac{1600}{41}\\)"
                 },
                 {
-                  "explain": "Take the square root.",
-                  "work": "\\(v=\\dfrac{40}{\\sqrt{41}}\\approx6.25\\)"
+                  "explain": "Take the positive square root for the speed.",
+                  "work": "\\(v=\\dfrac{40}{\\sqrt{41}}\\approx6.25\\ \\text{ms}^{-1}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -30828,24 +30832,28 @@
               "hint": "Make \\(t\\) the subject of the \\(x\\) equation.",
               "steps": [
                 {
-                  "explain": "Make the exponential term the subject from x.",
+                  "explain": "Make the exponential term the subject of \\(x\\).",
                   "work": "\\(1-e^{-kt}=\\dfrac{kx}{6\\sqrt3}\\)"
                 },
                 {
-                  "explain": "Solve this for the time.",
+                  "explain": "Solve this equation to express the time.",
                   "work": "\\(t=-\\dfrac{1}{k}\\ln\\left(1-\\dfrac{kx}{6\\sqrt3}\\right)\\)"
                 },
                 {
-                  "explain": "Substitute both into the equation for y.",
-                  "work": "\\(y=\\dfrac{10+6k}{k^{2}}\\times\\dfrac{kx}{6\\sqrt3}+\\dfrac{10}{k^{2}}\\ln\\left(1-\\dfrac{kx}{6\\sqrt3}\\right)\\)"
+                  "explain": "Write down the given expression for the height.",
+                  "work": "\\(y=\\dfrac{10+6k}{k^2}(1-e^{-kt})-\\dfrac{10}{k}t\\)"
                 },
                 {
-                  "explain": "Simplify the first coefficient.",
-                  "work": "\\(\\dfrac{10+6k}{6\\sqrt3k}=\\dfrac{5+3k}{3k\\sqrt3}\\)"
+                  "explain": "Substitute both of the results into this.",
+                  "work": "\\(y=\\dfrac{10+6k}{k^2}\\times\\dfrac{kx}{6\\sqrt3}+\\dfrac{10}{k^2}\\ln\\left(1-\\dfrac{kx}{6\\sqrt3}\\right)\\)"
                 },
                 {
-                  "explain": "State the cartesian equation.",
-                  "work": "\\(y=\\dfrac{5+3k}{3k\\sqrt3}x+\\dfrac{10}{k^{2}}\\ln\\left(1-\\dfrac{kx}{6\\sqrt3}\\right)\\quad\\blacksquare\\)"
+                  "explain": "Cancel the common factors in the first term.",
+                  "work": "\\(\\dfrac{(10+6k)x}{6\\sqrt3\\,k}=\\dfrac{5+3k}{3k\\sqrt3}x\\)"
+                },
+                {
+                  "explain": "Put the two terms together to finish.",
+                  "work": "\\(y=\\dfrac{5+3k}{3k\\sqrt3}x+\\dfrac{10}{k^2}\\ln\\left(1-\\dfrac{kx}{6\\sqrt3}\\right)\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -30874,31 +30882,31 @@
               "hint": "Set \\(\\dot y=0\\).",
               "steps": [
                 {
-                  "explain": "Maximum height is where vertical velocity is zero.",
+                  "explain": "The top of flight has zero vertical velocity.",
                   "work": "\\((10+0.6)e^{-0.1t}=10\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 240\" width=\"100%\" height=\"auto\" style=\"max-width:350px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"20.0\" y1=\"200.0\" x2=\"323.6\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"330.0,200.0 322.0,203.2 322.0,196.8\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"220.0\" x2=\"40.0\" y2=\"21.4\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"40.0,15.0 43.2,23.0 36.8,23.0\" fill=\"#1e293b\"/><polyline points=\"40.0,200.0 45.0,187.9 50.0,176.3 55.0,165.2 60.0,154.6 65.0,144.4 70.0,134.7 75.0,125.4 80.0,116.7 85.0,108.4 90.0,100.6 95.0,93.3 100.0,86.4 105.0,80.0 110.0,74.1 115.0,68.6 120.0,63.7 125.0,59.2 130.0,55.1 135.0,51.6 140.0,48.5 145.0,45.9 150.0,43.8 155.0,42.1 160.0,40.9 165.0,40.2 170.0,40.0 175.0,40.2 180.0,40.9 185.0,42.1 190.0,43.8 195.0,45.9 200.0,48.5 205.0,51.6 210.0,55.1 215.0,59.2 220.0,63.7 225.0,68.6 230.0,74.1 235.0,80.0 240.0,86.4 245.0,93.3 250.0,100.6 255.0,108.4 260.0,116.7 265.0,125.4 270.0,134.7 275.0,144.4 280.0,154.6 285.0,165.2 290.0,176.3 295.0,187.9 300.0,200.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"200.0\" x2=\"66.8\" y2=\"153.5\" stroke=\"#1e293b\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"70.0,148.0 68.8,156.5 63.2,153.3\" fill=\"#1e293b\"/><polyline points=\"62.0,200.0 61.7,196.2 60.7,192.5 59.1,189.0 56.9,185.9 54.1,183.1 51.0,180.9\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"68.0\" y=\"190.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><text x=\"92.0\" y=\"152.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">12m/s</text><text x=\"30.0\" y=\"214.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"326.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"28.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><line x1=\"170.0\" y1=\"200.0\" x2=\"170.0\" y2=\"40.0\" stroke=\"#dc2626\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"170.0\" cy=\"40.0\" r=\"4\" fill=\"#dc2626\"/><text x=\"212.0\" y=\"36.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">max height</text></svg>"
                   }
                 },
                 {
-                  "explain": "Solve for the time.",
+                  "explain": "Solve this equation for the time taken.",
                   "work": "\\(t=10\\ln1.06\\approx0.58269\\)"
                 },
                 {
-                  "explain": "Write y with k equal to 0.1.",
+                  "explain": "Write the height formula with this value of \\(k\\).",
                   "work": "\\(y=1060(1-e^{-0.1t})-100t\\)"
                 },
                 {
-                  "explain": "Find the bracket at this time.",
+                  "explain": "Find the exponential factor at this time exactly.",
                   "work": "\\(1-e^{-0.1t}=\\dfrac{0.6}{10.6}\\)"
                 },
                 {
-                  "explain": "Substitute the values.",
-                  "work": "\\(y=60-58.269\\)"
+                  "explain": "Evaluate the first term of the height.",
+                  "work": "\\(1060\\times\\dfrac{0.6}{10.6}=60\\)"
                 },
                 {
-                  "explain": "State the height.",
-                  "work": "\\(y\\approx1.73\\ \\text{m}\\)"
+                  "explain": "Subtract the second term to obtain the height.",
+                  "work": "\\(y=60-58.269=1.73\\ \\text{m}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",

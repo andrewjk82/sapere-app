@@ -13117,24 +13117,24 @@
               "hint": "Put \\(x=1\\).",
               "steps": [
                 {
-                  "explain": "Multiply both sides by the denominator.",
-                  "work": "\\(5x^{2}-3x+13=a(x^{2}+4)+(bx-1)(x-1)\\)"
+                  "explain": "Multiply both sides by the common denominator.",
+                  "work": "\\(5x^2-3x+13=a(x^2+4)+(bx-1)(x-1)\\)"
                 },
                 {
-                  "explain": "Put x equal to one.",
-                  "work": "\\(15=5a,\\quad a=3\\)"
+                  "explain": "Put \\(x=1\\), which removes the second term.",
+                  "work": "\\(15=5a\\ \\Rightarrow\\ a=3\\)"
                 },
                 {
-                  "explain": "Compare the coefficients of x squared.",
+                  "explain": "Compare the coefficients of \\(x^2\\) on both sides.",
                   "work": "\\(5=a+b\\)"
                 },
                 {
-                  "explain": "Solve for b.",
+                  "explain": "Substitute the value of \\(a\\) to find \\(b\\).",
                   "work": "\\(b=2\\)"
                 },
                 {
-                  "explain": "Check the constant term agrees.",
-                  "work": "\\(4a+1=13\\ \\checkmark\\)"
+                  "explain": "Check the constant terms of the two sides.",
+                  "work": "\\(4a+1=13\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -13172,28 +13172,24 @@
               "hint": "Split the second fraction.",
               "steps": [
                 {
-                  "explain": "Substitute the partial fractions found.",
-                  "work": "\\(\\dfrac{3}{x-1}+\\dfrac{2x-1}{x^{2}+4}\\)"
+                  "explain": "Use part (i) to write the integrand in pieces.",
+                  "work": "\\(\\dfrac{3}{x-1}+\\dfrac{2x-1}{x^2+4}\\)"
                 },
                 {
-                  "explain": "Split the second fraction into two.",
-                  "work": "\\(\\dfrac{2x}{x^{2}+4}-\\dfrac{1}{x^{2}+4}\\)"
+                  "explain": "Split the second fraction into two simpler ones.",
+                  "work": "\\(\\dfrac{3}{x-1}+\\dfrac{2x}{x^2+4}-\\dfrac{1}{x^2+4}\\)"
                 },
                 {
-                  "explain": "Integrate the first term as a logarithm.",
-                  "work": "\\(3\\ln|x-1|\\)"
+                  "explain": "The first two integrals are natural logarithms.",
+                  "work": "\\(3\\ln|x-1|+\\ln(x^2+4)\\)"
                 },
                 {
-                  "explain": "Integrate the second as a logarithm.",
-                  "work": "\\(\\ln(x^{2}+4)\\)"
+                  "explain": "The last one is an inverse tangent form.",
+                  "work": "\\(\\int\\dfrac{dx}{x^2+4}=\\dfrac{1}{2}\\tan^{-1}\\dfrac{x}{2}\\)"
                 },
                 {
-                  "explain": "Integrate the last as inverse tangent.",
-                  "work": "\\(-\\dfrac12\\tan^{-1}\\dfrac x2\\)"
-                },
-                {
-                  "explain": "Add everything with a constant.",
-                  "work": "\\(3\\ln|x-1|+\\ln(x^{2}+4)-\\dfrac12\\tan^{-1}\\dfrac x2+C\\)"
+                  "explain": "Combine all the pieces and add the constant.",
+                  "work": "\\(3\\ln|x-1|+\\ln(x^2+4)-\\dfrac{1}{2}\\tan^{-1}\\dfrac{x}{2}+C\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -17704,24 +17700,24 @@
           "hint": "Complete the square.",
           "steps": [
             {
-              "explain": "Complete the square inside the root.",
-              "work": "\\(-x^{2}+6x-5=4-(x-3)^{2}\\)"
+              "explain": "Factor the negative sign out before completing the square.",
+              "work": "\\(-x^2+6x-5=-(x^2-6x)-5\\)"
             },
             {
-              "explain": "The integrand matches the inverse sine form.",
-              "work": "\\(\\int\\dfrac{dx}{\\sqrt{2^{2}-(x-3)^{2}}}\\)"
+              "explain": "Complete the square inside the bracket carefully.",
+              "work": "\\(-x^2+6x-5=4-(x-3)^2\\)"
             },
             {
-              "explain": "Identify u and a.",
-              "work": "\\(u=x-3,\\quad a=2\\)"
+              "explain": "Match the integral with the inverse sine form.",
+              "work": "\\(\\int\\dfrac{du}{\\sqrt{a^2-u^2}}=\\sin^{-1}\\dfrac{u}{a}\\)"
             },
             {
-              "explain": "Apply the standard integral.",
-              "work": "\\(\\sin^{-1}\\dfrac{x-3}{2}\\)"
+              "explain": "Identify the two parts for this integral.",
+              "work": "\\(a=2,\\qquad u=x-3\\)"
             },
             {
-              "explain": "Add the constant of integration.",
-              "work": "\\(\\sin^{-1}\\dfrac{x-3}{2}+C\\)"
+              "explain": "Substitute these into the standard result.",
+              "work": "\\(\\sin^{-1}\\left(\\dfrac{x-3}{2}\\right)+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -21922,24 +21918,24 @@
           "hint": "Differentiate the logarithm.",
           "steps": [
             {
-              "explain": "Choose the logarithm as u for parts.",
-              "work": "\\(u=\\ln x,\\quad dv=x^{3}dx\\)"
+              "explain": "Use parts, choosing the logarithm to be differentiated.",
+              "work": "\\(u=\\ln x,\\qquad dv=x^3\\,dx\\)"
             },
             {
-              "explain": "Find du and v.",
-              "work": "\\(du=\\dfrac{dx}{x},\\quad v=\\dfrac{x^{4}}{4}\\)"
+              "explain": "Differentiate one part and integrate the other.",
+              "work": "\\(du=\\dfrac{1}{x}\\,dx,\\qquad v=\\dfrac{x^4}{4}\\)"
             },
             {
-              "explain": "Apply the integration by parts formula.",
-              "work": "\\(\\dfrac{x^{4}}{4}\\ln x-\\int\\dfrac{x^{3}}{4}dx\\)"
+              "explain": "Apply the integration by parts formula here.",
+              "work": "\\(\\dfrac{x^4}{4}\\ln x-\\int\\dfrac{x^4}{4}\\times\\dfrac{1}{x}\\,dx\\)"
             },
             {
-              "explain": "Integrate the remaining power.",
-              "work": "\\(\\dfrac{x^{4}}{4}\\ln x-\\dfrac{x^{4}}{16}\\)"
+              "explain": "Simplify the integrand that is still left over.",
+              "work": "\\(\\dfrac{x^4}{4}\\ln x-\\int\\dfrac{x^3}{4}\\,dx\\)"
             },
             {
-              "explain": "Add the constant.",
-              "work": "\\(\\dfrac{x^{4}}{4}\\ln x-\\dfrac{x^{4}}{16}+C\\)"
+              "explain": "Integrate this power and include the constant.",
+              "work": "\\(\\dfrac{x^4}{4}\\ln x-\\dfrac{x^4}{16}+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -25020,28 +25016,28 @@
           "hint": "Let \\(x=\\dfrac25\\sec\\theta\\).",
           "steps": [
             {
-              "explain": "Substitute with secant to clear the root.",
-              "work": "\\(x=\\dfrac25\\sec\\theta,\\quad\\dfrac{dx}{x}=\\tan\\theta\\,d\\theta\\)"
+              "explain": "Choose a secant substitution to remove the root.",
+              "work": "\\(x=\\dfrac{2}{5}\\sec\\theta\\)"
             },
             {
-              "explain": "Simplify the square root.",
-              "work": "\\(\\sqrt{25x^{2}-4}=2\\tan\\theta\\)"
+              "explain": "Differentiate and divide by \\(x\\) to simplify.",
+              "work": "\\(\\dfrac{dx}{x}=\\tan\\theta\\,d\\theta\\)"
             },
             {
-              "explain": "Substitute into the integral.",
-              "work": "\\(\\int2\\tan^{2}\\theta\\,d\\theta\\)"
+              "explain": "Use the identity to simplify the square root.",
+              "work": "\\(\\sqrt{25x^2-4}=\\sqrt{4\\sec^2\\theta-4}=2\\tan\\theta\\)"
             },
             {
-              "explain": "Use the identity for tangent squared.",
-              "work": "\\(2\\int(\\sec^{2}\\theta-1)d\\theta\\)"
+              "explain": "Rewrite the whole integral in terms of \\(\\theta\\).",
+              "work": "\\(\\int2\\tan^2\\theta\\,d\\theta\\)"
             },
             {
-              "explain": "Integrate both terms.",
-              "work": "\\(2\\tan\\theta-2\\theta+C\\)"
+              "explain": "Use the identity for tangent squared here.",
+              "work": "\\(\\int2(\\sec^2\\theta-1)\\,d\\theta=2\\tan\\theta-2\\theta+C\\)"
             },
             {
-              "explain": "Return to the variable x.",
-              "work": "\\(\\sqrt{25x^{2}-4}-2\\sec^{-1}\\dfrac{5x}{2}+C\\)"
+              "explain": "Convert both of the terms back into \\(x\\).",
+              "work": "\\(\\sqrt{25x^2-4}-2\\sec^{-1}\\dfrac{5x}{2}+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -32630,24 +32626,28 @@
               "hint": "Write \\(\\tan\\theta\\) as a fraction.",
               "steps": [
                 {
-                  "explain": "Write tangent as sine over cosine.",
-                  "work": "\\(I_{1}=\\int_{0}^{\\dfrac{\\pi}{4}}\\dfrac{\\sin\\theta}{\\cos\\theta}d\\theta\\)"
+                  "explain": "Set up the integral with the power equal to one.",
+                  "work": "\\(I_1=\\int_0^{\\frac{\\pi}{4}}\\tan\\theta\\,d\\theta\\)"
                 },
                 {
-                  "explain": "The numerator is the negative derivative below.",
-                  "work": "\\(\\left[-\\ln\\cos\\theta\\right]_{0}^{\\dfrac{\\pi}{4}}\\)"
+                  "explain": "Write tangent as sine over cosine to integrate.",
+                  "work": "\\(\\int\\dfrac{\\sin\\theta}{\\cos\\theta}\\,d\\theta=-\\ln\\cos\\theta+c\\)"
                 },
                 {
-                  "explain": "Substitute the upper limit.",
+                  "explain": "Apply the limits to this antiderivative.",
+                  "work": "\\(I_1=\\left[-\\ln\\cos\\theta\\right]_0^{\\frac{\\pi}{4}}\\)"
+                },
+                {
+                  "explain": "The lower limit contributes nothing at all here.",
+                  "work": "\\(\\ln\\cos0=\\ln1=0\\)"
+                },
+                {
+                  "explain": "Evaluate at the upper limit with exact value.",
                   "work": "\\(-\\ln\\dfrac{1}{\\sqrt2}\\)"
                 },
                 {
-                  "explain": "The lower limit gives zero.",
-                  "work": "\\(-\\ln\\cos0=0\\)"
-                },
-                {
-                  "explain": "Simplify the logarithm.",
-                  "work": "\\(I_{1}=\\dfrac12\\ln2\\quad\\blacksquare\\)"
+                  "explain": "Use the logarithm laws to reach the result.",
+                  "work": "\\(I_1=\\dfrac{1}{2}\\ln2\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -32676,24 +32676,24 @@
               "hint": "Factor out \\(\\tan^{n-2}\\theta\\).",
               "steps": [
                 {
-                  "explain": "Add the two integrals together.",
-                  "work": "\\(I_{n}+I_{n-2}=\\int_{0}^{\\dfrac{\\pi}{4}}\\tan^{n-2}\\theta(\\tan^{2}\\theta+1)d\\theta\\)"
+                  "explain": "Add the two integrals under one integral sign.",
+                  "work": "\\(I_n+I_{n-2}=\\int_0^{\\frac{\\pi}{4}}(\\tan^n\\theta+\\tan^{n-2}\\theta)\\,d\\theta\\)"
                 },
                 {
-                  "explain": "Use the identity for secant squared.",
-                  "work": "\\(=\\int_{0}^{\\dfrac{\\pi}{4}}\\tan^{n-2}\\theta\\sec^{2}\\theta\\,d\\theta\\)"
+                  "explain": "Take out the lower power as a common factor.",
+                  "work": "\\(=\\int_0^{\\frac{\\pi}{4}}\\tan^{n-2}\\theta(\\tan^2\\theta+1)\\,d\\theta\\)"
                 },
                 {
-                  "explain": "Substitute u equals tangent.",
-                  "work": "\\(\\left[\\dfrac{\\tan^{n-1}\\theta}{n-1}\\right]_{0}^{\\dfrac{\\pi}{4}}\\)"
+                  "explain": "Use the identity linking tangent and secant.",
+                  "work": "\\(=\\int_0^{\\frac{\\pi}{4}}\\tan^{n-2}\\theta\\sec^2\\theta\\,d\\theta\\)"
                 },
                 {
-                  "explain": "Tangent of a quarter pi equals one.",
-                  "work": "\\(\\dfrac{1}{n-1}\\)"
+                  "explain": "The second factor is the derivative of tangent.",
+                  "work": "\\(\\left[\\dfrac{\\tan^{n-1}\\theta}{n-1}\\right]_0^{\\frac{\\pi}{4}}\\)"
                 },
                 {
-                  "explain": "This proves the recurrence.",
-                  "work": "\\(I_{n}+I_{n-2}=\\dfrac{1}{n-1}\\quad\\blacksquare\\)"
+                  "explain": "Evaluate the limits to finish the proof.",
+                  "work": "\\(I_n+I_{n-2}=\\dfrac{1}{n-1}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -32722,24 +32722,28 @@
               "hint": "Compare powers of a number below 1.",
               "steps": [
                 {
-                  "explain": "On the interval tangent is between zero and one.",
-                  "work": "\\(\\tan^{n}\\theta<\\tan^{n-2}\\theta\\)"
+                  "explain": "On this interval tangent lies between these values.",
+                  "work": "\\(0<\\tan\\theta<1\\)"
                 },
                 {
-                  "explain": "So the integrals are ordered.",
-                  "work": "\\(I_{n}<I_{n-2}\\)"
+                  "explain": "A higher power is therefore a smaller number.",
+                  "work": "\\(\\tan^n\\theta<\\tan^{n-2}\\theta\\ \\Rightarrow\\ I_n<I_{n-2}\\)"
                 },
                 {
-                  "explain": "Use the recurrence for an upper bound.",
-                  "work": "\\(2I_{n}<I_{n}+I_{n-2}=\\dfrac{1}{n-1}\\)"
+                  "explain": "The same reasoning compares with two powers higher.",
+                  "work": "\\(I_{n+2}<I_n\\)"
                 },
                 {
-                  "explain": "Use it again for the lower bound.",
-                  "work": "\\(2I_{n}>I_{n}+I_{n+2}=\\dfrac{1}{n+1}\\)"
+                  "explain": "Add \\(I_n\\) to the first comparison.",
+                  "work": "\\(2I_n<I_n+I_{n-2}=\\dfrac{1}{n-1}\\)"
                 },
                 {
-                  "explain": "Combine the two bounds.",
-                  "work": "\\(\\dfrac{1}{2(n+1)}<I_{n}<\\dfrac{1}{2(n-1)}\\quad\\blacksquare\\)"
+                  "explain": "Add \\(I_n\\) to the second comparison too.",
+                  "work": "\\(2I_n>I_n+I_{n+2}=\\dfrac{1}{n+1}\\)"
+                },
+                {
+                  "explain": "Halve both results and combine them together.",
+                  "work": "\\(\\dfrac{1}{2(n+1)}<I_n<\\dfrac{1}{2(n-1)}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -32768,24 +32772,28 @@
               "hint": "Step from \\(I_1\\) to \\(I_5\\).",
               "steps": [
                 {
-                  "explain": "Apply the recurrence with n equal three.",
-                  "work": "\\(I_{3}=\\dfrac12-I_{1}\\)"
+                  "explain": "Use the recurrence with \\(n=3\\) first.",
+                  "work": "\\(I_3=\\dfrac{1}{2}-I_1\\)"
                 },
                 {
-                  "explain": "Apply it with n equal five.",
-                  "work": "\\(I_{5}=\\dfrac14-I_{3}\\)"
+                  "explain": "Use it again with \\(n=5\\) next.",
+                  "work": "\\(I_5=\\dfrac{1}{4}-I_3\\)"
                 },
                 {
-                  "explain": "Substitute to express in logarithm.",
-                  "work": "\\(I_{5}=\\dfrac12\\ln2-\\dfrac14\\)"
+                  "explain": "Substitute the earlier values into this line.",
+                  "work": "\\(I_5=\\dfrac{1}{4}-\\dfrac{1}{2}+\\dfrac{1}{2}\\ln2=\\dfrac{1}{2}\\ln2-\\dfrac{1}{4}\\)"
                 },
                 {
-                  "explain": "Use the bounds with n equal five.",
-                  "work": "\\(\\dfrac1{12}<\\dfrac12\\ln2-\\dfrac14<\\dfrac18\\)"
+                  "explain": "Apply the bounds from part (iii) with five.",
+                  "work": "\\(\\dfrac{1}{12}<\\dfrac{1}{2}\\ln2-\\dfrac{1}{4}<\\dfrac{1}{8}\\)"
                 },
                 {
-                  "explain": "Add a quarter and double.",
-                  "work": "\\(\\dfrac23<\\ln2<\\dfrac34\\quad\\blacksquare\\)"
+                  "explain": "Add one quarter to all three parts.",
+                  "work": "\\(\\dfrac{1}{3}<\\dfrac{1}{2}\\ln2<\\dfrac{3}{8}\\)"
+                },
+                {
+                  "explain": "Double every part to isolate the logarithm.",
+                  "work": "\\(\\dfrac{2}{3}<\\ln2<\\dfrac{3}{4}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -38703,24 +38711,24 @@
           "hint": "Write \\(\\cot x\\) as a fraction.",
           "steps": [
             {
-              "explain": "Write cotangent as cosine over sine.",
-              "work": "\\(\\int\\dfrac{\\cos x}{\\sin x}dx\\)"
+              "explain": "Write cotangent as a ratio of cosine and sine.",
+              "work": "\\(\\int\\cot x\\,dx=\\int\\dfrac{\\cos x}{\\sin x}\\,dx\\)"
             },
             {
-              "explain": "The numerator is the derivative of sine.",
-              "work": "\\(u=\\sin x,\\quad du=\\cos x\\,dx\\)"
+              "explain": "Notice the top is the derivative of the bottom.",
+              "work": "\\(\\dfrac{d}{dx}\\sin x=\\cos x\\)"
             },
             {
-              "explain": "Substitute into the integral.",
-              "work": "\\(\\int\\dfrac{du}{u}\\)"
+              "explain": "Use the rule for integrals of this pattern.",
+              "work": "\\(\\int\\dfrac{f'(x)}{f(x)}\\,dx=\\ln|f(x)|+c\\)"
             },
             {
-              "explain": "Integrate to a logarithm.",
-              "work": "\\(\\ln|u|+c\\)"
-            },
-            {
-              "explain": "Return to sine.",
+              "explain": "Apply it with sine as the function.",
               "work": "\\(\\ln|\\sin x|+c\\)"
+            },
+            {
+              "explain": "Check by differentiating the answer back again.",
+              "work": "\\(\\dfrac{\\cos x}{\\sin x}=\\cot x\\)"
             },
             {
               "explain": "Why are the other options wrong?",

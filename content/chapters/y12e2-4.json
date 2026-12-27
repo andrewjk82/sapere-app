@@ -4024,24 +4024,28 @@
           "hint": "Eliminate \\(\\lambda\\).",
           "steps": [
             {
-              "explain": "Write the parametric equations of the line.",
-              "work": "\\(x=3+2\\lambda,\\quad y=-4+\\lambda\\)"
+              "explain": "Write the two components of the vector equation.",
+              "work": "\\(x=3+2\\lambda,\\qquad y=-4+\\lambda\\)"
             },
             {
-              "explain": "Solve the second equation for lambda.",
+              "explain": "Make the parameter the subject of the second.",
               "work": "\\(\\lambda=y+4\\)"
             },
             {
-              "explain": "Substitute into the first equation.",
-              "work": "\\(x=3+2(y+4)=2y+11\\)"
+              "explain": "Substitute this into the first component equation.",
+              "work": "\\(x=3+2(y+4)\\)"
             },
             {
-              "explain": "Make y the subject.",
+              "explain": "Expand and simplify the right side of this.",
+              "work": "\\(x=2y+11\\)"
+            },
+            {
+              "explain": "Rearrange to make \\(y\\) the subject.",
               "work": "\\(y=\\dfrac{x-11}{2}\\)"
             },
             {
-              "explain": "Check with the point of the line.",
-              "work": "\\(x=3:\\ y=-4\\ \\checkmark\\)"
+              "explain": "Check with the point where the parameter is zero.",
+              "work": "\\((3,-4):\\ \\dfrac{3-11}{2}=-4\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -14498,27 +14502,31 @@
           "hint": "Two dot products equal zero.",
           "steps": [
             {
-              "explain": "The vector must be perpendicular to both.",
-              "work": "\\(3x-2y+z=0,\\quad x+4y-z=0\\)"
+              "explain": "Let the required vector have three unknown components.",
+              "work": "\\(\\underset{\\sim}{v}=(x,y,z)\\)"
             },
             {
-              "explain": "Add the two equations to remove z.",
-              "work": "\\(4x+2y=0,\\quad y=-2x\\)"
+              "explain": "It has a zero dot product with both vectors.",
+              "work": "\\(3x-2y+z=0,\\qquad x+4y-z=0\\)"
             },
             {
-              "explain": "Find z from the second equation.",
+              "explain": "Add the equations to remove the third unknown.",
+              "work": "\\(4x+2y=0\\ \\Rightarrow\\ y=-2x\\)"
+            },
+            {
+              "explain": "Substitute back to find the third component.",
               "work": "\\(z=x+4y=-7x\\)"
             },
             {
-              "explain": "Choose x equal to negative one.",
-              "work": "\\((-1,2,7)\\)"
+              "explain": "Choose a convenient value for the free unknown.",
+              "work": "\\(x=-1\\ \\Rightarrow\\ (-1,2,7)\\)"
             },
             {
-              "explain": "Find the length of this vector.",
-              "work": "\\(\\sqrt{1+4+49}=3\\sqrt6\\)"
+              "explain": "Find the length of this particular vector.",
+              "work": "\\(\\sqrt{1+4+49}=\\sqrt{54}=3\\sqrt6\\)"
             },
             {
-              "explain": "Divide to give a unit vector.",
+              "explain": "Divide by the length to make a unit vector.",
               "work": "\\(\\dfrac{1}{3\\sqrt6}(-1,2,7)\\)"
             },
             {
@@ -17398,24 +17406,24 @@
           "hint": "Square, add, square root.",
           "steps": [
             {
-              "explain": "The length uses all three components.",
-              "work": "\\(|v|=\\sqrt{a^{2}+b^{2}+c^{2}}\\)"
+              "explain": "The length uses all three components of the vector.",
+              "work": "\\(|\\underset{\\sim}{v}|=\\sqrt{x^2+y^2+z^2}\\)"
             },
             {
-              "explain": "Substitute negative two, negative three and six.",
-              "work": "\\(\\sqrt{(-2)^{2}+(-3)^{2}+6^{2}}\\)"
+              "explain": "Read off each component from the given vector.",
+              "work": "\\(x=-2,\\quad y=-3,\\quad z=6\\)"
             },
             {
-              "explain": "Square each component.",
-              "work": "\\(\\sqrt{4+9+36}\\)"
+              "explain": "Square every component, which removes the signs.",
+              "work": "\\(4,\\quad9,\\quad36\\)"
             },
             {
-              "explain": "Add the three squares.",
-              "work": "\\(\\sqrt{49}\\)"
+              "explain": "Add these three squares together carefully.",
+              "work": "\\(4+9+36=49\\)"
             },
             {
-              "explain": "Take the square root.",
-              "work": "\\(7\\)"
+              "explain": "Take the positive square root for the length.",
+              "work": "\\(\\sqrt{49}=7\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -17459,24 +17467,24 @@
               "hint": "Average the coordinates.",
               "steps": [
                 {
-                  "explain": "The midpoint averages the coordinates.",
-                  "work": "\\(M=\\left(\\dfrac{x_{1}+x_{2}}{2},\\dfrac{y_{1}+y_{2}}{2},\\dfrac{z_{1}+z_{2}}{2}\\right)\\)"
+                  "explain": "The midpoint averages the coordinates of both points.",
+                  "work": "\\(M=\\left(\\dfrac{x_1+x_2}{2},\\dfrac{y_1+y_2}{2},\\dfrac{z_1+z_2}{2}\\right)\\)"
                 },
                 {
-                  "explain": "Average the x coordinates.",
-                  "work": "\\(\\dfrac{-1+2}{2}=\\dfrac12\\)"
+                  "explain": "Average the first coordinates of the two points.",
+                  "work": "\\(\\dfrac{-1+2}{2}=\\dfrac{1}{2}\\)"
                 },
                 {
-                  "explain": "Average the y coordinates.",
-                  "work": "\\(\\dfrac{3+4}{2}=\\dfrac72\\)"
+                  "explain": "Average the second coordinates in the same way.",
+                  "work": "\\(\\dfrac{3+4}{2}=\\dfrac{7}{2}\\)"
                 },
                 {
-                  "explain": "Average the z coordinates.",
+                  "explain": "Average the third coordinates of the points.",
                   "work": "\\(\\dfrac{1+5}{2}=3\\)"
                 },
                 {
-                  "explain": "Write the midpoint.",
-                  "work": "\\(\\left(\\dfrac12,\\dfrac72,3\\right)\\)"
+                  "explain": "Write the midpoint with all three values.",
+                  "work": "\\(M=\\left(\\dfrac{1}{2},\\dfrac{7}{2},3\\right)\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -17514,24 +17522,24 @@
               "hint": "Centre is the midpoint; radius is half the diameter.",
               "steps": [
                 {
-                  "explain": "The centre is the midpoint of the diameter.",
-                  "work": "\\(c=\\left(\\dfrac12,\\dfrac72,3\\right)\\)"
+                  "explain": "The centre of the sphere is the midpoint found.",
+                  "work": "\\(\\underset{\\sim}{c}=\\left(\\dfrac{1}{2},\\dfrac{7}{2},3\\right)\\)"
                 },
                 {
-                  "explain": "Find the length of the diameter.",
+                  "explain": "Find the vector from one end to the other.",
+                  "work": "\\(\\overrightarrow{PQ}=(3,1,4)\\)"
+                },
+                {
+                  "explain": "Its length is the diameter of the sphere.",
                   "work": "\\(|PQ|=\\sqrt{9+1+16}=\\sqrt{26}\\)"
                 },
                 {
-                  "explain": "The radius is half the diameter.",
+                  "explain": "Halve the diameter to obtain the radius.",
                   "work": "\\(r=\\dfrac{\\sqrt{26}}{2}\\)"
                 },
                 {
-                  "explain": "A sphere has points at distance r from centre.",
-                  "work": "\\(|r-c|=r\\)"
-                },
-                {
-                  "explain": "Substitute the centre and radius.",
-                  "work": "\\(\\left|r-\\left(\\dfrac12i+\\dfrac72j+3k\\right)\\right|=\\dfrac{\\sqrt{26}}{2}\\)"
+                  "explain": "Points on a sphere are a radius from centre.",
+                  "work": "\\(\\left|\\underset{\\sim}{r}-\\underset{\\sim}{c}\\right|=\\dfrac{\\sqrt{26}}{2}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -25406,24 +25414,24 @@
           "hint": "Is one vector a multiple of the other?",
           "steps": [
             {
-              "explain": "Compare the two vectors component by component.",
+              "explain": "Compare the components of the two given vectors.",
               "work": "\\((-2,-4,6)=-2(1,2,-3)\\)"
             },
             {
-              "explain": "One is a negative multiple of the other.",
-              "work": "\\(\\text{opposite directions}\\)"
+              "explain": "One vector is a negative multiple of the other.",
+              "work": "\\(\\underset{\\sim}{b}=-2\\underset{\\sim}{a}\\)"
             },
             {
-              "explain": "Opposite vectors have a straight angle between them.",
-              "work": "\\(\\theta=180^{\\circ}\\)"
+              "explain": "So the two vectors point in opposite directions.",
+              "work": "\\(\\cos\\theta=-1\\)"
             },
             {
-              "explain": "Check with the scalar product cosine.",
-              "work": "\\(\\cos\\theta=\\dfrac{-28}{\\sqrt{14}\\sqrt{56}}=-1\\)"
+              "explain": "Take the inverse cosine to find the angle.",
+              "work": "\\(\\theta=180^\\circ\\)"
             },
             {
-              "explain": "State the angle to the nearest degree.",
-              "work": "\\(180\\)"
+              "explain": "Check with the dot product and the lengths.",
+              "work": "\\(\\dfrac{-28}{\\sqrt{14}\\sqrt{56}}=-1\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -25467,24 +25475,24 @@
               "hint": "Multiply matching components.",
               "steps": [
                 {
-                  "explain": "The scalar product multiplies matching components.",
-                  "work": "\\(a\\cdot b=a_{1}b_{1}+a_{2}b_{2}+a_{3}b_{3}\\)"
+                  "explain": "The dot product multiplies matching components together.",
+                  "work": "\\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=a_1b_1+a_2b_2+a_3b_3\\)"
                 },
                 {
-                  "explain": "Substitute the components of both vectors.",
+                  "explain": "Substitute the components of the two vectors.",
                   "work": "\\((-1)(3)+(-2)(-1)+(4)(2)\\)"
                 },
                 {
-                  "explain": "Multiply each pair.",
-                  "work": "\\(-3+2+8\\)"
+                  "explain": "Evaluate the first of the three products.",
+                  "work": "\\((-1)(3)=-3\\)"
                 },
                 {
-                  "explain": "Add the three products.",
-                  "work": "\\(=7\\)"
+                  "explain": "Evaluate the other two products in turn.",
+                  "work": "\\((-2)(-1)=2,\\qquad(4)(2)=8\\)"
                 },
                 {
-                  "explain": "So the scalar product is seven.",
-                  "work": "\\(a\\cdot b=7\\)"
+                  "explain": "Add the three results to get the answer.",
+                  "work": "\\(-3+2+8=7\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -25522,24 +25530,24 @@
               "hint": "Divide by \\(|b|^2\\).",
               "steps": [
                 {
-                  "explain": "The vector projection has a standard formula.",
-                  "work": "\\(\\text{proj}_{b}a=\\dfrac{a\\cdot b}{|b|^{2}}b\\)"
+                  "explain": "The projection onto \\(\\underset{\\sim}{b}\\) is a multiple of it.",
+                  "work": "\\(\\mathrm{proj}_{b}a=\\dfrac{\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}}{|\\underset{\\sim}{b}|^2}\\,\\underset{\\sim}{b}\\)"
                 },
                 {
-                  "explain": "Use the scalar product from part one.",
-                  "work": "\\(a\\cdot b=7\\)"
+                  "explain": "Use the dot product found in part (i).",
+                  "work": "\\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=7\\)"
                 },
                 {
-                  "explain": "Find the squared length of b.",
-                  "work": "\\(|b|^{2}=9+1+4=14\\)"
+                  "explain": "Find the squared length of the second vector.",
+                  "work": "\\(|\\underset{\\sim}{b}|^2=9+1+4=14\\)"
                 },
                 {
-                  "explain": "Substitute both values.",
-                  "work": "\\(\\dfrac{7}{14}b\\)"
+                  "explain": "Substitute both numbers into the projection formula.",
+                  "work": "\\(\\dfrac{7}{14}\\,\\underset{\\sim}{b}\\)"
                 },
                 {
-                  "explain": "Simplify the fraction.",
-                  "work": "\\(\\dfrac12(3,-1,2)\\)"
+                  "explain": "Simplify the fraction and write the components.",
+                  "work": "\\(\\dfrac{1}{2}\\begin{bmatrix}3\\cr-1\\cr2\\end{bmatrix}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -33181,27 +33189,27 @@
               "hint": "Go from \\(H\\) to \\(E\\) through \\(A\\).",
               "steps": [
                 {
-                  "explain": "Go from H to E through point A.",
+                  "explain": "Travel from \\(H\\) to \\(E\\) through the corner \\(A\\).",
                   "work": "\\(\\overrightarrow{HE}=\\overrightarrow{HA}+\\overrightarrow{AE}\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 280\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"70.0\" y1=\"30.0\" x2=\"300.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 3\"/><line x1=\"300.0\" y1=\"30.0\" x2=\"300.0\" y2=\"250.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 3\"/><line x1=\"300.0\" y1=\"250.0\" x2=\"30.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 3\"/><line x1=\"30.0\" y1=\"150.0\" x2=\"70.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 3\"/><line x1=\"30.0\" y1=\"150.0\" x2=\"300.0\" y2=\"30.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"185.0\" y1=\"30.0\" x2=\"300.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"165.0\" y1=\"200.0\" x2=\"50.0\" y2=\"90.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"90.0\" x2=\"185.0\" y2=\"30.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"300.0\" y1=\"140.0\" x2=\"165.0\" y2=\"200.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"60.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"312.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"310.0\" y=\"264.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"17.0\" y=\"155.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"185.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"314.0\" y=\"144.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"161.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><text x=\"37.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text></svg>"
                   }
                 },
                 {
-                  "explain": "H and E are midpoints of the sides.",
-                  "work": "\\(\\overrightarrow{HA}=\\dfrac12\\overrightarrow{DA},\\quad\\overrightarrow{AE}=\\dfrac12\\overrightarrow{AB}\\)"
+                  "explain": "The point \\(H\\) is the midpoint of \\(DA\\).",
+                  "work": "\\(\\overrightarrow{HA}=\\dfrac{1}{2}\\overrightarrow{DA}\\)"
                 },
                 {
-                  "explain": "Add the two halves.",
-                  "work": "\\(\\overrightarrow{HE}=\\dfrac12(\\overrightarrow{DA}+\\overrightarrow{AB})\\)"
+                  "explain": "The point \\(E\\) is the midpoint of \\(AB\\).",
+                  "work": "\\(\\overrightarrow{AE}=\\dfrac{1}{2}\\overrightarrow{AB}\\)"
                 },
                 {
-                  "explain": "Join the two vectors head to tail.",
-                  "work": "\\(\\overrightarrow{DA}+\\overrightarrow{AB}=\\overrightarrow{DB}\\)"
+                  "explain": "Add them and take out the common half.",
+                  "work": "\\(\\overrightarrow{HE}=\\dfrac{1}{2}\\left(\\overrightarrow{DA}+\\overrightarrow{AB}\\right)\\)"
                 },
                 {
-                  "explain": "This gives the required result.",
-                  "work": "\\(\\overrightarrow{HE}=\\dfrac12\\overrightarrow{DB}\\quad\\blacksquare\\)"
+                  "explain": "The two vectors in the bracket join end to end.",
+                  "work": "\\(\\overrightarrow{HE}=\\dfrac{1}{2}\\overrightarrow{DB}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -33230,27 +33238,27 @@
               "hint": "Repeat (i) on the other side.",
               "steps": [
                 {
-                  "explain": "Go from G to F through point C.",
+                  "explain": "Travel from \\(G\\) to \\(F\\) through the corner \\(C\\).",
                   "work": "\\(\\overrightarrow{GF}=\\overrightarrow{GC}+\\overrightarrow{CF}\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 280\" width=\"100%\" height=\"auto\" style=\"max-width:330px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"70.0\" y1=\"30.0\" x2=\"300.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 3\"/><line x1=\"300.0\" y1=\"30.0\" x2=\"300.0\" y2=\"250.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 3\"/><line x1=\"300.0\" y1=\"250.0\" x2=\"30.0\" y2=\"150.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 3\"/><line x1=\"30.0\" y1=\"150.0\" x2=\"70.0\" y2=\"30.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"6 3\"/><line x1=\"30.0\" y1=\"150.0\" x2=\"300.0\" y2=\"30.0\" stroke=\"#2563eb\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"185.0\" y1=\"30.0\" x2=\"300.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"165.0\" y1=\"200.0\" x2=\"50.0\" y2=\"90.0\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"50.0\" y1=\"90.0\" x2=\"185.0\" y2=\"30.0\" stroke=\"#dc2626\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"300.0\" y1=\"140.0\" x2=\"165.0\" y2=\"200.0\" stroke=\"#16a34a\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><text x=\"60.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"312.0\" y=\"26.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"310.0\" y=\"264.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"17.0\" y=\"155.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"185.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"314.0\" y=\"144.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"161.0\" y=\"218.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><text x=\"37.0\" y=\"90.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text></svg>"
                   }
                 },
                 {
-                  "explain": "G and F are midpoints of the sides.",
-                  "work": "\\(\\overrightarrow{GF}=\\dfrac12\\overrightarrow{DC}+\\dfrac12\\overrightarrow{CB}\\)"
+                  "explain": "Both points are midpoints of their own sides.",
+                  "work": "\\(\\overrightarrow{GF}=\\dfrac{1}{2}\\overrightarrow{DC}+\\dfrac{1}{2}\\overrightarrow{CB}\\)"
                 },
                 {
-                  "explain": "Join the two vectors head to tail.",
-                  "work": "\\(\\overrightarrow{GF}=\\dfrac12\\overrightarrow{DB}\\)"
+                  "explain": "Add the vectors inside to get one diagonal.",
+                  "work": "\\(\\overrightarrow{GF}=\\dfrac{1}{2}\\overrightarrow{DB}\\)"
                 },
                 {
-                  "explain": "Compare with the result of part one.",
+                  "explain": "Compare this with the result from part (i).",
                   "work": "\\(\\overrightarrow{HE}=\\overrightarrow{GF}\\)"
                 },
                 {
-                  "explain": "Equal and parallel sides make a parallelogram.",
-                  "work": "\\(\\text{EFGH parallelogram}\\quad\\blacksquare\\)"
+                  "explain": "One pair of opposite sides is equal and parallel.",
+                  "work": "\\(EFGH\\ \\text{is a parallelogram}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [

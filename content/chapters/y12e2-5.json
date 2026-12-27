@@ -2632,28 +2632,32 @@
           "hint": "The denominator becomes a perfect square.",
           "steps": [
             {
-              "explain": "Use the half angle substitution.",
-              "work": "\\(t=\\tan\\dfrac x2,\\quad dx=\\dfrac{2\\,dt}{1+t^{2}}\\)"
+              "explain": "Use the half angle substitution for this integral.",
+              "work": "\\(t=\\tan\\dfrac{x}{2},\\quad dx=\\dfrac{2\\,dt}{1+t^2}\\)"
             },
             {
-              "explain": "Change the limits of integration.",
-              "work": "\\(x=0\\to t=0,\\quad x=\\dfrac{\\pi}{2}\\to t=1\\)"
+              "explain": "Write sine and cosine in terms of \\(t\\).",
+              "work": "\\(\\sin x=\\dfrac{2t}{1+t^2},\\quad\\cos x=\\dfrac{1-t^2}{1+t^2}\\)"
             },
             {
-              "explain": "Simplify the denominator to a perfect square.",
-              "work": "\\(5+5t^{2}+6t+4-4t^{2}=(t+3)^{2}\\)"
+              "explain": "Change the two limits into values of \\(t\\).",
+              "work": "\\(x=0\\Rightarrow t=0,\\qquad x=\\dfrac{\\pi}{2}\\Rightarrow t=1\\)"
             },
             {
-              "explain": "The integral becomes a simple form.",
-              "work": "\\(\\int_{0}^{1}\\dfrac{2\\,dt}{(t+3)^{2}}\\)"
+              "explain": "Multiply the whole denominator through by \\(1+t^2\\).",
+              "work": "\\(5+5t^2+6t+4-4t^2=(t+3)^2\\)"
             },
             {
-              "explain": "Integrate the power.",
-              "work": "\\(\\left[-\\dfrac{2}{t+3}\\right]_{0}^{1}\\)"
+              "explain": "Write the new integral in terms of \\(t\\).",
+              "work": "\\(\\int_0^1\\dfrac{2\\,dt}{(t+3)^2}\\)"
             },
             {
-              "explain": "Evaluate at both limits.",
-              "work": "\\(-\\dfrac12+\\dfrac23=\\dfrac16\\)"
+              "explain": "Integrate using the power rule on the bracket.",
+              "work": "\\(\\left[-\\dfrac{2}{t+3}\\right]_0^1\\)"
+            },
+            {
+              "explain": "Substitute the limits and simplify the result.",
+              "work": "\\(-\\dfrac{1}{2}+\\dfrac{2}{3}=\\dfrac{1}{6}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
