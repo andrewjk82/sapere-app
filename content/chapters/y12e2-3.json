@@ -74,7 +74,7 @@
               "work": "\\((1+2i)(1-2i)\\alpha=-5\\)"
             },
             {
-              "explain": "Multiply the conjugate pair first.",
+              "explain": "Multiply the pair of complex conjugate factors first.",
               "work": "\\(5\\alpha=-5\\ \\Rightarrow\\ \\alpha=-1\\)"
             },
             {
@@ -82,7 +82,7 @@
               "work": "\\(q=(1+2i)(1-2i)+(1+2i)(-1)+(1-2i)(-1)\\)"
             },
             {
-              "explain": "Simplify; the imaginary parts cancel.",
+              "explain": "Simplify the sum, as the imaginary parts cancel out.",
               "work": "\\(q=5-1-2i-1+2i=3\\)"
             },
             {
@@ -8323,7 +8323,7 @@
                   "work": "\\(\\dfrac{17\\pi}{4}\\gt4\\pi\\)"
                 },
                 {
-                  "explain": "Divide every solution by 4.",
+                  "explain": "Divide every solution by 4 to find \\(\\theta\\).",
                   "work": "\\(\\theta=\\dfrac{\\pi}{16},\\dfrac{5\\pi}{16},\\dfrac{9\\pi}{16},\\dfrac{13\\pi}{16}\\)"
                 }
               ],
@@ -8361,7 +8361,7 @@
                   "work": "\\(\\tan(A+B)=\\dfrac{\\tan A+\\tan B}{1-\\tan A\\tan B}\\)"
                 },
                 {
-                  "explain": "Put \\(A=B=\\theta\\) into the formula.",
+                  "explain": "Put \\(A=B=\\theta\\) into the compound angle formula.",
                   "work": "\\(\\tan2\\theta=\\dfrac{\\tan\\theta+\\tan\\theta}{1-\\tan\\theta\\tan\\theta}\\)"
                 },
                 {
@@ -8501,7 +8501,7 @@
                   "work": "\\(\\alpha\\beta\\gamma\\delta=\\dfrac{e}{a}\\)"
                 },
                 {
-                  "explain": "Substitute the coefficients.",
+                  "explain": "Substitute the coefficients into the product of roots.",
                   "work": "\\(\\dfrac{1}{1}=1\\)"
                 },
                 {
@@ -8555,7 +8555,7 @@
                   "work": "\\(u^2+4u-4=0\\)"
                 },
                 {
-                  "explain": "Solve with the quadratic formula.",
+                  "explain": "Solve the quadratic in \\(u\\) using the quadratic formula.",
                   "work": "\\(u=\\dfrac{-4\\pm\\sqrt{32}}{2}=-2\\pm2\\sqrt2\\)"
                 },
                 {
@@ -15479,7 +15479,7 @@
               "work": "\\(\\left(e^{\\frac{\\pi}{8}i}\\right)^4=e^{\\frac{\\pi}{2}i}\\)"
             },
             {
-              "explain": "Evaluate with Euler's formula.",
+              "explain": "Evaluate the exponential using Euler's formula with this angle.",
               "work": "\\(\\cos\\dfrac{\\pi}{2}+i\\sin\\dfrac{\\pi}{2}=i\\)"
             },
             {

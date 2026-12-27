@@ -1360,7 +1360,7 @@
               }
             },
             {
-              "explain": "Substitute the cotangent.",
+              "explain": "Substitute the value of the cotangent from the triangle.",
               "work": "\\(-\\dfrac{\\sqrt{4-x^2}}{4x}+C\\)"
             }
           ],
@@ -1415,7 +1415,7 @@
                   "work": "\\(2-\\sqrt x\\ge0\\)"
                 },
                 {
-                  "explain": "Rearrange the second condition.",
+                  "explain": "Rearrange the second condition to bound \\(\\sqrt x\\).",
                   "work": "\\(\\sqrt x\\le2\\)"
                 },
                 {
@@ -1460,7 +1460,7 @@
                   "work": "\\(f'(x)=\\dfrac{1}{2}(2-\\sqrt x)^{-\\frac12}\\times\\left(-\\dfrac{1}{2}x^{-\\frac12}\\right)\\)"
                 },
                 {
-                  "explain": "Simplify the product.",
+                  "explain": "Simplify the product to get the derivative \\(f'(x)\\).",
                   "work": "\\(f'(x)=\\dfrac{-1}{4\\sqrt x\\sqrt{2-\\sqrt x}}\\)"
                 },
                 {
@@ -1522,15 +1522,15 @@
                   "work": "\\(A=\\int_0^2\\left(4u^{\\frac12}-2u^{\\frac32}\\right)du\\)"
                 },
                 {
-                  "explain": "Integrate each power.",
+                  "explain": "Integrate each power of \\(u\\) using the power rule.",
                   "work": "\\(\\left[\\dfrac{8}{3}u^{\\frac32}-\\dfrac{4}{5}u^{\\frac52}\\right]_0^2\\)"
                 },
                 {
-                  "explain": "Substitute \\(u=2\\).",
+                  "explain": "Substitute the upper limit \\(u=2\\) into the expression.",
                   "work": "\\(\\dfrac{16\\sqrt2}{3}-\\dfrac{16\\sqrt2}{5}\\)"
                 },
                 {
-                  "explain": "Use the common denominator 15.",
+                  "explain": "Write both terms over the common denominator 15.",
                   "work": "\\(A=\\dfrac{32\\sqrt2}{15}\\ \\text{units}^2\\)"
                 }
               ],
@@ -9627,7 +9627,7 @@
               "work": "\\(3x-A\\equiv3x+1\\)"
             },
             {
-              "explain": "Compare the constant terms.",
+              "explain": "Compare the constant terms on both sides of the identity.",
               "work": "\\(-A=1\\Rightarrow A=-1\\)"
             },
             {
@@ -9736,7 +9736,7 @@
                   "work": "\\(1=B\\times\\dfrac{\\pi}{2}\\)"
                 },
                 {
-                  "explain": "Solve for the unknown constant.",
+                  "explain": "Solve this equation for the unknown constant \\(B\\).",
                   "work": "\\(B=\\dfrac{2}{\\pi}\\)"
                 },
                 {
@@ -9782,7 +9782,7 @@
                   "work": "\\(\\dfrac{1}{\\pi}\\left[\\ln x-\\ln(\\pi-2x)\\right]\\)"
                 },
                 {
-                  "explain": "Combine the logarithms.",
+                  "explain": "Combine the two logarithms into a single logarithm.",
                   "work": "\\(\\dfrac{1}{\\pi}\\left[\\ln\\dfrac{x}{\\pi-2x}\\right]_{\\frac{\\pi}{6}}^{\\frac{\\pi}{3}}\\)"
                 },
                 {
@@ -9888,7 +9888,7 @@
                   "work": "\\(2I=\\dfrac{2}{\\pi}\\ln2\\)"
                 },
                 {
-                  "explain": "Divide both sides by 2.",
+                  "explain": "Divide both sides by 2 to find \\(I\\).",
                   "work": "\\(I=\\dfrac{1}{\\pi}\\ln2\\)"
                 }
               ],
@@ -15388,7 +15388,7 @@
               "work": "\\(6-(x^2+x)=6-\\left(x+\\dfrac{1}{2}\\right)^2+\\dfrac{1}{4}\\)"
             },
             {
-              "explain": "Add the constants.",
+              "explain": "Add the constants together after completing the square.",
               "work": "\\(\\dfrac{25}{4}-\\left(x+\\dfrac{1}{2}\\right)^2\\)"
             },
             {
@@ -15396,7 +15396,7 @@
               "work": "\\(a=\\dfrac{5}{2},\\quad u=x+\\dfrac{1}{2}\\)"
             },
             {
-              "explain": "Apply the standard integral.",
+              "explain": "Apply the standard inverse sine integral to this form.",
               "work": "\\(\\sin^{-1}\\dfrac{x+\\dfrac{1}{2}}{\\dfrac{5}{2}}+C\\)"
             },
             {
@@ -15446,11 +15446,11 @@
               "work": "\\(\\int(u^3-u^5)\\,du\\)"
             },
             {
-              "explain": "Integrate each power.",
+              "explain": "Integrate each power of \\(u\\) using the power rule.",
               "work": "\\(\\dfrac{u^4}{4}-\\dfrac{u^6}{6}+C\\)"
             },
             {
-              "explain": "Replace \\(u\\) with the sine.",
+              "explain": "Replace \\(u\\) with \\(\\sin x\\) to return to \\(x\\).",
               "work": "\\(\\dfrac{1}{4}\\sin^4x-\\dfrac{1}{6}\\sin^6x+C\\)"
             }
           ],
@@ -19100,15 +19100,15 @@
               "work": "\\(u=x,\\quad v'=e^{-x},\\quad v=-e^{-x}\\)"
             },
             {
-              "explain": "Apply \\(\\int uv'=uv-\\int u'v\\).",
+              "explain": "Apply integration by parts, \\(\\int uv'=uv-\\int u'v\\), here.",
               "work": "\\(\\left[-xe^{-x}\\right]_0^{\\ln2}+\\int_0^{\\ln2}e^{-x}\\,dx\\)"
             },
             {
-              "explain": "Evaluate the bracket, using \\(e^{-\\ln2}=\\dfrac{1}{2}\\).",
+              "explain": "Evaluate the bracket, using the fact that \\(e^{-\\ln2}=\\dfrac12\\).",
               "work": "\\(-\\dfrac{1}{2}\\ln2\\)"
             },
             {
-              "explain": "Evaluate the remaining integral.",
+              "explain": "Now evaluate the remaining integral between the limits.",
               "work": "\\(\\left[-e^{-x}\\right]_0^{\\ln2}=-\\dfrac{1}{2}+1=\\dfrac{1}{2}\\)"
             },
             {
@@ -23622,7 +23622,7 @@
                   "work": "\\(\\int_0^{\\frac{\\pi}{4}}\\tan^{n-2}x\\,(\\tan^2x+1)\\,dx\\)"
                 },
                 {
-                  "explain": "Use the identity \\(1+\\tan^2x=\\sec^2x\\).",
+                  "explain": "Use the identity \\(1+\\tan^2x=\\sec^2x\\) inside the integral.",
                   "work": "\\(\\int_0^{\\frac{\\pi}{4}}\\tan^{n-2}x\\sec^2x\\,dx\\)"
                 },
                 {
@@ -23667,11 +23667,11 @@
                   "work": "\\(I_n=\\dfrac{1}{n-1}-I_{n-2}\\)"
                 },
                 {
-                  "explain": "Apply it with \\(n=4\\).",
+                  "explain": "Apply the reduction formula first with \\(n=4\\).",
                   "work": "\\(I_4=\\dfrac{1}{3}-I_2\\)"
                 },
                 {
-                  "explain": "Apply it with \\(n=2\\).",
+                  "explain": "Apply the reduction formula again with \\(n=2\\).",
                   "work": "\\(I_2=1-I_0\\)"
                 },
                 {
@@ -23683,7 +23683,7 @@
                   "work": "\\(I_2=1-\\dfrac{\\pi}{4}\\)"
                 },
                 {
-                  "explain": "Substitute into the first step.",
+                  "explain": "Substitute this result back into the first step.",
                   "work": "\\(I_4=\\dfrac{\\pi}{4}-\\dfrac{2}{3}\\)"
                 }
               ],

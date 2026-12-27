@@ -6850,11 +6850,11 @@
               "work": "\\(x=2c,\\quad c\\in Z\\)"
             },
             {
-              "explain": "Substitute this into the equation.",
+              "explain": "Substitute this expression into the original equation.",
               "work": "\\(4c^2-4y=2\\)"
             },
             {
-              "explain": "Divide both sides by 4.",
+              "explain": "Divide both sides of the equation by 4.",
               "work": "\\(c^2-y=\\dfrac{1}{2}\\)"
             },
             {
@@ -14531,11 +14531,11 @@
               "work": "\\(\\text{LHS}=(b+c)(a+c)(a+b)\\)"
             },
             {
-              "explain": "Expand the first two brackets.",
+              "explain": "Expand the first two brackets before using the third.",
               "work": "\\((b+c)(a+c)=ab+bc+ac+c^2\\)"
             },
             {
-              "explain": "Multiply by the third bracket.",
+              "explain": "Now multiply this result by the third bracket.",
               "work": "\\(a^2b+ab^2+b^2c+a^2c+ac^2+bc^2+2abc\\)"
             },
             {
@@ -14547,7 +14547,7 @@
               "work": "\\(\\ge b(2ac)+c(2ab)+a(2bc)+2abc\\)"
             },
             {
-              "explain": "Add the four equal terms.",
+              "explain": "Adding the four equal bounds gives the required inequality.",
               "work": "\\((1-a)(1-b)(1-c)\\ge8abc\\quad\\blacksquare\\)"
             }
           ],
@@ -14601,7 +14601,7 @@
                   "work": "\\(\\dfrac{1}{2\\sqrt k}\\gt\\dfrac{1}{\\sqrt{k+1}+\\sqrt k}\\)"
                 },
                 {
-                  "explain": "Multiply both sides by 2.",
+                  "explain": "Multiply both sides of the inequality by 2.",
                   "work": "\\(\\dfrac{1}{\\sqrt k}\\gt\\dfrac{2}{\\sqrt{k+1}+\\sqrt k}\\)"
                 },
                 {
@@ -14658,7 +14658,7 @@
                   "work": "\\(\\sum_{k=1}^{80}\\dfrac{1}{\\sqrt k}\\lt2\\sqrt{80}-1\\approx16.89\\)"
                 },
                 {
-                  "explain": "Put the two bounds together.",
+                  "explain": "Put the two bounds together to finish the proof.",
                   "work": "\\(16\\lt\\sum_{k=1}^{80}\\dfrac{1}{\\sqrt k}\\lt17\\quad\\blacksquare\\)"
                 }
               ],
@@ -22529,7 +22529,7 @@
               "work": "\\(n(2n-1)(2n+1),\\quad n=k+1\\)"
             },
             {
-              "explain": "Replace every \\(n\\) with \\(k+1\\).",
+              "explain": "Replace every \\(n\\) with \\(k+1\\) in the right side.",
               "work": "\\((k+1)(2(k+1)-1)(2(k+1)+1)\\)"
             },
             {

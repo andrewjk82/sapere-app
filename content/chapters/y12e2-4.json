@@ -209,7 +209,7 @@
                   "work": "\\(45.96\\times0.5\\approx22.98\\)"
                 },
                 {
-                  "explain": "Round to the nearest kilometre.",
+                  "explain": "Round the distance to the nearest whole kilometre.",
                   "work": "\\(23\\ \\text{km}\\)"
                 }
               ],
@@ -20288,7 +20288,7 @@
                   "work": "\\(\\overrightarrow{AB}=(-5-3,\\ 11-2,\\ 6-9)\\)"
                 },
                 {
-                  "explain": "Simplify each component.",
+                  "explain": "Simplify each component of the vector \\(\\overrightarrow{AB}\\).",
                   "work": "\\(\\overrightarrow{AB}=(-8,\\ 9,\\ -3)\\)"
                 },
                 {
@@ -20296,7 +20296,7 @@
                   "work": "\\(\\overrightarrow{AC}=(4-3,\\ 0-2,\\ -8-9)\\)"
                 },
                 {
-                  "explain": "Simplify the second vector.",
+                  "explain": "Simplify each component of the vector \\(\\overrightarrow{AC}\\) too.",
                   "work": "\\(\\overrightarrow{AC}=(1,\\ -2,\\ -17)\\)"
                 }
               ],
@@ -20334,7 +20334,7 @@
                   "work": "\\(\\cos\\angle BAC=\\dfrac{\\overrightarrow{AB}\\cdot\\overrightarrow{AC}}{|\\overrightarrow{AB}||\\overrightarrow{AC}|}\\)"
                 },
                 {
-                  "explain": "Multiply matching components and add.",
+                  "explain": "Multiply the matching components and add them together.",
                   "work": "\\((-8)(1)+(9)(-2)+(-3)(-17)=25\\)"
                 },
                 {
@@ -20342,7 +20342,7 @@
                   "work": "\\(|\\overrightarrow{AB}|=\\sqrt{154},\\quad|\\overrightarrow{AC}|=\\sqrt{294}\\)"
                 },
                 {
-                  "explain": "Substitute into the formula.",
+                  "explain": "Substitute the dot product and lengths into the formula.",
                   "work": "\\(\\cos\\angle BAC=\\dfrac{25}{\\sqrt{154}\\sqrt{294}}\\approx0.1175\\)"
                 },
                 {
@@ -20395,11 +20395,11 @@
                   "work": "\\(\\sin\\angle BAC=\\sqrt{1-\\dfrac{625}{45276}}=\\sqrt{\\dfrac{44651}{45276}}\\)"
                 },
                 {
-                  "explain": "Substitute; the value 45276 cancels.",
+                  "explain": "Substitute into the area formula, and the large value cancels.",
                   "work": "\\(\\text{Area}=\\dfrac{1}{2}\\sqrt{44651}\\)"
                 },
                 {
-                  "explain": "Evaluate and round the answer.",
+                  "explain": "Evaluate the square root and round the answer.",
                   "work": "\\(\\approx105.65\\approx106\\ \\text{units}^2\\)"
                 }
               ],
@@ -29105,7 +29105,7 @@
                   "work": "\\(\\overrightarrow{NM}=\\dfrac{1}{2}\\mathbf c-\\dfrac{1}{3}(\\mathbf c-\\mathbf a)\\)"
                 },
                 {
-                  "explain": "Use the common denominator 6.",
+                  "explain": "Write both fractions over the common denominator 6.",
                   "work": "\\(\\overrightarrow{NM}=\\dfrac{3\\mathbf c-2\\mathbf c+2\\mathbf a}{6}=\\dfrac{1}{6}(2\\mathbf a+\\mathbf c)\\)"
                 }
               ],
@@ -29203,7 +29203,7 @@
               "work": "\\(|\\mathbf c|^2=(\\mathbf a-\\mathbf b)\\cdot(\\mathbf a-\\mathbf b)\\)"
             },
             {
-              "explain": "Expand as with ordinary brackets.",
+              "explain": "Expand the product just as with ordinary brackets.",
               "work": "\\(\\mathbf a\\cdot\\mathbf a-2\\,\\mathbf a\\cdot\\mathbf b+\\mathbf b\\cdot\\mathbf b\\)"
             },
             {
@@ -37498,7 +37498,7 @@
               "work": "\\(M=\\left(\\dfrac{0+10}{2},\\ \\dfrac{5+12}{2},\\ \\dfrac{20+0}{2}\\right)\\)"
             },
             {
-              "explain": "Work out the three averages.",
+              "explain": "Work out the three averages for the coordinates of \\(M\\).",
               "work": "\\(M=(5,\\ 8.5,\\ 10)\\)"
             },
             {
