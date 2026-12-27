@@ -2514,32 +2514,28 @@
           "hint": "Divide top and bottom by \\(\\cos^2x\\).",
           "steps": [
             {
-              "explain": "Use the substitution t equals tan x.",
-              "work": "\\(dt=\\sec^{2}x\\,dx\\)"
+              "explain": "Choose the tangent substitution for this integral.",
+              "work": "\\(t=\\tan x,\\qquad dt=\\sec^2x\\,dx\\)"
             },
             {
               "explain": "Divide top and bottom by cosine squared.",
-              "work": "\\(\\dfrac{\\sec^{2}x}{3\\tan^{2}x+5}\\)"
+              "work": "\\(\\dfrac{\\sec^2x}{3\\tan^2x+5}\\)"
             },
             {
-              "explain": "Change the limits of integration.",
-              "work": "\\(x=0\\to t=0,\\quad x=\\dfrac{\\pi}{4}\\to t=1\\)"
+              "explain": "Change both of the limits into values of \\(t\\).",
+              "work": "\\(x=0\\to t=0,\\qquad x=\\dfrac{\\pi}{4}\\to t=1\\)"
             },
             {
-              "explain": "Write the integral in t.",
-              "work": "\\(\\int_{0}^{1}\\dfrac{dt}{3t^{2}+5}\\)"
+              "explain": "Rewrite the whole integral in the new variable.",
+              "work": "\\(\\int_0^1\\dfrac{dt}{3t^2+5}\\)"
             },
             {
-              "explain": "Integrate with inverse tangent.",
-              "work": "\\(\\dfrac{1}{\\sqrt{15}}\\tan^{-1}\\left(\\sqrt{\\dfrac35}\\right)\\)"
+              "explain": "Use the inverse tangent form to integrate.",
+              "work": "\\(\\dfrac{1}{\\sqrt{15}}\\left[\\tan^{-1}\\left(\\sqrt{\\dfrac{3}{5}}\\,t\\right)\\right]_0^1\\)"
             },
             {
-              "explain": "Evaluate both numbers.",
-              "work": "\\(\\dfrac{0.6591}{3.873}\\)"
-            },
-            {
-              "explain": "Round to three figures.",
-              "work": "\\(0.170\\)"
+              "explain": "Substitute the limits and evaluate the expression.",
+              "work": "\\(\\dfrac{0.6591}{3.873}=0.170\\)"
             },
             {
               "explain": "Why are the other options wrong?",

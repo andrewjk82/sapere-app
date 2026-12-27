@@ -3574,27 +3574,27 @@
           "hint": "Go from \\(O\\) to \\(A\\), then halfway to \\(B\\).",
           "steps": [
             {
-              "explain": "The midpoint is halfway along AB.",
-              "work": "\\(\\overrightarrow{OC}=\\overrightarrow{OA}+\\dfrac12\\overrightarrow{AB}\\)",
+              "explain": "Start at \\(O\\) and travel to the point \\(A\\).",
+              "work": "\\(\\overrightarrow{OC}=\\overrightarrow{OA}+\\overrightarrow{AC}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 180\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"40.0\" y1=\"160.0\" x2=\"68.7\" y2=\"26.3\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"70.0,20.0 71.5,28.5 65.2,27.2\" fill=\"#1e293b\"/><line x1=\"40.0\" y1=\"160.0\" x2=\"253.8\" y2=\"101.7\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"260.0,100.0 253.1,105.2 251.4,99.0\" fill=\"#1e293b\"/><line x1=\"70.0\" y1=\"20.0\" x2=\"260.0\" y2=\"100.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"160.0\" x2=\"160.0\" y2=\"64.0\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"165.0,60.0 160.8,67.5 156.8,62.5\" fill=\"#2563eb\"/><circle cx=\"165.0\" cy=\"60.0\" r=\"3.5\" fill=\"#2563eb\"/><text x=\"28.0\" y=\"172.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"62.0\" y=\"16.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"274.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"174.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"40.0\" y=\"88.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><text x=\"170.0\" y=\"146.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b</text></svg>"
               }
             },
             {
-              "explain": "Express AB using position vectors.",
+              "explain": "The midpoint is halfway along the segment.",
+              "work": "\\(\\overrightarrow{AC}=\\dfrac{1}{2}\\overrightarrow{AB}\\)"
+            },
+            {
+              "explain": "Write the vector from \\(A\\) to \\(B\\).",
               "work": "\\(\\overrightarrow{AB}=\\underset{\\sim}{b}-\\underset{\\sim}{a}\\)"
             },
             {
-              "explain": "Substitute into the first equation.",
-              "work": "\\(\\underset{\\sim}{a}+\\dfrac12(\\underset{\\sim}{b}-\\underset{\\sim}{a})\\)"
+              "explain": "Substitute this into the path from the origin.",
+              "work": "\\(\\overrightarrow{OC}=\\underset{\\sim}{a}+\\dfrac{1}{2}(\\underset{\\sim}{b}-\\underset{\\sim}{a})\\)"
             },
             {
-              "explain": "Expand and collect like terms.",
-              "work": "\\(\\dfrac12\\underset{\\sim}{a}+\\dfrac12\\underset{\\sim}{b}\\)"
-            },
-            {
-              "explain": "Factorise out one half.",
-              "work": "\\(\\dfrac12(\\underset{\\sim}{a}+\\underset{\\sim}{b})\\)"
+              "explain": "Collect the like terms to finish the answer.",
+              "work": "\\(\\overrightarrow{OC}=\\dfrac{1}{2}(\\underset{\\sim}{a}+\\underset{\\sim}{b})\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -3632,32 +3632,32 @@
           "hint": "Check both conditions, direction and length, for each option.",
           "steps": [
             {
-              "explain": "An opposite direction means a negative multiple.",
+              "explain": "Opposite direction means a negative multiple of it.",
               "work": "\\(\\underset{\\sim}{v}=-t(2,-4,4),\\quad t>0\\)"
             },
             {
-              "explain": "Find the magnitude of the given vector.",
+              "explain": "Find the length of the given direction vector.",
               "work": "\\(\\sqrt{4+16+16}=6\\)"
             },
             {
-              "explain": "Set the magnitude equal to the root.",
+              "explain": "The required magnitude fixes the value of \\(t\\).",
               "work": "\\(6t=\\sqrt{736}\\)"
             },
             {
-              "explain": "Solve for t and write the vector.",
-              "work": "\\(\\underset{\\sim}{v}=\\dfrac{\\sqrt{736}}{3}(-1,2,-2)\\)"
+              "explain": "Substitute this multiple to write the vector.",
+              "work": "\\(\\underset{\\sim}{v}=\\dfrac{\\sqrt{736}}3(-1,2,-2)\\)"
             },
             {
-              "explain": "Check the magnitude of option D.",
-              "work": "\\(|(-6,12,-12)|=18\\)"
+              "explain": "Check option D, which has the opposite direction.",
+              "work": "\\(|(-6,12,-12)|=18\\ne\\sqrt{736}\\)"
             },
             {
-              "explain": "Check the direction of option C.",
-              "work": "\\((-12,24,-4)\\ne k(2,-4,4)\\)"
+              "explain": "Check option C, which has the right length.",
+              "work": "\\((-12,24,-4)\\ \\text{is not parallel}\\)"
             },
             {
-              "explain": "So none of the options is correct.",
-              "work": "\\(\\text{none of A to D}\\)"
+              "explain": "So no printed option is exactly correct here.",
+              "work": "\\(\\underset{\\sim}{v}=\\dfrac{\\sqrt{736}}3(-\\underset{\\sim}{i}+2\\underset{\\sim}{j}-2\\underset{\\sim}{k})\\)"
             }
           ],
           "keyPoints": [
@@ -3686,24 +3686,24 @@
           "hint": "Divide by the length.",
           "steps": [
             {
-              "explain": "A unit vector divides by the length.",
-              "work": "\\(\\hat u=\\dfrac{\\overrightarrow{OP}}{|\\overrightarrow{OP}|}\\)"
+              "explain": "A unit vector has a length of exactly one.",
+              "work": "\\(\\hat v=\\dfrac{\\underset{\\sim}{v}}{|\\underset{\\sim}{v}|}\\)"
             },
             {
-              "explain": "Square each component of the vector.",
-              "work": "\\((-2)^{2}+3^{2}+(-5)^{2}=4+9+25\\)"
+              "explain": "Find the squares of all three components.",
+              "work": "\\(4,\\quad9,\\quad25\\)"
             },
             {
-              "explain": "Take the square root for the length.",
+              "explain": "Add them and take the square root.",
               "work": "\\(|\\overrightarrow{OP}|=\\sqrt{38}\\)"
             },
             {
-              "explain": "Divide the vector by its length.",
+              "explain": "Divide every component by this length.",
               "work": "\\(\\dfrac{1}{\\sqrt{38}}(-2\\underset{\\sim}{i}+3\\underset{\\sim}{j}-5\\underset{\\sim}{k})\\)"
             },
             {
-              "explain": "The result has length one.",
-              "work": "\\(\\dfrac{38}{38}=1\\)"
+              "explain": "Check that the new length equals one.",
+              "work": "\\(\\dfrac{4+9+25}{38}=1\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -3741,27 +3741,27 @@
           "hint": "In \\(PQRS\\), \\(\\overrightarrow{PS}=\\overrightarrow{QR}\\).",
           "steps": [
             {
-              "explain": "In a parallelogram opposite sides are equal vectors.",
+              "explain": "Opposite sides of a parallelogram are equal vectors.",
               "work": "\\(\\overrightarrow{PS}=\\overrightarrow{QR}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 185\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"40.0,130.0 120.0,30.0 300.0,55.0 220.0,155.0\" fill=\"#dbeafe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><circle cx=\"40.0\" cy=\"130.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"26.0\" y=\"144.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"120.0\" cy=\"30.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"106.0\" y=\"24.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><circle cx=\"300.0\" cy=\"55.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"314.0\" y=\"49.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">R</text><circle cx=\"220.0\" cy=\"155.0\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"234.0\" y=\"169.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">S</text></svg>"
               }
             },
             {
-              "explain": "Write both sides with position vectors.",
+              "explain": "Write both vectors as end minus start.",
               "work": "\\(\\underset{\\sim}{s}-\\underset{\\sim}{p}=\\underset{\\sim}{r}-\\underset{\\sim}{q}\\)"
             },
             {
-              "explain": "Make the position of S the subject.",
+              "explain": "Make the position vector of \\(S\\) the subject.",
               "work": "\\(\\underset{\\sim}{s}=\\underset{\\sim}{p}+\\underset{\\sim}{r}-\\underset{\\sim}{q}\\)"
             },
             {
-              "explain": "Substitute the components.",
+              "explain": "Substitute the components of the three points.",
               "work": "\\((3+3+4,\\ 2+4-1,\\ 3-3-4)\\)"
             },
             {
-              "explain": "Simplify each component.",
-              "work": "\\((10,5,-4)\\)"
+              "explain": "Simplify each component to get the answer.",
+              "work": "\\(10\\underset{\\sim}{i}+5\\underset{\\sim}{j}-4\\underset{\\sim}{k}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -10047,24 +10047,24 @@
               "hint": "\\(B\\) minus \\(A\\).",
               "steps": [
                 {
-                  "explain": "The vector from A to B is b minus a.",
+                  "explain": "The vector goes from \\(A\\) to the point \\(B\\).",
                   "work": "\\(\\overrightarrow{AB}=\\underset{\\sim}{b}-\\underset{\\sim}{a}\\)"
                 },
                 {
-                  "explain": "Subtract the first components.",
+                  "explain": "Subtract the first components of the two points.",
                   "work": "\\(3-2=1\\)"
                 },
                 {
-                  "explain": "Subtract the second components.",
+                  "explain": "Subtract the second components in the same order.",
                   "work": "\\(4-6=-2\\)"
                 },
                 {
-                  "explain": "Subtract the third components.",
+                  "explain": "Subtract the third components, watching the signs.",
                   "work": "\\(1-(-1)=2\\)"
                 },
                 {
-                  "explain": "State the vector.",
-                  "work": "\\(\\underset{\\sim}{i}-2\\underset{\\sim}{j}+2\\underset{\\sim}{k}\\)"
+                  "explain": "Write the vector with its three components.",
+                  "work": "\\(\\overrightarrow{AB}=\\underset{\\sim}{i}-2\\underset{\\sim}{j}+2\\underset{\\sim}{k}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -10102,24 +10102,24 @@
               "hint": "A point plus a direction.",
               "steps": [
                 {
-                  "explain": "A line needs a point and a direction.",
+                  "explain": "A line needs a point and a direction vector.",
                   "work": "\\(\\underset{\\sim}{r}=\\underset{\\sim}{a}+\\lambda\\underset{\\sim}{d}\\)"
                 },
                 {
-                  "explain": "Use point A as the fixed point.",
+                  "explain": "Use point \\(A\\) as the starting position.",
                   "work": "\\(\\underset{\\sim}{a}=(2,6,-1)\\)"
                 },
                 {
-                  "explain": "Use the vector AB as direction.",
+                  "explain": "Use the vector from part (i) as direction.",
                   "work": "\\(\\underset{\\sim}{d}=(1,-2,2)\\)"
                 },
                 {
-                  "explain": "Substitute into the line form.",
+                  "explain": "Substitute both of them into the equation.",
                   "work": "\\(\\underset{\\sim}{r}=(2,6,-1)+\\lambda(1,-2,2)\\)"
                 },
                 {
-                  "explain": "Check that lambda equals one gives B.",
-                  "work": "\\((3,4,1)\\ \\checkmark\\)"
+                  "explain": "Check that \\(\\lambda=1\\) gives the point \\(B\\).",
+                  "work": "\\((3,4,1)\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -10157,23 +10157,23 @@
               "hint": "Use the direction vectors.",
               "steps": [
                 {
-                  "explain": "Write the direction vectors of both lines.",
-                  "work": "\\((1,-2,2),\\quad(1,0,1)\\)"
+                  "explain": "The angle between lines uses their direction vectors.",
+                  "work": "\\((1,-2,2),\\qquad(1,0,1)\\)"
                 },
                 {
-                  "explain": "Compute their scalar product.",
-                  "work": "\\(1\\times1+(-2)\\times0+2\\times1=3\\)"
+                  "explain": "Take the dot product of these two directions.",
+                  "work": "\\(1+0+2=3\\)"
                 },
                 {
-                  "explain": "Find both magnitudes.",
-                  "work": "\\(\\sqrt{1+4+4}=3,\\quad\\sqrt2\\)"
+                  "explain": "Find the length of each direction vector.",
+                  "work": "\\(\\sqrt{1+4+4}=3,\\qquad\\sqrt{1+0+1}=\\sqrt2\\)"
                 },
                 {
-                  "explain": "Use the angle formula.",
+                  "explain": "Use the dot product formula for the cosine.",
                   "work": "\\(\\cos\\theta=\\dfrac{3}{3\\sqrt2}=\\dfrac{1}{\\sqrt2}\\)"
                 },
                 {
-                  "explain": "Take the inverse cosine.",
+                  "explain": "The acute angle with this cosine is found.",
                   "work": "\\(\\theta=\\dfrac{\\pi}{4}\\)"
                 },
                 {
@@ -10212,27 +10212,23 @@
               "hint": "Equate components; use the \\(j\\) component first.",
               "steps": [
                 {
-                  "explain": "Write the general point of the second line.",
-                  "work": "\\((\\mu,0,\\mu)\\)"
+                  "explain": "A point on the second line is a multiple.",
+                  "work": "\\(\\underset{\\sim}{r}=\\mu(1,0,1)\\)"
                 },
                 {
-                  "explain": "Match the y coordinates of both lines.",
-                  "work": "\\(6-2\\lambda=0\\)"
+                  "explain": "Match the second components of both lines first.",
+                  "work": "\\(6-2\\lambda=0\\ \\Rightarrow\\ \\lambda=3\\)"
                 },
                 {
-                  "explain": "Solve for the first parameter.",
-                  "work": "\\(\\lambda=3\\)"
+                  "explain": "Match the first components to find the other.",
+                  "work": "\\(2+\\lambda=\\mu\\ \\Rightarrow\\ \\mu=5\\)"
                 },
                 {
-                  "explain": "Find the x coordinate.",
-                  "work": "\\(\\mu=2+3=5\\)"
+                  "explain": "Check the third components with these values.",
+                  "work": "\\(-1+2(3)=5=\\mu\\)"
                 },
                 {
-                  "explain": "Check the z coordinate agrees.",
-                  "work": "\\(-1+2(3)=5\\ \\checkmark\\)"
-                },
-                {
-                  "explain": "State the point of intersection.",
+                  "explain": "So the point of intersection is found.",
                   "work": "\\(C=5\\underset{\\sim}{i}+5\\underset{\\sim}{k}\\)"
                 },
                 {
@@ -25027,23 +25023,23 @@
               "hint": "Subtract matching components.",
               "steps": [
                 {
-                  "explain": "Subtract the components of u from v.",
-                  "work": "\\(\\underset{\\sim}{v}-\\underset{\\sim}{u}\\)"
+                  "explain": "Vectors are subtracted one component at a time.",
+                  "work": "\\(\\underset{\\sim}{v}-\\underset{\\sim}{u}=(-1-1,\\ 1-2,\\ 1-(-1))\\)"
                 },
                 {
-                  "explain": "Subtract the i components.",
+                  "explain": "Work out the first component of the difference.",
                   "work": "\\(-1-1=-2\\)"
                 },
                 {
-                  "explain": "Subtract the j components.",
+                  "explain": "Work out the second component of the difference.",
                   "work": "\\(1-2=-1\\)"
                 },
                 {
-                  "explain": "Subtract the k components.",
-                  "work": "\\(1-(-1)=2\\)"
+                  "explain": "Work out the third component, noting the signs.",
+                  "work": "\\(1+1=2\\)"
                 },
                 {
-                  "explain": "State the resulting vector.",
+                  "explain": "Write the result with all three unit vectors.",
                   "work": "\\(-2\\underset{\\sim}{i}-\\underset{\\sim}{j}+2\\underset{\\sim}{k}\\)"
                 },
                 {
@@ -25082,24 +25078,24 @@
               "hint": "Dot product, then times 4.",
               "steps": [
                 {
-                  "explain": "Use the scalar product of the two vectors.",
-                  "work": "\\(\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}=u_{1}v_{1}+u_{2}v_{2}+u_{3}v_{3}\\)"
+                  "explain": "The dot product multiplies matching components together.",
+                  "work": "\\(\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}=u_1v_1+u_2v_2+u_3v_3\\)"
                 },
                 {
-                  "explain": "Substitute the matching components.",
+                  "explain": "Substitute the components of both vectors.",
                   "work": "\\((1)(-1)+(2)(1)+(-1)(1)\\)"
                 },
                 {
-                  "explain": "Multiply each pair.",
-                  "work": "\\(-1+2-1\\)"
+                  "explain": "Add the three products to get the value.",
+                  "work": "\\(-1+2-1=0\\)"
                 },
                 {
-                  "explain": "Add the three terms.",
-                  "work": "\\(=0\\)"
+                  "explain": "Multiply this result by the scalar four.",
+                  "work": "\\(4\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}=4\\times0\\)"
                 },
                 {
-                  "explain": "Multiply the result by four.",
-                  "work": "\\(4\\times0=0\\)"
+                  "explain": "So the required value is simply zero.",
+                  "work": "\\(4\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}=0\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -25137,24 +25133,24 @@
               "hint": "What does a zero dot product mean?",
               "steps": [
                 {
-                  "explain": "The scalar product links to the angle.",
+                  "explain": "Both of the vectors have a non-zero length.",
+                  "work": "\\(|\\underset{\\sim}{u}|=\\sqrt6,\\qquad|\\underset{\\sim}{v}|=\\sqrt3\\)"
+                },
+                {
+                  "explain": "The dot product also involves the cosine.",
                   "work": "\\(\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v}=|\\underset{\\sim}{u}||\\underset{\\sim}{v}|\\cos\\theta\\)"
                 },
                 {
-                  "explain": "The product is zero from part two.",
-                  "work": "\\(|\\underset{\\sim}{u}||\\underset{\\sim}{v}|\\cos\\theta=0\\)"
-                },
-                {
-                  "explain": "Neither vector has zero length.",
-                  "work": "\\(|\\underset{\\sim}{u}|=\\sqrt6,\\quad|\\underset{\\sim}{v}|=\\sqrt3\\)"
-                },
-                {
-                  "explain": "Therefore the cosine must be zero.",
+                  "explain": "Part (ii) shows that the product is zero.",
                   "work": "\\(\\cos\\theta=0\\)"
                 },
                 {
-                  "explain": "So the vectors are perpendicular.",
-                  "work": "\\(\\theta=90^{\\circ},\\quad\\angle AOB=90^{\\circ}\\)"
+                  "explain": "Solve for the angle between the vectors.",
+                  "work": "\\(\\theta=90^\\circ\\)"
+                },
+                {
+                  "explain": "So the two lines from \\(O\\) are perpendicular.",
+                  "work": "\\(\\angle AOB=90^\\circ\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
