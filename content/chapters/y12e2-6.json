@@ -458,24 +458,28 @@
           "hint": "Factor a³ − b³ = (a − b)(a² + ab + b²).",
           "steps": [
             {
-              "explain": "Factorise the numerator as a difference of cubes.",
-              "work": "\\((\\sin x-\\cos x)(\\sin^{2}x+\\sin x\\cos x+\\cos^{2}x)\\)"
+              "explain": "Factorise the top as a difference of cubes.",
+              "work": "\\(\\sin^3x-\\cos^3x=(\\sin x-\\cos x)(\\sin^2x+\\sin x\\cos x+\\cos^2x)\\)"
             },
             {
-              "explain": "Cancel the common factor with the denominator.",
-              "work": "\\(\\sin^{2}x+\\sin x\\cos x+\\cos^{2}x\\)"
+              "explain": "Cancel the common factor with the bottom.",
+              "work": "\\(\\sin^2x+\\sin x\\cos x+\\cos^2x\\)"
             },
             {
-              "explain": "Use the Pythagorean identity.",
+              "explain": "Replace \\(\\sin^2x+\\cos^2x\\) with 1 using the Pythagorean identity.",
               "work": "\\(1+\\sin x\\cos x\\)"
             },
             {
-              "explain": "Integrate each term.",
-              "work": "\\(\\int(1+\\sin x\\cos x)dx=x+\\dfrac12\\sin^{2}x\\)"
+              "explain": "The product is a function times its derivative.",
+              "work": "\\(\\int\\sin x\\cos x\\,dx=\\dfrac{1}{2}\\sin^2x\\)"
             },
             {
-              "explain": "Add the constant of integration.",
-              "work": "\\(x+\\dfrac12\\sin^{2}x+c\\)"
+              "explain": "Integrate the two terms one at a time and add \\(c\\).",
+              "work": "\\(x+\\dfrac{1}{2}\\sin^2x+c\\)"
+            },
+            {
+              "explain": "Differentiate the answer to check that we recover the integrand.",
+              "work": "\\(1+\\sin x\\cos x\\ \\checkmark\\)"
             }
           ],
           "xp": 1,
@@ -1682,28 +1686,32 @@
           "hint": "After substituting, the original integral reappears on the right — move it to the left.",
           "steps": [
             {
-              "explain": "Change the variable and its limits.",
+              "explain": "Call the integral \\(I\\) and make the substitution.",
               "work": "\\(x=\\pi-u,\\quad dx=-du\\)"
             },
             {
-              "explain": "Substitute into the integral.",
-              "work": "\\(I=\\int_{\\pi}^{0}(\\pi-u)\\sin(\\pi-u)(-du)\\)"
+              "explain": "Change the limits, which swaps them.",
+              "work": "\\(x=0\\Rightarrow u=\\pi,\\quad x=\\pi\\Rightarrow u=0\\)"
             },
             {
-              "explain": "Use sine of pi minus u and swap limits.",
-              "work": "\\(I=\\int_{0}^{\\pi}(\\pi-u)\\sin u\\,du\\)"
+              "explain": "The sine of a supplementary angle is unchanged, so simplify.",
+              "work": "\\(I=\\int_0^\\pi(\\pi-u)\\sin u\\,du\\)"
             },
             {
-              "explain": "Split into two integrals.",
-              "work": "\\(I=\\pi\\int_{0}^{\\pi}\\sin u\\,du-I\\)"
+              "explain": "Expand \\((\\pi-u)\\sin u\\) and split it into two separate integrals.",
+              "work": "\\(I=\\pi\\int_0^\\pi\\sin u\\,du-\\int_0^\\pi u\\sin u\\,du\\)"
             },
             {
-              "explain": "Add I to both sides.",
-              "work": "\\(2I=\\pi\\int_{0}^{\\pi}\\sin x\\,dx\\)"
+              "explain": "The last integral is \\(I\\) again.",
+              "work": "\\(I=\\pi\\int_0^\\pi\\sin x\\,dx-I\\)"
             },
             {
-              "explain": "Divide by two to finish.",
-              "work": "\\(I=\\dfrac{\\pi}{2}\\int_{0}^{\\pi}\\sin x\\,dx\\)"
+              "explain": "Add \\(I\\) to both sides and halve.",
+              "work": "\\(I=\\dfrac{\\pi}{2}\\int_0^\\pi\\sin x\\,dx\\)"
+            },
+            {
+              "explain": "The value is \\(\\pi\\) since the sine integral is 2.",
+              "work": "\\(I=\\dfrac{\\pi}{2}\\times2=\\pi\\)"
             }
           ],
           "xp": 1,
@@ -1736,24 +1744,28 @@
           "hint": "Let 2x = sec θ, so √(4x² − 1) = tan θ.",
           "steps": [
             {
-              "explain": "Substitute a secant to simplify the root.",
-              "work": "\\(x=\\dfrac{\\sec\\theta}{2},\\quad dx=\\dfrac{\\sec\\theta\\tan\\theta}{2}d\\theta\\)"
+              "explain": "Choose \\(2x=\\sec\\theta\\) to simplify the square root.",
+              "work": "\\(x=\\dfrac{\\sec\\theta}{2},\\quad dx=\\dfrac{\\sec\\theta\\tan\\theta}{2}\\,d\\theta\\)"
             },
             {
-              "explain": "The square root becomes a tangent.",
-              "work": "\\(\\sqrt{4x^{2}-1}=\\tan\\theta\\)"
+              "explain": "The root becomes a tangent by the identity.",
+              "work": "\\(\\sqrt{4x^2-1}=\\sqrt{\\sec^2\\theta-1}=\\tan\\theta\\)"
             },
             {
-              "explain": "Substitute and cancel the tangent.",
-              "work": "\\(\\dfrac12\\int\\sec\\theta\\,d\\theta\\)"
+              "explain": "Replace \\(dx\\) and the square root using the substitution.",
+              "work": "\\(\\dfrac{1}{2}\\int\\dfrac{\\sec\\theta\\tan\\theta}{\\tan\\theta}\\,d\\theta\\)"
             },
             {
-              "explain": "Integrate secant with a logarithm.",
-              "work": "\\(\\dfrac12\\ln|\\sec\\theta+\\tan\\theta|+c\\)"
+              "explain": "The factor \\(\\tan\\theta\\) appears on top and bottom, so cancel it.",
+              "work": "\\(\\dfrac{1}{2}\\int\\sec\\theta\\,d\\theta\\)"
             },
             {
-              "explain": "Return to x using the substitution.",
-              "work": "\\(\\dfrac12\\ln|2x+\\sqrt{4x^{2}-1}|+c\\)"
+              "explain": "Use the standard integral of secant.",
+              "work": "\\(\\dfrac{1}{2}\\ln|\\sec\\theta+\\tan\\theta|+c\\)"
+            },
+            {
+              "explain": "Now write the answer in terms of the original variable \\(x\\).",
+              "work": "\\(\\dfrac{1}{2}\\ln\\left|2x+\\sqrt{4x^2-1}\\right|+c\\)"
             }
           ],
           "xp": 1,
@@ -15484,23 +15496,27 @@
               "steps": [
                 {
                   "explain": "Multiply both sides by the common denominator.",
-                  "work": "\\(6x^{2}+3x+17=A(x^{2}+2x+5)+(Bx+1)(x-3)\\)"
+                  "work": "\\(6x^2+3x+17=A(x^2+2x+5)+(Bx+1)(x-3)\\)"
                 },
                 {
-                  "explain": "Put x equal to three to remove the second term.",
-                  "work": "\\(54+9+17=80=20A\\)"
+                  "explain": "Put \\(x=3\\) to remove the second term.",
+                  "work": "\\(54+9+17=A(9+6+5)\\)"
                 },
                 {
-                  "explain": "Solve for A.",
-                  "work": "\\(A=4\\)"
+                  "explain": "Divide both sides by 20 to find the value of \\(A\\).",
+                  "work": "\\(80=20A\\)\n\\(A=4\\)"
                 },
                 {
-                  "explain": "Compare the coefficients of x squared.",
+                  "explain": "Match the coefficients of \\(x^2\\) on the two sides of the identity.",
                   "work": "\\(6=A+B\\)"
                 },
                 {
-                  "explain": "Solve for B.",
+                  "explain": "Use the value of \\(A\\) to solve for the constant \\(B\\).",
                   "work": "\\(B=2\\)"
+                },
+                {
+                  "explain": "Compare the constant terms to check both values are consistent.",
+                  "work": "\\(5A-3=20-3=17\\ \\checkmark\\)"
                 }
               ],
               "xp": 1,
@@ -15533,28 +15549,32 @@
               "hint": "Write 2x + 1 = (2x + 2) − 1 so one part is a log and the rest is an inverse tan.",
               "steps": [
                 {
-                  "explain": "Use the partial fractions from the previous part.",
-                  "work": "\\(\\int\\left(\\dfrac{4}{x-3}+\\dfrac{2x+1}{x^{2}+2x+5}\\right)dx\\)"
+                  "explain": "Use the partial fractions from part (i).",
+                  "work": "\\(\\int\\left(\\dfrac{4}{x-3}+\\dfrac{2x+1}{x^2+2x+5}\\right)dx\\)"
                 },
                 {
-                  "explain": "Split the numerator to match the derivative.",
-                  "work": "\\(\\dfrac{2x+1}{x^{2}+2x+5}=\\dfrac{2x+2}{x^{2}+2x+5}-\\dfrac{1}{(x+1)^{2}+4}\\)"
+                  "explain": "Write the numerator using the derivative of the bottom.",
+                  "work": "\\(2x+1=(2x+2)-1\\)"
                 },
                 {
-                  "explain": "Integrate the first fraction with a log.",
-                  "work": "\\(\\int\\dfrac{4}{x-3}dx=4\\ln|x-3|\\)"
+                  "explain": "The first piece is a logarithm.",
+                  "work": "\\(\\int\\dfrac{4}{x-3}\\,dx=4\\ln|x-3|\\)"
                 },
                 {
-                  "explain": "Integrate the second with another log.",
-                  "work": "\\(\\int\\dfrac{2x+2}{x^{2}+2x+5}dx=\\ln(x^{2}+2x+5)\\)"
+                  "explain": "The second piece is also a logarithm.",
+                  "work": "\\(\\int\\dfrac{2x+2}{x^2+2x+5}\\,dx=\\ln(x^2+2x+5)\\)"
                 },
                 {
-                  "explain": "Integrate the third with inverse tangent.",
-                  "work": "\\(-\\dfrac12\\tan^{-1}\\dfrac{x+1}{2}\\)"
+                  "explain": "Complete the square for the last piece.",
+                  "work": "\\(x^2+2x+5=(x+1)^2+2^2\\)"
                 },
                 {
-                  "explain": "Add the three results together.",
-                  "work": "\\(4\\ln|x-3|+\\ln(x^{2}+2x+5)-\\dfrac12\\tan^{-1}\\dfrac{x+1}{2}+c\\)"
+                  "explain": "Integrate it as an inverse tangent.",
+                  "work": "\\(\\dfrac{1}{2}\\tan^{-1}\\dfrac{x+1}{2}\\)"
+                },
+                {
+                  "explain": "Add the three results together, keeping the minus sign on the last.",
+                  "work": "\\(4\\ln|x-3|+\\ln(x^2+2x+5)-\\dfrac{1}{2}\\tan^{-1}\\dfrac{x+1}{2}+c\\)"
                 }
               ],
               "xp": 1,
@@ -26759,24 +26779,28 @@
               "hint": "Integration by parts with v′ = 1 and u = (1 + x²)^(−n).",
               "steps": [
                 {
-                  "explain": "Choose parts with u as the power and v prime one.",
-                  "work": "\\(u=(1+x^{2})^{-n},\\quad v=x\\)"
+                  "explain": "Write the integrand as 1 times the power.",
+                  "work": "\\(u=(1+x^2)^{-n},\\quad v'=1\\)"
                 },
                 {
-                  "explain": "Differentiate u using the chain rule.",
-                  "work": "\\(u'=-2nx(1+x^{2})^{-n-1}\\)"
+                  "explain": "Differentiate the power by the chain rule and integrate the constant.",
+                  "work": "\\(u'=-2nx(1+x^2)^{-n-1},\\quad v=x\\)"
                 },
                 {
-                  "explain": "Apply the integration by parts formula.",
-                  "work": "\\(I_{n}=\\left[\\dfrac{x}{(1+x^{2})^{n}}\\right]_{0}^{1}+2n\\int_{0}^{1}\\dfrac{x^{2}}{(1+x^{2})^{n+1}}dx\\)"
+                  "explain": "Now apply the integration by parts formula to \\(I_n\\).",
+                  "work": "\\(I_n=[uv]_0^1-\\int_0^1u'v\\,dx\\)"
+                },
+                {
+                  "explain": "Substitute, the two minus signs make a plus.",
+                  "work": "\\(I_n=\\left[\\dfrac{x}{(1+x^2)^n}\\right]_0^1+2n\\int_0^1\\dfrac{x^2}{(1+x^2)^{n+1}}\\,dx\\)"
                 },
                 {
                   "explain": "Evaluate the bracket at both limits.",
-                  "work": "\\(\\dfrac{1}{2^{n}}-0\\)"
+                  "work": "\\(\\dfrac{1}{2^n}-0\\)"
                 },
                 {
-                  "explain": "Substitute this value to finish.",
-                  "work": "\\(I_{n}=\\dfrac{1}{2^{n}}+2n\\int_{0}^{1}\\dfrac{x^{2}}{(1+x^{2})^{n+1}}dx\\quad\\blacksquare\\)"
+                  "explain": "So the required result is obtained.",
+                  "work": "\\(I_n=\\dfrac{1}{2^n}+2n\\int_0^1\\dfrac{x^2}{(1+x^2)^{n+1}}\\,dx\\quad\\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -26804,24 +26828,28 @@
               "hint": "Write x² = (1 + x²) − 1 to turn the integral in (i) into I_n − I_{n+1}.",
               "steps": [
                 {
-                  "explain": "Rewrite the numerator by adding and subtracting one.",
-                  "work": "\\(x^{2}=(1+x^{2})-1\\)"
+                  "explain": "Rewrite the numerator to match the bottom.",
+                  "work": "\\(x^2=(1+x^2)-1\\)"
                 },
                 {
-                  "explain": "Split the integral into two reduction integrals.",
-                  "work": "\\(\\int_{0}^{1}\\dfrac{x^{2}}{(1+x^{2})^{n+1}}dx=I_{n}-I_{n+1}\\)"
+                  "explain": "Split the integral into two parts.",
+                  "work": "\\(\\int_0^1\\dfrac{x^2}{(1+x^2)^{n+1}}\\,dx=I_n-I_{n+1}\\)"
                 },
                 {
-                  "explain": "Substitute this into the result of part one.",
-                  "work": "\\(I_{n}=\\dfrac{1}{2^{n}}+2n(I_{n}-I_{n+1})\\)"
+                  "explain": "Replace the integral in part (i) with \\(I_n-I_{n+1}\\).",
+                  "work": "\\(I_n=\\dfrac{1}{2^n}+2n(I_n-I_{n+1})\\)"
                 },
                 {
-                  "explain": "Collect the next term on one side.",
-                  "work": "\\(2nI_{n+1}=\\dfrac{1}{2^{n}}+(2n-1)I_{n}\\)"
+                  "explain": "Expand and collect the term \\(I_{n+1}\\).",
+                  "work": "\\(2nI_{n+1}=\\dfrac{1}{2^n}+(2n-1)I_n\\)"
                 },
                 {
-                  "explain": "Divide both sides by two n.",
-                  "work": "\\(I_{n+1}=\\dfrac{1}{n2^{n+1}}+\\dfrac{2n-1}{2n}I_{n}\\quad\\blacksquare\\)"
+                  "explain": "Divide both sides by \\(2n\\) to make \\(I_{n+1}\\) the subject.",
+                  "work": "\\(I_{n+1}=\\dfrac{1}{2n\\cdot2^n}+\\dfrac{2n-1}{2n}I_n\\)"
+                },
+                {
+                  "explain": "Combine \\(2n\\times2^n\\) into a single power of 2.",
+                  "work": "\\(I_{n+1}=\\dfrac{1}{n2^{n+1}}+\\dfrac{2n-1}{2n}I_n\\quad\\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -26849,24 +26877,24 @@
               "hint": "This is I₂; use (ii) with n = 1 and I₁ = π/4.",
               "steps": [
                 {
-                  "explain": "Put n equal to one in the reduction formula.",
-                  "work": "\\(I_{2}=\\dfrac14+\\dfrac12I_{1}\\)"
+                  "explain": "The integral asked for is \\(I_2\\).",
+                  "work": "\\(I_2\\)"
                 },
                 {
-                  "explain": "The first integral is an inverse tangent.",
-                  "work": "\\(I_{1}=\\int_{0}^{1}\\dfrac{dx}{1+x^{2}}\\)"
+                  "explain": "Set \\(n=1\\) in part (ii) to express \\(I_2\\) using \\(I_1\\).",
+                  "work": "\\(I_2=\\dfrac{1}{1\\times2^2}+\\dfrac{1}{2}I_1\\)"
                 },
                 {
-                  "explain": "Evaluate it between the limits.",
-                  "work": "\\(I_{1}=\\dfrac{\\pi}{4}\\)"
+                  "explain": "Evaluate the first integral as an inverse tangent.",
+                  "work": "\\(I_1=\\left[\\tan^{-1}x\\right]_0^1=\\dfrac{\\pi}{4}\\)"
                 },
                 {
-                  "explain": "Substitute into the expression.",
-                  "work": "\\(I_{2}=\\dfrac14+\\dfrac12\\times\\dfrac{\\pi}{4}\\)"
+                  "explain": "Put the value of \\(I_1\\) into the expression for \\(I_2\\).",
+                  "work": "\\(I_2=\\dfrac{1}{4}+\\dfrac{1}{2}\\times\\dfrac{\\pi}{4}\\)"
                 },
                 {
-                  "explain": "Simplify to the final value.",
-                  "work": "\\(\\dfrac{\\pi}{8}+\\dfrac14\\)"
+                  "explain": "Multiply out and add to obtain the final exact value.",
+                  "work": "\\(I_2=\\dfrac{\\pi}{8}+\\dfrac{1}{4}\\)"
                 }
               ],
               "xp": 1,
@@ -35920,24 +35948,24 @@
               "hint": "Let u = a − x; the limits swap and the minus sign swaps them back.",
               "steps": [
                 {
-                  "explain": "Substitute u equals a minus x.",
+                  "explain": "Choose the substitution \\(u=a-x\\) and differentiate both sides.",
                   "work": "\\(u=a-x,\\quad du=-dx\\)"
                 },
                 {
-                  "explain": "Change the limits of integration.",
-                  "work": "\\(x=0\\to u=a,\\quad x=a\\to u=0\\)"
+                  "explain": "Change the limits to values of \\(u\\).",
+                  "work": "\\(x=0\\Rightarrow u=a,\\quad x=a\\Rightarrow u=0\\)"
                 },
                 {
-                  "explain": "Rewrite the right hand integral.",
-                  "work": "\\(\\int_{0}^{a}f(a-x)dx=\\int_{a}^{0}f(u)(-du)\\)"
+                  "explain": "Replace \\(x\\), \\(dx\\) and the limits in the right-hand integral.",
+                  "work": "\\(\\int_a^0f(u)(-du)\\)"
                 },
                 {
                   "explain": "The minus sign swaps the limits.",
-                  "work": "\\(=\\int_{0}^{a}f(u)du\\)"
+                  "work": "\\(\\int_0^af(u)\\,du\\)"
                 },
                 {
-                  "explain": "Rename the variable to finish.",
-                  "work": "\\(=\\int_{0}^{a}f(x)dx\\quad\\blacksquare\\)"
+                  "explain": "The variable name makes no difference to the value.",
+                  "work": "\\(\\int_0^af(x)\\,dx\\quad\\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -35965,23 +35993,27 @@
               "hint": "Use (i) with a = π/4 to turn sin 2x into cos 2x, then add the two versions of I.",
               "steps": [
                 {
-                  "explain": "Apply the property with a equal to a quarter pi.",
-                  "work": "\\(I=\\int_{0}^{\\dfrac{\\pi}{4}}\\dfrac{\\sin\\left(\\dfrac{\\pi}{2}-2x\\right)}{\\sin\\left(\\dfrac{\\pi}{2}-2x\\right)+\\cos\\left(\\dfrac{\\pi}{2}-2x\\right)}dx\\)"
+                  "explain": "Apply part (i) with this value of \\(a\\).",
+                  "work": "\\(a=\\dfrac{\\pi}{4}\\)"
                 },
                 {
-                  "explain": "Use the complementary angle identities.",
-                  "work": "\\(I=\\int_{0}^{\\dfrac{\\pi}{4}}\\dfrac{\\cos2x}{\\cos2x+\\sin2x}dx\\)"
+                  "explain": "Replace \\(x\\) by \\(a-x\\), so \\(2x\\) becomes \\(\\dfrac{\\pi}{2}-2x\\).",
+                  "work": "\\(I=\\int_0^{\\frac{\\pi}{4}}\\dfrac{\\sin\\left(\\dfrac{\\pi}{2}-2x\\right)}{\\sin\\left(\\dfrac{\\pi}{2}-2x\\right)+\\cos\\left(\\dfrac{\\pi}{2}-2x\\right)}\\,dx\\)"
                 },
                 {
-                  "explain": "Add this to the original integral.",
-                  "work": "\\(2I=\\int_{0}^{\\dfrac{\\pi}{4}}1\\,dx\\)"
+                  "explain": "Sine and cosine of complementary angles swap, so simplify each term.",
+                  "work": "\\(I=\\int_0^{\\frac{\\pi}{4}}\\dfrac{\\cos2x}{\\cos2x+\\sin2x}\\,dx\\)"
                 },
                 {
-                  "explain": "Evaluate the simple integral.",
-                  "work": "\\(2I=\\dfrac{\\pi}{4}\\)"
+                  "explain": "Add this to the original form.",
+                  "work": "\\(2I=\\int_0^{\\frac{\\pi}{4}}\\dfrac{\\sin2x+\\cos2x}{\\sin2x+\\cos2x}\\,dx\\)"
                 },
                 {
-                  "explain": "Divide both sides by two.",
+                  "explain": "The numerator equals the denominator, so the fraction equals one.",
+                  "work": "\\(2I=\\int_0^{\\frac{\\pi}{4}}1\\,dx=\\dfrac{\\pi}{4}\\)"
+                },
+                {
+                  "explain": "Divide both sides of the equation by 2 to get \\(I\\).",
                   "work": "\\(I=\\dfrac{\\pi}{8}\\)"
                 }
               ],

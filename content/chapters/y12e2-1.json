@@ -385,24 +385,28 @@
               "hint": "Find z̄ = a + 2bi, then multiply top and bottom by a − 2bi.",
               "steps": [
                 {
-                  "explain": "The conjugate changes the sign of the imaginary part.",
-                  "work": "\\(\\overline{z}=a+2bi\\)"
+                  "explain": "The conjugate changes the sign of the imaginary part of \\(z\\).",
+                  "work": "\\(z=a-2bi\\Rightarrow\\bar z=a+2bi\\)"
                 },
                 {
-                  "explain": "Multiply top and bottom by the conjugate of the denominator.",
+                  "explain": "We need the reciprocal of this conjugate.",
+                  "work": "\\(\\dfrac{1}{\\bar z}=\\dfrac{1}{a+2bi}\\)"
+                },
+                {
+                  "explain": "To remove \\(i\\) from the bottom, multiply by the conjugate \\(a-2bi\\).",
                   "work": "\\(\\dfrac{1}{a+2bi}\\times\\dfrac{a-2bi}{a-2bi}\\)"
                 },
                 {
-                  "explain": "The denominator becomes a sum of two squares.",
-                  "work": "\\((a+2bi)(a-2bi)=a^{2}+4b^{2}\\)"
+                  "explain": "Expand the bottom as a difference of squares.",
+                  "work": "\\((a+2bi)(a-2bi)=a^2-(2bi)^2\\)"
                 },
                 {
-                  "explain": "Write the fraction with this real denominator.",
-                  "work": "\\(\\dfrac{a-2bi}{a^{2}+4b^{2}}\\)"
+                  "explain": "Since \\(i^2=-1\\), the square of \\(2bi\\) is negative.",
+                  "work": "\\(a^2-(-4b^2)=a^2+4b^2\\)"
                 },
                 {
-                  "explain": "Separate the real part from the imaginary part.",
-                  "work": "\\(\\dfrac{a}{a^{2}+4b^{2}}-\\dfrac{2b}{a^{2}+4b^{2}}i\\)"
+                  "explain": "Write the answer in the form \\(x+iy\\).",
+                  "work": "\\(\\dfrac{a}{a^2+4b^2}-\\dfrac{2b}{a^2+4b^2}i\\)"
                 }
               ],
               "xp": 1,
@@ -435,24 +439,24 @@
               "hint": "Expand (a − 2bi)² and use i² = −1.",
               "steps": [
                 {
-                  "explain": "Squaring means multiplying z by itself.",
-                  "work": "\\(z^{2}=(a-2bi)^{2}\\)"
+                  "explain": "Square \\(z=a-2bi\\) using the expansion of a binomial.",
+                  "work": "\\(z^2=(a-2bi)^2\\)"
                 },
                 {
-                  "explain": "Expand using the square of a difference.",
-                  "work": "\\(a^{2}-2(a)(2bi)+(2bi)^{2}\\)"
+                  "explain": "Expand term by term with \\((p-q)^2=p^2-2pq+q^2\\).",
+                  "work": "\\(a^2-2(a)(2bi)+(2bi)^2\\)"
                 },
                 {
-                  "explain": "Multiply out each of the three terms.",
-                  "work": "\\(a^{2}-4abi+4b^{2}i^{2}\\)"
+                  "explain": "Simplify the middle and last terms.",
+                  "work": "\\(a^2-4abi+4b^2i^2\\)"
                 },
                 {
-                  "explain": "Replace i squared with negative one.",
-                  "work": "\\(a^{2}-4abi-4b^{2}\\)"
+                  "explain": "Since \\(i^2=-1\\), the term \\(4b^2i^2\\) becomes negative.",
+                  "work": "\\(a^2-4abi-4b^2\\)"
                 },
                 {
-                  "explain": "Group the real terms before the imaginary term.",
-                  "work": "\\(z^{2}=a^{2}-4b^{2}-4abi\\)"
+                  "explain": "Group the real part and the imaginary part.",
+                  "work": "\\(z^2=(a^2-4b^2)-4abi\\)"
                 }
               ],
               "xp": 1,
