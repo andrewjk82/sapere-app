@@ -430,16 +430,32 @@
           "solution": "3",
           "steps": [
             {
-              "explain": "Calculate the price after the initial markup of 15%.",
-              "work": "\\(V_1 = 85000 \\times 1.15 = 97750.00\\)"
+              "explain": "Write down the price of the generator before any change. This is 100%, and the first percentage change is worked out on this amount.",
+              "work": "\\(\\text{Starting amount}=85000.00=100\\%\\)"
             },
             {
-              "explain": "Apply the subsequent discount of 12% to the marked-up price.",
-              "work": "\\(V_2 = 97750.00 \\times (1 - 0.12) = 97750.00 \\times 0.88\\)"
+              "explain": "First the reseller marks the price up. An increase of 15% gives 100% + 15% of the amount, so turn that into a decimal multiplier.",
+              "work": "\\(100\\%+15\\%=115\\%=1.15\\)"
             },
             {
-              "explain": "Calculate the final retail price.",
-              "work": "\\(V_2 = 86020.00\\)"
+              "explain": "Multiply the starting amount by this multiplier to get the amount after the first change.",
+              "work": "\\(85000.00\\times1.15=97750.00\\)"
+            },
+            {
+              "explain": "Next the clearance discount is taken off the marked-up price. This second percentage is worked out on the new amount, not on the starting one, so make a second multiplier.",
+              "work": "\\(100\\%-12\\%=88\\%=0.88\\)"
+            },
+            {
+              "explain": "Multiply the amount after the first change by the second multiplier. This gives the final price.",
+              "work": "\\(97750.00\\times0.88=86020.00\\)"
+            },
+            {
+              "explain": "Check by doing both changes in one line. Multiplying the two multipliers shows the overall change and must give the same answer.",
+              "work": "\\(85000.00\\times1.15\\times0.88=85000.00\\times1.012=86020.00\\)"
+            },
+            {
+              "explain": "Why not the others: 87550.00 comes from combining the two percentages into one change of 3%. That is wrong because the second percentage acts on a different amount.",
+              "work": "\\(85000.00\\times1.03=87550.00\\)"
             }
           ],
           "xp": 2,
@@ -456,7 +472,8 @@
               "text": "clearance discount of \\( 12\\% \\)",
               "note": "Apply this discount to the price after the markup. What fraction of that marked-up price remains?"
             }
-          ]
+          ],
+          "hint": "Turn each percentage into a multiplier and apply them one after the other."
         },
         {
           "id": "y10-1a-high-q2",
@@ -473,16 +490,32 @@
           "solution": "1",
           "steps": [
             {
-              "explain": "Compute the wholesale price after the 22% markup.",
-              "work": "\\(V_1 = 120 \\times 1.22 = 146.40\\)"
+              "explain": "Write down the list price of one drum. This is 100%, and the first percentage change is worked out on this amount.",
+              "work": "\\(\\text{Starting amount}=120.00=100\\%\\)"
             },
             {
-              "explain": "Apply the 15% discount to the wholesale price.",
-              "work": "\\(V_2 = 146.40 \\times 0.85\\)"
+              "explain": "First the wholesaler adds a markup. An increase of 22% gives 100% + 22% of the amount, so turn that into a decimal multiplier.",
+              "work": "\\(100\\%+22\\%=122\\%=1.22\\)"
             },
             {
-              "explain": "Find the final bulk price.",
-              "work": "\\(V_2 = 124.44\\)"
+              "explain": "Multiply the starting amount by this multiplier to get the amount after the first change.",
+              "work": "\\(120.00\\times1.22=146.40\\)"
+            },
+            {
+              "explain": "Next the bulk discount is taken off the marked-up price. This second percentage is worked out on the new amount, not on the starting one, so make a second multiplier.",
+              "work": "\\(100\\%-15\\%=85\\%=0.85\\)"
+            },
+            {
+              "explain": "Multiply the amount after the first change by the second multiplier. This gives the bulk price per drum.",
+              "work": "\\(146.40\\times0.85=124.44\\)"
+            },
+            {
+              "explain": "Check by doing both changes in one line. Multiplying the two multipliers shows the overall change and must give the same answer.",
+              "work": "\\(120.00\\times1.22\\times0.85=120.00\\times1.037=124.44\\)"
+            },
+            {
+              "explain": "Why not the others: 128.40 comes from combining the two percentages into one change of 7%. That is wrong because the second percentage acts on a different amount.",
+              "work": "\\(120.00\\times1.07=128.40\\)"
             }
           ],
           "xp": 2,
@@ -499,7 +532,8 @@
               "text": "discount of \\( 15\\% \\) off the marked-up price",
               "note": "Apply this discount to the price after the markup. What fraction of that marked-up price remains?"
             }
-          ]
+          ],
+          "hint": "Turn each percentage into a multiplier and apply them one after the other."
         },
         {
           "id": "y10-1a-high-q3",
@@ -516,16 +550,32 @@
           "solution": "0",
           "steps": [
             {
-              "explain": "Calculate the retail price after the 45% markup.",
-              "work": "\\(V_1 = 350 \\times 1.45 = 507.50\\)"
+              "explain": "Write down the cost of one keyboard. This is 100%, and the first percentage change is worked out on this amount.",
+              "work": "\\(\\text{Starting amount}=350.00=100\\%\\)"
             },
             {
-              "explain": "Apply the 18% promotional discount.",
-              "work": "\\(V_2 = 507.50 \\times 0.82\\)"
+              "explain": "First the firm marks the price up for retailers. An increase of 45% gives 100% + 45% of the amount, so turn that into a decimal multiplier.",
+              "work": "\\(100\\%+45\\%=145\\%=1.45\\)"
             },
             {
-              "explain": "Evaluate the final price.",
-              "work": "\\(V_2 = 416.15\\)"
+              "explain": "Multiply the starting amount by this multiplier to get the amount after the first change.",
+              "work": "\\(350.00\\times1.45=507.50\\)"
+            },
+            {
+              "explain": "Next the retailer takes a holiday discount off the marked-up price. This second percentage is worked out on the new amount, not on the starting one, so make a second multiplier.",
+              "work": "\\(100\\%-18\\%=82\\%=0.82\\)"
+            },
+            {
+              "explain": "Multiply the amount after the first change by the second multiplier. This gives the promotional price.",
+              "work": "\\(507.50\\times0.82=416.15\\)"
+            },
+            {
+              "explain": "Check by doing both changes in one line. Multiplying the two multipliers shows the overall change and must give the same answer.",
+              "work": "\\(350.00\\times1.45\\times0.82=350.00\\times1.189=416.15\\)"
+            },
+            {
+              "explain": "Why not the others: 444.50 comes from combining the two percentages into one change of 27%. That is wrong because the second percentage acts on a different amount.",
+              "work": "\\(350.00\\times1.27=444.50\\)"
             }
           ],
           "xp": 2,
@@ -542,7 +592,8 @@
               "text": "discount of \\( 18\\% \\)",
               "note": "Apply this discount to the price after the markup. What fraction of that marked-up price remains?"
             }
-          ]
+          ],
+          "hint": "Turn each percentage into a multiplier and apply them one after the other."
         },
         {
           "id": "y10-1a-high-q4",
@@ -559,16 +610,32 @@
           "solution": "0",
           "steps": [
             {
-              "explain": "Compute the marked-up price.",
-              "work": "\\(V_1 = 750 \\times 1.28 = 960.00\\)"
+              "explain": "Write down the cost of one curing light. This is 100%, and the first percentage change is worked out on this amount.",
+              "work": "\\(\\text{Starting amount}=750.00=100\\%\\)"
             },
             {
-              "explain": "Apply the 10% discount.",
-              "work": "\\(V_2 = 960.00 \\times 0.90\\)"
+              "explain": "First the supplier applies a markup. An increase of 28% gives 100% + 28% of the amount, so turn that into a decimal multiplier.",
+              "work": "\\(100\\%+28\\%=128\\%=1.28\\)"
             },
             {
-              "explain": "Determine the final price.",
-              "work": "\\(V_2 = 864.00\\)"
+              "explain": "Multiply the starting amount by this multiplier to get the amount after the first change.",
+              "work": "\\(750.00\\times1.28=960.00\\)"
+            },
+            {
+              "explain": "Next the trade show discount is taken off the marked-up price. This second percentage is worked out on the new amount, not on the starting one, so make a second multiplier.",
+              "work": "\\(100\\%-10\\%=90\\%=0.9\\)"
+            },
+            {
+              "explain": "Multiply the amount after the first change by the second multiplier. This gives the trade show price.",
+              "work": "\\(960.00\\times0.9=864.00\\)"
+            },
+            {
+              "explain": "Check by doing both changes in one line. Multiplying the two multipliers shows the overall change and must give the same answer.",
+              "work": "\\(750.00\\times1.28\\times0.9=750.00\\times1.152=864.00\\)"
+            },
+            {
+              "explain": "Why not the others: 885.00 comes from combining the two percentages into one change of 18%. That is wrong because the second percentage acts on a different amount.",
+              "work": "\\(750.00\\times1.18=885.00\\)"
             }
           ],
           "xp": 2,
@@ -585,7 +652,8 @@
               "text": "discounts them by \\( 10\\% \\) during a trade show",
               "note": "Apply this discount to the price after the markup. What fraction of that marked-up price remains?"
             }
-          ]
+          ],
+          "hint": "Turn each percentage into a multiplier and apply them one after the other."
         },
         {
           "id": "y10-1a-high-q5",
@@ -602,16 +670,32 @@
           "solution": "2",
           "steps": [
             {
-              "explain": "Determine the marked-up price.",
-              "work": "\\(V_1 = 180 \\times 1.35 = 243.00\\)"
+              "explain": "Write down the listed price of the batteries. This is 100%, and the first percentage change is worked out on this amount.",
+              "work": "\\(\\text{Starting amount}=180.00=100\\%\\)"
             },
             {
-              "explain": "Apply the 25% discount to the marked-up price.",
-              "work": "\\(V_2 = 243.00 \\times 0.75\\)"
+              "explain": "First the list price is marked up. An increase of 35% gives 100% + 35% of the amount, so turn that into a decimal multiplier.",
+              "work": "\\(100\\%+35\\%=135\\%=1.35\\)"
             },
             {
-              "explain": "Compute the final price.",
-              "work": "\\(V_2 = 182.25\\)"
+              "explain": "Multiply the starting amount by this multiplier to get the amount after the first change.",
+              "work": "\\(180.00\\times1.35=243.00\\)"
+            },
+            {
+              "explain": "Next the clearance discount is taken off the marked-up price. This second percentage is worked out on the new amount, not on the starting one, so make a second multiplier.",
+              "work": "\\(100\\%-25\\%=75\\%=0.75\\)"
+            },
+            {
+              "explain": "Multiply the amount after the first change by the second multiplier. This gives the clearance sale price.",
+              "work": "\\(243.00\\times0.75=182.25\\)"
+            },
+            {
+              "explain": "Check by doing both changes in one line. Multiplying the two multipliers shows the overall change and must give the same answer.",
+              "work": "\\(180.00\\times1.35\\times0.75=180.00\\times1.0125=182.25\\)"
+            },
+            {
+              "explain": "Why not the others: 198.00 comes from combining the two percentages into one change of 10%. That is wrong because the second percentage acts on a different amount.",
+              "work": "\\(180.00\\times1.1=198.00\\)"
             }
           ],
           "xp": 2,
@@ -628,7 +712,8 @@
               "text": "discounted by \\( 25\\% \\) during a inventory clearance sale",
               "note": "Apply this discount to the price after the markup. What fraction of that marked-up price remains?"
             }
-          ]
+          ],
+          "hint": "Turn each percentage into a multiplier and apply them one after the other."
         },
         {
           "id": "y10-1a-high-q8",
@@ -645,16 +730,32 @@
           "solution": "3",
           "steps": [
             {
-              "explain": "Determine the discount multiplier.",
-              "work": "\\(\\text{Multiplier} = 1 - 0.10 = 0.90\\)"
+              "explain": "Name the unknown. Let P be the original list price. The discount was worked out on P, so P stands for 100%.",
+              "work": "\\(P=100\\%\\)"
             },
             {
-              "explain": "Divide the discounted price by the multiplier to find the original list price.",
-              "work": "\\(\\text{Original List Price} = \\frac{22950}{0.90}\\)"
+              "explain": "A discount of 10% is taken off, so only the remaining percentage of P is paid.",
+              "work": "\\(100\\%-10\\%=90\\%=0.9\\)"
             },
             {
-              "explain": "Compute the final result.",
-              "work": "\\(\\text{Original List Price} = 25500.00\\)"
+              "explain": "So the price paid for the titanium alloys equals this multiplier times the unknown price. Write that as an equation.",
+              "work": "\\(0.9\\times P=22950.00\\)"
+            },
+            {
+              "explain": "To make P the subject, undo the multiplication by dividing both sides by the multiplier.",
+              "work": "\\(P=\\dfrac{22950.00}{0.9}\\)"
+            },
+            {
+              "explain": "Carry out the division to find the original list price.",
+              "work": "\\(P=25500.00\\)"
+            },
+            {
+              "explain": "Check by taking the discount off this answer. It should give back the price in the question.",
+              "work": "\\(25500.00\\times0.9=22950.00\\)"
+            },
+            {
+              "explain": "Why not the others: 25245.00 comes from adding 10% of the discounted price back on. The discount was a percentage of the original price, which is larger.",
+              "work": "\\(22950.00\\times1.1=25245.00\\)"
             }
           ],
           "xp": 3,
@@ -671,7 +772,8 @@
               "text": "Determine the original list price",
               "note": "Work backwards: divide the discounted price by the fraction that remains after the discount."
             }
-          ]
+          ],
+          "hint": "The price you are given is what is left after the discount. Divide by the multiplier."
         },
         {
           "id": "y10-1a-high-q9",
@@ -688,16 +790,32 @@
           "solution": "2",
           "steps": [
             {
-              "explain": "Express the discount multiplier.",
-              "work": "\\(\\text{Multiplier} = 1 - 0.125 = 0.875\\)"
+              "explain": "Name the unknown. Let P be the original retail price. The discount was worked out on P, so P stands for 100%.",
+              "work": "\\(P=100\\%\\)"
             },
             {
-              "explain": "Divide the promotional price by the multiplier.",
-              "work": "\\(\\text{Original Price} = \\frac{945}{0.875}\\)"
+              "explain": "A discount of 12.5% is taken off, so only the remaining percentage of P is paid.",
+              "work": "\\(100\\%-12.5\\%=87.5\\%=0.875\\)"
             },
             {
-              "explain": "Calculate the exact original price.",
-              "work": "\\(\\text{Original Price} = 1080.00\\)"
+              "explain": "So the promotional price of the scooter equals this multiplier times the unknown price. Write that as an equation.",
+              "work": "\\(0.875\\times P=945.00\\)"
+            },
+            {
+              "explain": "To make P the subject, undo the multiplication by dividing both sides by the multiplier.",
+              "work": "\\(P=\\dfrac{945.00}{0.875}\\)"
+            },
+            {
+              "explain": "Carry out the division to find the original retail price.",
+              "work": "\\(P=1080.00\\)"
+            },
+            {
+              "explain": "Check by taking the discount off this answer. It should give back the price in the question.",
+              "work": "\\(1080.00\\times0.875=945.00\\)"
+            },
+            {
+              "explain": "Why not the others: 1063.13 comes from adding 12.5% of the discounted price back on. The discount was a percentage of the original price, which is larger.",
+              "work": "\\(945.00\\times1.125=1063.13\\)"
             }
           ],
           "xp": 2,
@@ -714,7 +832,8 @@
               "text": "Determine the original retail price",
               "note": "Work backwards: divide the discounted price by the fraction that remains after the discount."
             }
-          ]
+          ],
+          "hint": "The price you are given is what is left after the discount. Divide by the multiplier."
         },
         {
           "id": "y10-1a-high-q10",
@@ -731,16 +850,32 @@
           "solution": "3",
           "steps": [
             {
-              "explain": "Express the discount rate as a decimal.",
-              "work": "\\(d = 0.15\\)"
+              "explain": "Name the unknown. Let P be the list price before the discount. The discount was worked out on P, so P stands for 100%.",
+              "work": "\\(P=100\\%\\)"
             },
             {
-              "explain": "Calculate the original price using the formula \\(P_{\\text{orig}} = \\frac{P_{\\text{final}}}{1 - d}\\).",
-              "work": "\\(P_{\\text{orig}} = \\frac{2975}{0.85}\\)"
+              "explain": "A discount of 15% is taken off, so only the remaining percentage of P is paid.",
+              "work": "\\(100\\%-15\\%=85\\%=0.85\\)"
             },
             {
-              "explain": "Compute the result.",
-              "work": "\\(P_{\\text{orig}} = 3500.00\\)"
+              "explain": "So the price of the surgical table after the winter discount equals this multiplier times the unknown price. Write that as an equation.",
+              "work": "\\(0.85\\times P=2975.00\\)"
+            },
+            {
+              "explain": "To make P the subject, undo the multiplication by dividing both sides by the multiplier.",
+              "work": "\\(P=\\dfrac{2975.00}{0.85}\\)"
+            },
+            {
+              "explain": "Carry out the division to find the list price before the discount.",
+              "work": "\\(P=3500.00\\)"
+            },
+            {
+              "explain": "Check by taking the discount off this answer. It should give back the price in the question.",
+              "work": "\\(3500.00\\times0.85=2975.00\\)"
+            },
+            {
+              "explain": "Why not the others: 3421.25 comes from adding 15% of the discounted price back on. The discount was a percentage of the original price, which is larger.",
+              "work": "\\(2975.00\\times1.15=3421.25\\)"
             }
           ],
           "xp": 2,
@@ -757,7 +892,8 @@
               "text": "Find the list price before the discount",
               "note": "Work backwards: divide the discounted price by the fraction that remains after the discount."
             }
-          ]
+          ],
+          "hint": "The price you are given is what is left after the discount. Divide by the multiplier."
         },
         {
           "id": "y10-1a-high-q11",
@@ -774,16 +910,32 @@
           "solution": "1",
           "steps": [
             {
-              "explain": "Calculate the population after the first year increase of 15%.",
-              "work": "\\(P_1 = 1200 \\times 1.15 = 1380\\)"
+              "explain": "Write down the number of koalas at the start. This is 100%, and the first percentage change is worked out on this amount.",
+              "work": "\\(\\text{Starting amount}=1200=100\\%\\)"
             },
             {
-              "explain": "Apply the second year increase of 20% to the new population.",
-              "work": "\\(P_2 = 1380 \\times 1.20\\)"
+              "explain": "First the population grows in the first year. An increase of 15% gives 100% + 15% of the amount, so turn that into a decimal multiplier.",
+              "work": "\\(100\\%+15\\%=115\\%=1.15\\)"
             },
             {
-              "explain": "Evaluate the final population size.",
-              "work": "\\(P_2 = 1656\\)"
+              "explain": "Multiply the starting amount by this multiplier to get the amount after the first change.",
+              "work": "\\(1200\\times1.15=1380\\)"
+            },
+            {
+              "explain": "Next the population grows again in the second year. This second percentage is worked out on the new amount, not on the starting one, so make a second multiplier.",
+              "work": "\\(100\\%+20\\%=120\\%=1.2\\)"
+            },
+            {
+              "explain": "Multiply the amount after the first change by the second multiplier. This gives the final population.",
+              "work": "\\(1380\\times1.2=1656\\)"
+            },
+            {
+              "explain": "Check by doing both changes in one line. Multiplying the two multipliers shows the overall change and must give the same answer.",
+              "work": "\\(1200\\times1.15\\times1.2=1200\\times1.38=1656\\)"
+            },
+            {
+              "explain": "Why not the others: 1620 comes from combining the two percentages into one change of 35%. That is wrong because the second percentage acts on a different amount.",
+              "work": "\\(1200\\times1.35=1620\\)"
             }
           ],
           "xp": 2,
@@ -807,7 +959,8 @@
           ],
           "meta": {
             "origin": "teacher"
-          }
+          },
+          "hint": "Turn each percentage into a multiplier and apply them one after the other."
         },
         {
           "id": "y10-1a-high-q12",
@@ -824,16 +977,32 @@
           "solution": "3",
           "steps": [
             {
-              "explain": "Compute the yeast population after one hour.",
-              "work": "\\(N_1 = 5000 \\times 1.08 = 5400\\)"
+              "explain": "Write down the number of yeast cells at the start. This is 100%, and the first percentage change is worked out on this amount.",
+              "work": "\\(\\text{Starting amount}=5000=100\\%\\)"
             },
             {
-              "explain": "Apply the 12% growth rate in the second hour.",
-              "work": "\\(N_2 = 5400 \\times 1.12\\)"
+              "explain": "First the colony grows in the first hour. An increase of 8% gives 100% + 8% of the amount, so turn that into a decimal multiplier.",
+              "work": "\\(100\\%+8\\%=108\\%=1.08\\)"
             },
             {
-              "explain": "Find the total yeast count.",
-              "work": "\\(N_2 = 6048\\)"
+              "explain": "Multiply the starting amount by this multiplier to get the amount after the first change.",
+              "work": "\\(5000\\times1.08=5400\\)"
+            },
+            {
+              "explain": "Next the colony grows again in the second hour. This second percentage is worked out on the new amount, not on the starting one, so make a second multiplier.",
+              "work": "\\(100\\%+12\\%=112\\%=1.12\\)"
+            },
+            {
+              "explain": "Multiply the amount after the first change by the second multiplier. This gives the count after two hours.",
+              "work": "\\(5400\\times1.12=6048\\)"
+            },
+            {
+              "explain": "Check by doing both changes in one line. Multiplying the two multipliers shows the overall change and must give the same answer.",
+              "work": "\\(5000\\times1.08\\times1.12=5000\\times1.2096=6048\\)"
+            },
+            {
+              "explain": "Why not the others: 6000 comes from combining the two percentages into one change of 20%. That is wrong because the second percentage acts on a different amount.",
+              "work": "\\(5000\\times1.2=6000\\)"
             }
           ],
           "xp": 2,
@@ -857,7 +1026,8 @@
           ],
           "meta": {
             "origin": "teacher"
-          }
+          },
+          "hint": "Turn each percentage into a multiplier and apply them one after the other."
         },
         {
           "id": "y10-1a-high-q13",
@@ -874,16 +1044,32 @@
           "solution": "3",
           "steps": [
             {
-              "explain": "Calculate the active users after the first month growth of 25%.",
-              "work": "\\(U_1 = 8000 \\times 1.25 = 10000\\)"
+              "explain": "Write down the number of users at the start. This is 100%, and the first percentage change is worked out on this amount.",
+              "work": "\\(\\text{Starting amount}=8000=100\\%\\)"
             },
             {
-              "explain": "Reduce the user base by 10% in the second month.",
-              "work": "\\(U_2 = 10000 \\times 0.90\\)"
+              "explain": "First the user base grows in month 1. An increase of 25% gives 100% + 25% of the amount, so turn that into a decimal multiplier.",
+              "work": "\\(100\\%+25\\%=125\\%=1.25\\)"
             },
             {
-              "explain": "Determine the final active user count.",
-              "work": "\\(U_2 = 9000\\)"
+              "explain": "Multiply the starting amount by this multiplier to get the amount after the first change.",
+              "work": "\\(8000\\times1.25=10000\\)"
+            },
+            {
+              "explain": "Next the user base falls in month 2. This second percentage is worked out on the new amount, not on the starting one, so make a second multiplier.",
+              "work": "\\(100\\%-10\\%=90\\%=0.9\\)"
+            },
+            {
+              "explain": "Multiply the amount after the first change by the second multiplier. This gives the number of users after month 2.",
+              "work": "\\(10000\\times0.9=9000\\)"
+            },
+            {
+              "explain": "Check by doing both changes in one line. Multiplying the two multipliers shows the overall change and must give the same answer.",
+              "work": "\\(8000\\times1.25\\times0.9=8000\\times1.125=9000\\)"
+            },
+            {
+              "explain": "Why not the others: 9200 comes from combining the two percentages into one change of 15%. That is wrong because the second percentage acts on a different amount.",
+              "work": "\\(8000\\times1.15=9200\\)"
             }
           ],
           "xp": 2,
@@ -907,7 +1093,8 @@
           ],
           "meta": {
             "origin": "teacher"
-          }
+          },
+          "hint": "Turn each percentage into a multiplier and apply them one after the other."
         },
         {
           "id": "y10-1a-high-q14",
@@ -924,16 +1111,32 @@
           "solution": "2",
           "steps": [
             {
-              "explain": "Calculate the population after the first season increase.",
-              "work": "\\(H_1 = 15000 \\times 1.06 = 15900\\)"
+              "explain": "Write down the number of honeybees at the start. This is 100%, and the first percentage change is worked out on this amount.",
+              "work": "\\(\\text{Starting amount}=15000=100\\%\\)"
             },
             {
-              "explain": "Apply the second season growth of 15% to the new population.",
-              "work": "\\(H_2 = 15900 \\times 1.15\\)"
+              "explain": "First the population grows in the first season. An increase of 6% gives 100% + 6% of the amount, so turn that into a decimal multiplier.",
+              "work": "\\(100\\%+6\\%=106\\%=1.06\\)"
             },
             {
-              "explain": "Evaluate the final population count.",
-              "work": "\\(H_2 = 18285\\)"
+              "explain": "Multiply the starting amount by this multiplier to get the amount after the first change.",
+              "work": "\\(15000\\times1.06=15900\\)"
+            },
+            {
+              "explain": "Next the population grows again in the second season. This second percentage is worked out on the new amount, not on the starting one, so make a second multiplier.",
+              "work": "\\(100\\%+15\\%=115\\%=1.15\\)"
+            },
+            {
+              "explain": "Multiply the amount after the first change by the second multiplier. This gives the final population.",
+              "work": "\\(15900\\times1.15=18285\\)"
+            },
+            {
+              "explain": "Check by doing both changes in one line. Multiplying the two multipliers shows the overall change and must give the same answer.",
+              "work": "\\(15000\\times1.06\\times1.15=15000\\times1.219=18285\\)"
+            },
+            {
+              "explain": "Why not the others: 18150 comes from combining the two percentages into one change of 21%. That is wrong because the second percentage acts on a different amount.",
+              "work": "\\(15000\\times1.21=18150\\)"
             }
           ],
           "xp": 2,
@@ -954,7 +1157,8 @@
               "text": "Find the final honeybee population",
               "note": "Treat each percentage change as a multiplier and apply the changes in the order given."
             }
-          ]
+          ],
+          "hint": "Turn each percentage into a multiplier and apply them one after the other."
         },
         {
           "id": "y10-1a-high-q15",
@@ -971,16 +1175,32 @@
           "solution": "2",
           "steps": [
             {
-              "explain": "Compute queries per second capacity after node additions.",
-              "work": "\\(C_1 = 25000 \\times 1.18 = 29500\\)"
+              "explain": "Write down the number of queries per second at the start. This is 100%, and the first percentage change is worked out on this amount.",
+              "work": "\\(\\text{Starting amount}=25000=100\\%\\)"
             },
             {
-              "explain": "Apply the 5% optimization capacity increase.",
-              "work": "\\(C_2 = 29500 \\times 1.05\\)"
+              "explain": "First the capacity grows when nodes are added. An increase of 18% gives 100% + 18% of the amount, so turn that into a decimal multiplier.",
+              "work": "\\(100\\%+18\\%=118\\%=1.18\\)"
             },
             {
-              "explain": "Determine the final Capacity.",
-              "work": "\\(C_2 = 30975\\)"
+              "explain": "Multiply the starting amount by this multiplier to get the amount after the first change.",
+              "work": "\\(25000\\times1.18=29500\\)"
+            },
+            {
+              "explain": "Next the capacity grows again after the optimisations. This second percentage is worked out on the new amount, not on the starting one, so make a second multiplier.",
+              "work": "\\(100\\%+5\\%=105\\%=1.05\\)"
+            },
+            {
+              "explain": "Multiply the amount after the first change by the second multiplier. This gives the final number of queries per second.",
+              "work": "\\(29500\\times1.05=30975\\)"
+            },
+            {
+              "explain": "Check by doing both changes in one line. Multiplying the two multipliers shows the overall change and must give the same answer.",
+              "work": "\\(25000\\times1.18\\times1.05=25000\\times1.239=30975\\)"
+            },
+            {
+              "explain": "Why not the others: 30750 comes from combining the two percentages into one change of 23%. That is wrong because the second percentage acts on a different amount.",
+              "work": "\\(25000\\times1.23=30750\\)"
             }
           ],
           "xp": 2,
@@ -1001,7 +1221,8 @@
               "text": "Determine the final queries per second",
               "note": "Multiply the two increase factors in order and apply the result to the starting capacity."
             }
-          ]
+          ],
+          "hint": "Turn each percentage into a multiplier and apply them one after the other."
         },
         {
           "id": "y10-1a-high-q16",
