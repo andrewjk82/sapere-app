@@ -658,24 +658,28 @@
           "solution": "\\(\\forall y(\\exists x:x>y)\\)",
           "steps": [
             {
-              "explain": "The statement allows x to depend on y.",
-              "work": "\\(\\forall y\\,\\exists x:\\ x>y\\)"
+              "explain": "Test the statement that for every \\(y\\) some \\(x\\) is larger.",
+              "work": "\\(\\forall y\\ \\exists x:\\ x>y\\)"
             },
             {
-              "explain": "Choose x to be one more than y.",
+              "explain": "For any given \\(y\\), choose \\(x\\) one larger.",
               "work": "\\(x=y+1\\)"
             },
             {
-              "explain": "The difference is then positive.",
+              "explain": "The difference is positive, so the inequality is true.",
               "work": "\\(x-y=1>0\\)"
             },
             {
-              "explain": "This works for every real number y.",
-              "work": "\\(x>y\\)"
+              "explain": "This choice works for every real number \\(y\\).",
+              "work": "\\(\\text{the statement is true}\\)"
             },
             {
-              "explain": "So this statement is true.",
-              "work": "\\(\\forall y(\\exists x:x>y)\\)"
+              "explain": "The options using absolute value fail for negative values.",
+              "work": "\\(|x|\\ge0\\ \\text{always}\\)"
+            },
+            {
+              "explain": "So only the first statement is true in all cases.",
+              "work": "\\(\\forall y\\ (\\exists x:\\ x>y)\\)"
             }
           ],
           "xp": 1,
@@ -712,24 +716,28 @@
           "solution": "For a positive base different from 1, \\(\\log_{\\frac{1}{a}}\\left(\\dfrac{1}{b}\\right)=\\dfrac{\\ln\\left(\\dfrac{1}{b}\\right)}{\\ln\\left(\\dfrac{1}{a}\\right)}=\\dfrac{-\\ln b}{-\\ln a}=\\dfrac{\\ln b}{\\ln a}=\\log_a b\\). The source statement omits the necessary restriction \\(a\\ne1\\); at \\(a=1\\), both sides are undefined.",
           "steps": [
             {
-              "explain": "Use the change of base formula.",
-              "work": "\\(\\log_{\\dfrac{1}{a}}\\dfrac{1}{b}=\\dfrac{\\ln\\dfrac{1}{b}}{\\ln\\dfrac{1}{a}}\\)"
+              "explain": "Both logarithms need positive bases that are not one.",
+              "work": "\\(a>0,\\ a\\ne1,\\ b>0\\)"
             },
             {
-              "explain": "Apply the rule for a reciprocal.",
-              "work": "\\(\\ln\\dfrac{1}{b}=-\\ln b,\\quad\\ln\\dfrac{1}{a}=-\\ln a\\)"
+              "explain": "Use the change of base formula on the left side.",
+              "work": "\\(\\log_{\\frac1a}\\dfrac{1}{b}=\\dfrac{\\ln\\dfrac1b}{\\ln\\dfrac1a}\\)"
             },
             {
-              "explain": "The negative signs cancel out.",
-              "work": "\\(\\dfrac{\\ln b}{\\ln a}\\)"
+              "explain": "The logarithm of a reciprocal changes only the sign.",
+              "work": "\\(\\ln\\dfrac{1}{b}=-\\ln b,\\qquad\\ln\\dfrac{1}{a}=-\\ln a\\)"
             },
             {
-              "explain": "This is the logarithm to base a.",
-              "work": "\\(=\\log_{a}b\\)"
+              "explain": "Cancel the two negative signs in this fraction.",
+              "work": "\\(\\dfrac{-\\ln b}{-\\ln a}=\\dfrac{\\ln b}{\\ln a}\\)"
             },
             {
-              "explain": "The base needs a not equal to one.",
-              "work": "\\(a\\ne1\\quad\\blacksquare\\)"
+              "explain": "Apply the change of base formula in reverse.",
+              "work": "\\(\\dfrac{\\ln b}{\\ln a}=\\log_ab\\)"
+            },
+            {
+              "explain": "The two sides agree, so the statement is true.",
+              "work": "\\(\\log_{\\frac1a}\\dfrac{1}{b}=\\log_ab\\ \\blacksquare\\)"
             }
           ],
           "xp": 1,
@@ -9902,24 +9910,24 @@
           "solution": "\\(x\\ne3\\Rightarrow x^2\\ne9\\)",
           "steps": [
             {
-              "explain": "Name the two parts of the statement.",
-              "work": "\\(P:\\ x^{2}=9,\\quad Q:\\ x=3\\)"
+              "explain": "Name the condition and the conclusion of the implication.",
+              "work": "\\(P:\\ x^2=9,\\qquad Q:\\ x=3\\)"
             },
             {
-              "explain": "The contrapositive negates and swaps them.",
+              "explain": "The contrapositive negates both and swaps their order.",
               "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
             },
             {
-              "explain": "Negate the conclusion.",
+              "explain": "Negate the conclusion of the original statement.",
               "work": "\\(\\neg Q:\\ x\\ne3\\)"
             },
             {
-              "explain": "Negate the condition.",
-              "work": "\\(\\neg P:\\ x^{2}\\ne9\\)"
+              "explain": "Negate the condition of the original statement.",
+              "work": "\\(\\neg P:\\ x^2\\ne9\\)"
             },
             {
-              "explain": "Put these in the new order.",
-              "work": "\\(x\\ne3\\Rightarrow x^{2}\\ne9\\)"
+              "explain": "Put them together in this new order.",
+              "work": "\\(x\\ne3\\Rightarrow x^2\\ne9\\)"
             }
           ],
           "xp": 1,
@@ -9956,28 +9964,32 @@
           "solution": "Assuming \\(\\log_2 5=\\dfrac{p}{q}\\) in lowest terms gives \\(2^p=5^q\\), an even number equal to an odd number. This contradiction proves \\(\\log_2 5\\) is irrational.",
           "steps": [
             {
-              "explain": "Assume the logarithm is rational in lowest terms.",
-              "work": "\\(\\log_{2}5=\\dfrac pq,\\quad\\gcd(p,q)=1\\)"
+              "explain": "Assume, for contradiction, that the logarithm is rational.",
+              "work": "\\(\\log_25=\\dfrac{p}{q},\\quad p,q\\in\\mathbb Z^+\\)"
             },
             {
-              "explain": "Write this in index form.",
-              "work": "\\(2^{\\dfrac pq}=5\\)"
+              "explain": "The logarithm is positive, so both integers are positive.",
+              "work": "\\(\\log_25>0\\)"
             },
             {
-              "explain": "Raise both sides to the power q.",
-              "work": "\\(2^{p}=5^{q}\\)"
+              "explain": "Rewrite the statement using an index with base 2.",
+              "work": "\\(2^{\\frac pq}=5\\)"
             },
             {
-              "explain": "The left side is even.",
-              "work": "\\(2^{p}\\ \\text{even}\\)"
+              "explain": "Raise both sides to the power \\(q\\).",
+              "work": "\\(2^p=5^q\\)"
             },
             {
-              "explain": "The right side is odd, giving a contradiction.",
-              "work": "\\(5^{q}\\ \\text{odd}\\)"
+              "explain": "The left side is even because \\(p\\) is positive.",
+              "work": "\\(2^p\\ \\text{is even}\\)"
             },
             {
-              "explain": "So the logarithm is irrational.",
-              "work": "\\(\\log_{2}5\\notin\\mathbb{Q}\\quad\\blacksquare\\)"
+              "explain": "The right side is a product of odd numbers.",
+              "work": "\\(5^q\\ \\text{is odd}\\)"
+            },
+            {
+              "explain": "This contradiction shows the logarithm is irrational.",
+              "work": "\\(\\log_25\\notin\\mathbb Q\\ \\blacksquare\\)"
             }
           ],
           "xp": 1,
@@ -15118,24 +15130,24 @@
               "solution": "The expansion is \\(3+\\left(\\dfrac{a}{b}+\\dfrac{b}{a}\\right)+\\left(\\dfrac{a}{c}+\\dfrac{c}{a}\\right)+\\left(\\dfrac{b}{c}+\\dfrac{c}{b}\\right)\\). Each parenthesised pair is at least 2 by the supplied \\(x+\\dfrac{1}{x}\\ge2\\), so the product is at least \\(3+2+2+2=9\\).",
               "steps": [
                 {
-                  "explain": "Expand the product of the two brackets.",
-                  "work": "\\(3+\\dfrac ab+\\dfrac ba+\\dfrac ac+\\dfrac ca+\\dfrac bc+\\dfrac cb\\)"
+                  "explain": "Expand the product, multiplying each letter by each reciprocal.",
+                  "work": "\\((a+b+c)\\left(\\dfrac{1}{a}+\\dfrac{1}{b}+\\dfrac{1}{c}\\right)\\)"
+                },
+                {
+                  "explain": "Three of the nine products are equal to one.",
+                  "work": "\\(=3+\\dfrac{a}{b}+\\dfrac{b}{a}+\\dfrac{a}{c}+\\dfrac{c}{a}+\\dfrac{b}{c}+\\dfrac{c}{b}\\)"
                 },
                 {
                   "explain": "Apply the given result to the first pair.",
-                  "work": "\\(\\dfrac ab+\\dfrac ba\\ge2\\)"
+                  "work": "\\(\\dfrac{a}{b}+\\dfrac{b}{a}\\ge2\\)"
                 },
                 {
-                  "explain": "Apply it to the other two pairs.",
-                  "work": "\\(\\dfrac ac+\\dfrac ca\\ge2,\\quad\\dfrac bc+\\dfrac cb\\ge2\\)"
+                  "explain": "Apply it also to the other two pairs.",
+                  "work": "\\(\\dfrac{a}{c}+\\dfrac{c}{a}\\ge2,\\qquad\\dfrac{b}{c}+\\dfrac{c}{b}\\ge2\\)"
                 },
                 {
-                  "explain": "Add all the lower bounds together.",
-                  "work": "\\(3+2+2+2\\)"
-                },
-                {
-                  "explain": "This gives the required inequality.",
-                  "work": "\\((a+b+c)\\left(\\dfrac{1}{a}+\\dfrac{1}{b}+\\dfrac{1}{c}\\right)\\ge9\\quad\\blacksquare\\)"
+                  "explain": "Add these lower bounds to the three ones.",
+                  "work": "\\(\\ge3+2+2+2=9\\ \\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -15166,24 +15178,32 @@
               "solution": "Substitute \\(A=a+b,\\;B=b+c,\\;C=c+a\\) into the previous result. Then \\(A+B+C=2(a+b+c)\\), so \\((a+b+c)\\left(\\dfrac{1}{a+b}+\\dfrac{1}{b+c}+\\dfrac{1}{c+a}\\right)\\ge\\dfrac{9}{2}\\). Since \\(\\dfrac{a+b+c}{b+c}=1+\\dfrac{a}{b+c}\\) and cyclically, the left side is \\(3+\\dfrac{a}{b+c}+\\dfrac{b}{c+a}+\\dfrac{c}{a+b}\\). Subtract 3 to obtain the required \\(\\dfrac{3}{2}\\).",
               "steps": [
                 {
-                  "explain": "Replace a, b and c in the previous result.",
-                  "work": "\\(A=a+b,\\ B=b+c,\\ C=c+a\\)"
+                  "explain": "Choose new positive numbers made from pairs of letters.",
+                  "work": "\\(A=a+b,\\quad B=b+c,\\quad C=c+a\\)"
                 },
                 {
-                  "explain": "Their sum is twice the original sum.",
+                  "explain": "Apply part (i) to these three positive numbers.",
+                  "work": "\\((A+B+C)\\left(\\dfrac{1}{A}+\\dfrac{1}{B}+\\dfrac{1}{C}\\right)\\ge9\\)"
+                },
+                {
+                  "explain": "Their sum counts each letter exactly twice.",
                   "work": "\\(A+B+C=2(a+b+c)\\)"
                 },
                 {
-                  "explain": "So the product is at least nine halves.",
-                  "work": "\\((a+b+c)\\left(\\dfrac{1}{a+b}+\\dfrac{1}{b+c}+\\dfrac{1}{c+a}\\right)\\ge\\dfrac92\\)"
+                  "explain": "Divide both sides of the inequality by two.",
+                  "work": "\\((a+b+c)\\left(\\dfrac{1}{a+b}+\\dfrac{1}{b+c}+\\dfrac{1}{c+a}\\right)\\ge\\dfrac{9}{2}\\)"
                 },
                 {
-                  "explain": "Expand using one term at a time.",
+                  "explain": "Split each term into one plus a fraction.",
                   "work": "\\(\\dfrac{a+b+c}{b+c}=1+\\dfrac{a}{b+c}\\)"
                 },
                 {
-                  "explain": "Subtract three from both sides.",
-                  "work": "\\(\\dfrac{a}{b+c}+\\dfrac{b}{c+a}+\\dfrac{c}{a+b}\\ge\\dfrac32\\quad\\blacksquare\\)"
+                  "explain": "So the left side is three plus the sum.",
+                  "work": "\\(3+\\dfrac{a}{b+c}+\\dfrac{b}{c+a}+\\dfrac{c}{a+b}\\ge\\dfrac{9}{2}\\)"
+                },
+                {
+                  "explain": "Subtract three from both sides to finish.",
+                  "work": "\\(\\dfrac{a}{b+c}+\\dfrac{b}{c+a}+\\dfrac{c}{a+b}\\ge\\dfrac{3}{2}\\ \\blacksquare\\)"
                 }
               ],
               "xp": 1,

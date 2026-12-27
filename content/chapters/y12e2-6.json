@@ -35,24 +35,24 @@
               "solution": "\\(x=2+4\\lambda,\\ y=-1+3\\lambda,\\ z=3-2\\lambda\\)",
               "steps": [
                 {
-                  "explain": "A line needs a point and a direction.",
+                  "explain": "A line needs one point and one direction vector.",
                   "work": "\\(\\mathbf r=\\mathbf a+\\lambda\\mathbf v\\)"
                 },
                 {
-                  "explain": "Substitute the point A and the vector v.",
+                  "explain": "Use the given point as the position vector.",
+                  "work": "\\(\\mathbf a=(2,-1,3)\\)"
+                },
+                {
+                  "explain": "Use the given vector as the direction.",
+                  "work": "\\(\\mathbf v=(4,3,-2)\\)"
+                },
+                {
+                  "explain": "Substitute both into the vector equation of a line.",
                   "work": "\\(\\mathbf r=(2,-1,3)+\\lambda(4,3,-2)\\)"
                 },
                 {
-                  "explain": "Write the x equation.",
-                  "work": "\\(x=2+4\\lambda\\)"
-                },
-                {
-                  "explain": "Write the y equation.",
-                  "work": "\\(y=-1+3\\lambda\\)"
-                },
-                {
-                  "explain": "Write the z equation.",
-                  "work": "\\(z=3-2\\lambda\\)"
+                  "explain": "Read off each component with the same parameter.",
+                  "work": "\\(x=2+4\\lambda,\\ y=-1+3\\lambda,\\ z=3-2\\lambda\\)"
                 }
               ],
               "xp": 1,
@@ -89,24 +89,24 @@
               "solution": "At \\(\\lambda=2\\), the line gives \\(x=10,y=5,z=-1\\). This matches B, so B lies on \\(\\ell\\).",
               "steps": [
                 {
-                  "explain": "Set the x equation equal to ten.",
+                  "explain": "Set the first component equal to the \\(x\\)-value.",
                   "work": "\\(10=2+4\\lambda\\)"
                 },
                 {
-                  "explain": "Solve for the parameter.",
+                  "explain": "Solve this equation to find the parameter.",
                   "work": "\\(\\lambda=2\\)"
                 },
                 {
-                  "explain": "Check the y coordinate.",
-                  "work": "\\(-1+3(2)=5\\ \\checkmark\\)"
+                  "explain": "Check the second component with this parameter.",
+                  "work": "\\(y=-1+3(2)=5\\)"
                 },
                 {
-                  "explain": "Check the z coordinate.",
-                  "work": "\\(3-2(2)=-1\\ \\checkmark\\)"
+                  "explain": "Check the third component with the same parameter.",
+                  "work": "\\(z=3-2(2)=-1\\)"
                 },
                 {
-                  "explain": "All three match, so B lies on the line.",
-                  "work": "\\(B\\in\\ell\\quad\\blacksquare\\)"
+                  "explain": "All three coordinates match, so the point lies there.",
+                  "work": "\\(B=(10,5,-1)\\in\\ell\\ \\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -513,23 +513,23 @@
           "solution": "\\(x-\\tan^{-1}x+C\\)",
           "steps": [
             {
-              "explain": "Add and subtract one in the numerator.",
-              "work": "\\(\\dfrac{x^{2}+1-1}{x^{2}+1}\\)"
+              "explain": "The numerator is almost the same as the denominator.",
+              "work": "\\(\\dfrac{x^2}{x^2+1}=\\dfrac{x^2+1-1}{x^2+1}\\)"
             },
             {
-              "explain": "Split the fraction into two terms.",
-              "work": "\\(1-\\dfrac{1}{x^{2}+1}\\)"
+              "explain": "Split the fraction into two simpler separate parts.",
+              "work": "\\(=1-\\dfrac{1}{x^2+1}\\)"
             },
             {
-              "explain": "Integrate the constant term.",
-              "work": "\\(\\int1\\,dx=x\\)"
+              "explain": "Write the integral of each term separately.",
+              "work": "\\(\\int1\\,dx-\\int\\dfrac{dx}{1+x^2}\\)"
             },
             {
-              "explain": "Integrate the second as inverse tangent.",
-              "work": "\\(\\int\\dfrac{dx}{1+x^{2}}=\\tan^{-1}x\\)"
+              "explain": "The second integral is a standard inverse tangent.",
+              "work": "\\(\\int\\dfrac{dx}{1+x^2}=\\tan^{-1}x\\)"
             },
             {
-              "explain": "Combine with a constant.",
+              "explain": "Combine the two results and add a constant.",
               "work": "\\(x-\\tan^{-1}x+C\\)"
             }
           ],
@@ -2140,24 +2140,24 @@
               "solution": "With \\(u=x^2-4\\), \\(du=2x\\,dx\\), so the integral is \\(\\dfrac{1}{2}\\int u^{-\\frac{1}{2}}\\,du=\\sqrt{u}+C=\\sqrt{x^2-4}+C\\).",
               "steps": [
                 {
-                  "explain": "Substitute u equals x squared minus four.",
-                  "work": "\\(u=x^{2}-4,\\quad du=2x\\,dx\\)"
+                  "explain": "Make the suggested substitution for the inside expression.",
+                  "work": "\\(u=x^2-4\\)"
                 },
                 {
-                  "explain": "Replace x dx in the integral.",
-                  "work": "\\(x\\,dx=\\dfrac12du\\)"
+                  "explain": "Differentiate it to find the required differential.",
+                  "work": "\\(du=2x\\,dx\\ \\Rightarrow\\ x\\,dx=\\dfrac{1}{2}du\\)"
                 },
                 {
-                  "explain": "Rewrite the integral in u.",
-                  "work": "\\(\\dfrac12\\int u^{-\\dfrac12}du\\)"
+                  "explain": "Replace everything in the integral by \\(u\\).",
+                  "work": "\\(\\int\\dfrac{x\\,dx}{\\sqrt{x^2-4}}=\\dfrac{1}{2}\\int u^{-\\frac12}\\,du\\)"
                 },
                 {
-                  "explain": "Integrate using the power rule.",
-                  "work": "\\(u^{\\dfrac12}+C\\)"
+                  "explain": "Apply the power rule to this new integral.",
+                  "work": "\\(\\dfrac{1}{2}\\times2u^{\\frac12}+C=\\sqrt u+C\\)"
                 },
                 {
-                  "explain": "Return to the variable x.",
-                  "work": "\\(\\sqrt{x^{2}-4}+C\\quad\\blacksquare\\)"
+                  "explain": "Replace \\(u\\) by the original expression.",
+                  "work": "\\(=\\sqrt{x^2-4}+C\\ \\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -2187,28 +2187,28 @@
               "solution": "\\(4\\ln2-2\\)",
               "steps": [
                 {
-                  "explain": "Substitute and change the limits.",
-                  "work": "\\(\\dfrac12\\int_{1}^{4}\\dfrac{\\ln u}{\\sqrt u}du\\)"
+                  "explain": "Use the same substitution and change the limits.",
+                  "work": "\\(x=\\sqrt5\\Rightarrow u=1,\\quad x=\\sqrt8\\Rightarrow u=4\\)"
                 },
                 {
-                  "explain": "Let w equal the square root of u.",
-                  "work": "\\(u=w^{2},\\quad du=2w\\,dw\\)"
+                  "explain": "Rewrite the integral entirely in terms of \\(u\\).",
+                  "work": "\\(\\dfrac{1}{2}\\int_1^4\\dfrac{\\ln u}{\\sqrt u}\\,du\\)"
                 },
                 {
-                  "explain": "Simplify the integrand.",
-                  "work": "\\(\\int_{1}^{2}\\ln(w^{2})dw\\)"
+                  "explain": "Now substitute \\(w\\) for the square root.",
+                  "work": "\\(u=w^2,\\quad du=2w\\,dw\\)"
                 },
                 {
-                  "explain": "Use the log power rule.",
-                  "work": "\\(2\\int_{1}^{2}\\ln w\\,dw\\)"
+                  "explain": "The limits change and the factors cancel out.",
+                  "work": "\\(\\int_1^2\\ln(w^2)\\,dw=2\\int_1^2\\ln w\\,dw\\)"
                 },
                 {
-                  "explain": "Integrate by parts.",
-                  "work": "\\(2[w\\ln w-w]_{1}^{2}\\)"
+                  "explain": "Integrate the logarithm using integration by parts.",
+                  "work": "\\(2\\left[w\\ln w-w\\right]_1^2\\)"
                 },
                 {
-                  "explain": "Evaluate at both limits.",
-                  "work": "\\(2[(2\\ln2-2)-(-1)]=4\\ln2-2\\)"
+                  "explain": "Evaluate at both limits and simplify the result.",
+                  "work": "\\(2[(2\\ln2-2)-(0-1)]=4\\ln2-2\\)"
                 }
               ],
               "xp": 1,
@@ -2246,28 +2246,28 @@
           "solution": "\\(\\dfrac{4+2\\sqrt2}{3}\\)",
           "steps": [
             {
-              "explain": "Let u be the root in the denominator.",
-              "work": "\\(u=\\sqrt{e^{x}+1},\\quad e^{x}=u^{2}-1\\)"
+              "explain": "Choose the whole square root as the new variable.",
+              "work": "\\(u=\\sqrt{e^x+1}\\)"
             },
             {
-              "explain": "Differentiate to replace dx.",
-              "work": "\\(e^{x}dx=2u\\,du\\)"
+              "explain": "Square it and solve for the exponential.",
+              "work": "\\(e^x=u^2-1\\)"
             },
             {
-              "explain": "Simplify the integrand.",
-              "work": "\\(2(u^{2}-1)du\\)"
+              "explain": "Differentiate both sides to replace \\(dx\\).",
+              "work": "\\(e^x\\,dx=2u\\,du\\)"
             },
             {
-              "explain": "Change the limits of integration.",
-              "work": "\\(x=0\\to u=\\sqrt2,\\quad x=\\ln3\\to u=2\\)"
+              "explain": "Rewrite the integrand as two exponential factors.",
+              "work": "\\(\\dfrac{e^x\\times e^x\\,dx}{u}=2(u^2-1)\\,du\\)"
             },
             {
-              "explain": "Integrate and evaluate.",
-              "work": "\\(2\\left[\\dfrac{u^{3}}{3}-u\\right]_{\\sqrt2}^{2}\\)"
+              "explain": "Change both limits into values of \\(u\\).",
+              "work": "\\(x=0\\Rightarrow u=\\sqrt2,\\quad x=\\ln3\\Rightarrow u=2\\)"
             },
             {
-              "explain": "Simplify the final value.",
-              "work": "\\(\\dfrac{4+2\\sqrt2}{3}\\)"
+              "explain": "Integrate and substitute the two limits carefully.",
+              "work": "\\(2\\left[\\dfrac{u^3}{3}-u\\right]_{\\sqrt2}^2=\\dfrac{4+2\\sqrt2}{3}\\)"
             }
           ],
           "xp": 1,
@@ -10233,27 +10233,27 @@
           "difficulty": "medium",
           "timeLimit": 60,
           "stem": "Which of the following is \\(\\dfrac{3x+11}{(x-3)(x+1)}\\) expressed in partial fractions?",
-          "hint": "Set the expression equal to \\(A/(x-3)+B/(x+1)\\), clear the denominator, and solve for A and B.",
+          "hint": "Set the expression equal to \\(\\dfrac{A}{x-3}+\\dfrac{B}{x+1}\\), clear the denominator, and solve for A and B.",
           "solution": "\\(\\dfrac{5}{x-3}-\\dfrac{2}{x+1}\\)",
           "steps": [
             {
-              "explain": "Write the form of the partial fractions.",
-              "work": "\\(\\dfrac{A}{x-3}+\\dfrac{B}{x+1}\\)"
+              "explain": "Each distinct linear factor gets one constant.",
+              "work": "\\(\\dfrac{3x+11}{(x-3)(x+1)}=\\dfrac{A}{x-3}+\\dfrac{B}{x+1}\\)"
             },
             {
-              "explain": "Multiply by the common denominator.",
+              "explain": "Multiply through to clear all of the fractions.",
               "work": "\\(3x+11=A(x+1)+B(x-3)\\)"
             },
             {
-              "explain": "Put x equal to three.",
-              "work": "\\(20=4A,\\quad A=5\\)"
+              "explain": "Put \\(x=3\\) to remove the second term.",
+              "work": "\\(20=4A\\ \\Rightarrow\\ A=5\\)"
             },
             {
-              "explain": "Put x equal to negative one.",
-              "work": "\\(8=-4B,\\quad B=-2\\)"
+              "explain": "Put \\(x=-1\\) to remove the first term.",
+              "work": "\\(8=-4B\\ \\Rightarrow\\ B=-2\\)"
             },
             {
-              "explain": "Write the decomposed form.",
+              "explain": "Substitute both constants into the decomposition.",
               "work": "\\(\\dfrac{5}{x-3}-\\dfrac{2}{x+1}\\)"
             }
           ],
@@ -19302,24 +19302,24 @@
           "solution": "\\(x^3\\)",
           "steps": [
             {
-              "explain": "Use integration by parts on the left side.",
-              "work": "\\(u=f(x),\\quad dv=\\sin x\\,dx\\)"
+              "explain": "Integrate by parts, differentiating the unknown function.",
+              "work": "\\(u=f(x),\\qquad dv=\\sin x\\,dx\\)"
             },
             {
-              "explain": "This gives a second integral with f prime.",
+              "explain": "Find the matching derivative and antiderivative.",
+              "work": "\\(du=f'(x)\\,dx,\\qquad v=-\\cos x\\)"
+            },
+            {
+              "explain": "Apply the integration by parts formula with these.",
               "work": "\\(-f(x)\\cos x+\\int f'(x)\\cos x\\,dx\\)"
             },
             {
-              "explain": "Compare with the given expression.",
-              "work": "\\(f'(x)=3x^{2}\\)"
+              "explain": "Compare this with the integral given in question.",
+              "work": "\\(f'(x)=3x^2\\)"
             },
             {
-              "explain": "Integrate to find f.",
-              "work": "\\(f(x)=x^{3}+C\\)"
-            },
-            {
-              "explain": "Choose the option that matches.",
-              "work": "\\(f(x)=x^{3}\\)"
+              "explain": "Integrate and choose the option that matches.",
+              "work": "\\(f(x)=x^3+C\\ \\Rightarrow\\ f(x)=x^3\\)"
             }
           ],
           "xp": 1,
@@ -19355,23 +19355,27 @@
           "solution": "\\(\\pm\\dfrac{\\mathbf j-\\mathbf k}{\\sqrt2}\\)",
           "steps": [
             {
-              "explain": "Form the cross product of the vectors.",
-              "work": "\\(\\mathbf a\\times\\mathbf b\\)"
+              "explain": "A vector perpendicular to both is the cross product.",
+              "work": "\\(\\mathbf n=\\mathbf a\\times\\mathbf b\\)"
             },
             {
-              "explain": "Compute each component of the product.",
-              "work": "\\((0,-5,5)\\)"
+              "explain": "Work out the first component of this product.",
+              "work": "\\((2)(1)-(2)(1)=0\\)"
             },
             {
-              "explain": "Find the length of this vector.",
-              "work": "\\(\\sqrt{25+25}=5\\sqrt2\\)"
+              "explain": "Work out the second and third components too.",
+              "work": "\\((2)(-1)-(3)(1)=-5,\\quad(3)(1)-(2)(-1)=5\\)"
             },
             {
-              "explain": "Divide to get a unit vector.",
-              "work": "\\(\\dfrac{(0,-1,1)}{\\sqrt2}\\)"
+              "explain": "So the perpendicular vector has these components.",
+              "work": "\\(\\mathbf n=-5\\mathbf j+5\\mathbf k\\)"
             },
             {
-              "explain": "Both directions are perpendicular.",
+              "explain": "Find the length of this particular vector.",
+              "work": "\\(|\\mathbf n|=\\sqrt{25+25}=5\\sqrt2\\)"
+            },
+            {
+              "explain": "Divide by the length, allowing either direction.",
               "work": "\\(\\pm\\dfrac{\\mathbf j-\\mathbf k}{\\sqrt2}\\)"
             }
           ],
@@ -23840,24 +23844,28 @@
               "solution": "With \\(t=\\tan\\left(\\dfrac{x}{2}\\right)\\), the integral becomes \\(\\int_{\\frac{1}{\\sqrt{3}}}^{\\sqrt{3}}\\dfrac{dt}{t}=\\ln3\\).",
               "steps": [
                 {
-                  "explain": "Use the half angle substitution.",
-                  "work": "\\(t=\\tan\\dfrac x2,\\quad dx=\\dfrac{2\\,dt}{1+t^{2}}\\)"
+                  "explain": "Use the half angle substitution for this integral.",
+                  "work": "\\(t=\\tan\\dfrac{x}{2}\\)"
                 },
                 {
-                  "explain": "Write sine in terms of t.",
-                  "work": "\\(\\sin x=\\dfrac{2t}{1+t^{2}}\\)"
+                  "explain": "Write the differential and sine in terms of \\(t\\).",
+                  "work": "\\(dx=\\dfrac{2\\,dt}{1+t^2},\\quad\\sin x=\\dfrac{2t}{1+t^2}\\)"
                 },
                 {
-                  "explain": "The integrand simplifies greatly.",
+                  "explain": "Substitute these, and the common factors cancel.",
                   "work": "\\(\\dfrac{dx}{\\sin x}=\\dfrac{dt}{t}\\)"
                 },
                 {
-                  "explain": "Change the limits of integration.",
-                  "work": "\\(\\dfrac{1}{\\sqrt3}\\ \\text{to}\\ \\sqrt3\\)"
+                  "explain": "Convert the two limits into values of \\(t\\).",
+                  "work": "\\(\\dfrac{\\pi}{3}\\to\\dfrac{1}{\\sqrt3},\\qquad\\dfrac{2\\pi}{3}\\to\\sqrt3\\)"
                 },
                 {
-                  "explain": "Integrate and evaluate.",
-                  "work": "\\(\\ln\\sqrt3-\\ln\\dfrac{1}{\\sqrt3}=\\ln3\\quad\\blacksquare\\)"
+                  "explain": "Integrate and substitute the new limits in.",
+                  "work": "\\(\\left[\\ln t\\right]_{\\frac1{\\sqrt3}}^{\\sqrt3}\\)"
+                },
+                {
+                  "explain": "Use the logarithm laws to obtain the result.",
+                  "work": "\\(\\ln\\sqrt3-\\ln\\dfrac{1}{\\sqrt3}=\\ln3\\ \\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -23888,24 +23896,28 @@
               "solution": "Using \\(u=\\pi-x\\), \\(dx=-du\\), reversed limits, and \\(\\sin(\\pi-u)=\\sin u\\) gives the stated equality.",
               "steps": [
                 {
-                  "explain": "Substitute u equals pi minus x.",
-                  "work": "\\(u=\\pi-x,\\quad dx=-du\\)"
+                  "explain": "Substitute \\(u\\) so that \\(x\\) is reversed.",
+                  "work": "\\(u=\\pi-x,\\quad x=\\pi-u,\\quad dx=-du\\)"
                 },
                 {
-                  "explain": "Change the limits of integration.",
-                  "work": "\\(x=\\dfrac{\\pi}{3}\\to u=\\dfrac{2\\pi}{3}\\)"
+                  "explain": "Change both of the limits into values of \\(u\\).",
+                  "work": "\\(\\dfrac{\\pi}{3}\\to\\dfrac{2\\pi}{3},\\qquad\\dfrac{2\\pi}{3}\\to\\dfrac{\\pi}{3}\\)"
                 },
                 {
-                  "explain": "Use the sine of a supplement.",
+                  "explain": "Rewrite the integral using the new variable.",
+                  "work": "\\(\\int_{\\frac{2\\pi}{3}}^{\\frac{\\pi}{3}}\\dfrac{\\pi-u}{\\sin(\\pi-u)}(-du)\\)"
+                },
+                {
+                  "explain": "The sine of a supplementary angle is unchanged.",
                   "work": "\\(\\sin(\\pi-u)=\\sin u\\)"
                 },
                 {
-                  "explain": "Swap the limits to remove the minus.",
-                  "work": "\\(\\int_{\\dfrac{\\pi}{3}}^{\\dfrac{2\\pi}{3}}\\dfrac{\\pi-u}{\\sin u}du\\)"
+                  "explain": "The minus sign swaps the limits back again.",
+                  "work": "\\(\\int_{\\frac{\\pi}{3}}^{\\frac{2\\pi}{3}}\\dfrac{\\pi-u}{\\sin u}\\,du\\)"
                 },
                 {
-                  "explain": "Rename the variable to finish.",
-                  "work": "\\(\\int\\dfrac{\\pi-x}{\\sin x}dx\\quad\\blacksquare\\)"
+                  "explain": "The variable name does not affect the value.",
+                  "work": "\\(\\int\\dfrac{x}{\\sin x}\\,dx=\\int\\dfrac{\\pi-x}{\\sin x}\\,dx\\ \\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -23935,23 +23947,23 @@
               "solution": "\\(\\dfrac{\\pi\\ln3}{2}\\)",
               "steps": [
                 {
-                  "explain": "Let I be the required integral.",
-                  "work": "\\(I=\\int_{\\dfrac{\\pi}{3}}^{\\dfrac{2\\pi}{3}}\\dfrac{x}{\\sin x}dx\\)"
+                  "explain": "Call the required integral by a single letter.",
+                  "work": "\\(I=\\int_{\\frac{\\pi}{3}}^{\\frac{2\\pi}{3}}\\dfrac{x}{\\sin x}\\,dx\\)"
                 },
                 {
-                  "explain": "Add the two equal forms of I.",
-                  "work": "\\(2I=\\int_{\\dfrac{\\pi}{3}}^{\\dfrac{2\\pi}{3}}\\dfrac{\\pi}{\\sin x}dx\\)"
+                  "explain": "Part (ii) gives a second expression for it.",
+                  "work": "\\(I=\\int_{\\frac{\\pi}{3}}^{\\frac{2\\pi}{3}}\\dfrac{\\pi-x}{\\sin x}\\,dx\\)"
                 },
                 {
-                  "explain": "Take the constant outside.",
-                  "work": "\\(2I=\\pi\\int\\dfrac{dx}{\\sin x}\\)"
+                  "explain": "Add the two expressions, so \\(x\\) cancels.",
+                  "work": "\\(2I=\\pi\\int_{\\frac{\\pi}{3}}^{\\frac{2\\pi}{3}}\\dfrac{dx}{\\sin x}\\)"
                 },
                 {
-                  "explain": "Use the value from part one.",
+                  "explain": "Use the value found in part (i).",
                   "work": "\\(2I=\\pi\\ln3\\)"
                 },
                 {
-                  "explain": "Halve both sides.",
+                  "explain": "Divide both sides by two to finish.",
                   "work": "\\(I=\\dfrac{\\pi\\ln3}{2}\\)"
                 }
               ],
@@ -27325,24 +27337,24 @@
               "solution": "\\(\\dfrac{2}{3}\\)",
               "steps": [
                 {
-                  "explain": "Substitute u equals one plus x.",
+                  "explain": "Put \\(n=0\\) into the definition of the integral.",
+                  "work": "\\(I_0=\\int_{-1}^0\\sqrt{1+x}\\,dx\\)"
+                },
+                {
+                  "explain": "Substitute \\(u\\) for the expression under root.",
                   "work": "\\(u=1+x,\\quad du=dx\\)"
                 },
                 {
-                  "explain": "Change the limits of integration.",
-                  "work": "\\(x=-1\\to0,\\quad x=0\\to1\\)"
+                  "explain": "Change the limits into values of \\(u\\).",
+                  "work": "\\(x=-1\\Rightarrow u=0,\\quad x=0\\Rightarrow u=1\\)"
                 },
                 {
-                  "explain": "Write the integral in u.",
-                  "work": "\\(\\int_{0}^{1}u^{\\dfrac12}du\\)"
+                  "explain": "Integrate the square root as a power.",
+                  "work": "\\(I_0=\\left[\\dfrac{2}{3}u^{\\frac32}\\right]_0^1\\)"
                 },
                 {
-                  "explain": "Integrate with the power rule.",
-                  "work": "\\(\\left[\\dfrac23u^{\\dfrac32}\\right]_{0}^{1}\\)"
-                },
-                {
-                  "explain": "Evaluate the limits.",
-                  "work": "\\(I_{0}=\\dfrac23\\)"
+                  "explain": "Substitute the limits to get the value.",
+                  "work": "\\(I_0=\\dfrac{2}{3}\\)"
                 }
               ],
               "xp": 1,
@@ -27379,28 +27391,32 @@
               "solution": "Integration by parts gives \\(I_n=-\\dfrac{2n}{3}(I_{n-1}+I_n)\\), since the endpoint term is zero. Rearranging yields \\(I_n=-\\dfrac{2n}{2n+3}I_{n-1}\\).",
               "steps": [
                 {
-                  "explain": "Integrate by parts with u as x to the n.",
-                  "work": "\\(I_{n}=\\left[\\dfrac23x^{n}(1+x)^{\\dfrac32}\\right]_{-1}^{0}-\\dfrac{2n}{3}\\int x^{n-1}(1+x)^{\\dfrac32}dx\\)"
+                  "explain": "Integrate by parts, differentiating the power of \\(x\\).",
+                  "work": "\\(u=x^n,\\quad dv=\\sqrt{1+x}\\,dx\\)"
                 },
                 {
-                  "explain": "The boundary term is zero at both ends.",
-                  "work": "\\(\\left[\\dots\\right]=0\\)"
+                  "explain": "Find the derivative and antiderivative of these.",
+                  "work": "\\(du=nx^{n-1}dx,\\quad v=\\dfrac{2}{3}(1+x)^{\\frac32}\\)"
                 },
                 {
-                  "explain": "Split one factor of one plus x.",
-                  "work": "\\((1+x)^{\\dfrac32}=(1+x)\\sqrt{1+x}\\)"
+                  "explain": "Apply the formula for integration by parts.",
+                  "work": "\\(I_n=\\left[\\dfrac{2}{3}x^n(1+x)^{\\frac32}\\right]_{-1}^0-\\dfrac{2n}{3}\\int_{-1}^0x^{n-1}(1+x)^{\\frac32}dx\\)"
                 },
                 {
-                  "explain": "Recognise the two reduction integrals.",
-                  "work": "\\(I_{n}=-\\dfrac{2n}{3}(I_{n-1}+I_{n})\\)"
+                  "explain": "The bracket vanishes at both of the limits.",
+                  "work": "\\(\\left[\\dfrac{2}{3}x^n(1+x)^{\\frac32}\\right]_{-1}^0=0\\)"
                 },
                 {
-                  "explain": "Multiply by three and collect terms.",
-                  "work": "\\((2n+3)I_{n}=-2nI_{n-1}\\)"
+                  "explain": "Split the power to recover the original integrals.",
+                  "work": "\\(I_n=-\\dfrac{2n}{3}(I_{n-1}+I_n)\\)"
                 },
                 {
-                  "explain": "Divide to get the formula.",
-                  "work": "\\(I_{n}=-\\dfrac{2n}{2n+3}I_{n-1}\\quad\\blacksquare\\)"
+                  "explain": "Collect the terms in \\(I_n\\) together.",
+                  "work": "\\((2n+3)I_n=-2nI_{n-1}\\)"
+                },
+                {
+                  "explain": "Divide to obtain the required recurrence relation.",
+                  "work": "\\(I_n=-\\dfrac{2n}{2n+3}I_{n-1}\\ \\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -27430,24 +27446,24 @@
               "solution": "\\(\\dfrac{16}{105}\\)",
               "steps": [
                 {
-                  "explain": "Apply the recurrence with n equals one.",
-                  "work": "\\(I_{1}=-\\dfrac25I_{0}\\)"
+                  "explain": "Start from the value of the first integral.",
+                  "work": "\\(I_0=\\dfrac{2}{3}\\)"
                 },
                 {
-                  "explain": "Substitute the value of I zero.",
-                  "work": "\\(I_{1}=-\\dfrac4{15}\\)"
+                  "explain": "Apply the recurrence with \\(n=1\\) first.",
+                  "work": "\\(I_1=-\\dfrac{2}{5}I_0\\)"
                 },
                 {
-                  "explain": "Apply it with n equals two.",
-                  "work": "\\(I_{2}=-\\dfrac47I_{1}\\)"
+                  "explain": "Evaluate this product to find the next value.",
+                  "work": "\\(I_1=-\\dfrac{2}{5}\\times\\dfrac{2}{3}=-\\dfrac{4}{15}\\)"
                 },
                 {
-                  "explain": "Substitute the value of I one.",
-                  "work": "\\(-\\dfrac47\\times\\left(-\\dfrac4{15}\\right)\\)"
+                  "explain": "Apply the recurrence again with \\(n=2\\).",
+                  "work": "\\(I_2=-\\dfrac{4}{7}I_1\\)"
                 },
                 {
-                  "explain": "Multiply to get the answer.",
-                  "work": "\\(I_{2}=\\dfrac{16}{105}\\)"
+                  "explain": "The two negatives give a positive final answer.",
+                  "work": "\\(I_2=-\\dfrac{4}{7}\\times\\left(-\\dfrac{4}{15}\\right)=\\dfrac{16}{105}\\)"
                 }
               ],
               "xp": 1,

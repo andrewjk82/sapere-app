@@ -7146,24 +7146,28 @@
           "hint": "Find the period from the coefficient of \\(t\\), then calculate the distance travelled in one full cycle. Count complete cycles and any remaining distance.",
           "steps": [
             {
-              "explain": "Find the period of the motion.",
+              "explain": "The coefficient of \\(t\\) gives the value \\(n\\).",
+              "work": "\\(n=\\pi\\)"
+            },
+            {
+              "explain": "Use this to find the period of motion.",
               "work": "\\(T=\\dfrac{2\\pi}{\\pi}=2\\ \\text{s}\\)"
             },
             {
-              "explain": "One cycle covers four amplitudes.",
+              "explain": "In one cycle the particle covers four amplitudes.",
               "work": "\\(d=4\\times2=8\\ \\text{m}\\)"
             },
             {
-              "explain": "Count full cycles in one hundred metres.",
+              "explain": "Divide the distance into whole cycles and remainder.",
               "work": "\\(100=12\\times8+4\\)"
             },
             {
-              "explain": "Twelve cycles take twenty four seconds.",
-              "work": "\\(12\\times2=24\\)"
+              "explain": "The remaining four metres is half a cycle.",
+              "work": "\\(\\dfrac{4}{8}\\times2=1\\ \\text{s}\\)"
             },
             {
-              "explain": "The remaining four metres take half a cycle.",
-              "work": "\\(t=24+1=25\\ \\text{s}\\)"
+              "explain": "Add the times for the two parts together.",
+              "work": "\\(t=12\\times2+1=25\\ \\text{s}\\)"
             }
           ],
           "xp": 1,
@@ -7212,23 +7216,23 @@
               "hint": "Expand \\(a\\cos(2t-\\alpha)\\) with the cosine difference identity, then match the coefficients of \\(\\cos 2t\\) and \\(\\sin 2t\\).",
               "steps": [
                 {
-                  "explain": "Expand the proposed form with cosine difference.",
-                  "work": "\\(a\\cos\\alpha\\cos2t+a\\sin\\alpha\\sin2t\\)"
+                  "explain": "Expand the required cosine form with compound angles.",
+                  "work": "\\(1+a\\cos(2t-\\alpha)=1+a\\cos\\alpha\\cos2t+a\\sin\\alpha\\sin2t\\)"
                 },
                 {
-                  "explain": "Compare with the given displacement.",
-                  "work": "\\(a\\cos\\alpha=1,\\quad a\\sin\\alpha=1\\)"
+                  "explain": "Match this with the given form of displacement.",
+                  "work": "\\(a\\cos\\alpha=1,\\qquad a\\sin\\alpha=1\\)"
                 },
                 {
-                  "explain": "Square and add for the amplitude.",
-                  "work": "\\(a=\\sqrt2\\)"
+                  "explain": "Square and add to remove the angle.",
+                  "work": "\\(a^2=2\\ \\Rightarrow\\ a=\\sqrt2\\)"
                 },
                 {
-                  "explain": "Divide the equations for the angle.",
-                  "work": "\\(\\tan\\alpha=1,\\quad\\alpha=\\dfrac{\\pi}{4}\\)"
+                  "explain": "Divide the two equations to find the angle.",
+                  "work": "\\(\\tan\\alpha=1\\ \\Rightarrow\\ \\alpha=\\dfrac{\\pi}{4}\\)"
                 },
                 {
-                  "explain": "State the required form.",
+                  "explain": "Write the displacement with these two values.",
                   "work": "\\(x=1+\\sqrt2\\cos\\left(2t-\\dfrac{\\pi}{4}\\right)\\)"
                 }
               ],
@@ -7262,24 +7266,28 @@
               "hint": "Use the displacement expression from the preceding part. Locate the first time \\(x=0\\), and split the distance at the turning point.",
               "steps": [
                 {
-                  "explain": "Set the displacement equal to zero.",
+                  "explain": "Find the initial position and the target position.",
+                  "work": "\\(x(0)=2,\\qquad x=0\\ \\text{at }O\\)"
+                },
+                {
+                  "explain": "Set the displacement equal to zero and rearrange.",
                   "work": "\\(\\cos\\left(2t-\\dfrac{\\pi}{4}\\right)=-\\dfrac{1}{\\sqrt2}\\)"
                 },
                 {
-                  "explain": "Take the first positive solution.",
-                  "work": "\\(2t-\\dfrac{\\pi}{4}=\\dfrac{3\\pi}{4},\\quad t=\\dfrac{\\pi}{2}\\)"
+                  "explain": "The first solution comes at this phase angle.",
+                  "work": "\\(2t-\\dfrac{\\pi}{4}=\\dfrac{3\\pi}{4}\\ \\Rightarrow\\ t=\\dfrac{\\pi}{2}\\)"
                 },
                 {
-                  "explain": "The particle first moves to its maximum.",
-                  "work": "\\(\\text{from }2\\ \\text{to}\\ 1+\\sqrt2\\)"
+                  "explain": "It first moves out to the turning point.",
+                  "work": "\\(x_{\\max}=1+\\sqrt2\\)"
                 },
                 {
-                  "explain": "Add the two distances travelled.",
-                  "work": "\\((\\sqrt2-1)+(1+\\sqrt2)=2\\sqrt2\\)"
+                  "explain": "Add the outward and the return distances travelled.",
+                  "work": "\\((1+\\sqrt2-2)+(1+\\sqrt2)=2\\sqrt2\\ \\text{m}\\)"
                 },
                 {
-                  "explain": "Divide distance by time.",
-                  "work": "\\(\\dfrac{4\\sqrt2}{\\pi}\\approx1.80\\)"
+                  "explain": "Divide the distance by the time taken.",
+                  "work": "\\(\\bar v=\\dfrac{2\\sqrt2}{\\dfrac{\\pi}{2}}\\approx1.80\\ \\text{ms}^{-1}\\)"
                 }
               ],
               "xp": 1,
@@ -23853,27 +23861,27 @@
               "hint": "The particle is falling, so its velocity is downward. Draw weight downward and the resistive force opposite to the motion.",
               "steps": [
                 {
-                  "explain": "Take downward as the positive direction.",
-                  "work": "\\(\\text{down }+\\)",
+                  "explain": "Choose downwards as the positive direction for motion.",
+                  "work": "\\(\\text{downwards is positive}\\)"
+                },
+                {
+                  "explain": "Weight always acts vertically downwards on a mass.",
+                  "work": "\\(\\text{weight}=mg\\)"
+                },
+                {
+                  "explain": "The particle falls, so resistance acts upwards.",
+                  "work": "\\(\\text{resistance}=mkv\\)"
+                },
+                {
+                  "explain": "Draw both arrows from the particle, labelled clearly.",
+                  "work": "\\(\\text{free body diagram}\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"640\" height=\"400\"><rect width=\"320\" height=\"200\" fill=\"#fff\"/><defs><marker id=\"forceArrow\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0 0L8 4L0 8Z\" fill=\"#334155\"/></marker><marker id=\"axisArrow\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0 0L8 4L0 8Z\" fill=\"#7c3aed\"/></marker></defs><rect x=\"137\" y=\"83\" width=\"46\" height=\"34\" rx=\"5\" fill=\"#e0e7ff\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"100\" r=\"3\" fill=\"#334155\"/><line x1=\"160\" y1=\"83\" x2=\"160\" y2=\"35\" stroke=\"#2563eb\" stroke-width=\"2.5\" marker-end=\"url(#forceArrow)\"/><text x=\"171\" y=\"43\" font-family=\"Times New Roman,serif\" font-size=\"17\" font-style=\"italic\" fill=\"#1d4ed8\">mkv</text><line x1=\"160\" y1=\"117\" x2=\"160\" y2=\"168\" stroke=\"#dc2626\" stroke-width=\"2.5\" marker-end=\"url(#forceArrow)\"/><text x=\"171\" y=\"161\" font-family=\"Times New Roman,serif\" font-size=\"17\" font-style=\"italic\" fill=\"#b91c1c\">mg</text><line x1=\"226\" y1=\"66\" x2=\"226\" y2=\"126\" stroke=\"#7c3aed\" stroke-width=\"2\" marker-end=\"url(#axisArrow)\"/><text x=\"234\" y=\"92\" font-family=\"Times New Roman,serif\" font-size=\"16\" font-style=\"italic\" fill=\"#6d28d9\">positive</text><text x=\"234\" y=\"111\" font-family=\"Times New Roman,serif\" font-size=\"16\" font-style=\"italic\" fill=\"#6d28d9\">downward</text><text x=\"105\" y=\"195\" font-family=\"Arial,sans-serif\" font-size=\"12\" fill=\"#475569\">Drag opposes downward motion</text></svg>"
                   }
                 },
                 {
-                  "explain": "The weight acts downward.",
-                  "work": "\\(mg\\)"
-                },
-                {
-                  "explain": "The resistance opposes the motion upward.",
-                  "work": "\\(mkv\\)"
-                },
-                {
-                  "explain": "The net force is their difference.",
+                  "explain": "The net force is the difference of these.",
                   "work": "\\(F=mg-mkv\\)"
-                },
-                {
-                  "explain": "Draw both arrows from the particle.",
-                  "work": "\\(\\text{free body diagram}\\)"
                 }
               ],
               "xp": 1,
@@ -23901,7 +23909,7 @@
               "hint": "Take downward as positive. Apply Newton’s second law, then use the zero-acceleration condition that defines terminal velocity.",
               "steps": [
                 {
-                  "explain": "Apply Newton's law to the particle.",
+                  "explain": "Apply Newton's second law to the falling particle.",
                   "work": "\\(m\\dot v=mg-mkv\\)"
                 },
                 {
@@ -23909,16 +23917,16 @@
                   "work": "\\(0=mg-mkV\\)"
                 },
                 {
-                  "explain": "Solve for the terminal velocity.",
-                  "work": "\\(V=\\dfrac gk\\)"
+                  "explain": "Solve this to express the terminal velocity.",
+                  "work": "\\(V=\\dfrac{g}{k}\\)"
                 },
                 {
-                  "explain": "Divide by the mass.",
+                  "explain": "Divide the equation of motion by the mass.",
                   "work": "\\(\\dot v=g-kv\\)"
                 },
                 {
-                  "explain": "Replace g with k times V.",
-                  "work": "\\(\\dot v=k(V-v)\\quad\\blacksquare\\)"
+                  "explain": "Replace \\(g\\) by \\(kV\\) and factorise.",
+                  "work": "\\(\\dot v=k(V-v)\\ \\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -23946,28 +23954,28 @@
               "hint": "Solve \\(\\dot v=k(V-v)\\) with \\(v(0)=0\\), set \\(v=\\dfrac{V}{2}\\), then integrate velocity from 0 to T to get distance.",
               "steps": [
                 {
-                  "explain": "Separate the variables and integrate.",
+                  "explain": "Separate the variables in the equation of motion.",
                   "work": "\\(\\dfrac{dv}{V-v}=k\\,dt\\)"
                 },
                 {
-                  "explain": "Use zero velocity at the start.",
+                  "explain": "Solve with release from rest, so \\(v(0)=0\\).",
                   "work": "\\(v=V(1-e^{-kt})\\)"
                 },
                 {
-                  "explain": "Set the velocity to half of V.",
-                  "work": "\\(e^{-kT}=\\dfrac12,\\quad T=\\dfrac{\\ln2}{k}\\)"
+                  "explain": "Set the speed to half the terminal velocity.",
+                  "work": "\\(\\dfrac{V}{2}=V(1-e^{-kT})\\ \\Rightarrow\\ T=\\dfrac{\\ln2}{k}\\)"
                 },
                 {
-                  "explain": "Integrate the velocity for distance.",
-                  "work": "\\(x=V\\left[t+\\dfrac{e^{-kt}}{k}\\right]_{0}^{T}\\)"
+                  "explain": "Distance fallen is the integral of the velocity.",
+                  "work": "\\(x(T)=\\int_0^TV(1-e^{-kt})\\,dt\\)"
                 },
                 {
-                  "explain": "Substitute the exponential value.",
-                  "work": "\\(x=\\dfrac{V}{k}\\left(\\ln2-\\dfrac12\\right)\\)"
+                  "explain": "Integrate and substitute the limits for this.",
+                  "work": "\\(x(T)=V\\left[T-\\dfrac{1-e^{-kT}}{k}\\right]\\)"
                 },
                 {
-                  "explain": "Write it in the required form.",
-                  "work": "\\(x=\\dfrac{V}{2k}(2\\ln2-1)\\)"
+                  "explain": "Use the values of \\(T\\) and the exponential.",
+                  "work": "\\(x(T)=\\dfrac{V}{2k}(2\\ln2-1)\\)"
                 }
               ],
               "xp": 1,
@@ -24000,27 +24008,27 @@
               "hint": "Use \\(v=V(1-e^{-kt})\\) and \\(e^{-kT}=\\dfrac{1}{2}\\). Evaluate the velocity at \\(2T\\), then mark both times and fractions on an increasing curve approaching \\(V\\).",
               "steps": [
                 {
-                  "explain": "Square the value of the exponential.",
-                  "work": "\\(e^{-2kT}=\\dfrac14\\)"
+                  "explain": "From part (iii), this exponential equals one half.",
+                  "work": "\\(e^{-kT}=\\dfrac{1}{2}\\)"
                 },
                 {
-                  "explain": "Substitute into the velocity formula.",
-                  "work": "\\(v(2T)=V\\left(1-\\dfrac14\\right)\\)"
+                  "explain": "Square it to obtain the value at \\(2T\\).",
+                  "work": "\\(e^{-2kT}=\\dfrac{1}{4}\\)"
                 },
                 {
-                  "explain": "This equals three quarters of V.",
-                  "work": "\\(\\dfrac{v}{V}=75\\%\\)"
+                  "explain": "Substitute into the velocity formula at this time.",
+                  "work": "\\(v(2T)=V\\left(1-\\dfrac{1}{4}\\right)=\\dfrac{3V}4\\)"
                 },
                 {
-                  "explain": "Sketch the curve rising toward V.",
-                  "work": "\\(v=V(1-e^{-kt})\\)",
+                  "explain": "Convert the fraction of \\(V\\) into a percentage.",
+                  "work": "\\(\\dfrac{3}{4}\\times100\\%=75\\%\\)"
+                },
+                {
+                  "explain": "Sketch the curve from the origin up to \\(V\\).",
+                  "work": "\\(v\\to V\\ \\text{as}\\ t\\to\\infty\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 250\" width=\"640\" height=\"381\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"250\" rx=\"8\" fill=\"#fff\"/><line x1=\"48\" y1=\"202\" x2=\"395\" y2=\"202\" stroke=\"#334155\" stroke-width=\"2\"/><line x1=\"48\" y1=\"210\" x2=\"48\" y2=\"32\" stroke=\"#334155\" stroke-width=\"2\"/><line x1=\"48\" y1=\"82\" x2=\"385\" y2=\"82\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"6 4\"/><line x1=\"141.5\" y1=\"202\" x2=\"141.5\" y2=\"142\" stroke=\"#16a34a\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><line x1=\"48\" y1=\"142\" x2=\"141.5\" y2=\"142\" stroke=\"#16a34a\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><line x1=\"235.1\" y1=\"202\" x2=\"235.1\" y2=\"112\" stroke=\"#7c3aed\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><line x1=\"48\" y1=\"112\" x2=\"235.1\" y2=\"112\" stroke=\"#7c3aed\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><path d=\"M48.0 202.0 L68.7 185.0 L89.3 170.3 L110.0 157.8 L130.7 147.0 L151.4 137.8 L172.0 129.9 L192.7 123.1 L213.4 117.3 L234.0 112.2 L254.7 108.0 L275.4 104.3 L296.1 101.1 L316.7 98.4 L337.4 96.1 L358.1 94.1 L378.8 92.4\" fill=\"none\" stroke=\"#6d28d9\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"141.5\" cy=\"142\" r=\"4\" fill=\"#16a34a\"/><circle cx=\"235.1\" cy=\"112\" r=\"4\" fill=\"#7c3aed\"/><text x=\"54\" y=\"73\" font-family=\"Times New Roman,serif\" font-size=\"16\" font-style=\"italic\" fill=\"#475569\">v = V</text><text x=\"55\" y=\"137\" font-family=\"Times New Roman,serif\" font-size=\"15\" fill=\"#15803d\">V/2</text><text x=\"55\" y=\"107\" font-family=\"Times New Roman,serif\" font-size=\"15\" fill=\"#6d28d9\">3V/4</text><text x=\"133\" y=\"222\" font-family=\"Times New Roman,serif\" font-size=\"15\" font-style=\"italic\" fill=\"#15803d\">T</text><text x=\"222\" y=\"222\" font-family=\"Times New Roman,serif\" font-size=\"15\" font-style=\"italic\" fill=\"#6d28d9\">2T</text><text x=\"389\" y=\"207\" font-family=\"Times New Roman,serif\" font-size=\"17\" font-style=\"italic\" fill=\"#334155\">t</text><text x=\"35\" y=\"40\" font-family=\"Times New Roman,serif\" font-size=\"17\" font-style=\"italic\" fill=\"#334155\">v</text></svg>"
                   }
-                },
-                {
-                  "explain": "Mark the points at T and two T.",
-                  "work": "\\(\\left(T,\\dfrac V2\\right),\\ \\left(2T,\\dfrac{3V}{4}\\right)\\)"
                 }
               ],
               "xp": 1,
@@ -24048,24 +24056,24 @@
               "hint": "Write 87.5% as a fraction of terminal speed and substitute into \\(\\dfrac{v}{V}=1-e^{-kt}\\).",
               "steps": [
                 {
-                  "explain": "Write the percentage as a fraction.",
-                  "work": "\\(87.5\\%=\\dfrac78\\)"
+                  "explain": "Change the percentage into a fraction of \\(V\\).",
+                  "work": "\\(87.5\\%=\\dfrac{7}{8}\\)"
                 },
                 {
-                  "explain": "Use the velocity formula at fifteen seconds.",
-                  "work": "\\(\\dfrac78=1-e^{-15k}\\)"
+                  "explain": "Substitute the time and fraction into the formula.",
+                  "work": "\\(\\dfrac{7}{8}=1-e^{-15k}\\)"
                 },
                 {
-                  "explain": "Solve for the exponential.",
-                  "work": "\\(e^{-15k}=\\dfrac18\\)"
+                  "explain": "Make the exponential the subject of this.",
+                  "work": "\\(e^{-15k}=\\dfrac{1}{8}\\)"
                 },
                 {
-                  "explain": "Take logarithms of both sides.",
+                  "explain": "Take natural logarithms of both of the sides.",
                   "work": "\\(-15k=-3\\ln2\\)"
                 },
                 {
-                  "explain": "Divide to find k.",
-                  "work": "\\(k=\\dfrac{\\ln2}{5}\\)"
+                  "explain": "Solve for the constant of resistance.",
+                  "work": "\\(k=\\dfrac{\\ln2}{5}\\ \\text{s}^{-1}\\)"
                 }
               ],
               "xp": 1,
@@ -29983,24 +29991,28 @@
           "hint": "Use the vertical fall to find the flight time. The horizontal speed stays constant; the vertical impact speed is \\(gt\\).",
           "steps": [
             {
-              "explain": "The vertical motion starts with zero speed.",
-              "work": "\\(-h=-\\dfrac12gt^{2}\\)"
+              "explain": "Take upwards as positive, starting at the tower top.",
+              "work": "\\(-h=-\\dfrac{1}{2}gt^2\\)"
             },
             {
-              "explain": "Solve for the time of flight.",
+              "explain": "Solve for the time taken to reach the ground.",
               "work": "\\(t=\\sqrt{\\dfrac{2h}{g}}\\)"
             },
             {
-              "explain": "The horizontal speed stays constant.",
-              "work": "\\(v_{x}=\\sqrt{gh}\\)"
+              "explain": "There is no horizontal force, so speed is constant.",
+              "work": "\\(v_x=\\sqrt{gh}\\)"
             },
             {
-              "explain": "Find the vertical speed on impact.",
-              "work": "\\(|v_{y}|=gt=\\sqrt{2gh}\\)"
+              "explain": "The vertical speed grows with gravity during fall.",
+              "work": "\\(|v_y|=gt=\\sqrt{2gh}\\)"
             },
             {
-              "explain": "Divide the speeds for the angle.",
-              "work": "\\(\\tan\\theta=\\sqrt2,\\quad\\theta=\\tan^{-1}\\sqrt2\\)"
+              "explain": "The angle below horizontal comes from these speeds.",
+              "work": "\\(\\tan\\theta=\\dfrac{\\sqrt{2gh}}{\\sqrt{gh}}=\\sqrt2\\)"
+            },
+            {
+              "explain": "Take the inverse tangent to find the angle.",
+              "work": "\\(\\theta=\\tan^{-1}\\sqrt2\\)"
             }
           ],
           "xp": 1,
@@ -34099,24 +34111,28 @@
               "hint": "Because acceleration is given as a function of position, use \\(a=v\\,\\dfrac{dv}{dx}\\). The particle initially moves in the negative direction, so retain the negative velocity root.",
               "steps": [
                 {
-                  "explain": "Write acceleration with velocity and distance.",
-                  "work": "\\(v\\dfrac{dv}{dx}=e^{\\dfrac x2}\\)"
+                  "explain": "Use the chain rule to link acceleration with position.",
+                  "work": "\\(a=v\\dfrac{dv}{dx}=e^{\\frac x2}\\)"
                 },
                 {
-                  "explain": "Integrate both sides.",
-                  "work": "\\(\\dfrac12v^{2}=2e^{\\dfrac x2}+C\\)"
+                  "explain": "Separate the variables and integrate both sides.",
+                  "work": "\\(\\dfrac{1}{2}v^2=2e^{\\frac x2}+C\\)"
                 },
                 {
-                  "explain": "Use speed two at the origin.",
-                  "work": "\\(C=0\\)"
+                  "explain": "The particle slows with speed 2, so velocity is negative.",
+                  "work": "\\(v(0)=-2\\)"
                 },
                 {
-                  "explain": "Take the square of the velocity.",
-                  "work": "\\(v^{2}=4e^{\\dfrac x2}\\)"
+                  "explain": "Substitute the starting values to find the constant.",
+                  "work": "\\(2=2+C\\ \\Rightarrow\\ C=0\\)"
                 },
                 {
-                  "explain": "The particle moves in the negative direction.",
-                  "work": "\\(v=-2e^{\\dfrac x4}\\quad\\blacksquare\\)"
+                  "explain": "So the velocity squared has this simple form.",
+                  "work": "\\(v^2=4e^{\\frac x2}\\)"
+                },
+                {
+                  "explain": "Take the negative root to match the initial direction.",
+                  "work": "\\(v=-2e^{\\frac x4}\\ \\blacksquare\\)"
                 }
               ],
               "xp": 1,
@@ -34144,28 +34160,28 @@
               "hint": "Start from \\(\\dfrac{dx}{dt}=v=-2e^{\\frac{x}{4}}\\). Separate variables, integrate, and use \\(x(0)=0\\). Then substitute the resulting \\(x(t)\\) into the formulas for velocity and acceleration.",
               "steps": [
                 {
-                  "explain": "Write velocity as a derivative.",
-                  "work": "\\(\\dfrac{dx}{dt}=-2e^{\\dfrac x4}\\)"
+                  "explain": "Write velocity as a derivative and separate variables.",
+                  "work": "\\(e^{-\\frac x4}\\,dx=-2\\,dt\\)"
                 },
                 {
-                  "explain": "Separate the variables and integrate.",
-                  "work": "\\(-4e^{-\\dfrac x4}=-2t+C\\)"
+                  "explain": "Integrate both sides of this separated equation.",
+                  "work": "\\(-4e^{-\\frac x4}=-2t+C\\)"
                 },
                 {
-                  "explain": "Use position zero at time zero.",
+                  "explain": "Use the start, where \\(x=0\\) and \\(t=0\\).",
                   "work": "\\(C=-4\\)"
                 },
                 {
-                  "explain": "Solve for x.",
-                  "work": "\\(x=4\\ln\\dfrac{2}{t+2}\\)"
+                  "explain": "Solve for the exponential and then for \\(x\\).",
+                  "work": "\\(e^{-\\frac x4}=\\dfrac{t+2}{2}\\ \\Rightarrow\\ x=4\\ln\\dfrac{2}{t+2}\\)"
                 },
                 {
-                  "explain": "Differentiate for velocity.",
+                  "explain": "Substitute this exponential into the velocity.",
                   "work": "\\(v=-\\dfrac{4}{t+2}\\)"
                 },
                 {
-                  "explain": "Differentiate again for acceleration.",
-                  "work": "\\(a=\\dfrac{4}{(t+2)^{2}}\\)"
+                  "explain": "Differentiate the velocity to obtain the acceleration.",
+                  "work": "\\(a=\\dfrac{4}{(t+2)^2}\\)"
                 }
               ],
               "xp": 1,
@@ -34198,24 +34214,24 @@
               "hint": "Use the signs and limits of your expressions for \\(x(t)\\), \\(v(t)\\) and \\(a(t)\\) as \\(t\\) increases.",
               "steps": [
                 {
-                  "explain": "The velocity stays negative for all time.",
+                  "explain": "The velocity is negative for every positive time.",
                   "work": "\\(v=-\\dfrac{4}{t+2}<0\\)"
                 },
                 {
-                  "explain": "So it keeps moving in one direction.",
+                  "explain": "So the particle always moves in one direction.",
                   "work": "\\(\\text{negative direction}\\)"
                 },
                 {
-                  "explain": "The position goes without bound.",
-                  "work": "\\(x\\to-\\infty\\)"
+                  "explain": "The displacement decreases without any bound here.",
+                  "work": "\\(x=4\\ln\\dfrac{2}{t+2}\\to-\\infty\\)"
                 },
                 {
-                  "explain": "The speed tends to zero.",
+                  "explain": "The speed shrinks towards zero as time passes.",
                   "work": "\\(|v|\\to0\\)"
                 },
                 {
-                  "explain": "The acceleration also tends to zero.",
-                  "work": "\\(a\\to0\\)"
+                  "explain": "The acceleration also tends to zero, so it slows.",
+                  "work": "\\(a=\\dfrac{4}{(t+2)^2}\\to0\\)"
                 }
               ],
               "xp": 1,
