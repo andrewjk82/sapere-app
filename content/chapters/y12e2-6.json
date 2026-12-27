@@ -39255,27 +39255,35 @@
               "hint": "The integrand is a product-rule derivative.",
               "steps": [
                 {
-                  "explain": "Guess a product made from these two factors.",
-                  "work": "\\(F=e^{\\frac x2}(3\\cos x+4\\sin x)^{\\frac23}\\)"
+                  "explain": "Use part (i) to split the cosine, with \\(u=3\\cos x+4\\sin x\\).",
+                  "work": "\\(u'=4\\cos x-3\\sin x,\\qquad\\cos x=\\dfrac{3}{25}u+\\dfrac{4}{25}u'\\)"
                 },
                 {
-                  "explain": "Differentiate the power using the chain rule.",
-                  "work": "\\(\\dfrac{2}{3}(3\\cos x+4\\sin x)^{-\\frac13}(4\\cos x-3\\sin x)\\)"
+                  "explain": "The cube root in the integrand is a power of \\(u\\).",
+                  "work": "\\(\\int e^{\\frac x2}u^{-\\frac13}\\cos x\\,dx\\)"
                 },
                 {
-                  "explain": "Differentiate the exponential and add the parts.",
-                  "work": "\\(F'=e^{\\frac x2}(3\\cos x+4\\sin x)^{-\\frac13}\\left[\\dfrac{1}{2}(3\\cos x+4\\sin x)+\\dfrac{2}{3}(4\\cos x-3\\sin x)\\right]\\)"
+                  "explain": "Hence guess a product made from these two factors.",
+                  "work": "\\(F=e^{\\frac x2}u^{\\frac23}\\)"
                 },
                 {
-                  "explain": "The sine terms cancel inside the bracket.",
-                  "work": "\\(F'=\\dfrac{25}{6}e^{\\frac x2}(3\\cos x+4\\sin x)^{-\\frac13}\\cos x\\)"
+                  "explain": "Differentiate with the product rule and the chain rule.",
+                  "work": "\\(F'=\\dfrac{1}{2}e^{\\frac x2}u^{\\frac23}+e^{\\frac x2}\\times\\dfrac{2}{3}u^{-\\frac13}u'\\)"
                 },
                 {
-                  "explain": "Divide by the constant to match integrand.",
-                  "work": "\\(\\int=\\dfrac{6}{25}F+C\\)"
+                  "explain": "Take out the common factor from both of the terms.",
+                  "work": "\\(F'=e^{\\frac x2}u^{-\\frac13}\\left(\\dfrac{1}{2}u+\\dfrac{2}{3}u'\\right)\\)"
                 },
                 {
-                  "explain": "Write the final answer in full form.",
+                  "explain": "Compare this bracket with the expression from part (i).",
+                  "work": "\\(\\dfrac{1}{2}u+\\dfrac{2}{3}u'=\\dfrac{25}{6}\\left(\\dfrac{3}{25}u+\\dfrac{4}{25}u'\\right)=\\dfrac{25}{6}\\cos x\\)"
+                },
+                {
+                  "explain": "So the derivative is a multiple of the integrand.",
+                  "work": "\\(F'=\\dfrac{25}{6}e^{\\frac x2}u^{-\\frac13}\\cos x\\)"
+                },
+                {
+                  "explain": "Divide by this multiple and add a constant.",
                   "work": "\\(\\dfrac{6}{25}e^{\\frac x2}(3\\cos x+4\\sin x)^{\\frac23}+C\\)"
                 },
                 {
