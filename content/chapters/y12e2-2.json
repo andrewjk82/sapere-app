@@ -3774,24 +3774,24 @@
           "hint": "Solve for \\(z\\).",
           "steps": [
             {
-              "explain": "The equation links z with x and y.",
+              "explain": "Look at the equation in the chosen statement.",
               "work": "\\(z\\sqrt y=\\dfrac{x}{\\sqrt y}\\)"
             },
             {
-              "explain": "Multiply both sides by the square root of y.",
+              "explain": "Multiply both sides by \\(\\sqrt y\\) to remove the fraction.",
               "work": "\\(zy=x\\)"
             },
             {
-              "explain": "Solve for z, noting y is a positive integer.",
-              "work": "\\(z=\\dfrac xy\\)"
+              "explain": "Since \\(y\\) is a natural number it is not zero, so divide.",
+              "work": "\\(z=\\dfrac{x}{y}\\)"
             },
             {
-              "explain": "A quotient of natural numbers is rational.",
-              "work": "\\(z\\in\\mathbb{Q}\\)"
+              "explain": "A quotient of natural numbers is always a rational number.",
+              "work": "\\(z\\in Q\\)"
             },
             {
-              "explain": "So such a z exists for every x and y.",
-              "work": "\\(\\forall x,y\\ \\exists z\\)"
+              "explain": "So for every pair there is such a \\(z\\), making the statement true.",
+              "work": "\\(\\text{true}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -3829,24 +3829,24 @@
           "hint": "You need the condition true and the conclusion false.",
           "steps": [
             {
-              "explain": "Name the condition and the conclusion.",
-              "work": "\\(P:\\ \\text{over 60},\\quad Q:\\ \\text{AstraZeneca}\\)"
+              "explain": "Write the rule as an implication for one person.",
+              "work": "\\(\\text{over 60}\\Rightarrow\\text{gets AstraZeneca}\\)"
             },
             {
-              "explain": "A counter example keeps the condition but breaks the result.",
-              "work": "\\(P\\ \\text{true},\\ Q\\ \\text{false}\\)"
+              "explain": "A counter-example has the condition true but the result false.",
+              "work": "\\(P\\ \\text{true},\\quad Q\\ \\text{false}\\)"
             },
             {
-              "explain": "That is a person over sixty not given that vaccine.",
-              "work": "\\(P\\wedge\\neg Q\\)"
+              "explain": "Jo is over 60, so the condition is true.",
+              "work": "\\(P\\ \\text{true}\\)"
             },
             {
-              "explain": "Jo is over sixty and was given Pfizer.",
+              "explain": "Jo received Pfizer instead, so the result is false.",
+              "work": "\\(Q\\ \\text{false}\\)"
+            },
+            {
+              "explain": "So Jo is a counter-example to the statement.",
               "work": "\\(\\text{Jo}\\)"
-            },
-            {
-              "explain": "This shows the statement is false.",
-              "work": "\\(\\text{Answer: B}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -3890,24 +3890,24 @@
               "hint": "Swap the two parts.",
               "steps": [
                 {
-                  "explain": "Name the hypothesis and the conclusion.",
-                  "work": "\\(P:\\ \\text{odd number of factors},\\ Q:\\ \\text{square}\\)"
+                  "explain": "Label the two parts of the statement.",
+                  "work": "\\(P:\\ p\\text{ has an odd number of factors},\\quad Q:\\ p\\text{ is a square}\\)"
+                },
+                {
+                  "explain": "The statement has this form.",
+                  "work": "\\(P\\Rightarrow Q\\)"
                 },
                 {
                   "explain": "The converse swaps the two parts.",
                   "work": "\\(Q\\Rightarrow P\\)"
                 },
                 {
-                  "explain": "Write the swapped statement in words.",
-                  "work": "\\(\\text{square}\\Rightarrow\\text{odd factors}\\)"
+                  "explain": "Write the converse in words.",
+                  "work": "\\(\\text{If }p\\text{ is a square then }p\\text{ has an odd number of factors.}\\)"
                 },
                 {
-                  "explain": "The domain remains the natural numbers.",
-                  "work": "\\(p\\in\\mathbb{N}\\)"
-                },
-                {
-                  "explain": "This is the converse of the given statement.",
-                  "work": "\\(\\text{If square then odd number of factors}\\)"
+                  "explain": "Negating both parts instead would be a different statement.",
+                  "work": "\\(\\neg P\\Rightarrow\\neg Q\\)"
                 }
               ],
               "keyPoints": [
@@ -3941,24 +3941,24 @@
               "hint": "Negate both and swap.",
               "steps": [
                 {
-                  "explain": "The contrapositive negates both and swaps them.",
+                  "explain": "Use the same labels as part (i).",
+                  "work": "\\(P\\Rightarrow Q\\)"
+                },
+                {
+                  "explain": "The contrapositive swaps the parts and negates both.",
                   "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
                 },
                 {
-                  "explain": "Negate the conclusion of the original statement.",
-                  "work": "\\(\\neg Q:\\ p\\ \\text{not square}\\)"
+                  "explain": "Negate each part in words.",
+                  "work": "\\(\\neg Q:\\ \\text{not a square},\\quad\\neg P:\\ \\text{not an odd number}\\)"
                 },
                 {
-                  "explain": "Negate the hypothesis of the original.",
-                  "work": "\\(\\neg P:\\ \\text{even number of factors}\\)"
+                  "explain": "Write the statement fully.",
+                  "work": "\\(\\text{If }p\\text{ is not a square then }p\\text{ does not have an odd number of factors.}\\)"
                 },
                 {
-                  "explain": "Join them in the reverse order.",
-                  "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
-                },
-                {
-                  "explain": "It is logically equivalent to the original.",
-                  "work": "\\(\\text{If not square then not odd factors}\\)"
+                  "explain": "It is equivalent to the original statement.",
+                  "work": "\\((P\\Rightarrow Q)\\equiv(\\neg Q\\Rightarrow\\neg P)\\)"
                 }
               ],
               "keyPoints": [
@@ -3992,24 +3992,24 @@
               "hint": "Negate a “for all … if … then”.",
               "steps": [
                 {
-                  "explain": "The original is a statement for every p.",
+                  "explain": "The statement is about every natural number.",
                   "work": "\\(\\forall p:\\ P\\Rightarrow Q\\)"
                 },
                 {
-                  "explain": "Negating for all produces there exists.",
+                  "explain": "Negating \"for all\" gives \"there exists\".",
                   "work": "\\(\\exists p:\\ \\neg(P\\Rightarrow Q)\\)"
                 },
                 {
-                  "explain": "An implication fails when the condition holds alone.",
-                  "work": "\\(\\neg(P\\Rightarrow Q)\\equiv P\\wedge\\neg Q\\)"
+                  "explain": "An implication is false only when the first part is true and the second false.",
+                  "work": "\\(\\neg(P\\Rightarrow Q)\\equiv P\\text{ and not }Q\\)"
                 },
                 {
-                  "explain": "Put this into the existence statement.",
-                  "work": "\\(\\exists p:\\ P\\wedge\\neg Q\\)"
+                  "explain": "So the negation is this.",
+                  "work": "\\(\\exists p:\\ P\\text{ and }\\neg Q\\)"
                 },
                 {
-                  "explain": "In words there is such a number that is not square.",
-                  "work": "\\(\\text{odd factors and not square}\\)"
+                  "explain": "Write it in words.",
+                  "work": "\\(\\text{Some }p\\text{ with an odd number of factors is not a square.}\\)"
                 }
               ],
               "keyPoints": [
@@ -4043,24 +4043,32 @@
               "hint": "Pair each factor \\(d\\) with \\(\\dfrac{p}{d}\\).",
               "steps": [
                 {
-                  "explain": "Factors come in pairs whose product is p.",
-                  "work": "\\(d\\times\\dfrac pd=p\\)"
+                  "explain": "Factors of a number come in pairs that multiply to it.",
+                  "work": "\\(d\\times\\dfrac{p}{d}=p\\)"
                 },
                 {
-                  "explain": "A pair is a single factor only when both agree.",
-                  "work": "\\(d=\\dfrac pd,\\quad p=d^{2}\\)"
+                  "explain": "The two factors in a pair are equal only when this happens.",
+                  "work": "\\(d=\\dfrac{p}{d}\\iff p=d^2\\)"
                 },
                 {
-                  "explain": "So the count is odd exactly for squares.",
-                  "work": "\\(\\text{odd}\\iff p=d^{2}\\)"
+                  "explain": "If \\(p\\) is not a square every pair has two different members, so the count is even.",
+                  "work": "\\(\\text{even number}\\)"
                 },
                 {
-                  "explain": "Check with thirty six, a square number.",
-                  "work": "\\(1,2,3,4,6,9,12,18,36\\ (9)\\)"
+                  "explain": "If \\(p\\) is a square exactly one factor is left unpaired, so the count is odd.",
+                  "work": "\\(\\text{odd number}\\)"
                 },
                 {
-                  "explain": "Both directions hold, so it is an equivalence and true.",
-                  "work": "\\(P\\Leftrightarrow Q\\)"
+                  "explain": "So each direction holds and the statement is an equivalence.",
+                  "work": "\\(P\\iff Q\\)"
+                },
+                {
+                  "explain": "For example the square 36 has nine factors.",
+                  "work": "\\(1,2,3,4,6,9,12,18,36\\)"
+                },
+                {
+                  "explain": "The statement and its converse are both true, so it is true.",
+                  "work": "\\(\\text{true}\\)"
                 }
               ],
               "keyPoints": [
@@ -12172,24 +12180,32 @@
           "hint": "Assume \\(m\\) and \\(n\\) share a factor.",
           "steps": [
             {
-              "explain": "Assume m and n share a common factor k.",
-              "work": "\\(m=kp,\\quad n=kq,\\quad k>1\\)"
+              "explain": "State the contrapositive: a common factor of \\(m\\) and \\(n\\) is shared by the sum and difference.",
+              "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
             },
             {
-              "explain": "Add the two numbers together.",
+              "explain": "Suppose \\(m\\) and \\(n\\) have a common factor \\(k\\) greater than 1.",
+              "work": "\\(m=kp,\\qquad n=kq\\)"
+            },
+            {
+              "explain": "The integers \\(p\\) and \\(q\\) then give the sum.",
               "work": "\\(m+n=k(p+q)\\)"
             },
             {
-              "explain": "Subtract the second from the first.",
+              "explain": "They also give the difference.",
               "work": "\\(m-n=k(p-q)\\)"
             },
             {
-              "explain": "So k divides both the sum and difference.",
-              "work": "\\(k\\mid(m+n),\\ k\\mid(m-n)\\)"
+              "explain": "So \\(k\\) divides both the sum and the difference.",
+              "work": "\\(k\\mid(m+n),\\quad k\\mid(m-n)\\)"
             },
             {
-              "explain": "This is the contrapositive of the statement, so it is true.",
-              "work": "\\(\\text{proved}\\quad\\blacksquare\\)"
+              "explain": "That means they have a common factor, so the contrapositive is true.",
+              "work": "\\(\\text{common factor }k\\)"
+            },
+            {
+              "explain": "Therefore the original statement is true.",
+              "work": "\\(\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -19434,24 +19450,24 @@
               "hint": "Start from a square.",
               "steps": [
                 {
-                  "explain": "A real square can never be negative.",
-                  "work": "\\((a-b)^{2}\\ge0\\)"
+                  "explain": "Start with a square, which is never negative.",
+                  "work": "\\((a-b)^2\\ge0\\)"
                 },
                 {
-                  "explain": "Expand the square of the difference.",
-                  "work": "\\(a^{2}-2ab+b^{2}\\ge0\\)"
+                  "explain": "Expand the square.",
+                  "work": "\\(a^2-2ab+b^2\\ge0\\)"
                 },
                 {
-                  "explain": "Add twice the product to both sides.",
-                  "work": "\\(a^{2}+b^{2}\\ge2ab\\)"
+                  "explain": "Add \\(2ab\\) to both sides.",
+                  "work": "\\(a^2+b^2\\ge2ab\\)"
                 },
                 {
-                  "explain": "Divide both sides by two.",
-                  "work": "\\(\\dfrac{a^{2}+b^{2}}{2}\\ge ab\\)"
+                  "explain": "Divide both sides by the positive number 2.",
+                  "work": "\\(\\dfrac{a^2+b^2}{2}\\ge ab\\quad\\blacksquare\\)"
                 },
                 {
-                  "explain": "This is the required inequality.",
-                  "work": "\\(\\text{proved}\\quad\\blacksquare\\)"
+                  "explain": "Equality holds only when the two numbers are equal.",
+                  "work": "\\(a=b\\)"
                 }
               ],
               "keyPoints": [
@@ -19480,24 +19496,28 @@
               "hint": "Square both sides.",
               "steps": [
                 {
-                  "explain": "Compare the squares of both sides first.",
-                  "work": "\\((a^{2}+c^{2})(b^{2}+d^{2})-(ab+cd)^{2}\\)"
+                  "explain": "Compare the squares of the two sides, which are not negative.",
+                  "work": "\\((a^2+c^2)(b^2+d^2)-(ab+cd)^2\\)"
                 },
                 {
-                  "explain": "Expand both products and cancel matching terms.",
-                  "work": "\\(=a^{2}d^{2}+b^{2}c^{2}-2abcd\\)"
+                  "explain": "Expand the product.",
+                  "work": "\\(a^2b^2+a^2d^2+b^2c^2+c^2d^2\\)"
                 },
                 {
-                  "explain": "This is a perfect square.",
-                  "work": "\\(=(ad-bc)^{2}\\ge0\\)"
+                  "explain": "Expand the square and subtract it.",
+                  "work": "\\(a^2b^2+2abcd+c^2d^2\\)"
                 },
                 {
-                  "explain": "Both sides are non negative, so take roots.",
-                  "work": "\\(\\sqrt{(a^{2}+c^{2})(b^{2}+d^{2})}\\ge ab+cd\\)"
+                  "explain": "Cancel the matching terms.",
+                  "work": "\\(a^2d^2-2abcd+b^2c^2\\)"
                 },
                 {
-                  "explain": "The condition a to d non negative keeps the right side valid.",
-                  "work": "\\(\\text{proved}\\quad\\blacksquare\\)"
+                  "explain": "Factorise as a perfect square.",
+                  "work": "\\((ad-bc)^2\\ge0\\)"
+                },
+                {
+                  "explain": "Both sides are not negative, so we may take square roots.",
+                  "work": "\\(\\sqrt{(a^2+c^2)(b^2+d^2)}\\ge ab+cd\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -26471,24 +26491,24 @@
               "hint": "A new line can cross every earlier line once.",
               "steps": [
                 {
-                  "explain": "Count the intersections for two and three lines.",
-                  "work": "\\(N_{2}=1,\\quad N_{3}=3\\)"
+                  "explain": "Each new line can cross every earlier line at a new point.",
+                  "work": "\\(N(n)=N(n-1)+(n-1)\\)"
                 },
                 {
-                  "explain": "A new line can cross every earlier line once.",
-                  "work": "\\(N_{n}=N_{n-1}+(n-1)\\)"
+                  "explain": "The first two values are given in the table.",
+                  "work": "\\(N(2)=1,\\quad N(3)=3\\)"
                 },
                 {
-                  "explain": "Add three to get the value for four.",
-                  "work": "\\(N_{4}=3+3=6\\)"
+                  "explain": "The fourth line crosses three lines.",
+                  "work": "\\(N(4)=3+3=6\\)"
                 },
                 {
-                  "explain": "Add four to get the value for five.",
-                  "work": "\\(N_{5}=6+4=10\\)"
+                  "explain": "The fifth line crosses four lines.",
+                  "work": "\\(N(5)=6+4=10\\)"
                 },
                 {
-                  "explain": "Add five to get the value for six.",
-                  "work": "\\(N_{6}=10+5=15\\)"
+                  "explain": "The sixth line crosses five lines.",
+                  "work": "\\(N(6)=10+5=15\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -26526,28 +26546,28 @@
               "hint": "Count what one more line adds.",
               "steps": [
                 {
-                  "explain": "Check the base case with two lines.",
+                  "explain": "Test the first case, with two lines meeting once.",
                   "work": "\\(N=\\dfrac{2\\times1}{2}=1\\)"
                 },
                 {
-                  "explain": "Assume the formula holds for k lines.",
-                  "work": "\\(N_{k}=\\dfrac{k(k-1)}{2}\\)"
+                  "explain": "Assume the formula is true for \\(k\\) lines.",
+                  "work": "\\(N(k)=\\dfrac{k(k-1)}{2}\\)"
                 },
                 {
-                  "explain": "A further line meets all k lines in new points.",
-                  "work": "\\(N_{k+1}=N_{k}+k\\)"
+                  "explain": "The next line can meet all \\(k\\) earlier lines at new points.",
+                  "work": "\\(N(k+1)=\\dfrac{k(k-1)}{2}+k\\)"
                 },
                 {
-                  "explain": "Substitute the assumption and add.",
-                  "work": "\\(N_{k+1}=\\dfrac{k(k-1)+2k}{2}\\)"
+                  "explain": "Put both terms over the denominator 2.",
+                  "work": "\\(\\dfrac{k^2-k+2k}{2}\\)"
                 },
                 {
-                  "explain": "Factorise the numerator.",
-                  "work": "\\(=\\dfrac{k(k+1)}{2}\\)"
+                  "explain": "Collect terms and factorise.",
+                  "work": "\\(N(k+1)=\\dfrac{k(k+1)}{2}\\)"
                 },
                 {
-                  "explain": "This is the formula for k plus one.",
-                  "work": "\\(\\text{true for all }n\\ge2\\quad\\blacksquare\\)"
+                  "explain": "This is the formula with \\(k+1\\), so by induction it holds for all \\(n\\ge2\\).",
+                  "work": "\\(\\blacksquare\\)"
                 }
               ],
               "keyPoints": [

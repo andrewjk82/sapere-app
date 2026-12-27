@@ -14523,28 +14523,28 @@
               "hint": "The direction only needs zero dot product with \\((3,2,-4)\\).",
               "steps": [
                 {
-                  "explain": "A line through P needs a direction perpendicular to the given one.",
+                  "explain": "The direction of \\(l_1\\) is read from the denominators.",
+                  "work": "\\(d_1=(3,2,-4)\\)"
+                },
+                {
+                  "explain": "A perpendicular direction \\((a,b,c)\\) has zero dot product with it.",
                   "work": "\\(3a+2b-4c=0\\)"
                 },
                 {
-                  "explain": "Choose convenient numbers satisfying this condition.",
+                  "explain": "Test a simple choice of numbers.",
                   "work": "\\((a,b,c)=(2,3,3)\\)"
                 },
                 {
-                  "explain": "Check the scalar product is zero.",
-                  "work": "\\(6+6-12=0\\ \\checkmark\\)"
+                  "explain": "Check that the dot product is zero.",
+                  "work": "\\(3(2)+2(3)-4(3)=6+6-12=0\\ \\checkmark\\)"
                 },
                 {
-                  "explain": "Write the vector equation through P.",
+                  "explain": "Write the line through \\(P\\) with this direction.",
                   "work": "\\(r=(1,2,3)+\\lambda(2,3,3)\\)"
                 },
                 {
-                  "explain": "Other choices exist, such as this one.",
-                  "work": "\\((a,b,c)=(4,0,3):\\ 12-12=0\\)"
-                },
-                {
-                  "explain": "So the solution is not unique.",
-                  "work": "\\(\\text{infinitely many lines}\\)"
+                  "explain": "Other directions also satisfy the equation, so the answer is not unique.",
+                  "work": "\\((4,0,3):\\ 12+0-12=0\\)"
                 }
               ],
               "keyPoints": [
@@ -14578,24 +14578,28 @@
               "hint": "It is the foot of the perpendicular from \\(P\\).",
               "steps": [
                 {
-                  "explain": "Take a general point on the first line.",
+                  "explain": "Write a general point on \\(l_1\\) using a parameter.",
                   "work": "\\(Q=(2+3t,\\,-4+2t,\\,1-4t)\\)"
                 },
                 {
-                  "explain": "Form the vector from P to this point.",
+                  "explain": "Find the vector from \\(P\\) to this point.",
                   "work": "\\(\\overrightarrow{PQ}=(1+3t,\\,-6+2t,\\,-2-4t)\\)"
                 },
                 {
-                  "explain": "Perpendicular means the scalar product is zero.",
+                  "explain": "At the closest point, this vector is perpendicular to \\(l_1\\).",
                   "work": "\\(\\overrightarrow{PQ}\\cdot(3,2,-4)=0\\)"
                 },
                 {
-                  "explain": "Expand and collect the terms.",
-                  "work": "\\(-1+29t=0,\\quad t=\\dfrac{1}{29}\\)"
+                  "explain": "Expand the dot product.",
+                  "work": "\\(3+9t-12+4t+8+16t=0\\)"
                 },
                 {
-                  "explain": "Substitute back to find the point.",
-                  "work": "\\(Q=\\left(\\dfrac{61}{29},-\\dfrac{114}{29},\\dfrac{25}{29}\\right)\\)"
+                  "explain": "Collect the terms and solve.",
+                  "work": "\\(-1+29t=0\\)\n\\(t=\\dfrac{1}{29}\\)"
+                },
+                {
+                  "explain": "Substitute into the point.",
+                  "work": "\\(Q=\\left(\\dfrac{61}{29},\\,-\\dfrac{114}{29},\\,\\dfrac{25}{29}\\right)\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -25504,24 +25508,32 @@
           "hint": "Dot with \\((0,1,0)\\).",
           "steps": [
             {
-              "explain": "The y axis has a unit direction vector.",
+              "explain": "The \\(y\\)-axis has this direction vector.",
               "work": "\\(j=(0,1,0)\\)"
             },
             {
-              "explain": "Take the scalar product with u.",
+              "explain": "Use the dot product formula for the angle.",
+              "work": "\\(\\cos\\theta=\\dfrac{u\\cdot j}{|u||j|}\\)"
+            },
+            {
+              "explain": "Compute the dot product.",
               "work": "\\(u\\cdot j=5\\)"
             },
             {
-              "explain": "Find the length of u.",
+              "explain": "Compute the length of \\(u\\).",
               "work": "\\(|u|=\\sqrt{9+25+4}=\\sqrt{38}\\)"
             },
             {
-              "explain": "Apply the angle formula.",
+              "explain": "Substitute these values.",
               "work": "\\(\\cos\\theta=\\dfrac{5}{\\sqrt{38}}\\)"
             },
             {
-              "explain": "Take the inverse cosine and round.",
-              "work": "\\(\\theta\\approx36^{\\circ}\\)"
+              "explain": "Take the inverse cosine.",
+              "work": "\\(\\theta\\approx35.8^\\circ\\)"
+            },
+            {
+              "explain": "The closest listed angle is this.",
+              "work": "\\(36^\\circ\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -33199,24 +33211,24 @@
               "hint": "\\(D\\) is the midpoint of \\(AB\\).",
               "steps": [
                 {
-                  "explain": "D is the midpoint of the side AB.",
-                  "work": "\\(\\overrightarrow{AD}=\\dfrac12\\overrightarrow{AB}\\)"
+                  "explain": "Point \\(D\\) is the midpoint of \\(AB\\), so go halfway from \\(A\\).",
+                  "work": "\\(\\overrightarrow{OD}=\\overrightarrow{OA}+\\dfrac{1}{2}\\overrightarrow{AB}\\)"
                 },
                 {
-                  "explain": "Write AB in terms of position vectors.",
+                  "explain": "The vector \\(AB\\) is end minus start.",
                   "work": "\\(\\overrightarrow{AB}=b-a\\)"
                 },
                 {
-                  "explain": "Start from O, go to A, then to D.",
-                  "work": "\\(d=a+\\dfrac12(b-a)\\)"
+                  "explain": "Substitute it into the path.",
+                  "work": "\\(d=a+\\dfrac{1}{2}(b-a)\\)"
                 },
                 {
-                  "explain": "Expand and collect the terms in a.",
-                  "work": "\\(d=\\dfrac12a+\\dfrac12b\\)"
+                  "explain": "Expand the bracket.",
+                  "work": "\\(d=a+\\dfrac{1}{2}b-\\dfrac{1}{2}a\\)"
                 },
                 {
-                  "explain": "This is the midpoint formula.",
-                  "work": "\\(d=\\dfrac12(a+b)\\quad\\blacksquare\\)"
+                  "explain": "Collect the terms.",
+                  "work": "\\(d=\\dfrac{1}{2}(a+b)\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -33245,30 +33257,30 @@
               "hint": "Use \\(OD\\perp AB\\).",
               "steps": [
                 {
-                  "explain": "OD is perpendicular to AB at its midpoint.",
+                  "explain": "The line \\(DO\\) is perpendicular to \\(AB\\), so this dot product is zero.",
                   "work": "\\(d\\cdot(b-a)=0\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 250\" width=\"100%\" height=\"auto\" style=\"max-width:300px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><polygon points=\"30.0,55.0 270.0,22.0 160.0,225.0\" fill=\"none\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><line x1=\"148.2\" y1=\"25.1\" x2=\"160.0\" y2=\"111.1\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"60.7\" y1=\"166.2\" x2=\"194.8\" y2=\"63.7\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><line x1=\"183.3\" y1=\"106.3\" x2=\"232.3\" y2=\"132.9\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"6 3\"/><circle cx=\"157.4\" cy=\"92.3\" r=\"2.5\" fill=\"#1e293b\"/><line x1=\"157.4\" y1=\"92.3\" x2=\"30.0\" y2=\"55.0\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"157.4\" y1=\"92.3\" x2=\"270.0\" y2=\"22.0\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"157.4\" y1=\"92.3\" x2=\"160.0\" y2=\"225.0\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"18.0\" y=\"55.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"282.0\" y=\"22.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"150.0\" y=\"237.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"141.0\" y=\"29.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"225.0\" y=\"139.5\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"82.0\" y=\"148.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"144.4\" y=\"90.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"180.3\" y=\"123.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text></svg>"
                   }
                 },
                 {
-                  "explain": "Substitute the midpoint expression for d.",
-                  "work": "\\(\\dfrac12(a+b)\\cdot(b-a)=0\\)"
+                  "explain": "Substitute the result of part (i).",
+                  "work": "\\(\\dfrac{1}{2}(a+b)\\cdot(b-a)=0\\)"
                 },
                 {
-                  "explain": "Expand the scalar product.",
-                  "work": "\\(|b|^{2}-|a|^{2}=0\\)"
+                  "explain": "Expand the dot product; the cross terms cancel.",
+                  "work": "\\(|b|^2-|a|^2=0\\)"
                 },
                 {
-                  "explain": "So OA and OB have the same length.",
+                  "explain": "So the two distances are equal.",
                   "work": "\\(|b|=|a|\\)"
                 },
                 {
-                  "explain": "The same argument works for side AC.",
-                  "work": "\\(|c|=|a|\\)"
+                  "explain": "Repeat the argument using \\(FO\\) and side \\(AC\\).",
+                  "work": "\\(|c|^2-|a|^2=0\\)"
                 },
                 {
-                  "explain": "Hence the three lie on a circle.",
+                  "explain": "Therefore all three distances from \\(O\\) are equal.",
                   "work": "\\(|a|=|b|=|c|\\quad\\blacksquare\\)"
                 }
               ],
@@ -33298,24 +33310,28 @@
               "hint": "Show \\(OE\\perp BC\\).",
               "steps": [
                 {
-                  "explain": "Let E be the midpoint of BC.",
-                  "work": "\\(e=\\dfrac12(b+c)\\)"
+                  "explain": "Point \\(E\\) is the midpoint of \\(BC\\).",
+                  "work": "\\(e=\\dfrac{1}{2}(b+c)\\)"
                 },
                 {
-                  "explain": "Take the scalar product of OE with BC.",
+                  "explain": "Test whether \\(OE\\) is perpendicular to \\(BC\\) with a dot product.",
                   "work": "\\(e\\cdot(c-b)\\)"
                 },
                 {
-                  "explain": "Substitute e and expand.",
-                  "work": "\\(=\\dfrac12(|c|^{2}-|b|^{2})\\)"
+                  "explain": "Substitute the midpoint and expand.",
+                  "work": "\\(\\dfrac{1}{2}(b+c)\\cdot(c-b)=\\dfrac{1}{2}(|c|^2-|b|^2)\\)"
                 },
                 {
-                  "explain": "The radii are equal from the last part.",
-                  "work": "\\(=0\\)"
+                  "explain": "From part (ii) the two lengths are equal.",
+                  "work": "\\(|c|^2-|b|^2=0\\)"
                 },
                 {
-                  "explain": "So OE is perpendicular to BC, and passes through O.",
-                  "work": "\\(\\text{EP passes through }O\\quad\\blacksquare\\)"
+                  "explain": "So \\(OE\\) is perpendicular to \\(BC\\).",
+                  "work": "\\(e\\cdot(c-b)=0\\)"
+                },
+                {
+                  "explain": "Only one perpendicular to \\(BC\\) passes through \\(E\\), so \\(EP\\) passes through \\(O\\).",
+                  "work": "\\(\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
