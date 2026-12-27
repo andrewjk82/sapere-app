@@ -1088,7 +1088,7 @@
               "work": "\\(\\neg Q=\\text{I like cycling}\\)"
             },
             {
-              "explain": "Negate \\(P\\).",
+              "explain": "Negate the statement \\(P\\) about liking to walk.",
               "work": "\\(\\neg P=\\text{I do not like walking}\\)"
             },
             {
@@ -1192,15 +1192,15 @@
           "hint": "For \\(P\\Rightarrow Q\\): the CONVERSE is \\(Q\\Rightarrow P\\) — just swap the two parts (no negating).",
           "steps": [
             {
-              "explain": "Identify the two parts.",
+              "explain": "Identify the two parts \\(P\\) and \\(Q\\) of the statement.",
               "work": "\\(P:\\ 16\\mid n,\\quad Q:\\ 4\\mid n\\)"
             },
             {
-              "explain": "The converse swaps them.",
+              "explain": "The converse swaps the two parts of the statement.",
               "work": "\\(Q\\Rightarrow P\\)"
             },
             {
-              "explain": "Write it in words.",
+              "explain": "Write the converse out as a complete sentence.",
               "work": "\\(\\text{If }n\\text{ is divisible by }4\\text{, then }n\\text{ is divisible by }16\\)"
             },
             {
@@ -1250,11 +1250,11 @@
               "work": "\\(\\neg(P\\Rightarrow Q)=P\\ \\text{and}\\ \\neg Q\\)"
             },
             {
-              "explain": "Keep \\(P\\) unchanged.",
+              "explain": "Keep the first part \\(P\\) of the statement unchanged.",
               "work": "\\(P:\\ n\\text{ is divisible by }16\\)"
             },
             {
-              "explain": "Negate \\(Q\\).",
+              "explain": "Negate the second part \\(Q\\) of the statement.",
               "work": "\\(\\neg Q:\\ n\\text{ is not divisible by }4\\)"
             },
             {
@@ -15856,11 +15856,11 @@
               "work": "\\(\\dfrac{\\sqrt{ab}+\\sqrt{cd}}{2}\\ge\\sqrt{\\sqrt{ab}\\sqrt{cd}}\\)"
             },
             {
-              "explain": "Simplify the right side.",
+              "explain": "Simplify the right side by combining the two square roots.",
               "work": "\\(\\sqrt{\\sqrt{abcd}}=\\sqrt[4]{abcd}\\)"
             },
             {
-              "explain": "Chain the inequalities.",
+              "explain": "Chain the two inequalities together to finish the proof.",
               "work": "\\(\\dfrac{a+b+c+d}{4}\\ge\\sqrt[4]{abcd}\\quad\\blacksquare\\)"
             },
             {

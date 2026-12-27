@@ -6967,11 +6967,11 @@
               "work": "\\(x=\\dfrac{-b\\pm\\sqrt{b^2-4ac}}{2a}\\)"
             },
             {
-              "explain": "Square \\(b\\), using \\(i^2=-1\\).",
+              "explain": "Square the coefficient \\(b\\), remembering that \\(i^2=-1\\).",
               "work": "\\((-2-2i)^2=4(1+2i-1)=8i\\)"
             },
             {
-              "explain": "Find \\(4ac\\) and subtract it.",
+              "explain": "Work out \\(4ac\\) and subtract it from \\(b^2\\).",
               "work": "\\(\\Delta=8i-4(i)(10)=8i-40i=-32i\\)"
             },
             {
@@ -6987,15 +6987,15 @@
               "work": "\\(\\sqrt{\\Delta}=\\pm(4-4i)\\)"
             },
             {
-              "explain": "Substitute into the formula.",
+              "explain": "Substitute these values into the quadratic formula for \\(x\\).",
               "work": "\\(x=\\dfrac{(2+2i)\\pm(4-4i)}{2i}\\)"
             },
             {
-              "explain": "Simplify the two tops.",
+              "explain": "Simplify the two numerators, one for each sign.",
               "work": "\\(x=\\dfrac{6-2i}{2i}\\ \\text{or}\\ \\dfrac{-2+6i}{2i}\\)"
             },
             {
-              "explain": "Divide by \\(2i\\) using \\(\\dfrac{1}{i}=-i\\).",
+              "explain": "Divide each numerator by \\(2i\\), using \\(\\dfrac1i=-i\\).",
               "work": "\\(\\dfrac{(6-2i)(-i)}{2}=-1-3i\\)\n\\(\\dfrac{(-2+6i)(-i)}{2}=3+i\\)"
             },
             {
@@ -11734,7 +11734,7 @@
               "work": "\\(1=e^{\\frac{\\alpha}{2}i}e^{-\\frac{\\alpha}{2}i},\\quad e^{\\alpha i}=e^{\\frac{\\alpha}{2}i}e^{\\frac{\\alpha}{2}i}\\)"
             },
             {
-              "explain": "Take out the common factor.",
+              "explain": "Take out the common exponential factor from both terms.",
               "work": "\\(1+e^{i\\alpha}=e^{\\frac{\\alpha}{2}i}\\left(e^{-\\frac{\\alpha}{2}i}+e^{\\frac{\\alpha}{2}i}\\right)\\)"
             },
             {
@@ -11742,7 +11742,7 @@
               "work": "\\(e^{\\frac{\\alpha}{2}i}+e^{-\\frac{\\alpha}{2}i}=2\\cos\\dfrac{\\alpha}{2}\\)"
             },
             {
-              "explain": "Combine.",
+              "explain": "Combine the bracket into cosine using Euler's formula.",
               "work": "\\(1+e^{i\\alpha}=2\\cos\\left(\\dfrac{\\alpha}{2}\\right)e^{\\frac{\\alpha}{2}i}\\)"
             },
             {
@@ -11849,11 +11849,11 @@
               "work": "\\(x=4,\\quad y=4\\)"
             },
             {
-              "explain": "Use \\(r=\\sqrt{x^2+y^2}\\).",
+              "explain": "Find the modulus using \\(r=\\sqrt{x^2+y^2}\\) with both parts.",
               "work": "\\(r=\\sqrt{16+16}=\\sqrt{32}=4\\sqrt2\\)"
             },
             {
-              "explain": "Find the angle from \\(\\tan\\theta=\\dfrac{y}{x}\\).",
+              "explain": "Find the angle from the ratio \\(\\tan\\theta=\\dfrac{y}{x}\\).",
               "work": "\\(\\tan\\theta=\\dfrac{4}{4}=1\\)"
             },
             {

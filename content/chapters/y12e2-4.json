@@ -1087,11 +1087,11 @@
               "work": "\\(\\overrightarrow{AB}=(8-0,\\ 20-4,\\ 36-4)=(8,16,32)\\)"
             },
             {
-              "explain": "Find \\(\\overrightarrow{AC}\\) the same way.",
+              "explain": "Find the vector \\(\\overrightarrow{AC}\\) by subtracting the coordinates.",
               "work": "\\(\\overrightarrow{AC}=(12-0,\\ 28-4,\\ 52-4)=(12,24,48)\\)"
             },
             {
-              "explain": "Compare matching components.",
+              "explain": "Compare the matching components to find the common ratio.",
               "work": "\\(\\dfrac{12}{8}=\\dfrac{24}{16}=\\dfrac{48}{32}=\\dfrac{3}{2}\\)"
             },
             {
@@ -1145,7 +1145,7 @@
               "work": "\\(\\overrightarrow{AB}=(7-(-3),\\ 4-2,\\ -3-6)\\)"
             },
             {
-              "explain": "Simplify.",
+              "explain": "Simplify the components of the direction vector \\(\\overrightarrow{AB}\\).",
               "work": "\\(\\overrightarrow{AB}=(10,\\ 2,\\ -9)\\)"
             },
             {
@@ -1156,7 +1156,7 @@
               }
             },
             {
-              "explain": "Substitute into \\(\\underset{\\sim}{r}=\\underset{\\sim}{a}+\\lambda\\underset{\\sim}{d}\\).",
+              "explain": "Substitute into the line formula \\(\\underset{\\sim}{r}=\\underset{\\sim}{a}+\\lambda\\underset{\\sim}{d}\\).",
               "work": "\\(\\underset{\\sim}{r}=\\begin{pmatrix}-3\\cr 2\\cr 6\\end{pmatrix}+\\lambda\\begin{pmatrix}10\\cr 2\\cr -9\\end{pmatrix}\\)"
             },
             {
@@ -1202,15 +1202,15 @@
               "work": "\\(\\begin{pmatrix}x\\cr y\\cr z\\end{pmatrix}=\\begin{pmatrix}-3\\cr 2\\cr 6\\end{pmatrix}+\\lambda\\begin{pmatrix}10\\cr 2\\cr -9\\end{pmatrix}\\)"
             },
             {
-              "explain": "The top row gives \\(x\\).",
+              "explain": "Read the equation for \\(x\\) from the top row.",
               "work": "\\(x=-3+10\\lambda\\)"
             },
             {
-              "explain": "The middle row gives \\(y\\).",
+              "explain": "Read the equation for \\(y\\) from the middle row.",
               "work": "\\(y=2+2\\lambda\\)"
             },
             {
-              "explain": "The bottom row gives \\(z\\).",
+              "explain": "Read the equation for \\(z\\) from the bottom row.",
               "work": "\\(z=6-9\\lambda\\)"
             },
             {
@@ -1256,15 +1256,15 @@
               "work": "\\(C=(-13,0,15)\\)"
             },
             {
-              "explain": "Solve the \\(x\\) equation.",
+              "explain": "Solve the \\(x\\)-equation to find the value of \\(\\lambda\\).",
               "work": "\\(-13=-3+10\\lambda\\ \\Rightarrow\\ \\lambda=-1\\)"
             },
             {
-              "explain": "Solve the \\(y\\) equation.",
+              "explain": "Check that the \\(y\\)-equation gives the same value of \\(\\lambda\\).",
               "work": "\\(0=2+2\\lambda\\ \\Rightarrow\\ \\lambda=-1\\)"
             },
             {
-              "explain": "Solve the \\(z\\) equation.",
+              "explain": "Check that the \\(z\\)-equation gives that value as well.",
               "work": "\\(15=6-9\\lambda\\ \\Rightarrow\\ \\lambda=-1\\)"
             },
             {
@@ -15883,11 +15883,11 @@
               "work": "\\(\\left(\\dfrac{1}{2}\\right)^2=\\dfrac{1}{4},\\quad\\left(-\\dfrac{3}{2}\\right)^2=\\dfrac{9}{4},\\quad1^2=1\\)"
             },
             {
-              "explain": "Write the squares.",
+              "explain": "Write the left side as three completed squares.",
               "work": "\\(\\left(x+\\dfrac{1}{2}\\right)^2+\\left(y-\\dfrac{3}{2}\\right)^2+(z+1)^2=-2+\\dfrac{1}{4}+\\dfrac{9}{4}+1\\)"
             },
             {
-              "explain": "Add the right side.",
+              "explain": "Add all the numbers on the right-hand side.",
               "work": "\\(-1+\\dfrac{10}{4}=\\dfrac{3}{2}\\)"
             },
             {
@@ -15895,7 +15895,7 @@
               "work": "\\(\\left(-\\dfrac{1}{2},\\ \\dfrac{3}{2},\\ -1\\right)\\)"
             },
             {
-              "explain": "The right side is \\(r^2\\).",
+              "explain": "The right side equals \\(r^2\\), so take the root.",
               "work": "\\(r=\\sqrt{\\dfrac{3}{2}}=\\dfrac{\\sqrt6}{2}\\)"
             },
             {
@@ -21494,19 +21494,19 @@
               }
             },
             {
-              "explain": "Subtract the components.",
+              "explain": "Subtract the components to find the two vectors.",
               "work": "\\(\\overrightarrow{BA}=(-1,2,-2),\\quad\\overrightarrow{BC}=(-1,-3,-1)\\)"
             },
             {
-              "explain": "Find the dot product.",
+              "explain": "Find the dot product of the two vectors.",
               "work": "\\((-1)(-1)+(2)(-3)+(-2)(-1)=1-6+2=-3\\)"
             },
             {
-              "explain": "Find the lengths.",
+              "explain": "Find the length of each of the two vectors.",
               "work": "\\(|\\overrightarrow{BA}|=\\sqrt{1+4+4}=3,\\quad|\\overrightarrow{BC}|=\\sqrt{1+9+1}=\\sqrt{11}\\)"
             },
             {
-              "explain": "Use \\(\\cos\\theta=\\dfrac{\\overrightarrow{BA}\\cdot\\overrightarrow{BC}}{|\\overrightarrow{BA}||\\overrightarrow{BC}|}\\).",
+              "explain": "Use the dot product formula for the angle between vectors.",
               "work": "\\(\\cos\\theta=\\dfrac{-3}{3\\sqrt{11}}\\approx-0.3015\\)"
             },
             {
@@ -21560,7 +21560,7 @@
               "work": "\\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=|\\underset{\\sim}{a}||\\underset{\\sim}{b}|\\cos\\theta\\)"
             },
             {
-              "explain": "Square both sides.",
+              "explain": "Square both sides of the dot product inequality.",
               "work": "\\((\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b})^2=|\\underset{\\sim}{a}|^2|\\underset{\\sim}{b}|^2\\cos^2\\theta\\)"
             },
             {
@@ -21572,7 +21572,7 @@
               "work": "\\(|\\underset{\\sim}{a}|^2=a_1^2+a_2^2+a_3^2,\\quad|\\underset{\\sim}{b}|^2=b_1^2+b_2^2+b_3^2\\)"
             },
             {
-              "explain": "Substitute.",
+              "explain": "Substitute the components into both sides of the inequality.",
               "work": "\\((a_1b_1+a_2b_2+a_3b_3)^2\\le(a_1^2+a_2^2+a_3^2)(b_1^2+b_2^2+b_3^2)\\quad\\blacksquare\\)"
             },
             {
@@ -29998,15 +29998,15 @@
               "work": "\\(\\overrightarrow{OP}=\\dfrac{1}{5}\\underset{\\sim}{a}+\\dfrac{1}{6}\\underset{\\sim}{b}-\\dfrac{1}{30}\\underset{\\sim}{a}\\)"
             },
             {
-              "explain": "Combine the \\(\\underset{\\sim}{a}\\) terms.",
+              "explain": "Combine the coefficients of \\(\\underset{\\sim}{a}\\) into one fraction.",
               "work": "\\(\\dfrac{1}{5}-\\dfrac{1}{30}=\\dfrac{6}{30}-\\dfrac{1}{30}=\\dfrac{1}{6}\\)"
             },
             {
-              "explain": "So \\(\\overrightarrow{OP}\\) is this.",
+              "explain": "So the vector \\(\\overrightarrow{OP}\\) can be written this way.",
               "work": "\\(\\overrightarrow{OP}=\\dfrac{1}{6}(\\underset{\\sim}{a}+\\underset{\\sim}{b})\\)"
             },
             {
-              "explain": "In the parallelogram \\(\\overrightarrow{OC}=\\underset{\\sim}{a}+\\underset{\\sim}{b}\\).",
+              "explain": "In a parallelogram the diagonal is \\(\\overrightarrow{OC}=\\underset{\\sim}{a}+\\underset{\\sim}{b}\\).",
               "work": "\\(\\overrightarrow{OP}=\\dfrac{1}{6}\\overrightarrow{OC}\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 230\" width=\"100%\" height=\"auto\" style=\"max-width:380px;display:block;margin:0 auto\"><polygon points=\"40,190 260,190 330,50 110,50\" fill=\"#e0e7ff\" fill-opacity=\"0.35\" stroke=\"#64748b\" stroke-width=\"1.8\"/><line x1=\"40.0\" y1=\"190.0\" x2=\"330.0\" y2=\"50.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"84.0\" y1=\"190.0\" x2=\"110.0\" y2=\"50.0\" stroke=\"#047857\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"190.0\" x2=\"260.0\" y2=\"190.0\" stroke=\"#3b4ea8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"40.0\" y1=\"190.0\" x2=\"110.0\" y2=\"50.0\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"190.0\" x2=\"182.2\" y2=\"185.5\" stroke=\"#3b4ea8\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"190.0\" y1=\"190.0\" x2=\"182.2\" y2=\"194.5\" stroke=\"#3b4ea8\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"71.5\" y1=\"127.0\" x2=\"64.0\" y2=\"132.0\" stroke=\"#d97706\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"71.5\" y1=\"127.0\" x2=\"72.0\" y2=\"136.0\" stroke=\"#d97706\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"40.0\" cy=\"190.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"28.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">O</text><circle cx=\"260.0\" cy=\"190.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"272.0\" y=\"204.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">A</text><circle cx=\"110.0\" cy=\"50.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"106.0\" y=\"40.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">B</text><circle cx=\"330.0\" cy=\"50.0\" r=\"3.6\" fill=\"#1e293b\"/><text x=\"340.0\" y=\"42.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">C</text><circle cx=\"84.0\" cy=\"190.0\" r=\"4.4\" fill=\"#1e293b\"/><text x=\"84.0\" y=\"208.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">M</text><circle cx=\"88.3\" cy=\"166.7\" r=\"4.4\" fill=\"#1e293b\"/><text x=\"76.3\" y=\"162.7\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#1e293b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">P</text><text x=\"150.0\" y=\"208.0\" text-anchor=\"middle\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#3b4ea8\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">a</text><text x=\"56.0\" y=\"120.0\" text-anchor=\"end\" font-family=\"system-ui,-apple-system,Segoe UI,sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#d97706\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" stroke-linejoin=\"round\" font-style=\"italic\">b</text></svg>"
@@ -30055,15 +30055,15 @@
               "work": "\\(PC=OC-\\dfrac{1}{6}OC\\)"
             },
             {
-              "explain": "Simplify.",
+              "explain": "Subtract to find the remaining part \\(PC\\) of the diagonal.",
               "work": "\\(PC=\\dfrac{5}{6}OC\\)"
             },
             {
-              "explain": "Write the ratio.",
+              "explain": "Write the ratio of \\(OP\\) to \\(PC\\) using these lengths.",
               "work": "\\(OP:PC=\\dfrac{1}{6}:\\dfrac{5}{6}\\)"
             },
             {
-              "explain": "Multiply both parts by 6.",
+              "explain": "Multiply both parts of the ratio by 6.",
               "work": "\\(1:5\\)"
             },
             {

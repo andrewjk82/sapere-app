@@ -1233,7 +1233,7 @@
               "work": "\\(\\dfrac{x}{2}=\\tan^{-1}t\\)"
             },
             {
-              "explain": "Double both sides.",
+              "explain": "Double both sides to make \\(x\\) the subject.",
               "work": "\\(x=2\\tan^{-1}t\\)"
             },
             {
@@ -1241,7 +1241,7 @@
               "work": "\\(\\dfrac{dx}{dt}=2\\times\\dfrac{1}{1+t^2}\\)"
             },
             {
-              "explain": "Simplify.",
+              "explain": "Differentiate and simplify to reach the required result.",
               "work": "\\(\\dfrac{dx}{dt}=\\dfrac{2}{1+t^2}\\quad\\blacksquare\\)"
             },
             {
@@ -1291,7 +1291,7 @@
               "work": "\\(2\\times\\dfrac{\\sin\\dfrac{x}{2}}{\\cos\\dfrac{x}{2}}\\times\\cos^2\\dfrac{x}{2}\\)"
             },
             {
-              "explain": "Cancel one cosine.",
+              "explain": "Cancel one factor of cosine from top and bottom.",
               "work": "\\(2\\sin\\dfrac{x}{2}\\cos\\dfrac{x}{2}\\)"
             },
             {
@@ -1341,23 +1341,23 @@
               "work": "\\(\\sin x=\\dfrac{2t}{1+t^2},\\quad dx=\\dfrac{2\\,dt}{1+t^2}\\)"
             },
             {
-              "explain": "Change the limits.",
+              "explain": "Change the limits from values of \\(x\\) to values of \\(t\\).",
               "work": "\\(x=0\\Rightarrow t=0,\\quad x=\\dfrac{\\pi}{2}\\Rightarrow t=1\\)"
             },
             {
-              "explain": "Write the denominator over \\(1+t^2\\).",
+              "explain": "Write the denominator over the common factor \\(1+t^2\\).",
               "work": "\\(1+k\\sin x=\\dfrac{t^2+2kt+1}{1+t^2}\\)"
             },
             {
-              "explain": "The factors \\(1+t^2\\) cancel.",
+              "explain": "The factors \\(1+t^2\\) cancel from the integrand.",
               "work": "\\(\\int_0^1\\dfrac{2\\,dt}{t^2+2kt+1}\\)"
             },
             {
-              "explain": "Complete the square, with \\(s^2=1-k^2>0\\).",
+              "explain": "Complete the square, noting that \\(s^2=1-k^2>0\\).",
               "work": "\\(t^2+2kt+1=(t+k)^2+s^2\\)"
             },
             {
-              "explain": "Use the inverse tangent integral.",
+              "explain": "Use the inverse tangent integral with these values.",
               "work": "\\(\\dfrac{2}{s}\\left[\\tan^{-1}\\dfrac{t+k}{s}\\right]_0^1=\\dfrac{2}{s}\\left(\\tan^{-1}\\dfrac{1+k}{s}-\\tan^{-1}\\dfrac{k}{s}\\right)\\)"
             },
             {
@@ -1365,11 +1365,11 @@
               "work": "\\(1+\\dfrac{k(1+k)}{s^2}=\\dfrac{s^2+k+k^2}{s^2}=\\dfrac{1+k}{s^2}\\)"
             },
             {
-              "explain": "Divide.",
+              "explain": "Divide to express the answer using the tangent difference rule.",
               "work": "\\(\\tan(A-B)=\\dfrac{s}{1+k}\\)"
             },
             {
-              "explain": "Since \\(s=\\sqrt{(1-k)(1+k)}\\), simplify.",
+              "explain": "Write \\(s=\\sqrt{(1-k)(1+k)}\\) and simplify the fraction.",
               "work": "\\(\\dfrac{s}{1+k}=\\sqrt{\\dfrac{1-k}{1+k}}\\)"
             },
             {
