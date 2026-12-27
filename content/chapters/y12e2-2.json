@@ -293,7 +293,7 @@
                   "work": "\\(\\neg Q:\\ \\text{not exactly two factors},\\quad\\neg P:\\ \\text{not prime}\\)"
                 },
                 {
-                  "explain": "Write the statement in words.",
+                  "explain": "Write the contrapositive statement out as a sentence.",
                   "work": "\\(\\text{If }n\\text{ does not have exactly two factors then }n\\text{ is not prime.}\\)"
                 },
                 {
@@ -453,7 +453,7 @@
               "work": "\\(\\exists m:\\ m\\text{ does not eat grubs}\\)"
             },
             {
-              "explain": "Write the negation in words.",
+              "explain": "Write the negation of the statement in plain words.",
               "work": "\\(\\text{At least one meerkat does not eat grubs.}\\)"
             },
             {
@@ -3527,7 +3527,7 @@
               "work": "\\(F\\text{ and }\\neg E\\)"
             },
             {
-              "explain": "Write it in words.",
+              "explain": "Write the negated statement out as a sentence.",
               "work": "\\(\\text{Today is Friday and I do not have a maths exam.}\\)"
             },
             {
@@ -3902,7 +3902,7 @@
                   "work": "\\(P:\\ p\\text{ has an odd number of factors},\\quad Q:\\ p\\text{ is a square}\\)"
                 },
                 {
-                  "explain": "The statement has this form.",
+                  "explain": "Identify the form of the statement as \\(P\\Rightarrow Q\\).",
                   "work": "\\(P\\Rightarrow Q\\)"
                 },
                 {
@@ -3910,7 +3910,7 @@
                   "work": "\\(Q\\Rightarrow P\\)"
                 },
                 {
-                  "explain": "Write the converse in words.",
+                  "explain": "Write the converse by swapping the two parts in words.",
                   "work": "\\(\\text{If }p\\text{ is a square then }p\\text{ has an odd number of factors.}\\)"
                 },
                 {
@@ -3957,11 +3957,11 @@
                   "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
                 },
                 {
-                  "explain": "Negate each part in words.",
+                  "explain": "Negate each of the two parts in plain words.",
                   "work": "\\(\\neg Q:\\ \\text{not a square},\\quad\\neg P:\\ \\text{not an odd number}\\)"
                 },
                 {
-                  "explain": "Write the statement fully.",
+                  "explain": "Write the whole contrapositive statement out as a sentence.",
                   "work": "\\(\\text{If }p\\text{ is not a square then }p\\text{ does not have an odd number of factors.}\\)"
                 },
                 {
@@ -4012,11 +4012,11 @@
                   "work": "\\(\\neg(P\\Rightarrow Q)\\equiv P\\text{ and not }Q\\)"
                 },
                 {
-                  "explain": "So the negation is this.",
+                  "explain": "So the negation can be written using symbols like this.",
                   "work": "\\(\\exists p:\\ P\\text{ and }\\neg Q\\)"
                 },
                 {
-                  "explain": "Write it in words.",
+                  "explain": "Write the negation out as an English sentence.",
                   "work": "\\(\\text{Some }p\\text{ with an odd number of factors is not a square.}\\)"
                 }
               ],
@@ -9405,7 +9405,7 @@
               "work": "\\(\\neg P:\\ \\text{you may enter}\\)"
             },
             {
-              "explain": "Write the contrapositive in words.",
+              "explain": "Write the contrapositive of the statement in plain words.",
               "work": "\\(\\text{If you are authorised, then you may enter.}\\)"
             },
             {
@@ -9450,11 +9450,11 @@
               "work": "\\(k=2m\\)"
             },
             {
-              "explain": "Substitute into the expression.",
+              "explain": "Substitute \\(k=2m\\) into the expression, since \\(k\\) is even.",
               "work": "\\(k^2-14k=(2m)^2-14(2m)\\)"
             },
             {
-              "explain": "Simplify the powers and products.",
+              "explain": "Simplify the powers and products in the expression.",
               "work": "\\(4m^2-28m\\)"
             },
             {
@@ -9547,7 +9547,7 @@
               "work": "\\(\\tan\\left(2\\arctan\\dfrac{1}{4}\\right)=\\dfrac{2\\times\\dfrac14}{1-\\dfrac1{16}}\\)"
             },
             {
-              "explain": "Simplify the fraction.",
+              "explain": "Divide the two fractions and simplify the result.",
               "work": "\\(\\dfrac{1}{2}\\div\\dfrac{15}{16}=\\dfrac{8}{15}\\)"
             },
             {
@@ -11799,7 +11799,7 @@
                   "work": "\\(A:\\ 4\\mid x^2+y^2,\\quad B:\\ \\text{not both odd}\\)"
                 },
                 {
-                  "explain": "The contrapositive swaps and negates.",
+                  "explain": "The contrapositive swaps the two parts and negates them.",
                   "work": "\\(\\neg B\\Rightarrow\\neg A\\)"
                 },
                 {
@@ -11811,7 +11811,7 @@
                   "work": "\\(\\neg A:\\ 4\\nmid x^2+y^2\\)"
                 },
                 {
-                  "explain": "Write the statement.",
+                  "explain": "Write the contrapositive statement out in full words.",
                   "work": "\\(\\text{If }x,y\\text{ are both odd then }x^2+y^2\\text{ is not divisible by 4.}\\)"
                 },
                 {
@@ -11854,11 +11854,11 @@
                   "work": "\\(x=2k+1,\\qquad y=2j+1\\)"
                 },
                 {
-                  "explain": "Square each.",
+                  "explain": "Square each of the two odd numbers written this way.",
                   "work": "\\(x^2=4k^2+4k+1,\\qquad y^2=4j^2+4j+1\\)"
                 },
                 {
-                  "explain": "Add the squares.",
+                  "explain": "Add the two squares together and collect terms.",
                   "work": "\\(x^2+y^2=4k^2+4k+4j^2+4j+2\\)"
                 },
                 {
@@ -12208,7 +12208,7 @@
               "work": "\\(m+n=k(p+q)\\)"
             },
             {
-              "explain": "They also give the difference.",
+              "explain": "The conditions also give us the difference of the terms.",
               "work": "\\(m-n=k(p-q)\\)"
             },
             {
@@ -12258,7 +12258,7 @@
               "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
             },
             {
-              "explain": "Negate each part carefully.",
+              "explain": "Negate each part of the statement carefully, one at a time.",
               "work": "\\(\\neg Q:\\ \\text{you get hurt},\\ \\neg P:\\ \\text{did not use the overbridge}\\)"
             },
             {
@@ -14491,7 +14491,7 @@
               "work": "\\(B\\le O\\)"
             },
             {
-              "explain": "Chain the three results together.",
+              "explain": "Chain the three results together into one inequality.",
               "work": "\\(D\\le U\\le B\\le O\\)"
             }
           ],
@@ -19213,7 +19213,7 @@
               "work": "\\(\\dfrac{b(a+b)+a(a+b)-4ab}{ab(a+b)}\\)"
             },
             {
-              "explain": "Expand the numerator.",
+              "explain": "Expand the numerator after writing over one denominator.",
               "work": "\\(\\dfrac{a^2+2ab+b^2-4ab}{ab(a+b)}\\)"
             },
             {
@@ -19470,11 +19470,11 @@
                   "work": "\\((a-b)^2\\ge0\\)"
                 },
                 {
-                  "explain": "Expand the square.",
+                  "explain": "Expand the square, which can never be negative here.",
                   "work": "\\(a^2-2ab+b^2\\ge0\\)"
                 },
                 {
-                  "explain": "Add \\(2ab\\) to both sides.",
+                  "explain": "Add \\(2ab\\) to both sides of the inequality.",
                   "work": "\\(a^2+b^2\\ge2ab\\)"
                 },
                 {
@@ -19516,7 +19516,7 @@
                   "work": "\\((a^2+c^2)(b^2+d^2)-(ab+cd)^2\\)"
                 },
                 {
-                  "explain": "Expand the product.",
+                  "explain": "Expand the product of the two sums of squares.",
                   "work": "\\(a^2b^2+a^2d^2+b^2c^2+c^2d^2\\)"
                 },
                 {
@@ -19524,11 +19524,11 @@
                   "work": "\\(a^2b^2+2abcd+c^2d^2\\)"
                 },
                 {
-                  "explain": "Cancel the matching terms.",
+                  "explain": "Cancel the matching terms from both sides of the inequality.",
                   "work": "\\(a^2d^2-2abcd+b^2c^2\\)"
                 },
                 {
-                  "explain": "Factorise as a perfect square.",
+                  "explain": "Factorise what remains as a perfect square.",
                   "work": "\\((ad-bc)^2\\ge0\\)"
                 },
                 {
@@ -19583,7 +19583,7 @@
                   "work": "\\((a-b)^2\\ge0\\)"
                 },
                 {
-                  "explain": "Expand the square.",
+                  "explain": "Expand the square, which can never be negative here.",
                   "work": "\\(a^2-2ab+b^2\\ge0\\)"
                 },
                 {
@@ -19629,11 +19629,11 @@
                   "work": "\\(b^2+c^2\\ge2bc,\\quad c^2+a^2\\ge2ca\\)"
                 },
                 {
-                  "explain": "Add the three inequalities together.",
+                  "explain": "Add the three inequalities together, side by side.",
                   "work": "\\(2(a^2+b^2+c^2)\\ge2(ab+bc+ca)\\)"
                 },
                 {
-                  "explain": "Divide both sides by 2.",
+                  "explain": "Divide both sides by 2 to finish the proof.",
                   "work": "\\(a^2+b^2+c^2\\ge ab+bc+ca\\quad\\blacksquare\\)"
                 }
               ],
@@ -19671,7 +19671,7 @@
                   "work": "\\(\\ge(ab+bc+ca)+2(ab+bc+ca)\\)"
                 },
                 {
-                  "explain": "Collect the terms.",
+                  "explain": "Collect the like terms to tidy up the inequality.",
                   "work": "\\((a+b+c)^2\\ge3(ab+bc+ca)\\)"
                 },
                 {
@@ -19679,7 +19679,7 @@
                   "work": "\\(2(ab+bc+ca)\\le2(a^2+b^2+c^2)\\)"
                 },
                 {
-                  "explain": "Substitute this into the expansion.",
+                  "explain": "Substitute this result back into the expansion from before.",
                   "work": "\\((a+b+c)^2\\le3(a^2+b^2+c^2)\\quad\\blacksquare\\)"
                 }
               ],
@@ -19730,7 +19730,7 @@
                   "work": "\\((a-b)^2\\ge0\\)"
                 },
                 {
-                  "explain": "Expand and rearrange.",
+                  "explain": "Expand the square and rearrange to isolate the terms.",
                   "work": "\\(a^2+b^2\\ge2ab\\)"
                 },
                 {
@@ -19738,7 +19738,7 @@
                   "work": "\\(\\dfrac{a^2}{ab}+\\dfrac{b^2}{ab}\\ge2\\)"
                 },
                 {
-                  "explain": "Simplify each fraction.",
+                  "explain": "Simplify each fraction to reach the required inequality.",
                   "work": "\\(\\dfrac{a}{b}+\\dfrac{b}{a}\\ge2\\quad\\blacksquare\\)"
                 }
               ],
@@ -19776,7 +19776,7 @@
                   "work": "\\(a=\\dfrac{Y+Z-X}{2},\\ b=\\dfrac{Z+X-Y}{2},\\ c=\\dfrac{X+Y-Z}{2}\\)"
                 },
                 {
-                  "explain": "Substitute into the left side.",
+                  "explain": "Substitute these expressions into the left side of the inequality.",
                   "work": "\\(\\dfrac{Y+Z-X}{2X}+\\dfrac{Z+X-Y}{2Y}+\\dfrac{X+Y-Z}{2Z}\\)"
                 },
                 {
@@ -19788,7 +19788,7 @@
                   "work": "\\(\\ge\\dfrac{1}{2}(2+2+2-3)\\)"
                 },
                 {
-                  "explain": "Evaluate to finish the proof.",
+                  "explain": "Evaluate the bound to finish the proof of the result.",
                   "work": "\\(\\text{LHS}\\ge\\dfrac{3}{2}\\quad\\blacksquare\\)"
                 }
               ],
@@ -22418,7 +22418,7 @@
           "solution": "Sample answer: The base case is true. Assume the formula holds for n. Then S_(n+1)=S_n+ar^n = a(1−r^n)/(1−r)+ar^n = a(1−r^(n+1))/(1−r). By induction it holds for all n≥1.",
           "steps": [
             {
-              "explain": "Check the base case \\(n=1\\).",
+              "explain": "Check the base case \\(n=1\\) using the sum formula.",
               "work": "\\(\\dfrac{a(1-r)}{1-r}=a=S_1\\)"
             },
             {
@@ -22482,7 +22482,7 @@
               "work": "\\(S_{n+1}=S_n+\\arctan\\dfrac{1}{2(n+1)^2}\\)"
             },
             {
-              "explain": "Apply the tangent addition formula.",
+              "explain": "Apply the tangent addition formula to the two terms.",
               "work": "\\(\\dfrac{\\dfrac n{n+1}+\\dfrac1{2(n+1)^2}}{1-\\dfrac n{2(n+1)^3}}\\)"
             },
             {
@@ -22640,7 +22640,7 @@
               "work": "\\(\\sum_{r=1}^{k}(2r-1)+\\left(2(k+1)-1\\right)\\)"
             },
             {
-              "explain": "Simplify the last term.",
+              "explain": "Simplify the last term of the expression for \\(k+1\\).",
               "work": "\\(2(k+1)-1=2k+1\\)"
             },
             {
@@ -22702,11 +22702,11 @@
               "work": "\\(\\dfrac{(k+1)^2\\left(2k-1-4(k+1)\\right)+4(k+2)^3}{4}\\)"
             },
             {
-              "explain": "Simplify the bracket.",
+              "explain": "Simplify the bracket by using a common denominator of 4.",
               "work": "\\(\\dfrac{-(k+1)^2(2k+5)+4(k+2)^3}{4}\\)"
             },
             {
-              "explain": "Expand both products.",
+              "explain": "Expand both products so the terms can be collected.",
               "work": "\\((k+1)^2(2k+5)=2k^3+9k^2+12k+5\\)\n\\(4(k+2)^3=4k^3+24k^2+48k+32\\)"
             },
             {
@@ -26606,7 +26606,7 @@
                   "work": "\\(\\dfrac{k^2-k+2k}{2}\\)"
                 },
                 {
-                  "explain": "Collect terms and factorise.",
+                  "explain": "Collect the terms and factorise the expression for \\(k+1\\).",
                   "work": "\\(N(k+1)=\\dfrac{k(k+1)}{2}\\)"
                 },
                 {
@@ -26674,7 +26674,7 @@
               "work": "\\(2^k-1\\)"
             },
             {
-              "explain": "Add the three stages together.",
+              "explain": "Add the three stages of moves together to get the total.",
               "work": "\\(2(2^k-1)+1=2^{k+1}-1\\)"
             },
             {
@@ -28849,7 +28849,7 @@
               "work": "\\((a+b+c)^2-(a^2+3b^2+5c^2)\\)"
             },
             {
-              "explain": "The squared terms partly cancel.",
+              "explain": "The squared terms partly cancel when we subtract.",
               "work": "\\(2(ab+ac+bc-b^2-2c^2)\\)"
             },
             {
@@ -28857,11 +28857,11 @@
               "work": "\\(ab+ac+bc-b^2-2c^2\\)"
             },
             {
-              "explain": "Substitute for \\(a\\) first.",
+              "explain": "Substitute the expression for \\(a\\) into the result first.",
               "work": "\\((b+u)(b+c)+bc-b^2-2c^2\\)"
             },
             {
-              "explain": "Expand and simplify.",
+              "explain": "Expand and simplify to factorise the common part.",
               "work": "\\(u(b+c)+2bc-2c^2=u(b+c)+2c(b-c)\\)"
             },
             {
@@ -29181,7 +29181,7 @@
                   "work": "\\(\\int_1^n\\dfrac{1}{x}\\,dx=\\left[\\ln x\\right]_1^n\\)"
                 },
                 {
-                  "explain": "Substitute the two limits.",
+                  "explain": "Substitute the two limits of integration into the logarithm.",
                   "work": "\\(\\ln n-\\ln1=\\ln n\\)"
                 },
                 {
@@ -31171,7 +31171,7 @@
               "work": "\\(x-1-\\ln x\\ge0\\)"
             },
             {
-              "explain": "Rearrange to get the result.",
+              "explain": "Rearrange the inequality to get the required result.",
               "work": "\\(\\ln x\\le x-1\\quad\\blacksquare\\)"
             }
           ],

@@ -26,15 +26,15 @@
               "work": "\\((z-3)(z-(2+i))(z-(2-i))\\)"
             },
             {
-              "explain": "Multiply the conjugate factors first.",
+              "explain": "Multiply the pair of complex conjugate factors first.",
               "work": "\\((z-2)^2+1=z^2-4z+5\\)"
             },
             {
-              "explain": "Multiply by the linear factor.",
+              "explain": "Now multiply this result by the remaining linear factor.",
               "work": "\\((z-3)(z^2-4z+5)\\)"
             },
             {
-              "explain": "Expand and collect like terms.",
+              "explain": "Expand the product and collect the like terms together.",
               "work": "\\(z^3-7z^2+17z-15\\)"
             }
           ],
@@ -3937,7 +3937,7 @@
               "work": "\\(4+\\gamma=1\\)"
             },
             {
-              "explain": "Solve for the third zero.",
+              "explain": "Solve for the third zero of the polynomial.",
               "work": "\\(\\gamma=-3\\)"
             },
             {
@@ -6196,7 +6196,7 @@
               "work": "\\(z^5=(\\sqrt2)^5e^{-\\frac{5\\pi}{12}i}\\)"
             },
             {
-              "explain": "Evaluate the modulus.",
+              "explain": "Evaluate the modulus by raising \\(\\sqrt2\\) to the fifth power.",
               "work": "\\((\\sqrt2)^5=4\\sqrt2\\)"
             },
             {
@@ -6245,7 +6245,7 @@
               "work": "\\(\\theta=\\dfrac{\\pi}{3}\\)"
             },
             {
-              "explain": "Write in modulus-argument form.",
+              "explain": "Write the complex number in modulus-argument form first.",
               "work": "\\(2e^{\\frac\\pi3i}\\)"
             }
           ],
@@ -6286,11 +6286,11 @@
               "work": "\\(z^3=8e^{\\pi i}\\)"
             },
             {
-              "explain": "Use \\(e^{\\pi i}=-1\\).",
+              "explain": "Use the fact that \\(e^{\\pi i}=-1\\) to simplify.",
               "work": "\\(z^3=8\\times(-1)\\)"
             },
             {
-              "explain": "State the value.",
+              "explain": "State the value of \\(z^3\\) found from this.",
               "work": "\\(-8\\)"
             }
           ],
@@ -8210,7 +8210,7 @@
               "work": "\\(\\sin5\\theta=5s-20s^3+16s^5,\\quad s=\\sin\\theta\\)"
             },
             {
-              "explain": "Make \\(16s^5\\) the subject.",
+              "explain": "Rearrange the identity to make \\(16s^5\\) the subject.",
               "work": "\\(16s^5=\\sin5\\theta-5s+20s^3\\)"
             },
             {
@@ -8218,7 +8218,7 @@
               "work": "\\(\\sin3\\theta=3s-4s^3\\Rightarrow4s^3=3s-\\sin3\\theta\\)"
             },
             {
-              "explain": "Multiply that by 5.",
+              "explain": "Multiply the earlier identity by 5 to match terms.",
               "work": "\\(20s^3=15s-5\\sin3\\theta\\)"
             },
             {
@@ -8226,7 +8226,7 @@
               "work": "\\(16s^5=\\sin5\\theta-5\\sin3\\theta+10s\\)"
             },
             {
-              "explain": "Divide by 16.",
+              "explain": "Divide both sides by 16 to isolate \\(\\sin^5\\theta\\).",
               "work": "\\(\\sin^5\\theta=\\dfrac{10\\sin\\theta-5\\sin3\\theta+\\sin5\\theta}{16}\\)"
             }
           ],
@@ -8617,11 +8617,11 @@
                   "work": "\\(x^3+\\dfrac{1}{x^3}=\\left(x+\\dfrac{1}{x}\\right)^3-3\\left(x+\\dfrac{1}{x}\\right)\\)"
                 },
                 {
-                  "explain": "Substitute \\(v\\) for the sum.",
+                  "explain": "Replace the sum with \\(v\\) using the identity found.",
                   "work": "\\(x^3+\\dfrac{1}{x^3}=v^3-3v\\)"
                 },
                 {
-                  "explain": "Check with \\(x=1\\), where \\(v=2\\).",
+                  "explain": "Check the identity with \\(x=1\\), where \\(v=2\\).",
                   "work": "\\(1+1=2^3-3(2)=2\\ \\checkmark\\)"
                 }
               ],
@@ -8675,7 +8675,7 @@
                   "work": "\\(=v^5-5v^3+15v-10v\\)"
                 },
                 {
-                  "explain": "Simplify to the required result.",
+                  "explain": "Simplify the expression to reach the required result.",
                   "work": "\\(x^5+\\dfrac{1}{x^5}=v^5-5v^3+5v\\quad\\blacksquare\\)"
                 }
               ],
@@ -8724,7 +8724,7 @@
                   "work": "\\(\\left(x^5+x^{-5}\\right)^2=x^{10}+2+x^{-10}\\)"
                 },
                 {
-                  "explain": "Rewrite both sides with cosines.",
+                  "explain": "Rewrite both sides of the identity in terms of cosines.",
                   "work": "\\((2\\cos5\\theta)^2=2\\cos10\\theta+2\\)"
                 },
                 {
@@ -13189,11 +13189,11 @@
                   "work": "\\(\\sin7\\theta=7c^6s-35c^4s^3+21c^2s^5-s^7\\)"
                 },
                 {
-                  "explain": "Take the real terms.",
+                  "explain": "Take the real terms of the expansion for cosine.",
                   "work": "\\(\\cos7\\theta=c^7-21c^5s^2+35c^3s^4-7cs^6\\)"
                 },
                 {
-                  "explain": "Divide sine by cosine.",
+                  "explain": "Divide the sine expansion by the cosine expansion.",
                   "work": "\\(\\tan7\\theta=\\dfrac{7c^6s-35c^4s^3+21c^2s^5-s^7}{c^7-21c^5s^2+35c^3s^4-7cs^6}\\)"
                 },
                 {
@@ -13235,7 +13235,7 @@
                   "work": "\\(7t-35t^3+21t^5-t^7=0\\)"
                 },
                 {
-                  "explain": "Take out the factor \\(-t\\).",
+                  "explain": "Take out the common factor \\(-t\\) from every term.",
                   "work": "\\(-t(t^6-21t^4+35t^2-7)=0\\)"
                 },
                 {
@@ -15342,7 +15342,7 @@
               "work": "\\(\\omega^4=\\omega\\)"
             },
             {
-              "explain": "Collect the terms.",
+              "explain": "Collect the like terms in \\(\\omega\\) together first.",
               "work": "\\(2+3\\omega+3\\omega^2\\)"
             },
             {
@@ -15350,7 +15350,7 @@
               "work": "\\(\\omega+\\omega^2=-1\\)"
             },
             {
-              "explain": "Substitute to get the value.",
+              "explain": "Use \\(\\omega+\\omega^2=-1\\) to find the value.",
               "work": "\\(2+3(-1)=-1\\)"
             }
           ],
@@ -15528,7 +15528,7 @@
           "hint": "e^(2iπ) = 1, so x + iy is a sixth root of unity: cis(kπ/3).",
           "steps": [
             {
-              "explain": "Simplify the right-hand side first.",
+              "explain": "Simplify the right-hand side using Euler's formula first.",
               "work": "\\(e^{2\\pi i}=\\cos2\\pi+i\\sin2\\pi=1\\)"
             },
             {
@@ -15547,7 +15547,7 @@
               "work": "\\(\\theta=\\dfrac{\\pi}{3}\\)"
             },
             {
-              "explain": "Evaluate the cosine and sine.",
+              "explain": "Evaluate the exact cosine and sine of the angle.",
               "work": "\\(x=\\dfrac{1}{2},\\qquad y=\\dfrac{\\sqrt3}{2}\\)"
             },
             {
@@ -15650,7 +15650,7 @@
               "work": "\\(\\omega^3=1,\\qquad\\omega\\ne1\\)"
             },
             {
-              "explain": "Factorise the difference of cubes.",
+              "explain": "Factorise the difference of two cubes into two factors.",
               "work": "\\((\\omega-1)(\\omega^2+\\omega+1)=0\\)"
             },
             {
@@ -15666,7 +15666,7 @@
               "work": "\\(1+\\omega^{3m+1}+\\omega^{6m+2}=1+\\omega+\\omega^2=0\\)"
             },
             {
-              "explain": "Finally take \\(n=3m+2\\).",
+              "explain": "Finally consider the remaining case \\(n=3m+2\\) as well.",
               "work": "\\(1+\\omega^{3m+2}+\\omega^{6m+4}\\)"
             },
             {

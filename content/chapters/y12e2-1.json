@@ -67,11 +67,11 @@
               "work": "\\(z_1-z_2=(-1-2)+(-5-(-1))i\\)"
             },
             {
-              "explain": "Simplify each part.",
+              "explain": "Simplify the real and imaginary parts of the difference.",
               "work": "\\(z_1-z_2=-3-4i\\)"
             },
             {
-              "explain": "Multiply every term by \\(i\\).",
+              "explain": "Multiply every term inside the bracket by \\(i\\).",
               "work": "\\(i(-3-4i)=-3i-4i^2\\)"
             },
             {
@@ -124,7 +124,7 @@
               "work": "\\((2-i)(2+i)=4+1=5\\)"
             },
             {
-              "explain": "Write the simplified fraction.",
+              "explain": "Write the simplified fraction with its real and imaginary parts.",
               "work": "\\(\\dfrac{(2a-b)+(a+2b)i}{5}\\)"
             }
           ],
@@ -3356,7 +3356,7 @@
                   "work": "\\(z\\bar z=(-2)^2+5^2\\)"
                 },
                 {
-                  "explain": "Square each number.",
+                  "explain": "Square the real and imaginary parts and add them.",
                   "work": "\\(=4+25\\)"
                 },
                 {
@@ -3705,7 +3705,7 @@
               "work": "\\(|z|^2=x^2+y^2,\\qquad\\bar z=x-iy\\)"
             },
             {
-              "explain": "Substitute these into the equation.",
+              "explain": "Substitute these expressions into the equation and keep terms.",
               "work": "\\(x^2+y^2+5(x-iy)+10i=0\\)"
             },
             {
@@ -4984,7 +4984,7 @@
           "type": "review",
           "difficulty": "medium",
           "stem": "Consider two complex numbers \\(u\\) and \\(v\\) defined as \\(|u|=|v|=1\\) and \\(uv\\ne-1\\). \\(\\omega\\) is a complex number such that \\(\\omega=\\dfrac{u-v}{1+uv}\\). Prove that \\(\\mathrm{Re}(\\omega)=0\\).",
-          "hint": "Use \\(\\overline u=\\dfrac1u\\).",
+          "hint": "Use \\(\\overline u=\\dfrac{1}{u}\\).",
           "steps": [
             {
               "explain": "A complex number has zero real part when \\(\\overline\\omega=-\\omega\\).",
@@ -4992,11 +4992,11 @@
             },
             {
               "explain": "Since \\(|u|=1\\), the conjugate is the reciprocal.",
-              "work": "\\(\\overline u=\\dfrac1u,\\quad\\overline v=\\dfrac1v\\)"
+              "work": "\\(\\overline u=\\dfrac{1}{u},\\quad\\overline v=\\dfrac1v\\)"
             },
             {
               "explain": "Substitute.",
-              "work": "\\(\\overline\\omega=\\dfrac{\\dfrac1u-\\dfrac1v}{1+\\dfrac{1}{uv}}\\)"
+              "work": "\\(\\overline\\omega=\\dfrac{\\dfrac{1}{u}-\\dfrac1v}{1+\\dfrac{1}{uv}}\\)"
             },
             {
               "explain": "Multiply top and bottom by \\(uv\\).",
@@ -6509,7 +6509,7 @@
               "work": "\\(15-8i=(a+ib)^2\\)"
             },
             {
-              "explain": "Expand using \\(i^2=-1\\).",
+              "explain": "Expand the square using the fact that \\(i^2=-1\\).",
               "work": "\\((a+ib)^2=a^2+2abi+i^2b^2\\)\n\\(=(a^2-b^2)+2abi\\)"
             },
             {
@@ -7695,7 +7695,7 @@
                   "work": "\\(\\pm(3-2i)\\)"
                 },
                 {
-                  "explain": "Check by squaring.",
+                  "explain": "Check the square root by squaring it out again.",
                   "work": "\\((3-2i)^2=9-12i-4=5-12i\\ \\checkmark\\)"
                 },
                 {
@@ -7746,11 +7746,11 @@
                   "work": "\\(z=\\dfrac{-3\\pm(3-2i)}{2}\\)"
                 },
                 {
-                  "explain": "Take the plus sign.",
+                  "explain": "Take the plus sign to get the first root.",
                   "work": "\\(z=\\dfrac{-3+3-2i}{2}=-i\\)"
                 },
                 {
-                  "explain": "Take the minus sign.",
+                  "explain": "Take the minus sign to get the second root.",
                   "work": "\\(z=\\dfrac{-3-3+2i}{2}=-3+i\\)"
                 },
                 {
@@ -7989,7 +7989,7 @@
               "work": "\\(|z_1z_2|^2=(x_1x_2-y_1y_2)^2+(x_1y_2+x_2y_1)^2\\)"
             },
             {
-              "explain": "Expand both squares.",
+              "explain": "Expand both squares so the middle terms can cancel.",
               "work": "\\(x_1^2x_2^2-2x_1x_2y_1y_2+y_1^2y_2^2+x_1^2y_2^2+2x_1x_2y_1y_2+x_2^2y_1^2\\)"
             },
             {
@@ -9399,7 +9399,7 @@
               "work": "\\(\\dfrac{(8-2i)(5-3i)}{(5+3i)(5-3i)}\\)"
             },
             {
-              "explain": "Expand the top, using \\(i^2=-1\\).",
+              "explain": "Expand the numerator, remembering that \\(i^2=-1\\).",
               "work": "\\(40-24i-10i+6i^2=34-34i\\)"
             },
             {
@@ -9407,7 +9407,7 @@
               "work": "\\(25+9=34\\)"
             },
             {
-              "explain": "Divide to simplify the product.",
+              "explain": "Divide by the denominator to simplify the product.",
               "work": "\\(\\alpha\\beta=1-i\\)"
             },
             {
@@ -15718,7 +15718,7 @@
           "hint": "Write \\(-i\\) in modulus-argument form and divide the argument by 3.",
           "steps": [
             {
-              "explain": "Write \\(-i\\) in modulus-argument form.",
+              "explain": "Write the number \\(-i\\) in modulus-argument form first.",
               "work": "\\(-i=\\cos\\left(-\\dfrac{\\pi}{2}\\right)+i\\sin\\left(-\\dfrac{\\pi}{2}\\right)\\)"
             },
             {
@@ -15730,11 +15730,11 @@
               "work": "\\(z=\\cos\\left(-\\dfrac{\\pi}{6}\\right)+i\\sin\\left(-\\dfrac{\\pi}{6}\\right)\\)"
             },
             {
-              "explain": "Evaluate the cosine and sine.",
+              "explain": "Evaluate the exact cosine and sine of this angle.",
               "work": "\\(z=\\dfrac{\\sqrt3}{2}-\\dfrac{1}{2}i\\)"
             },
             {
-              "explain": "Check by cubing the angle.",
+              "explain": "Check the answer by cubing and tripling the angle.",
               "work": "\\(3\\times\\left(-\\dfrac{\\pi}{6}\\right)=-\\dfrac{\\pi}{2}\\ \\checkmark\\)"
             },
             {
@@ -16422,7 +16422,7 @@
               "work": "\\(2i=2e^{\\frac{\\pi}{2}i}\\)"
             },
             {
-              "explain": "Divide by subtracting the arguments.",
+              "explain": "Dividing in this form means subtracting the arguments.",
               "work": "\\(\\dfrac{2i}{e^{\\frac{5\\pi}{6}i}}=2e^{\\left(\\frac{\\pi}{2}-\\frac{5\\pi}{6}\\right)i}\\)"
             },
             {
@@ -16564,7 +16564,7 @@
               "work": "\\(\\dfrac{7n\\pi}{12}=\\dfrac{(2k+1)\\pi}{2}\\)"
             },
             {
-              "explain": "Multiply both sides by \\(\\dfrac{12}{\\pi}\\).",
+              "explain": "Multiply both sides by \\(\\dfrac{12}{\\pi}\\) to remove fractions.",
               "work": "\\(7n=6(2k+1)\\)"
             },
             {
@@ -16695,7 +16695,7 @@
                   "work": "\\(|r|=\\dfrac{1}{2}\\lt1\\)"
                 },
                 {
-                  "explain": "Apply the limiting sum \\(\\dfrac{a}{1-r}\\).",
+                  "explain": "Apply the limiting sum formula \\(\\dfrac{a}{1-r}\\) to this series.",
                   "work": "\\(\\dfrac{e^{i\\theta}}{1-\\dfrac{1}{2}e^{4i\\theta}}\\)"
                 },
                 {
@@ -16745,7 +16745,7 @@
                   "work": "\\(\\mathrm{Im}=4\\sin\\theta+2\\sin3\\theta\\)"
                 },
                 {
-                  "explain": "Divide by the real denominator.",
+                  "explain": "Divide by the real denominator to separate the imaginary part.",
                   "work": "\\(S=\\dfrac{4\\sin\\theta+2\\sin3\\theta}{5-4\\cos4\\theta}\\quad\\blacksquare\\)"
                 }
               ],
@@ -22236,15 +22236,15 @@
               "work": "\\(\\alpha+(\\alpha+d)+\\alpha+(1-i)d=0\\)"
             },
             {
-              "explain": "Collect the terms.",
+              "explain": "Collect the terms in \\(\\alpha\\) and in \\(d\\).",
               "work": "\\(3\\alpha+(2-i)d=0\\)"
             },
             {
-              "explain": "Solve for \\(\\alpha\\).",
+              "explain": "Solve this equation to express \\(\\alpha\\) using \\(d\\).",
               "work": "\\(\\alpha=-\\dfrac{2-i}{3}d\\)"
             },
             {
-              "explain": "Then find \\(\\beta\\).",
+              "explain": "Then use this result to find \\(\\beta\\) as well.",
               "work": "\\(\\beta=\\alpha+d=\\dfrac{1+i}{3}d\\)"
             },
             {
@@ -25242,11 +25242,11 @@
               }
             },
             {
-              "explain": "Substitute both vectors.",
+              "explain": "Substitute both vectors into the expression for \\(\\overrightarrow{OD}\\).",
               "work": "\\(\\dfrac{1}{2}a+\\dfrac{1}{2}c+3c-\\dfrac{1}{2}a\\)"
             },
             {
-              "explain": "The terms in \\(a\\) cancel.",
+              "explain": "The terms in \\(a\\) cancel, leaving only \\(c\\).",
               "work": "\\(\\overrightarrow{OD}=\\dfrac{7}{2}c\\)"
             },
             {
@@ -25262,7 +25262,7 @@
               "work": "\\(1+\\dfrac{1}{k}=\\dfrac{7}{2}\\)"
             },
             {
-              "explain": "Solve for \\(k\\).",
+              "explain": "Solve this equation to find the value of \\(k\\).",
               "work": "\\(\\dfrac{1}{k}=\\dfrac{5}{2}\\)\n\\(k=\\dfrac{2}{5}\\)"
             },
             {
@@ -32550,7 +32550,7 @@
               "work": "\\(\\text{centre }(2,1),\\quad r_1=3\\)"
             },
             {
-              "explain": "The second is another circle.",
+              "explain": "The second locus is another circle with these features.",
               "work": "\\(\\text{centre }(6,-2),\\quad r_2=2\\)"
             },
             {
@@ -32558,7 +32558,7 @@
               "work": "\\(d=\\sqrt{(6-2)^2+(-2-1)^2}=5\\)"
             },
             {
-              "explain": "Add the two radii.",
+              "explain": "Add the two radii to compare with the distance.",
               "work": "\\(r_1+r_2=5\\)"
             },
             {
@@ -32619,7 +32619,7 @@
                   "work": "\\(\\text{centre }(1,1),\\quad r=1\\)"
                 },
                 {
-                  "explain": "Write it in Cartesian form.",
+                  "explain": "Write the locus in Cartesian form as a circle.",
                   "work": "\\((x-1)^2+(y-1)^2=1\\)"
                 },
                 {
@@ -32671,11 +32671,11 @@
                   "work": "\\(OC=\\sqrt{1^2+1^2}=\\sqrt2\\)"
                 },
                 {
-                  "explain": "The radius is 1.",
+                  "explain": "The radius of this circle is equal to 1.",
                   "work": "\\(r=1\\)"
                 },
                 {
-                  "explain": "Add them for the maximum.",
+                  "explain": "Add the radius to the distance for the maximum.",
                   "work": "\\(|z|_{max}=\\sqrt2+1\\)"
                 },
                 {
@@ -32792,11 +32792,11 @@
                   "work": "\\(A=\\dfrac{1}{2}r^2\\theta-\\dfrac{1}{2}r^2\\sin\\theta\\)"
                 },
                 {
-                  "explain": "Substitute the values.",
+                  "explain": "Substitute the values into the formula for the area.",
                   "work": "\\(A=\\dfrac{1}{2}\\times\\dfrac{\\pi}{2}-\\dfrac{1}{2}\\)"
                 },
                 {
-                  "explain": "Combine into one fraction.",
+                  "explain": "Combine the two terms into a single fraction.",
                   "work": "\\(A=\\dfrac{\\pi-2}{4}\\)"
                 },
                 {
@@ -33232,11 +33232,11 @@
               "work": "\\(|z-c|=r\\)"
             },
             {
-              "explain": "Substitute the centre and radius.",
+              "explain": "Substitute the centre and radius into the circle equation.",
               "work": "\\(|z-(-2+i)|=3\\)"
             },
             {
-              "explain": "Remove the brackets.",
+              "explain": "Remove the inner brackets to tidy the equation.",
               "work": "\\(|z+2-i|=3\\)"
             },
             {
@@ -33275,7 +33275,7 @@
           "hint": "Expand \\(z^2-\\bar z^2\\).",
           "steps": [
             {
-              "explain": "Factorise the difference of squares.",
+              "explain": "Factorise the left side as a difference of two squares.",
               "work": "\\(z^2-\\bar z^2=(z-\\bar z)(z+\\bar z)\\)"
             },
             {
@@ -33283,7 +33283,7 @@
               "work": "\\(z-\\bar z=2iy,\\qquad z+\\bar z=2x\\)"
             },
             {
-              "explain": "Multiply them together.",
+              "explain": "Multiply the two factors together to finish the result.",
               "work": "\\((2iy)(2x)=4ixy\\)"
             },
             {

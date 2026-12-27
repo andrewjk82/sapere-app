@@ -2451,15 +2451,15 @@
           "hint": "Use \\(t=\\tan\\dfrac{x}{2}\\).",
           "steps": [
             {
-              "explain": "Use the substitution \\(t=\\tan\\dfrac{x}{2}\\).",
+              "explain": "Use the substitution \\(t=\\tan\\dfrac x2\\) for sine and cosine.",
               "work": "\\(\\sin x=\\dfrac{2t}{1+t^2},\\quad\\cos x=\\dfrac{1-t^2}{1+t^2}\\)"
             },
             {
-              "explain": "The differential changes as follows.",
+              "explain": "The differential \\(dx\\) changes to an expression in \\(t\\).",
               "work": "\\(dx=\\dfrac{2\\,dt}{1+t^2}\\)"
             },
             {
-              "explain": "Substitute into the bottom.",
+              "explain": "Substitute these expressions into the denominator of the fraction.",
               "work": "\\(2\\sin x+3\\cos x=\\dfrac{4t+3-3t^2}{1+t^2}\\)"
             },
             {
@@ -3331,15 +3331,15 @@
               "work": "\\(\\dfrac{\\tan A-\\tan B}{1+\\tan A\\tan B}=\\dfrac{1}{7}\\)"
             },
             {
-              "explain": "Substitute the tangents.",
+              "explain": "Substitute the tangents of the angles into the formula.",
               "work": "\\(\\dfrac{x}{1+12x^2}=\\dfrac{1}{7}\\)"
             },
             {
-              "explain": "Cross-multiply and rearrange.",
+              "explain": "Cross-multiply and rearrange into a quadratic equation.",
               "work": "\\(7x=1+12x^2\\)\n\\(12x^2-7x+1=0\\)"
             },
             {
-              "explain": "Factorise and solve each factor.",
+              "explain": "Factorise the quadratic and solve each factor separately.",
               "work": "\\((4x-1)(3x-1)=0\\)\n\\(x=\\dfrac{1}{4}\\ \\text{or}\\ x=\\dfrac{1}{3}\\)"
             },
             {

@@ -800,11 +800,11 @@
               "work": "\\(du=4x^3\\,dx\\)"
             },
             {
-              "explain": "Rewrite the integral in \\(u\\).",
+              "explain": "Rewrite the whole integral in terms of the variable \\(u\\).",
               "work": "\\(\\dfrac{1}{4}\\int u^2\\,du\\)"
             },
             {
-              "explain": "Integrate the power.",
+              "explain": "Integrate the power of \\(u\\) using the power rule.",
               "work": "\\(\\dfrac{1}{4}\\times\\dfrac{u^3}{3}=\\dfrac{u^3}{12}\\)"
             },
             {
@@ -1190,11 +1190,11 @@
               "work": "\\(I=\\int_0^\\pi(\\pi-y)\\sin(\\pi-y)\\,dy\\)"
             },
             {
-              "explain": "Use \\(\\sin(\\pi-y)=\\sin y\\).",
+              "explain": "Use the identity \\(\\sin(\\pi-y)=\\sin y\\) inside the integral.",
               "work": "\\(I=\\int_0^\\pi(\\pi-y)\\sin y\\,dy\\)"
             },
             {
-              "explain": "Split the integral.",
+              "explain": "Split the integral into two separate integrals.",
               "work": "\\(I=\\pi\\int_0^\\pi\\sin y\\,dy-\\int_0^\\pi y\\sin y\\,dy\\)"
             },
             {
@@ -1582,7 +1582,7 @@
               "work": "\\(\\int\\dfrac{du}{u^2+a^2}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{u}{a},\\qquad a=\\sqrt3\\)"
             },
             {
-              "explain": "Apply the rule.",
+              "explain": "Apply the standard inverse tangent rule to this form.",
               "work": "\\(\\dfrac{1}{4\\sqrt3}\\tan^{-1}\\dfrac{u}{\\sqrt3}+C\\)"
             },
             {
@@ -1652,7 +1652,7 @@
               "work": "\\(\\left[\\sin^{-1}\\dfrac{u-1}{\\sqrt2}\\right]_0^1\\)"
             },
             {
-              "explain": "Evaluate at both limits.",
+              "explain": "Evaluate the inverse sine at both of the limits.",
               "work": "\\(\\sin^{-1}0-\\sin^{-1}\\left(-\\dfrac{1}{\\sqrt2}\\right)=\\dfrac{\\pi}{4}\\)"
             }
           ],
@@ -3283,7 +3283,7 @@
               "work": "\\(x=\\dfrac{1}{2}\\Rightarrow u=2,\\quad x=1\\Rightarrow u=1\\)"
             },
             {
-              "explain": "Rewrite the logarithm in terms of \\(u\\), using \\(x=\\dfrac1u\\).",
+              "explain": "Rewrite the logarithm in terms of \\(u\\), using \\(x=\\dfrac{1}{u}\\).",
               "work": "\\(\\ln x=\\ln\\dfrac{1}{u}=-\\ln u\\)"
             },
             {
@@ -3714,7 +3714,7 @@
             },
             {
               "explain": "Integrate by raising the power by one.",
-              "work": "\\(=\\dfrac{u^{-1}}{-1}+C=-\\dfrac1u+C\\)"
+              "work": "\\(=\\dfrac{u^{-1}}{-1}+C=-\\dfrac{1}{u}+C\\)"
             },
             {
               "explain": "Return to the variable x.",
@@ -3958,15 +3958,15 @@
             },
             {
               "explain": "Substitute everything into the integral.",
-              "work": "\\(\\int_{2}^{3}\\dfrac1u\\times\\dfrac{du}{u-1}\\)"
+              "work": "\\(\\int_{2}^{3}\\dfrac{1}{u}\\times\\dfrac{du}{u-1}\\)"
             },
             {
               "explain": "Split the product into partial fractions.",
-              "work": "\\(\\dfrac{1}{u(u-1)}=\\dfrac{1}{u-1}-\\dfrac1u\\)"
+              "work": "\\(\\dfrac{1}{u(u-1)}=\\dfrac{1}{u-1}-\\dfrac{1}{u}\\)"
             },
             {
               "explain": "Write the integral in the final form.",
-              "work": "\\(\\int_{2}^{3}\\left(\\dfrac{1}{u-1}-\\dfrac1u\\right)du\\)"
+              "work": "\\(\\int_{2}^{3}\\left(\\dfrac{1}{u-1}-\\dfrac{1}{u}\\right)du\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
@@ -4315,7 +4315,7 @@
               "work": "\\(\\begin{aligned}=\\ln|u|+c\\\\ =\\ln\\left|1+xe^{-x}\\right|+c\\end{aligned}\\)"
             },
             {
-              "explain": "Why not the others: B leaves the integrand's denominator unchanged; C has the wrong sign; D integrates \\(\\dfrac1u\\) as a power.",
+              "explain": "Why not the others: B leaves the integrand's denominator unchanged; C has the wrong sign; D integrates \\(\\dfrac{1}{u}\\) as a power.",
               "work": ""
             },
             {
@@ -6207,15 +6207,15 @@
               "work": "\\(x=1\\Rightarrow u=0,\\qquad x=e\\Rightarrow u=1\\)"
             },
             {
-              "explain": "Rewrite the integral.",
+              "explain": "Rewrite the integral in terms of the variable \\(u\\).",
               "work": "\\(\\int_0^1\\cos u\\,du\\)"
             },
             {
-              "explain": "Integrate the cosine.",
+              "explain": "Integrate the cosine to get the sine function.",
               "work": "\\(\\left[\\sin u\\right]_0^1\\)"
             },
             {
-              "explain": "Evaluate at both limits.",
+              "explain": "Evaluate the sine at both of the limits.",
               "work": "\\(\\sin1-\\sin0=\\sin1\\)"
             },
             {
@@ -6254,15 +6254,15 @@
           "hint": "Change the limits, \\(dx\\) and the root.",
           "steps": [
             {
-              "explain": "Differentiate the substitution.",
+              "explain": "Differentiate the substitution to find \\(dx\\) in \\(\\theta\\).",
               "work": "\\(x=4\\sin^2\\theta,\\qquad dx=8\\sin\\theta\\cos\\theta\\,d\\theta\\)"
             },
             {
-              "explain": "Change the limits to angles.",
+              "explain": "Change the limits from values of \\(x\\) to angles.",
               "work": "\\(x=0\\Rightarrow\\theta=0,\\quad x=2\\Rightarrow\\theta=\\dfrac{\\pi}{4}\\)"
             },
             {
-              "explain": "Simplify the square root.",
+              "explain": "Simplify the square root using the trigonometric identities.",
               "work": "\\(\\sqrt{\\dfrac{4\\sin^2\\theta}{4\\cos^2\\theta}}=\\tan\\theta\\)"
             },
             {
@@ -6274,11 +6274,11 @@
               "work": "\\(4\\int_0^{\\frac{\\pi}{4}}(1-\\cos2\\theta)\\,d\\theta\\)"
             },
             {
-              "explain": "Integrate term by term.",
+              "explain": "Integrate the expression one term at a time.",
               "work": "\\(4\\left[\\theta-\\dfrac{1}{2}\\sin2\\theta\\right]_0^{\\frac{\\pi}{4}}\\)"
             },
             {
-              "explain": "Evaluate at the limits.",
+              "explain": "Evaluate the integrated expression at both limits.",
               "work": "\\(4\\left(\\dfrac{\\pi}{4}-\\dfrac{1}{2}\\right)=\\pi-2\\)"
             },
             {
@@ -6550,7 +6550,7 @@
                   "work": "\\(x=0\\Rightarrow u=a,\\qquad x=a\\Rightarrow u=0\\)"
                 },
                 {
-                  "explain": "Substitute into the right-hand integral.",
+                  "explain": "Substitute \\(u=a-x\\) into the right-hand integral.",
                   "work": "\\(\\int_0^af(a-x)\\,dx=\\int_a^0f(u)(-du)\\)"
                 },
                 {
@@ -6592,11 +6592,11 @@
                   "work": "\\(\\int_0^2x(2-x)^{10}dx=\\int_0^2(2-x)x^{10}dx\\)"
                 },
                 {
-                  "explain": "Expand the integrand.",
+                  "explain": "Expand the integrand into two separate power terms.",
                   "work": "\\((2-x)x^{10}=2x^{10}-x^{11}\\)"
                 },
                 {
-                  "explain": "Integrate each term.",
+                  "explain": "Integrate each term using the power rule.",
                   "work": "\\(\\left[\\dfrac{2x^{11}}{11}-\\dfrac{x^{12}}{12}\\right]_0^2\\)"
                 },
                 {
@@ -6604,11 +6604,11 @@
                   "work": "\\(\\dfrac{2^{12}}{11}-\\dfrac{2^{12}}{12}\\)"
                 },
                 {
-                  "explain": "Take out the common factor.",
+                  "explain": "Take out the common factor from the two terms.",
                   "work": "\\(2^{12}\\left(\\dfrac{1}{11}-\\dfrac{1}{12}\\right)\\)"
                 },
                 {
-                  "explain": "Subtract the fractions and simplify.",
+                  "explain": "Subtract the fractions and simplify the answer.",
                   "work": "\\(\\dfrac{4096}{132}=\\dfrac{1024}{33}\\)"
                 },
                 {
@@ -7190,7 +7190,7 @@
             },
             {
               "explain": "Integrate.",
-              "work": "\\(-\\dfrac1u+c\\)"
+              "work": "\\(-\\dfrac{1}{u}+c\\)"
             },
             {
               "explain": "Replace \\(u\\).",
@@ -9559,15 +9559,15 @@
           "solution": "\\(\\ln4\\)",
           "steps": [
             {
-              "explain": "Split into partial fractions.",
+              "explain": "Split the fraction into two simpler partial fractions.",
               "work": "\\(\\dfrac{1+7x}{(x-2)(x+3)}=\\dfrac{A}{x-2}+\\dfrac{B}{x+3}\\)"
             },
             {
-              "explain": "Multiply through by the denominator.",
+              "explain": "Multiply through by the denominator to clear the fractions.",
               "work": "\\(1+7x=A(x+3)+B(x-2)\\)"
             },
             {
-              "explain": "Put \\(x=2\\) and then \\(x=-3\\).",
+              "explain": "Put \\(x=2\\) and then \\(x=-3\\) to find constants.",
               "work": "\\(A=3,\\quad B=4\\)"
             },
             {
@@ -9575,15 +9575,15 @@
               "work": "\\(\\left[3\\ln|x-2|+4\\ln|x+3|\\right]_{-2}^1\\)"
             },
             {
-              "explain": "Evaluate at the upper limit.",
+              "explain": "Evaluate the integrated expression at the upper limit.",
               "work": "\\(3\\ln1+4\\ln4\\)"
             },
             {
-              "explain": "Evaluate at the lower limit.",
+              "explain": "Evaluate the integrated expression at the lower limit.",
               "work": "\\(3\\ln4+4\\ln1\\)"
             },
             {
-              "explain": "Subtract the two values.",
+              "explain": "Subtract the lower value from the upper value.",
               "work": "\\(4\\ln4-3\\ln4=\\ln4\\)"
             }
           ],
@@ -12822,11 +12822,11 @@
               "work": "\\(x=1\\Rightarrow u=1,\\qquad x=9\\Rightarrow u=3\\)"
             },
             {
-              "explain": "Rewrite the integral in \\(u\\).",
+              "explain": "Rewrite the integral in terms of the variable \\(u\\).",
               "work": "\\(\\int_1^3\\dfrac{2\\,du}{u(2u-1)}\\)"
             },
             {
-              "explain": "Split into partial fractions.",
+              "explain": "Split the fraction into two simpler partial fractions.",
               "work": "\\(\\dfrac{2}{u(2u-1)}=\\dfrac{A}{u}+\\dfrac{B}{2u-1}\\)"
             },
             {
@@ -12834,7 +12834,7 @@
               "work": "\\(A=-2,\\qquad B=4\\)"
             },
             {
-              "explain": "Integrate each term.",
+              "explain": "Integrate each partial fraction to get a logarithm.",
               "work": "\\(\\left[-2\\ln u+2\\ln(2u-1)\\right]_1^3\\)"
             },
             {
@@ -12842,7 +12842,7 @@
               "work": "\\(-2\\ln3+2\\ln5\\)"
             },
             {
-              "explain": "Combine into one logarithm.",
+              "explain": "Combine the logarithms into a single logarithm.",
               "work": "\\(\\ln\\dfrac{25}{9}\\)"
             },
             {
@@ -13210,19 +13210,19 @@
               "work": "\\(1=A(x+5)+Bx\\)\n\\(A=\\dfrac{1}{5},\\quad B=-\\dfrac{1}{5}\\)"
             },
             {
-              "explain": "Integrate to logarithms.",
+              "explain": "Integrate each fraction to obtain a natural logarithm.",
               "work": "\\(\\dfrac{1}{5}\\left[\\ln x-\\ln(x+5)\\right]_1^2\\)"
             },
             {
-              "explain": "Combine the logarithms.",
+              "explain": "Combine the two logarithms into a single logarithm.",
               "work": "\\(\\dfrac{1}{5}\\left[\\ln\\dfrac{x}{x+5}\\right]_1^2\\)"
             },
             {
-              "explain": "Substitute both limits.",
+              "explain": "Substitute both of the limits into the logarithm.",
               "work": "\\(\\dfrac{1}{5}\\left(\\ln\\dfrac{2}{7}-\\ln\\dfrac{1}{6}\\right)\\)"
             },
             {
-              "explain": "Subtracting logarithms divides the numbers.",
+              "explain": "Subtracting logarithms means dividing the numbers inside them.",
               "work": "\\(\\dfrac{1}{5}\\ln\\dfrac{12}{7}\\)"
             },
             {
@@ -13265,7 +13265,7 @@
               "work": "\\(\\dfrac{x+34}{(x-6)(x+2)}=\\dfrac{A}{x-6}+\\dfrac{B}{x+2}\\)"
             },
             {
-              "explain": "Multiply through by the denominator.",
+              "explain": "Multiply through by the denominator to clear the fractions.",
               "work": "\\(x+34=A(x+2)+B(x-6)\\)"
             },
             {
@@ -15133,7 +15133,7 @@
               "hint": "Change limits and dx.",
               "steps": [
                 {
-                  "explain": "Let \\(x=\\dfrac1u\\) and differentiate to find \\(dx\\).",
+                  "explain": "Let \\(x=\\dfrac{1}{u}\\) and differentiate to find \\(dx\\).",
                   "work": "\\(dx=-\\dfrac{du}{u^2}\\)"
                 },
                 {
@@ -17558,15 +17558,15 @@
               "work": "\\(\\int\\dfrac{dx}{\\sqrt{2^2-(x+1)^2}}\\)"
             },
             {
-              "explain": "Recall the standard result.",
+              "explain": "Recall the standard inverse sine result for this form.",
               "work": "\\(\\int\\dfrac{du}{\\sqrt{a^2-u^2}}=\\sin^{-1}\\dfrac{u}{a}+C\\)"
             },
             {
-              "explain": "Put \\(a=2\\) and \\(u=x+1\\).",
+              "explain": "Put \\(a=2\\) and \\(u=x+1\\) into the result.",
               "work": "\\(\\sin^{-1}\\dfrac{x+1}{2}+C\\)"
             },
             {
-              "explain": "Check by differentiating.",
+              "explain": "Differentiate the answer to check that it is correct.",
               "work": "\\(\\dfrac{1}{\\sqrt{4-(x+1)^2}}\\ \\checkmark\\)"
             },
             {
@@ -17719,7 +17719,7 @@
               "work": "\\(\\dfrac{1}{2}\\int\\dfrac{dx}{x^2+\\dfrac{3}{2}x+2}\\)"
             },
             {
-              "explain": "Complete the square.",
+              "explain": "Complete the square in the quadratic denominator first.",
               "work": "\\(x^2+\\dfrac{3}{2}x+2=\\left(x+\\dfrac{3}{4}\\right)^2+\\dfrac{23}{16}\\)"
             },
             {
@@ -17727,7 +17727,7 @@
               "work": "\\(a=\\dfrac{\\sqrt{23}}{4},\\quad u=x+\\dfrac{3}{4}\\)"
             },
             {
-              "explain": "Apply \\(\\int\\dfrac{du}{u^2+a^2}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{u}{a}\\).",
+              "explain": "Apply the rule \\(\\int\\dfrac{du}{u^2+a^2}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{u}{a}\\) to this form.",
               "work": "\\(\\dfrac{1}{2}\\times\\dfrac{4}{\\sqrt{23}}\\tan^{-1}\\dfrac{4x+3}{\\sqrt{23}}\\)"
             },
             {
@@ -18245,7 +18245,7 @@
               "work": "\\(a=\\dfrac12\\)"
             },
             {
-              "explain": "Apply \\(\\dfrac1a\\tan^{-1}\\dfrac ua\\).",
+              "explain": "Apply \\(\\dfrac{1}{a}\\tan^{-1}\\dfrac{u}{a}\\).",
               "work": "\\(2\\tan^{-1}(2x-\\sqrt3)+C\\)"
             },
             {
@@ -18855,7 +18855,7 @@
               "work": "\\(du=\\dfrac{2x}{1+x^2}dx,\\quad v=x\\)"
             },
             {
-              "explain": "Apply the parts formula.",
+              "explain": "Apply the integration by parts formula with these choices.",
               "work": "\\(\\left[x\\ln(1+x^2)\\right]_0^1-\\int_0^1\\dfrac{2x^2}{1+x^2}\\,dx\\)"
             },
             {
@@ -18863,15 +18863,15 @@
               "work": "\\(\\dfrac{2x^2}{1+x^2}=2-\\dfrac{2}{1+x^2}\\)"
             },
             {
-              "explain": "Integrate the remaining terms.",
+              "explain": "Integrate the remaining terms after simplifying the fraction.",
               "work": "\\(\\ln2-\\left[2x-2\\tan^{-1}x\\right]_0^1\\)"
             },
             {
-              "explain": "Substitute the limits.",
+              "explain": "Substitute the two limits into the integrated expression.",
               "work": "\\(\\ln2-2+2\\times\\dfrac{\\pi}{4}\\)"
             },
             {
-              "explain": "Simplify to the final value.",
+              "explain": "Simplify the expression to reach the final value.",
               "work": "\\(\\ln2-2+\\dfrac{\\pi}{2}\\)"
             }
           ],
@@ -18908,19 +18908,19 @@
               "work": "\\(du=dx,\\quad v=-e^{-x}\\)"
             },
             {
-              "explain": "Apply the parts formula.",
+              "explain": "Apply the integration by parts formula to \\(I_1\\).",
               "work": "\\(I_1=\\left[-xe^{-x}\\right]_0^{\\frac14}+\\int_0^{\\frac14}e^{-x}\\,dx\\)"
             },
             {
-              "explain": "Evaluate the boundary term.",
+              "explain": "Evaluate the boundary term between the two limits.",
               "work": "\\(-\\dfrac{1}{4}e^{-\\frac14}\\)"
             },
             {
-              "explain": "Evaluate the remaining integral.",
+              "explain": "Now evaluate the remaining integral between the limits.",
               "work": "\\(\\left[-e^{-x}\\right]_0^{\\frac14}=1-e^{-\\frac14}\\)"
             },
             {
-              "explain": "Add the two results.",
+              "explain": "Add the two results together to get \\(I_1\\).",
               "work": "\\(1-\\dfrac{5}{4}e^{-\\frac14}=1-\\dfrac{5}{4e^{1/4}}\\)"
             }
           ],
@@ -18953,7 +18953,7 @@
           "solution": "The first recurrence.",
           "steps": [
             {
-              "explain": "Differentiate the product \\(x^{k+1}e^{-x}\\).",
+              "explain": "Differentiate the product \\(x^{k+1}e^{-x}\\) using the product rule.",
               "work": "\\((k+1)x^ke^{-x}-x^{k+1}e^{-x}\\)"
             },
             {
@@ -18961,7 +18961,7 @@
               "work": "\\(\\left[x^{k+1}e^{-x}\\right]_0^{\\frac14}=(k+1)I_k-I_{k+1}\\)"
             },
             {
-              "explain": "Evaluate the left side.",
+              "explain": "Evaluate the left side between the limits of integration.",
               "work": "\\(4^{-k-1}e^{-\\frac14}=(k+1)I_k-I_{k+1}\\)"
             },
             {
@@ -18969,7 +18969,7 @@
               "work": "\\(kI_k+I_k-I_{k+1}=4^{-k-1}e^{-\\frac14}\\)"
             },
             {
-              "explain": "Rearrange into the requested form.",
+              "explain": "Rearrange the equation into the form that was requested.",
               "work": "\\(kI_k=I_{k+1}-I_k+4^{-k-1}e^{-\\frac14}\\)"
             }
           ],
@@ -19014,11 +19014,11 @@
               "work": "\\(\\dfrac{\\dfrac1{16}\\left(1-\\left(\\dfrac14\\right)^n\\right)}{1-\\dfrac14}\\)"
             },
             {
-              "explain": "Simplify the fraction.",
+              "explain": "Simplify the fraction that comes from the sum.",
               "work": "\\(\\dfrac{1}{12}\\left(1-\\left(\\dfrac{1}{4}\\right)^n\\right)\\)"
             },
             {
-              "explain": "Combine the two parts.",
+              "explain": "Combine the two parts to obtain the final expression.",
               "work": "\\(I_{n+1}-I_1+\\dfrac{1-\\left(\\dfrac14\\right)^n}{12e^{1/4}}\\)"
             }
           ],
@@ -19157,7 +19157,7 @@
               "work": "\\(u'=-\\dfrac{1}{\\sqrt{1-x^2}},\\qquad v=x\\)"
             },
             {
-              "explain": "Apply the parts formula.",
+              "explain": "Apply the integration by parts formula to this integral.",
               "work": "\\(\\int uv'\\,dx=uv-\\int u'v\\,dx\\)"
             },
             {
@@ -21658,11 +21658,11 @@
               "work": "\\(u=x,\\qquad dv=2xe^{x^2}dx\\)"
             },
             {
-              "explain": "Integrate the second factor.",
+              "explain": "Integrate the second factor to find the function \\(v\\).",
               "work": "\\(v=e^{x^2}\\)"
             },
             {
-              "explain": "Apply the parts formula.",
+              "explain": "Apply the integration by parts formula to this integral.",
               "work": "\\(\\int x\\cdot2xe^{x^2}\\,dx=xe^{x^2}-\\int e^{x^2}\\,dx\\)"
             },
             {
@@ -21670,7 +21670,7 @@
               "work": "\\(xe^{x^2}+C\\)"
             },
             {
-              "explain": "Check by differentiating.",
+              "explain": "Differentiate the answer to check it gives the integrand.",
               "work": "\\(e^{x^2}+2x^2e^{x^2}=(1+2x^2)e^{x^2}\\ \\checkmark\\)"
             },
             {
@@ -23561,7 +23561,7 @@
               "work": "\\(\\int_0^{\\frac\\pi2}\\sin^5\\theta\\,d\\theta=\\dfrac{4}{5}\\times\\dfrac{2}{3}\\)"
             },
             {
-              "explain": "Multiply the fractions.",
+              "explain": "Multiply the two fractions together to simplify them.",
               "work": "\\(\\dfrac{8}{15}\\)"
             },
             {
@@ -23569,7 +23569,7 @@
               "work": "\\(16\\times\\dfrac{8}{15}\\)"
             },
             {
-              "explain": "State the value.",
+              "explain": "State the value of the integral that was required.",
               "work": "\\(\\dfrac{128}{15}\\)"
             },
             {
@@ -23727,23 +23727,23 @@
               "work": "\\(\\sec^2x=1+\\tan^2x\\)"
             },
             {
-              "explain": "So the integral becomes this.",
+              "explain": "So the whole integral can be written this way.",
               "work": "\\(\\int(\\tan^2x+1)\\sec^2x\\,dx\\)"
             },
             {
-              "explain": "Substitute \\(u\\) for tangent.",
+              "explain": "Substitute \\(u=\\tan x\\) and find \\(du\\) as well.",
               "work": "\\(u=\\tan x,\\qquad du=\\sec^2x\\,dx\\)"
             },
             {
-              "explain": "Integrate the polynomial.",
+              "explain": "Integrate the polynomial in \\(u\\) term by term.",
               "work": "\\(\\int(u^2+1)\\,du=\\dfrac{u^3}{3}+u+C\\)"
             },
             {
-              "explain": "Put tangent back.",
+              "explain": "Replace \\(u\\) with \\(\\tan x\\) to return to \\(x\\).",
               "work": "\\(\\dfrac{\\tan^3x}{3}+\\tan x+C\\)"
             },
             {
-              "explain": "Check by differentiating.",
+              "explain": "Differentiate the answer to check it gives the integrand.",
               "work": "\\(\\tan^2x\\sec^2x+\\sec^2x=\\sec^4x\\ \\checkmark\\)"
             }
           ],
@@ -25051,7 +25051,7 @@
               "work": "\\(\\int\\tan^4x\\,dx=\\dfrac{\\tan^3x}{3}-\\tan x+x\\)"
             },
             {
-              "explain": "Combine everything, watching the signs.",
+              "explain": "Combine all the parts, watching the signs carefully.",
               "work": "\\(\\dfrac{\\tan^5x}{5}-\\dfrac{\\tan^3x}{3}+\\tan x-x+C\\)"
             },
             {
@@ -25978,7 +25978,7 @@
             },
             {
               "explain": "Integrate.",
-              "work": "\\(\\left[-\\dfrac1u-u\\right]_{\\frac12}^{\\frac{\\sqrt3}{2}}\\)"
+              "work": "\\(\\left[-\\dfrac{1}{u}-u\\right]_{\\frac12}^{\\frac{\\sqrt3}{2}}\\)"
             },
             {
               "explain": "Upper limit.",
@@ -26659,7 +26659,7 @@
                   "work": "\\(u=x^n,\\qquad v'=e^{-x}\\)"
                 },
                 {
-                  "explain": "Differentiate and integrate.",
+                  "explain": "Differentiate \\(u\\) and integrate \\(dv\\) for parts.",
                   "work": "\\(u'=nx^{n-1},\\qquad v=-e^{-x}\\)"
                 },
                 {
@@ -26667,11 +26667,11 @@
                   "work": "\\(\\int_0^1x^ne^{-x}\\,dx=\\left[-x^ne^{-x}\\right]_0^1+n\\int_0^1x^{n-1}e^{-x}\\,dx\\)"
                 },
                 {
-                  "explain": "Evaluate the boundary term.",
+                  "explain": "Evaluate the boundary term at the two limits.",
                   "work": "\\(\\left[-x^ne^{-x}\\right]_0^1=-\\dfrac{1}{e}\\)"
                 },
                 {
-                  "explain": "Divide both sides by \\(n!\\).",
+                  "explain": "Divide both sides of the equation by \\(n!\\).",
                   "work": "\\(I_n=-\\dfrac{1}{e\\,n!}+\\dfrac{1}{(n-1)!}\\int_0^1x^{n-1}e^{-x}\\,dx\\)"
                 },
                 {
@@ -26679,7 +26679,7 @@
                   "work": "\\(I_n=-\\dfrac{1}{e\\,n!}+I_{n-1}\\)"
                 },
                 {
-                  "explain": "Rearrange and multiply by \\(e\\).",
+                  "explain": "Rearrange the equation and multiply both sides by \\(e\\).",
                   "work": "\\(I_{n-1}-I_n=\\dfrac{1}{e\\,n!}\\)\n\\(\\dfrac{1}{n!}=e(I_{n-1}-I_n)\\quad\\blacksquare\\)"
                 }
               ],
@@ -26716,15 +26716,15 @@
                   "work": "\\(I_0=\\int_0^1e^{-x}\\,dx=1-\\dfrac{1}{e}\\)"
                 },
                 {
-                  "explain": "Apply the rule with \\(n=1\\).",
+                  "explain": "Apply the recurrence rule first with \\(n=1\\).",
                   "work": "\\(I_1=1-\\dfrac{1}{e}-\\dfrac{1}{e}=1-\\dfrac{2}{e}\\)"
                 },
                 {
-                  "explain": "Apply it with \\(n=2\\).",
+                  "explain": "Apply the recurrence rule again with \\(n=2\\).",
                   "work": "\\(I_2=1-\\dfrac{2}{e}-\\dfrac{1}{2e}=1-\\dfrac{5}{2e}\\)"
                 },
                 {
-                  "explain": "Apply it with \\(n=3\\).",
+                  "explain": "Apply the recurrence rule once more with \\(n=3\\).",
                   "work": "\\(I_3=1-\\dfrac{5}{2e}-\\dfrac{1}{6e}=1-\\dfrac{8}{3e}\\)"
                 },
                 {
@@ -26732,7 +26732,7 @@
                   "work": "\\(I_4=1-\\dfrac{8}{3e}-\\dfrac{1}{24e}\\)"
                 },
                 {
-                  "explain": "Combine the fractions over \\(24e\\).",
+                  "explain": "Combine all the fractions over the denominator \\(24e\\).",
                   "work": "\\(I_4=1-\\dfrac{65}{24e}\\)"
                 }
               ],
@@ -32043,7 +32043,7 @@
               "hint": "The step uses integration by parts once.",
               "steps": [
                 {
-                  "explain": "Test \\(n=0\\) directly.",
+                  "explain": "Test the base case \\(n=0\\) by integrating directly.",
                   "work": "\\(I_0=\\int_0^xe^{-t}\\,dt=1-e^{-x}\\ \\checkmark\\)"
                 },
                 {
@@ -32055,11 +32055,11 @@
                   "work": "\\(I_{k+1}=\\left[-t^{k+1}e^{-t}\\right]_0^x+(k+1)I_k\\)"
                 },
                 {
-                  "explain": "Evaluate the boundary term.",
+                  "explain": "Evaluate the boundary term left by the integration.",
                   "work": "\\(-x^{k+1}e^{-x}+(k+1)I_k\\)"
                 },
                 {
-                  "explain": "Substitute the assumption.",
+                  "explain": "Substitute the assumption for \\(I_k\\) into the expression.",
                   "work": "\\(-x^{k+1}e^{-x}+(k+1)!\\left[1-e^{-x}\\left(1+\\dots+\\dfrac{x^k}{k!}\\right)\\right]\\)"
                 },
                 {
@@ -32109,11 +32109,11 @@
                   "work": "\\(0\\le\\int_0^1t^ne^{-t}\\,dt\\le\\int_0^1t^n\\,dt\\)"
                 },
                 {
-                  "explain": "Evaluate the right-hand integral.",
+                  "explain": "Evaluate the simpler integral on the right-hand side.",
                   "work": "\\(\\int_0^1t^n\\,dt=\\dfrac{1}{n+1}\\)"
                 },
                 {
-                  "explain": "So the result is proved.",
+                  "explain": "So the required inequality is therefore proved true.",
                   "work": "\\(0\\le\\int_0^1t^ne^{-t}\\,dt\\le\\dfrac{1}{n+1}\\quad\\blacksquare\\)"
                 }
               ],
@@ -32193,11 +32193,11 @@
                   "work": "\\(1-e^{-1}\\left(1+\\dots+\\dfrac{1}{n!}\\right)\\to0\\)"
                 },
                 {
-                  "explain": "Rearrange this limit.",
+                  "explain": "Rearrange this limit so the series is on its own.",
                   "work": "\\(e^{-1}\\left(1+\\dots+\\dfrac{1}{n!}\\right)\\to1\\)"
                 },
                 {
-                  "explain": "Multiply both sides by \\(e\\).",
+                  "explain": "Multiply both sides by \\(e\\) to finish the proof.",
                   "work": "\\(1+\\dfrac{1}{1!}+\\dots+\\dfrac{1}{n!}\\to e\\)"
                 },
                 {
@@ -32751,7 +32751,7 @@
                   "work": "\\(\\int\\dfrac{(x^2+1)-x^2}{(x^2+1)^n}\\,dx\\)"
                 },
                 {
-                  "explain": "Simplify the numerator.",
+                  "explain": "Simplify the numerator so the integral becomes simpler.",
                   "work": "\\(\\int\\dfrac{dx}{(x^2+1)^n}\\)"
                 },
                 {
@@ -32793,7 +32793,7 @@
                   "work": "\\(v=-\\dfrac{1}{2(n-1)(x^2+1)^{n-1}}\\)"
                 },
                 {
-                  "explain": "Apply the parts formula.",
+                  "explain": "Apply the integration by parts formula to this integral.",
                   "work": "\\(\\int\\dfrac{x^2\\,dx}{(x^2+1)^n}=-\\dfrac{x}{2(n-1)(x^2+1)^{n-1}}+\\dfrac{I_{n-1}}{2(n-1)}\\)"
                 },
                 {
@@ -32801,15 +32801,15 @@
                   "work": "\\(I_n=I_{n-1}-\\int\\dfrac{x^2\\,dx}{(x^2+1)^n}\\)"
                 },
                 {
-                  "explain": "Substitute and collect the terms.",
+                  "explain": "Substitute this result back and collect the terms.",
                   "work": "\\(I_n=\\dfrac{x}{(2n-2)(x^2+1)^{n-1}}+\\left(1-\\dfrac{1}{2n-2}\\right)I_{n-1}\\)"
                 },
                 {
-                  "explain": "Simplify the coefficient.",
+                  "explain": "Simplify the coefficient into a single fraction.",
                   "work": "\\(1-\\dfrac{1}{2n-2}=\\dfrac{2n-3}{2n-2}\\)"
                 },
                 {
-                  "explain": "So the constants are these.",
+                  "explain": "So the two constants can now be read off.",
                   "work": "\\(A=\\dfrac{1}{2n-2},\\quad B=\\dfrac{2n-3}{2n-2}\\)"
                 },
                 {
@@ -32974,15 +32974,15 @@
                   "work": "\\(I_0=\\sqrt3\\)"
                 },
                 {
-                  "explain": "Apply the formula with \\(n=1\\).",
+                  "explain": "Apply the reduction formula with \\(n=1\\) first.",
                   "work": "\\(I_1=\\dfrac{6}{3}I_0=2\\sqrt3\\)"
                 },
                 {
-                  "explain": "Apply it with \\(n=2\\).",
+                  "explain": "Apply the reduction formula again with \\(n=2\\).",
                   "work": "\\(I_2=\\dfrac{12}{5}I_1=\\dfrac{24\\sqrt3}{5}\\)"
                 },
                 {
-                  "explain": "Apply it with \\(n=3\\).",
+                  "explain": "Then apply the reduction formula once more with \\(n=3\\).",
                   "work": "\\(I_3=\\dfrac{18}{7}I_2\\)"
                 },
                 {
@@ -38337,7 +38337,7 @@
               "work": "\\(\\int_a^bf\\,dx\\le\\int_a^bg\\,dx\\)"
             },
             {
-              "explain": "That contradicts what is given.",
+              "explain": "This contradicts the condition that we were given.",
               "work": "\\(\\text{contradiction}\\)"
             },
             {
@@ -38394,7 +38394,7 @@
                   "work": "\\(x=a\\Rightarrow u=b,\\quad x=b\\Rightarrow u=a\\)"
                 },
                 {
-                  "explain": "Rewrite the right-hand integral.",
+                  "explain": "Rewrite the right-hand integral using the substitution.",
                   "work": "\\(\\int_b^ag(u)(-du)\\)"
                 },
                 {
@@ -38456,7 +38456,7 @@
                   "work": "\\(2I=2\\int_0^af(x)\\,dx\\)"
                 },
                 {
-                  "explain": "Divide by 2 to finish.",
+                  "explain": "Divide both sides by 2 to finish the proof.",
                   "work": "\\(I=\\int_0^af(x)\\,dx\\quad\\blacksquare\\)"
                 }
               ],
@@ -38678,7 +38678,7 @@
               "work": "\\(\\int\\dfrac{dx}{x^2+a^2}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{x}{a}\\)"
             },
             {
-              "explain": "Apply the rule.",
+              "explain": "Apply the standard inverse tangent rule to this form.",
               "work": "\\(\\dfrac{1}{2}\\tan^{-1}\\dfrac{x}{2}\\)"
             },
             {
@@ -38731,7 +38731,7 @@
                   "work": "\\(S=1+r+r^2+\\dots+r^{n-1}\\)"
                 },
                 {
-                  "explain": "Multiply both sides by \\(r\\).",
+                  "explain": "Multiply both sides of the sum by \\(r\\).",
                   "work": "\\(rS=r+r^2+\\dots+r^n\\)"
                 },
                 {
@@ -38836,11 +38836,11 @@
                   "work": "\\(x+\\dfrac{x^2}{2}+\\dfrac{x^3}{3}+\\dots+\\dfrac{x^n}{n}+\\dots\\)"
                 },
                 {
-                  "explain": "Integrate the right side.",
+                  "explain": "Integrate the right-hand side to obtain a logarithm.",
                   "work": "\\(\\int_0^x\\dfrac{dr}{1-r}=\\left[-\\ln(1-r)\\right]_0^x\\)"
                 },
                 {
-                  "explain": "Substitute the limits, using \\(\\ln1=0\\).",
+                  "explain": "Substitute the limits, using the fact that \\(\\ln1=0\\).",
                   "work": "\\(-\\ln(1-x)\\quad\\blacksquare\\)"
                 }
               ],
@@ -38949,7 +38949,7 @@
                   "work": "\\(\\text{Area}=\\int_q^p(x-q)(x-p)^2\\,dx\\)"
                 },
                 {
-                  "explain": "Integrate by parts with \\(u=x-q\\).",
+                  "explain": "Integrate by parts, choosing \\(u=x-q\\) for this integral.",
                   "work": "\\(\\left[(x-q)\\dfrac{(x-p)^3}{3}\\right]_q^p-\\int_q^p\\dfrac{(x-p)^3}{3}\\,dx\\)"
                 },
                 {
@@ -38957,11 +38957,11 @@
                   "work": "\\(-\\int_q^p\\dfrac{(x-p)^3}{3}\\,dx\\)"
                 },
                 {
-                  "explain": "Integrate the remaining power.",
+                  "explain": "Integrate the remaining power of the bracket directly.",
                   "work": "\\(-\\left[\\dfrac{(x-p)^4}{12}\\right]_q^p\\)"
                 },
                 {
-                  "explain": "Substitute the limits, noting \\((q-p)^4=(p-q)^4\\).",
+                  "explain": "Substitute the limits, noting that \\((q-p)^4=(p-q)^4\\).",
                   "work": "\\(\\dfrac{(p-q)^4}{12}\\quad\\blacksquare\\)"
                 }
               ],
