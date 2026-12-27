@@ -1888,30 +1888,34 @@
           "hint": "Each particle has a component of weight down its plane, balanced by the same tension.",
           "steps": [
             {
-              "explain": "Resolve each weight along its own plane.",
-              "work": "\\(m_{1}g\\sin2\\theta,\\quad m_{2}g\\sin\\theta\\)",
+              "explain": "Resolve each weight down its own plane.",
+              "work": "\\(m_1g\\sin2\\theta,\\qquad m_2g\\sin\\theta\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 160\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"140.0\" x2=\"350.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"140.0\" x2=\"150.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"40.0\" x2=\"320.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"91.8,104.7 109.2,85.3 94.3,72.0 76.9,91.3\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><text x=\"93.1\" y=\"92.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">m₁</text><polygon points=\"240.8,93.4 263.2,106.6 273.3,89.4 250.9,76.2\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><text x=\"257.1\" y=\"95.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">m₂</text><circle cx=\"150\" cy=\"38\" r=\"9\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"101.8\" y1=\"78.6\" x2=\"143.5\" y2=\"34.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"245.9\" y1=\"84.8\" x2=\"156.0\" y2=\"31.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"96.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2θ</text><text x=\"274.0\" y=\"135.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><line x1=\"93.1\" y1=\"88.3\" x2=\"66.6\" y2=\"117.7\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"62.3,122.5 65.3,114.4 70.0,118.7\" fill=\"#dc2626\"/><text x=\"35.1\" y=\"110.3\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">m₁g sin 2θ</text><line x1=\"257.1\" y1=\"91.4\" x2=\"291.2\" y2=\"111.5\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"296.7,114.7 288.2,113.4 291.4,107.9\" fill=\"#2563eb\"/><text x=\"323.1\" y=\"99.4\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">m₂g sin θ</text></svg>"
               }
             },
             {
-              "explain": "The string has the same tension on both sides.",
-              "work": "\\(T=m_{1}g\\sin2\\theta=m_{2}g\\sin\\theta\\)",
+              "explain": "The system is at rest, so each component equals the tension.",
+              "work": "\\(T=m_1g\\sin2\\theta\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 160\" width=\"100%\" height=\"auto\" style=\"max-width:400px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"30.0\" y1=\"140.0\" x2=\"350.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"140.0\" x2=\"150.0\" y2=\"40.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"40.0\" x2=\"320.0\" y2=\"140.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"91.8,104.7 109.2,85.3 94.3,72.0 76.9,91.3\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><text x=\"93.1\" y=\"92.3\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">m₁</text><polygon points=\"240.8,93.4 263.2,106.6 273.3,89.4 250.9,76.2\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/><text x=\"257.1\" y=\"95.4\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">m₂</text><circle cx=\"150\" cy=\"38\" r=\"9\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"1.3\"/><line x1=\"101.8\" y1=\"78.6\" x2=\"143.5\" y2=\"34.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><line x1=\"245.9\" y1=\"84.8\" x2=\"156.0\" y2=\"31.0\" stroke=\"#1e293b\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"96.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2θ</text><text x=\"274.0\" y=\"135.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">θ</text><line x1=\"93.1\" y1=\"88.3\" x2=\"66.6\" y2=\"117.7\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"62.3,122.5 65.3,114.4 70.0,118.7\" fill=\"#dc2626\"/><text x=\"35.1\" y=\"110.3\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">m₁g sin 2θ</text><line x1=\"257.1\" y1=\"91.4\" x2=\"291.2\" y2=\"111.5\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"296.7,114.7 288.2,113.4 291.4,107.9\" fill=\"#2563eb\"/><text x=\"323.1\" y=\"99.4\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"11\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">m₂g sin θ</text><text x=\"105.0\" y=\"45.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text><text x=\"215.0\" y=\"45.0\" text-anchor=\"middle\" fill=\"#16a34a\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">T</text></svg>"
               }
             },
             {
-              "explain": "Divide to find the ratio of the masses.",
-              "work": "\\(\\dfrac{m_{1}}{m_{2}}=\\dfrac{\\sin\\theta}{\\sin2\\theta}\\)"
+              "explain": "The tension is also equal to the other component.",
+              "work": "\\(T=m_2g\\sin\\theta\\)"
             },
             {
-              "explain": "Use the double angle formula for sine.",
-              "work": "\\(=\\dfrac{\\sin\\theta}{2\\sin\\theta\\cos\\theta}\\)"
+              "explain": "Set them equal and make the ratio the subject.",
+              "work": "\\(\\dfrac{m_1}{m_2}=\\dfrac{\\sin\\theta}{\\sin2\\theta}\\)"
             },
             {
-              "explain": "Simplify to the form given.",
-              "work": "\\(=\\dfrac{\\sec\\theta}{2}\\)"
+              "explain": "Use the double angle formula.",
+              "work": "\\(\\dfrac{\\sin\\theta}{2\\sin\\theta\\cos\\theta}\\)"
+            },
+            {
+              "explain": "Cancel the sine to get the answer.",
+              "work": "\\(\\dfrac{\\sec\\theta}{2}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -9502,24 +9506,24 @@
               "hint": "Differentiate twice.",
               "steps": [
                 {
-                  "explain": "Differentiate the displacement once.",
+                  "explain": "Differentiate the displacement to get the velocity.",
                   "work": "\\(\\dot x=-4\\sin\\left(2t-\\dfrac{2\\pi}{3}\\right)\\)"
                 },
                 {
-                  "explain": "Differentiate a second time.",
+                  "explain": "Differentiate again for the acceleration.",
                   "work": "\\(\\ddot x=-8\\cos\\left(2t-\\dfrac{2\\pi}{3}\\right)\\)"
                 },
                 {
-                  "explain": "Use the original equation for the cosine.",
+                  "explain": "From the displacement, the cosine term is this.",
                   "work": "\\(2\\cos\\left(2t-\\dfrac{2\\pi}{3}\\right)=x-3\\)"
                 },
                 {
-                  "explain": "Substitute this into the acceleration.",
+                  "explain": "Substitute it into the acceleration.",
                   "work": "\\(\\ddot x=-4(x-3)\\)"
                 },
                 {
-                  "explain": "This is simple harmonic motion about three.",
-                  "work": "\\(\\text{proved}\\quad\\blacksquare\\)"
+                  "explain": "This has the form \\(-n^2(x-c)\\), so the motion is simple harmonic about 3.",
+                  "work": "\\(n=2,\\quad c=3\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -9548,24 +9552,20 @@
               "hint": "Read \\(n\\) from the formula.",
               "steps": [
                 {
-                  "explain": "Read the angular frequency from the equation.",
-                  "work": "\\(n=2\\)"
+                  "explain": "Read the value of \\(n\\) from the equation.",
+                  "work": "\\(\\ddot x=-n^2(x-c),\\quad n=2\\)"
                 },
                 {
-                  "explain": "The period is two pi over this.",
+                  "explain": "The period of simple harmonic motion is this.",
                   "work": "\\(T=\\dfrac{2\\pi}{n}\\)"
                 },
                 {
-                  "explain": "Substitute the frequency.",
+                  "explain": "Substitute the value.",
                   "work": "\\(T=\\dfrac{2\\pi}{2}\\)"
                 },
                 {
-                  "explain": "Simplify the fraction.",
+                  "explain": "Simplify to get the period.",
                   "work": "\\(T=\\pi\\)"
-                },
-                {
-                  "explain": "The motion repeats every pi seconds.",
-                  "work": "\\(\\pi\\ \\text{s}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -9603,28 +9603,24 @@
               "hint": "Speed 2 means velocity \\(+2\\) or \\(-2\\).",
               "steps": [
                 {
-                  "explain": "Set the speed equal to two.",
+                  "explain": "The speed is 2 when the velocity is plus or minus 2.",
                   "work": "\\(-4\\sin\\left(2t-\\dfrac{2\\pi}{3}\\right)=\\pm2\\)"
                 },
                 {
-                  "explain": "Solve for the sine value.",
-                  "work": "\\(\\sin\\left(2t-\\dfrac{2\\pi}{3}\\right)=\\pm\\dfrac12\\)"
+                  "explain": "Divide by \\(-4\\).",
+                  "work": "\\(\\sin\\left(2t-\\dfrac{2\\pi}{3}\\right)=\\pm\\dfrac{1}{2}\\)"
                 },
                 {
-                  "explain": "Find the range of the angle.",
+                  "explain": "Work out the range of the angle for one period of \\(\\pi\\).",
                   "work": "\\(-\\dfrac{2\\pi}{3}\\le2t-\\dfrac{2\\pi}{3}\\le\\dfrac{4\\pi}{3}\\)"
                 },
                 {
-                  "explain": "List the angles in this range.",
+                  "explain": "List the angles in that range with sine of size one half.",
                   "work": "\\(-\\dfrac{\\pi}{6},\\ \\dfrac{\\pi}{6},\\ \\dfrac{5\\pi}{6},\\ \\dfrac{7\\pi}{6}\\)"
                 },
                 {
-                  "explain": "Add two thirds pi and halve each.",
+                  "explain": "Add \\(\\dfrac{2\\pi}{3}\\) and halve each angle.",
                   "work": "\\(t=\\dfrac{\\pi}{4},\\ \\dfrac{5\\pi}{12},\\ \\dfrac{3\\pi}{4},\\ \\dfrac{11\\pi}{12}\\)"
-                },
-                {
-                  "explain": "All four lie within the first pi seconds.",
-                  "work": "\\(\\text{four times}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -22352,24 +22348,24 @@
               "hint": "Write \\(\\ddot x\\) as a derivative with respect to \\(x\\).",
               "steps": [
                 {
-                  "explain": "Write the acceleration as a derivative in x.",
-                  "work": "\\(\\dfrac{d}{dx}\\left(\\dfrac12v^{2}\\right)=18x^{3}+27x^{2}+9x\\)"
+                  "explain": "Acceleration can be written using the speed squared.",
+                  "work": "\\(\\dfrac{d}{dx}\\left(\\dfrac{1}{2}v^2\\right)=18x^3+27x^2+9x\\)"
                 },
                 {
-                  "explain": "Integrate both sides with respect to x.",
-                  "work": "\\(\\dfrac12v^{2}=\\dfrac92x^{4}+9x^{3}+\\dfrac92x^{2}+C\\)"
+                  "explain": "Integrate with respect to \\(x\\).",
+                  "work": "\\(\\dfrac{1}{2}v^2=\\dfrac{9}{2}x^4+9x^3+\\dfrac{9}{2}x^2+C\\)"
                 },
                 {
-                  "explain": "Use the initial values to find the constant.",
-                  "work": "\\(18=72-72+18+C,\\quad C=0\\)"
+                  "explain": "Use the starting values \\(x=-2\\) and \\(v=-6\\).",
+                  "work": "\\(18=72-72+18+C\\)\n\\(C=0\\)"
                 },
                 {
-                  "explain": "Double both sides of the equation.",
-                  "work": "\\(v^{2}=9x^{4}+18x^{3}+9x^{2}\\)"
+                  "explain": "Multiply by 2.",
+                  "work": "\\(v^2=9x^4+18x^3+9x^2\\)"
                 },
                 {
-                  "explain": "Factorise to the required form.",
-                  "work": "\\(v^{2}=9x^{2}(1+x)^{2}\\quad\\blacksquare\\)"
+                  "explain": "Factorise.",
+                  "work": "\\(v^2=9x^2(1+x)^2\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -22398,23 +22394,23 @@
               "hint": "Choose the sign of \\(v\\) using the initial values.",
               "steps": [
                 {
-                  "explain": "Take the square root of both sides.",
+                  "explain": "Take the square root of part (i).",
                   "work": "\\(v=\\pm3x(1+x)\\)"
                 },
                 {
-                  "explain": "Choose the sign that matches the start.",
+                  "explain": "At the start \\(x=-2\\) gives \\(3x(1+x)=6\\), but the velocity is \\(-6\\).",
                   "work": "\\(v=-3x(1+x)\\)"
                 },
                 {
-                  "explain": "Write velocity as a derivative.",
+                  "explain": "Velocity is the rate of change of position.",
                   "work": "\\(\\dfrac{dx}{dt}=-3x(1+x)\\)"
                 },
                 {
                   "explain": "Separate the variables.",
-                  "work": "\\(\\int\\dfrac{dx}{x(1+x)}=\\int-3\\,dt\\)"
+                  "work": "\\(\\dfrac{dx}{x(1+x)}=-3\\,dt\\)"
                 },
                 {
-                  "explain": "This gives the required equation.",
+                  "explain": "Integrate both sides, with the constant absorbed in the integral.",
                   "work": "\\(\\int\\dfrac{dx}{x(1+x)}=-3t\\quad\\blacksquare\\)"
                 }
               ],
@@ -22444,28 +22440,32 @@
               "hint": "Use partial fractions.",
               "steps": [
                 {
-                  "explain": "Use partial fractions on the left side.",
-                  "work": "\\(\\dfrac{1}{x(1+x)}=\\dfrac1x-\\dfrac{1}{x+1}\\)"
+                  "explain": "Split into partial fractions.",
+                  "work": "\\(\\dfrac{1}{x(1+x)}=\\dfrac{1}{x}-\\dfrac{1}{x+1}\\)"
                 },
                 {
-                  "explain": "Integrate both parts with logarithms.",
+                  "explain": "Integrate to logarithms.",
                   "work": "\\(\\ln\\left|\\dfrac{x}{x+1}\\right|=-3t+C\\)"
                 },
                 {
-                  "explain": "At time zero x is negative two.",
+                  "explain": "At the start \\(x=-2\\), so find the constant.",
                   "work": "\\(C=\\ln2\\)"
                 },
                 {
-                  "explain": "Exponentiate both sides.",
+                  "explain": "Take exponentials of both sides.",
                   "work": "\\(\\dfrac{x}{x+1}=2e^{-3t}\\)"
                 },
                 {
-                  "explain": "Collect the terms in x.",
+                  "explain": "Multiply up and collect the terms in \\(x\\).",
                   "work": "\\(x(1-2e^{-3t})=2e^{-3t}\\)"
                 },
                 {
-                  "explain": "Solve for x and simplify.",
+                  "explain": "Divide and multiply top and bottom by \\(e^{3t}\\).",
                   "work": "\\(x=\\dfrac{2}{e^{3t}-2}\\)"
+                },
+                {
+                  "explain": "Check the starting value.",
+                  "work": "\\(\\dfrac{2}{1-2}=-2\\ \\checkmark\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -26489,24 +26489,20 @@
               "hint": "Acceleration is zero at terminal velocity.",
               "steps": [
                 {
-                  "explain": "Add the forces per unit mass downwards.",
-                  "work": "\\(\\ddot x=10-\\dfrac{v^{2}}{100}\\)"
+                  "explain": "Take downward as positive; gravity pulls down and resistance pushes up.",
+                  "work": "\\(\\ddot x=10-\\dfrac{v^2}{100}\\)"
                 },
                 {
-                  "explain": "Terminal velocity has zero acceleration.",
-                  "work": "\\(0=10-\\dfrac{v^{2}}{100}\\)"
+                  "explain": "At terminal velocity the acceleration is zero.",
+                  "work": "\\(0=10-\\dfrac{v^2}{100}\\)"
                 },
                 {
-                  "explain": "Solve for the square of the speed.",
-                  "work": "\\(v^{2}=1000\\)"
+                  "explain": "Solve for the square.",
+                  "work": "\\(v^2=1000\\)"
                 },
                 {
-                  "explain": "Take the positive square root.",
+                  "explain": "Speed is positive, so take the positive root.",
                   "work": "\\(v=10\\sqrt{10}\\)"
-                },
-                {
-                  "explain": "This is the limiting speed of the ball.",
-                  "work": "\\(10\\sqrt{10}\\ \\text{m s}^{-1}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -26544,28 +26540,28 @@
               "hint": "Use \\(v\\dfrac{dv}{dx}\\).",
               "steps": [
                 {
-                  "explain": "Write acceleration with distance.",
-                  "work": "\\(v\\dfrac{dv}{dx}=\\dfrac{1000-v^{2}}{100}\\)"
+                  "explain": "Write acceleration as \\(v\\dfrac{dv}{dx}\\).",
+                  "work": "\\(v\\dfrac{dv}{dx}=\\dfrac{1000-v^2}{100}\\)"
                 },
                 {
                   "explain": "Separate the variables.",
-                  "work": "\\(dx=\\dfrac{100v\\,dv}{1000-v^{2}}\\)"
+                  "work": "\\(dx=\\dfrac{100v}{1000-v^2}\\,dv\\)"
                 },
                 {
-                  "explain": "Integrate using a logarithm.",
-                  "work": "\\(x=-50\\ln(1000-v^{2})+C\\)"
+                  "explain": "Integrate both sides.",
+                  "work": "\\(x=-50\\ln(1000-v^2)+C\\)"
                 },
                 {
-                  "explain": "The ball starts at speed twenty.",
+                  "explain": "At the start \\(x=0\\) and \\(v=20\\).",
                   "work": "\\(C=50\\ln600\\)"
                 },
                 {
-                  "explain": "Combine into one logarithm.",
-                  "work": "\\(x=50\\ln\\dfrac{600}{1000-v^{2}}\\)"
+                  "explain": "Combine the logarithms.",
+                  "work": "\\(x=50\\ln\\dfrac{600}{1000-v^2}\\)"
                 },
                 {
-                  "explain": "Substitute the speed of thirty.",
-                  "work": "\\(x=50\\ln6\\)"
+                  "explain": "Put \\(v=30\\).",
+                  "work": "\\(x=50\\ln\\dfrac{600}{100}=50\\ln6\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -26614,31 +26610,35 @@
           "hint": "Use \\(\\dfrac{dv}{dt}\\); both forces act downwards on the way up.",
           "steps": [
             {
-              "explain": "Both gravity and resistance act downwards.",
-              "work": "\\(m\\ddot x=-mg-mkv^{2}\\)"
+              "explain": "Take upward as positive; gravity and resistance both act downward.",
+              "work": "\\(m\\ddot x=-mg-mkv^2\\)"
             },
             {
-              "explain": "Cancel the mass and write as a derivative.",
-              "work": "\\(\\dfrac{dv}{dt}=-(g+kv^{2})\\)"
+              "explain": "Cancel the mass and write acceleration as a time rate.",
+              "work": "\\(\\dfrac{dv}{dt}=-(g+kv^2)\\)"
             },
             {
               "explain": "Separate the variables.",
-              "work": "\\(dt=-\\dfrac{dv}{g+kv^{2}}\\)"
+              "work": "\\(dt=-\\dfrac{dv}{g+kv^2}\\)"
             },
             {
-              "explain": "The top is reached when the speed is zero.",
-              "work": "\\(T=\\int_{0}^{\\sqrt{\\dfrac gk}}\\dfrac{dv}{g+kv^{2}}\\)"
+              "explain": "Integrate from the starting speed down to zero.",
+              "work": "\\(T=\\int_0^{\\sqrt{\\frac{g}{k}}}\\dfrac{dv}{g+kv^2}\\)"
             },
             {
-              "explain": "Take k out of the denominator.",
-              "work": "\\(T=\\dfrac1k\\int_{0}^{\\sqrt{\\dfrac gk}}\\dfrac{dv}{\\dfrac gk+v^{2}}\\)"
+              "explain": "Take out the factor \\(k\\).",
+              "work": "\\(T=\\dfrac{1}{k}\\int_0^{\\sqrt{\\frac{g}{k}}}\\dfrac{dv}{\\dfrac{g}{k}+v^2}\\)"
             },
             {
-              "explain": "Integrate with inverse tangent.",
+              "explain": "Use the inverse tangent rule.",
+              "work": "\\(T=\\dfrac{1}{\\sqrt{gk}}\\left[\\tan^{-1}\\left(v\\sqrt{\\dfrac{k}{g}}\\right)\\right]_0^{\\sqrt{\\frac{g}{k}}}\\)"
+            },
+            {
+              "explain": "At the upper limit the argument equals 1.",
               "work": "\\(T=\\dfrac{1}{\\sqrt{gk}}\\tan^{-1}1\\)"
             },
             {
-              "explain": "Evaluate the inverse tangent.",
+              "explain": "So the time is this.",
               "work": "\\(T=\\dfrac{\\pi}{4\\sqrt{gk}}\\quad\\blacksquare\\)"
             }
           ],

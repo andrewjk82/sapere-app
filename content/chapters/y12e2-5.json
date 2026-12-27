@@ -2451,24 +2451,24 @@
           "hint": "Use \\(t=\\tan\\dfrac{x}{2}\\).",
           "steps": [
             {
-              "explain": "Use the half angle substitution for sine and cosine.",
-              "work": "\\(\\sin x=\\dfrac{2t}{1+t^{2}},\\ \\cos x=\\dfrac{1-t^{2}}{1+t^{2}},\\ dx=\\dfrac{2\\,dt}{1+t^{2}}\\)"
+              "explain": "Use the substitution \\(t=\\tan\\dfrac{x}{2}\\).",
+              "work": "\\(\\sin x=\\dfrac{2t}{1+t^2},\\quad\\cos x=\\dfrac{1-t^2}{1+t^2}\\)"
             },
             {
-              "explain": "Combine the denominator of the integrand.",
-              "work": "\\(2\\sin x+3\\cos x=\\dfrac{4t+3-3t^{2}}{1+t^{2}}\\)"
+              "explain": "The differential changes as follows.",
+              "work": "\\(dx=\\dfrac{2\\,dt}{1+t^2}\\)"
             },
             {
-              "explain": "Substitute and cancel the common factor.",
-              "work": "\\(\\int\\dfrac{2\\,dt}{-3t^{2}+4t+3}\\)"
+              "explain": "Substitute into the bottom.",
+              "work": "\\(2\\sin x+3\\cos x=\\dfrac{4t+3-3t^2}{1+t^2}\\)"
             },
             {
-              "explain": "Take out negative two to match the options.",
-              "work": "\\(=-2\\int\\dfrac{dt}{3t^{2}-4t-3}\\)"
+              "explain": "Divide, so the factors of \\(1+t^2\\) cancel.",
+              "work": "\\(\\int\\dfrac{2\\,dt}{-3t^2+4t+3}\\)"
             },
             {
-              "explain": "This matches the listed expression.",
-              "work": "\\(-2\\int\\dfrac{dt}{3t^{2}-4t-3}\\)"
+              "explain": "Take out a factor of \\(-1\\) from the bottom.",
+              "work": "\\(-2\\int\\dfrac{dt}{3t^2-4t-3}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
