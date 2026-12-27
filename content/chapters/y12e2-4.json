@@ -4783,24 +4783,24 @@
           "hint": "Go from \\(B\\) along \\(AB\\) for half its length.",
           "steps": [
             {
-              "explain": "Use the given ratio of the lengths.",
-              "work": "\\(\\overrightarrow{BC}=\\dfrac12\\overrightarrow{AB}\\)"
+              "explain": "\\(A,B,C\\) are on one line with \\(B\\) between, so \\(\\overrightarrow{BC}\\) points the same way as \\(\\overrightarrow{AB}\\). It is half as long.",
+              "work": "\\(\\overrightarrow{BC}=\\dfrac{1}{2}\\overrightarrow{AB}\\)"
             },
             {
-              "explain": "Write each vector using position vectors.",
-              "work": "\\(c-b=\\dfrac12(b-a)\\)"
+              "explain": "Write each vector as \"end minus start\" using position vectors.",
+              "work": "\\(\\underset{\\sim}{c}-\\underset{\\sim}{b}=\\dfrac{1}{2}(\\underset{\\sim}{b}-\\underset{\\sim}{a})\\)"
             },
             {
-              "explain": "Add b to both of sides.",
-              "work": "\\(c=b+\\dfrac12b-\\dfrac12a\\)"
+              "explain": "Add \\(\\underset{\\sim}{b}\\) to both sides.",
+              "work": "\\(\\underset{\\sim}{c}=\\underset{\\sim}{b}+\\dfrac{1}{2}\\underset{\\sim}{b}-\\dfrac{1}{2}\\underset{\\sim}{a}\\)"
             },
             {
-              "explain": "Collect the terms in b together.",
-              "work": "\\(c=\\dfrac32b-\\dfrac12a\\)"
+              "explain": "Collect the \\(\\underset{\\sim}{b}\\) terms.",
+              "work": "\\(\\underset{\\sim}{c}=\\dfrac{3}{2}\\underset{\\sim}{b}-\\dfrac{1}{2}\\underset{\\sim}{a}\\)"
             },
             {
-              "explain": "Write with a common factor half.",
-              "work": "\\(c=\\dfrac12(3b-a)\\)"
+              "explain": "Take out the factor \\(\\dfrac{1}{2}\\).",
+              "work": "\\(\\underset{\\sim}{c}=\\dfrac{1}{2}(3\\underset{\\sim}{b}-\\underset{\\sim}{a})\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -11058,28 +11058,28 @@
               "hint": "Equate components.",
               "steps": [
                 {
-                  "explain": "Equate the components of both lines.",
-                  "work": "\\(3+2\\lambda=-1+\\mu,\\ 2-\\lambda=1+\\mu\\)"
+                  "explain": "If the lines meet, some \\(\\lambda\\) and \\(\\mu\\) give the same point, so equate the first two components.",
+                  "work": "\\(3+2\\lambda=-1+\\mu,\\qquad2-\\lambda=1+\\mu\\)"
                 },
                 {
-                  "explain": "Solve these two equations together.",
-                  "work": "\\(\\lambda=-1,\\ \\mu=2\\)"
+                  "explain": "Subtract the second equation from the first to remove \\(\\mu\\).",
+                  "work": "\\(1+3\\lambda=-2\\ \\Rightarrow\\ \\lambda=-1,\\quad\\mu=2-(-1)-1=2\\)"
                 },
                 {
-                  "explain": "Check the third component is consistent.",
-                  "work": "\\(-1+(-1)=-2=-\\mu\\)"
+                  "explain": "Check that the third components also agree; otherwise the lines are skew.",
+                  "work": "\\(-1+\\lambda=-2,\\quad0-\\mu=-2\\ \\checkmark\\)"
                 },
                 {
-                  "explain": "Substitute to find the common point.",
-                  "work": "\\((1,3,-2)\\)"
+                  "explain": "Put \\(\\lambda=-1\\) into \\(L_1\\).",
+                  "work": "\\((3-2,\\ 2+1,\\ -1-1)=(1,3,-2)\\)"
                 },
                 {
-                  "explain": "Take scalar product of the directions.",
-                  "work": "\\((2,-1,1)\\cdot(1,1,-1)=2-1-1\\)"
+                  "explain": "Lines are perpendicular when the dot product of their directions is zero.",
+                  "work": "\\((2,-1,1)\\cdot(1,1,-1)=2(1)+(-1)(1)+1(-1)\\)"
                 },
                 {
-                  "explain": "Zero product shows they are perpendicular.",
-                  "work": "\\(0\\quad\\blacksquare\\)"
+                  "explain": "Evaluate.",
+                  "work": "\\(2-1-1=0\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -11108,23 +11108,23 @@
               "hint": "Add the \\(y\\) and \\(z\\) rows.",
               "steps": [
                 {
-                  "explain": "Use the common point and both directions.",
-                  "work": "\\((x,y,z)=(1,3,-2)+a(2,-1,1)+b(1,1,-1)\\quad\\blacksquare\\)"
+                  "explain": "The plane holds both lines, so it passes through their intersection \\((1,3,-2)\\) and contains both direction vectors.",
+                  "work": "\\(\\begin{bmatrix}x\\cr y\\cr z\\end{bmatrix}=\\begin{bmatrix}1\\cr 3\\cr -2\\end{bmatrix}+a\\begin{bmatrix}2\\cr -1\\cr 1\\end{bmatrix}+b\\begin{bmatrix}1\\cr 1\\cr -1\\end{bmatrix}\\quad\\blacksquare\\)"
                 },
                 {
-                  "explain": "Write the y component of this.",
+                  "explain": "Read off the \\(y\\) component.",
                   "work": "\\(y=3-a+b\\)"
                 },
                 {
-                  "explain": "Write the z component of this.",
+                  "explain": "Read off the \\(z\\) component.",
                   "work": "\\(z=-2+a-b\\)"
                 },
                 {
-                  "explain": "Add them so parameters cancel out.",
-                  "work": "\\(y+z=3-2\\)"
+                  "explain": "The parameter terms in these are opposites, so add the two equations.",
+                  "work": "\\(y+z=(3-2)+(-a+a)+(b-b)\\)"
                 },
                 {
-                  "explain": "Simplify to get the plane equation.",
+                  "explain": "Simplify to the Cartesian equation.",
                   "work": "\\(y+z=1\\quad\\blacksquare\\)"
                 }
               ],
@@ -11154,24 +11154,24 @@
               "hint": "Use the normal \\((0,1,1)\\).",
               "steps": [
                 {
-                  "explain": "Write the plane in general form.",
-                  "work": "\\(y+z-1=0\\)"
+                  "explain": "Write the plane \\(y+z=1\\) with zero on the right side.",
+                  "work": "\\(0x+1y+1z-1=0\\)"
                 },
                 {
-                  "explain": "Recall distance from point to plane.",
-                  "work": "\\(d=\\dfrac{|ax_{0}+by_{0}+cz_{0}+k|}{\\sqrt{a^{2}+b^{2}+c^{2}}}\\)"
+                  "explain": "The distance from \\((x_0,y_0,z_0)\\) to \\(ax+by+cz+k=0\\) is given by this formula.",
+                  "work": "\\(d=\\dfrac{|ax_0+by_0+cz_0+k|}{\\sqrt{a^2+b^2+c^2}}\\)"
                 },
                 {
-                  "explain": "Read the coefficients from the plane.",
-                  "work": "\\(a=0,\\ b=1,\\ c=1,\\ k=-1\\)"
+                  "explain": "Substitute the origin \\((0,0,0)\\), with \\(a=0,b=1,c=1,k=-1\\).",
+                  "work": "\\(d=\\dfrac{|0+0+0-1|}{\\sqrt{0^2+1^2+1^2}}\\)"
                 },
                 {
-                  "explain": "Substitute the origin into the formula.",
-                  "work": "\\(d=\\dfrac{|-1|}{\\sqrt{0+1+1}}\\)"
-                },
-                {
-                  "explain": "Simplify to obtain the distance.",
+                  "explain": "Simplify.",
                   "work": "\\(d=\\dfrac{1}{\\sqrt2}\\)"
+                },
+                {
+                  "explain": "Check: the closest point of the plane to the origin is \\(\\left(0,\\dfrac{1}{2},\\dfrac{1}{2}\\right)\\).",
+                  "work": "\\(\\sqrt{\\dfrac{1}{4}+\\dfrac{1}{4}}=\\dfrac{1}{\\sqrt2}\\ \\checkmark\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -17693,24 +17693,24 @@
           "hint": "Complete the squares.",
           "steps": [
             {
-              "explain": "Group the terms in each variable.",
-              "work": "\\((x^{2}-4x)+y^{2}+(z^{2}+10z)=-20\\)"
+              "explain": "Group the terms in each variable and move the constant to the right.",
+              "work": "\\((x^2-4x)+y^2+(z^2+10z)=-20\\)"
             },
             {
-              "explain": "Complete the square for each group.",
-              "work": "\\((x-2)^{2}+y^{2}+(z+5)^{2}=-20+4+25\\)"
+              "explain": "Complete the square: add \\((-2)^2=4\\) and \\(5^2=25\\) to both sides.",
+              "work": "\\((x^2-4x+4)+y^2+(z^2+10z+25)=-20+4+25\\)"
             },
             {
-              "explain": "Simplify the right hand side here.",
-              "work": "\\((x-2)^{2}+y^{2}+(z+5)^{2}=9\\)"
+              "explain": "Write each group as a square.",
+              "work": "\\((x-2)^2+y^2+(z+5)^2=9\\)"
             },
             {
-              "explain": "Read off the centre and radius.",
-              "work": "\\((2,0,-5),\\ r=3\\)"
+              "explain": "Compare with \\((x-a)^2+(y-b)^2+(z-c)^2=r^2\\).",
+              "work": "\\(\\text{centre }(2,0,-5),\\quad r=\\sqrt9=3\\)"
             },
             {
-              "explain": "Write the vector equation of sphere.",
-              "work": "\\(|r-(2,0,-5)|=3\\)"
+              "explain": "A sphere in vector form is \"distance from the centre equals the radius\".",
+              "work": "\\(\\left|\\underset{\\sim}{r}-\\begin{bmatrix}2\\cr 0\\cr -5\\end{bmatrix}\\right|=3\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -17754,28 +17754,32 @@
               "hint": "Substitute the line into the sphere.",
               "steps": [
                 {
-                  "explain": "Write the equation of the sphere.",
-                  "work": "\\((x-2)^{2}+(y+1)^{2}+z^{2}=29\\)"
+                  "explain": "A sphere with centre \\((2,-1,0)\\) and radius \\(\\sqrt{29}\\) has this equation.",
+                  "work": "\\((x-2)^2+(y+1)^2+z^2=29\\)"
                 },
                 {
-                  "explain": "Substitute the line into this equation.",
-                  "work": "\\((\\lambda-1)^{2}+(\\lambda+1)^{2}+(2\\lambda+3)^{2}=29\\)"
+                  "explain": "The points lie on the line too, so substitute \\(x=\\lambda+1,\\ y=\\lambda,\\ z=2\\lambda+3\\).",
+                  "work": "\\((\\lambda-1)^2+(\\lambda+1)^2+(2\\lambda+3)^2=29\\)"
                 },
                 {
-                  "explain": "Expand and collect the like terms.",
-                  "work": "\\(6\\lambda^{2}+12\\lambda+11=29\\)"
+                  "explain": "Expand each square.",
+                  "work": "\\((\\lambda^2-2\\lambda+1)+(\\lambda^2+2\\lambda+1)+(4\\lambda^2+12\\lambda+9)=29\\)"
                 },
                 {
-                  "explain": "Rearrange and divide by number six.",
-                  "work": "\\(\\lambda^{2}+2\\lambda-3=0\\)"
+                  "explain": "Collect like terms.",
+                  "work": "\\(6\\lambda^2+12\\lambda+11=29\\)"
                 },
                 {
-                  "explain": "Factorise and solve for parameter values.",
-                  "work": "\\((\\lambda+3)(\\lambda-1)=0\\)"
+                  "explain": "Subtract 29 and divide by 6.",
+                  "work": "\\(\\lambda^2+2\\lambda-3=0\\)"
                 },
                 {
-                  "explain": "Substitute each value into the line.",
-                  "work": "\\((2,1,5),\\ (-2,-3,-3)\\)"
+                  "explain": "Factorise and solve.",
+                  "work": "\\((\\lambda+3)(\\lambda-1)=0\\ \\Rightarrow\\ \\lambda=1\\ \\text{or}\\ -3\\)"
+                },
+                {
+                  "explain": "Put each value back into the line.",
+                  "work": "\\(\\lambda=1:(2,1,5),\\qquad\\lambda=-3:(-2,-3,-3)\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -17813,28 +17817,32 @@
               "hint": "\\(CR\\) is perpendicular to the tangent.",
               "steps": [
                 {
-                  "explain": "At R the radius is perpendicular to tangent.",
-                  "work": "\\(\\overrightarrow{CR}\\cdot(1,1,2)=0,\\ |\\overrightarrow{CR}|^{2}=29\\)"
+                  "explain": "A tangent is perpendicular to the radius at its point of contact, and the tangent has the direction \\((1,1,2)\\) of \\(L\\).",
+                  "work": "\\(\\overrightarrow{CR}\\cdot(1,1,2)=0\\)"
                 },
                 {
-                  "explain": "So R lies on this great circle.",
+                  "explain": "\\(R\\) is also on the sphere.",
+                  "work": "\\(|\\overrightarrow{CR}|^2=29\\)"
+                },
+                {
+                  "explain": "The first condition is a plane through \\(C\\). With the sphere it cuts a whole great circle, so there are infinitely many points \\(R\\).",
                   "work": "\\((x-2)+(y+1)+2z=0\\)"
                 },
                 {
-                  "explain": "Choose direction toward midpoint of chord PQ.",
-                  "work": "\\(M=(0,-1,1)\\)"
+                  "explain": "The school answer chooses the radius through \\(M\\), the midpoint of chord \\(PQ\\), which is already perpendicular to \\(L\\).",
+                  "work": "\\(M=\\left(\\dfrac{2-2}{2},\\ \\dfrac{1-3}{2},\\ \\dfrac{5-3}{2}\\right)=(0,-1,1)\\)"
                 },
                 {
-                  "explain": "Find the vector from C to M.",
-                  "work": "\\(\\overrightarrow{CM}=(-2,0,1),\\ |CM|=\\sqrt5\\)"
+                  "explain": "Find the direction from \\(C\\) to \\(M\\) and its length.",
+                  "work": "\\(\\overrightarrow{CM}=(-2,0,1),\\quad|\\overrightarrow{CM}|=\\sqrt{4+1}=\\sqrt5\\)"
                 },
                 {
-                  "explain": "Scale it to the length of radius.",
-                  "work": "\\(\\overrightarrow{CR}=\\pm\\sqrt{\\dfrac{29}{5}}(-2,0,1)\\)"
+                  "explain": "Stretch it to the length of the radius, in either direction.",
+                  "work": "\\(\\overrightarrow{CR}=\\pm\\dfrac{\\sqrt{29}}{\\sqrt5}(-2,0,1)\\)"
                 },
                 {
-                  "explain": "Add the centre to find R.",
-                  "work": "\\(\\left(2\\mp2\\sqrt{\\dfrac{29}{5}},\\,-1,\\,\\pm\\sqrt{\\dfrac{29}{5}}\\right)\\)"
+                  "explain": "Add the position of \\(C=(2,-1,0)\\).",
+                  "work": "\\(R=\\left(2\\mp2\\sqrt{\\dfrac{29}{5}},\\ -1,\\ \\pm\\sqrt{\\dfrac{29}{5}}\\right)\\)"
                 }
               ],
               "keyPoints": [
@@ -26105,24 +26113,28 @@
           "hint": "Use direction cosines.",
           "steps": [
             {
-              "explain": "Find the length of the vector.",
-              "work": "\\(|v|=\\sqrt{25+9+9}=\\sqrt{43}\\)"
+              "explain": "The vector \\(\\overrightarrow{OV}\\) has components \\((5,-3,3)\\). Find its length.",
+              "work": "\\(|\\underset{\\sim}{v}|=\\sqrt{5^2+(-3)^2+3^2}=\\sqrt{43}\\)"
             },
             {
-              "explain": "Find the cosine of the first angle.",
-              "work": "\\(\\cos\\alpha=\\dfrac{5}{\\sqrt{43}}\\)"
+              "explain": "The angle with each axis satisfies cosine = component over length. For \\(x\\):",
+              "work": "\\(\\cos\\alpha=\\dfrac{5}{\\sqrt{43}}\\approx0.7625\\)"
             },
             {
-              "explain": "Find the cosine of the second angle.",
-              "work": "\\(\\cos\\beta=-\\dfrac{3}{\\sqrt{43}}\\)"
+              "explain": "For \\(y\\) the component is negative, so the angle will be obtuse.",
+              "work": "\\(\\cos\\beta=\\dfrac{-3}{\\sqrt{43}}\\approx-0.4575\\)"
             },
             {
-              "explain": "Find the cosine of the third angle.",
-              "work": "\\(\\cos\\gamma=\\dfrac{3}{\\sqrt{43}}\\)"
+              "explain": "For \\(z\\):",
+              "work": "\\(\\cos\\gamma=\\dfrac{3}{\\sqrt{43}}\\approx0.4575\\)"
             },
             {
-              "explain": "Take inverse cosine of each value.",
-              "work": "\\(40^{\\circ}19',\\ 117^{\\circ}14',\\ 62^{\\circ}46'\\)"
+              "explain": "Take inverse cosines in degrees and minutes.",
+              "work": "\\(\\alpha\\approx40^\\circ19',\\quad\\beta\\approx117^\\circ14',\\quad\\gamma\\approx62^\\circ46'\\)"
+            },
+            {
+              "explain": "Check: the squares of the three cosines add to 1.",
+              "work": "\\(\\dfrac{25+9+9}{43}=1\\ \\checkmark\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -26160,28 +26172,28 @@
           "hint": "Square both sides.",
           "steps": [
             {
-              "explain": "Square both sides of the equality.",
-              "work": "\\(|a+b|^{2}=(|a|+|b|)^{2}\\)"
+              "explain": "Squaring both sides of the equality is safe because both sides are non-negative.",
+              "work": "\\(|\\underset{\\sim}{a}+\\underset{\\sim}{b}|^2=(|\\underset{\\sim}{a}|+|\\underset{\\sim}{b}|)^2\\)"
             },
             {
-              "explain": "Expand the left side using products.",
-              "work": "\\(|a|^{2}+2a\\cdot b+|b|^{2}\\)"
+              "explain": "Expand the left with \\(|\\underset{\\sim}{v}|^2=\\underset{\\sim}{v}\\cdot\\underset{\\sim}{v}\\).",
+              "work": "\\(|\\underset{\\sim}{a}|^2+2\\,\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}+|\\underset{\\sim}{b}|^2\\)"
             },
             {
-              "explain": "Compare with the expanded right side.",
-              "work": "\\(a\\cdot b=|a||b|\\)"
+              "explain": "Expand the right and cancel the squared terms from both sides.",
+              "work": "\\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=|\\underset{\\sim}{a}|\\,|\\underset{\\sim}{b}|\\)"
             },
             {
-              "explain": "This means the angle is zero.",
-              "work": "\\(\\cos\\theta=1\\)"
+              "explain": "Since \\(\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}=|\\underset{\\sim}{a}||\\underset{\\sim}{b}|\\cos\\theta\\), for non-zero vectors this needs the angle to be zero.",
+              "work": "\\(\\cos\\theta=1\\ \\Rightarrow\\ \\theta=0\\)"
             },
             {
-              "explain": "Such points lie along one line.",
+              "explain": "So the vectors point the same way: \\(O,A,B\\) are collinear with \\(A\\) and \\(B\\) on the same side of \\(O\\).",
               "work": "\\(\\text{collinear (same direction)}\\)"
             },
             {
-              "explain": "Opposite directions would fail the equality.",
-              "work": "\\(\\theta=\\pi\\)"
+              "explain": "The school key is (C). Note that collinear also allows opposite directions, where equality fails.",
+              "work": "\\(\\theta=\\pi:\\ |\\underset{\\sim}{a}+\\underset{\\sim}{b}|<|\\underset{\\sim}{a}|+|\\underset{\\sim}{b}|\\)"
             }
           ],
           "keyPoints": [

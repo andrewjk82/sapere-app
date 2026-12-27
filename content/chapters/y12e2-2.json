@@ -4460,24 +4460,24 @@
           "hint": "Swap the two parts.",
           "steps": [
             {
-              "explain": "Identify the two parts of the statement.",
-              "work": "\\(P:\\ \\text{positive},\\ Q:\\ \\text{isolate}\\)"
+              "explain": "Give each part of the statement a letter.",
+              "work": "\\(P:\\ \\text{tested positive},\\quad Q:\\ \\text{isolates for 7 days}\\)"
             },
             {
-              "explain": "The original statement has this form.",
+              "explain": "The statement reads \"if P then Q\".",
               "work": "\\(P\\Rightarrow Q\\)"
             },
             {
-              "explain": "The converse swaps the two parts over.",
+              "explain": "The converse swaps the \"if\" part and the \"then\" part. It does not negate anything.",
               "work": "\\(Q\\Rightarrow P\\)"
             },
             {
-              "explain": "Write the hypothesis of the converse first.",
-              "work": "\\(\\text{has isolated}\\)"
+              "explain": "Write the new \"if\" part.",
+              "work": "\\(\\text{If anyone has isolated for 7 days,}\\)"
             },
             {
-              "explain": "Then write the conclusion after it.",
-              "work": "\\(\\text{tested positive}\\)"
+              "explain": "Add the new \"then\" part.",
+              "work": "\\(\\text{then they are tested positive for COVID 19.}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -4515,24 +4515,24 @@
           "hint": "Change the quantifier, then use De Morgan.",
           "steps": [
             {
-              "explain": "Negation changes there exists to for all.",
-              "work": "\\(\\neg\\exists x\\to\\forall x\\)"
+              "explain": "To negate \"there exists\" we say \"for all\".",
+              "work": "\\(\\neg(\\exists x)\\ \\to\\ \\forall x\\)"
             },
             {
-              "explain": "De Morgan turns and into or here.",
+              "explain": "The condition is two statements joined by \"and\". De Morgan's law turns it into \"or\".",
               "work": "\\(\\neg(p\\wedge q)=\\neg p\\vee\\neg q\\)"
             },
             {
-              "explain": "Negate the first of the two conditions.",
-              "work": "\\(\\ln x\\ne1\\)"
+              "explain": "Negate the first condition.",
+              "work": "\\(\\neg(\\ln x=1):\\ \\ln x\\ne1\\)"
             },
             {
-              "explain": "Negate the second of the two conditions.",
-              "work": "\\(x\\le2\\)"
+              "explain": "Negate the second condition. The opposite of \"greater than\" includes \"equal to\".",
+              "work": "\\(\\neg(x>2):\\ x\\le2\\)"
             },
             {
-              "explain": "Assemble the full negated statement now.",
-              "work": "\\(\\forall x\\in\\mathbf{R},\\ \\ln x\\ne1\\ \\text{or}\\ x\\le2\\)"
+              "explain": "Put the pieces together.",
+              "work": "\\(\\forall x\\in R,\\ \\ln x\\ne1\\ \\text{or}\\ x\\le2\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -4570,24 +4570,24 @@
           "hint": "Factorise.",
           "steps": [
             {
-              "explain": "Try to factorise the quadratic expression.",
-              "work": "\\(a^{2}+9a+20=(a+4)(a+5)\\)"
+              "explain": "To disprove \"there exists\", show that every natural number \\(a\\) fails.",
+              "work": "\\(a\\in N,\\ a\\ge1\\)"
             },
             {
-              "explain": "Since a is natural, bound each factor.",
-              "work": "\\(a+4\\ge5,\\ a+5\\ge6\\)"
+              "explain": "Factorise the quadratic: we need two numbers that multiply to 20 and add to 9, which are 4 and 5.",
+              "work": "\\(a^2+9a+20=(a+4)(a+5)\\)"
             },
             {
-              "explain": "Both factors are greater than one.",
-              "work": "\\((a+4)>1,\\ (a+5)>1\\)"
+              "explain": "Since \\(a\\ge1\\), both factors are whole numbers bigger than 1.",
+              "work": "\\(a+4\\ge5,\\quad a+5\\ge6\\)"
             },
             {
-              "explain": "A product like this cannot be prime.",
-              "work": "\\(\\text{composite}\\)"
+              "explain": "A number that is a product of two whole numbers greater than 1 is composite, not prime.",
+              "work": "\\((a+4)(a+5)\\ \\text{is composite}\\)"
             },
             {
-              "explain": "So no such natural number exists.",
-              "work": "\\(\\blacksquare\\)"
+              "explain": "So no natural number \\(a\\) makes the expression prime, and the statement is false.",
+              "work": "\\(\\text{disproved}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -8471,28 +8471,24 @@
           "hint": "Assume it is a fraction.",
           "steps": [
             {
-              "explain": "Assume the logarithm is a rational number.",
-              "work": "\\(\\log_{5}7=\\dfrac pq,\\ p,q>0\\)"
+              "explain": "Proof by contradiction: assume \\(\\log_57\\) is rational. It is positive because \\(7>1\\).",
+              "work": "\\(\\log_57=\\dfrac{p}{q},\\quad p,q\\ \\text{positive integers}\\)"
             },
             {
-              "explain": "Rewrite it in exponential form here.",
-              "work": "\\(5^{\\dfrac pq}=7\\)"
+              "explain": "Change to index form using \\(\\log_ab=c\\iff a^c=b\\).",
+              "work": "\\(5^{\\frac{p}{q}}=7\\)"
             },
             {
-              "explain": "Raise both sides to the power q.",
-              "work": "\\(5^{p}=7^{q}\\)"
+              "explain": "Raise both sides to the power \\(q\\) to clear the fraction in the index.",
+              "work": "\\(\\left(5^{\\frac{p}{q}}\\right)^q=7^q\\ \\Rightarrow\\ 5^p=7^q\\)"
             },
             {
-              "explain": "Left side has only prime factor five.",
-              "work": "\\(7\\nmid5^{p}\\)"
+              "explain": "5 and 7 are both prime. The left side has only the prime factor 5 and the right side only 7.",
+              "work": "\\(5\\mid5^p\\quad\\text{but}\\quad5\\nmid7^q\\)"
             },
             {
-              "explain": "This contradicts unique prime factorisation here.",
-              "work": "\\(\\text{contradiction}\\)"
-            },
-            {
-              "explain": "Hence the logarithm must be irrational.",
-              "work": "\\(\\blacksquare\\)"
+              "explain": "This contradicts the uniqueness of prime factorisation, so the assumption was false.",
+              "work": "\\(\\log_57\\ \\text{is irrational}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -20361,24 +20357,24 @@
               "hint": "Start from a square.",
               "steps": [
                 {
-                  "explain": "A real square is never negative.",
-                  "work": "\\((x-y)^{2}\\ge0\\)"
+                  "explain": "The square of a real number is never negative.",
+                  "work": "\\((x-y)^2\\ge0\\)"
                 },
                 {
-                  "explain": "Expand the square on the left.",
-                  "work": "\\(x^{2}-2xy+y^{2}\\ge0\\)"
+                  "explain": "Expand the square.",
+                  "work": "\\(x^2-2xy+y^2\\ge0\\)"
                 },
                 {
-                  "explain": "Move the middle term across here.",
-                  "work": "\\(x^{2}+y^{2}\\ge2xy\\)"
+                  "explain": "Add \\(2xy\\) to both sides. The inequality sign does not change.",
+                  "work": "\\(x^2+y^2\\ge2xy\\)"
                 },
                 {
-                  "explain": "Divide both sides by the number two.",
-                  "work": "\\(\\dfrac{x^{2}+y^{2}}{2}\\ge xy\\)"
+                  "explain": "Divide both sides by 2, which is positive.",
+                  "work": "\\(\\dfrac{x^2+y^2}{2}\\ge xy\\quad\\blacksquare\\)"
                 },
                 {
-                  "explain": "This is the required inequality stated.",
-                  "work": "\\(\\blacksquare\\)"
+                  "explain": "Equality holds only when the square is zero.",
+                  "work": "\\(x=y\\)"
                 }
               ],
               "keyPoints": [
@@ -20407,24 +20403,24 @@
               "hint": "Use (i) with \\(x=a^2\\), \\(y=b^2\\).",
               "steps": [
                 {
-                  "explain": "Apply part one to the squares.",
-                  "work": "\\(\\dfrac{a^{4}+b^{4}}{2}\\ge a^{2}b^{2}\\)"
+                  "explain": "Part (i) needs two non-negative numbers. Squares are non-negative, so put \\(x=a^2\\) and \\(y=b^2\\).",
+                  "work": "\\(\\dfrac{a^4+b^4}{2}\\ge a^2b^2\\)"
                 },
                 {
-                  "explain": "Apply it to the next pair.",
-                  "work": "\\(\\dfrac{b^{4}+c^{4}}{2}\\ge b^{2}c^{2}\\)"
+                  "explain": "Do the same with \\(x=b^2\\), \\(y=c^2\\).",
+                  "work": "\\(\\dfrac{b^4+c^4}{2}\\ge b^2c^2\\)"
                 },
                 {
-                  "explain": "Apply it to the last pair.",
-                  "work": "\\(\\dfrac{a^{4}+c^{4}}{2}\\ge a^{2}c^{2}\\)"
+                  "explain": "And with \\(x=a^2\\), \\(y=c^2\\).",
+                  "work": "\\(\\dfrac{a^4+c^4}{2}\\ge a^2c^2\\)"
                 },
                 {
-                  "explain": "Add the three inequalities side by side.",
-                  "work": "\\(a^{4}+b^{4}+c^{4}\\ge a^{2}b^{2}+b^{2}c^{2}+a^{2}c^{2}\\)"
+                  "explain": "Add the three inequalities.",
+                  "work": "\\(\\dfrac{2a^4+2b^4+2c^4}{2}\\ge a^2b^2+b^2c^2+a^2c^2\\)"
                 },
                 {
-                  "explain": "This is the result required here.",
-                  "work": "\\(\\blacksquare\\)"
+                  "explain": "Cancel the 2s on the left.",
+                  "work": "\\(a^4+b^4+c^4\\ge a^2b^2+a^2c^2+b^2c^2\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -20453,28 +20449,28 @@
               "hint": "Pair the products.",
               "steps": [
                 {
-                  "explain": "Use the basic inequality for two numbers.",
-                  "work": "\\(x^{2}+y^{2}\\ge2xy\\)"
+                  "explain": "The inequality \\(x^2+y^2\\ge2xy\\) holds for any real numbers, because it comes from \\((x-y)^2\\ge0\\).",
+                  "work": "\\(x^2+y^2\\ge2xy\\)"
                 },
                 {
-                  "explain": "Take x as ab, y as ac.",
-                  "work": "\\(a^{2}b^{2}+a^{2}c^{2}\\ge2a^{2}bc\\)"
+                  "explain": "Put \\(x=ab\\), \\(y=ac\\): the product is \\(a^2bc\\).",
+                  "work": "\\(a^2b^2+a^2c^2\\ge2a^2bc\\)"
                 },
                 {
-                  "explain": "Take x as ab, y as bc.",
-                  "work": "\\(a^{2}b^{2}+b^{2}c^{2}\\ge2b^{2}ac\\)"
+                  "explain": "Put \\(x=ab\\), \\(y=bc\\): the product is \\(b^2ac\\).",
+                  "work": "\\(a^2b^2+b^2c^2\\ge2b^2ac\\)"
                 },
                 {
-                  "explain": "Take x as ac, y as bc.",
-                  "work": "\\(a^{2}c^{2}+b^{2}c^{2}\\ge2c^{2}ab\\)"
+                  "explain": "Put \\(x=ac\\), \\(y=bc\\): the product is \\(c^2ab\\).",
+                  "work": "\\(a^2c^2+b^2c^2\\ge2c^2ab\\)"
                 },
                 {
-                  "explain": "Add all three and divide by two.",
-                  "work": "\\(a^{2}b^{2}+a^{2}c^{2}+b^{2}c^{2}\\ge a^{2}bc+b^{2}ac+c^{2}ab\\)"
+                  "explain": "Add the three. Each square term on the left appears twice.",
+                  "work": "\\(2(a^2b^2+a^2c^2+b^2c^2)\\ge2(a^2bc+b^2ac+c^2ab)\\)"
                 },
                 {
-                  "explain": "This proves the inequality as required.",
-                  "work": "\\(\\blacksquare\\)"
+                  "explain": "Divide both sides by 2.",
+                  "work": "\\(a^2b^2+a^2c^2+b^2c^2\\ge a^2bc+b^2ac+c^2ab\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -20503,24 +20499,24 @@
               "hint": "Factor \\(abc\\).",
               "steps": [
                 {
-                  "explain": "Combine parts two and three together here.",
-                  "work": "\\(a^{4}+b^{4}+c^{4}\\ge a^{2}bc+b^{2}ac+c^{2}ab\\)"
+                  "explain": "Parts (ii) and (iii) share the same middle expression, so they can be chained.",
+                  "work": "\\(a^4+b^4+c^4\\ge a^2b^2+a^2c^2+b^2c^2\\ge a^2bc+b^2ac+c^2ab\\)"
                 },
                 {
-                  "explain": "Take out the common factor abc now.",
-                  "work": "\\(abc(a+b+c)\\)"
+                  "explain": "Every term on the right contains \\(abc\\), so take it out.",
+                  "work": "\\(a^2bc+b^2ac+c^2ab=abc(a+b+c)\\)"
                 },
                 {
-                  "explain": "Substitute the given sum equal to d.",
-                  "work": "\\(a+b+c=d\\)"
+                  "explain": "We are told \\(a+b+c=d\\).",
+                  "work": "\\(abc(a+b+c)=abcd\\)"
                 },
                 {
-                  "explain": "The right side therefore becomes this.",
-                  "work": "\\(abcd\\)"
+                  "explain": "Therefore the required result follows.",
+                  "work": "\\(a^4+b^4+c^4\\ge abcd\\quad\\blacksquare\\)"
                 },
                 {
-                  "explain": "So the deduced inequality is proven.",
-                  "work": "\\(a^{4}+b^{4}+c^{4}\\ge abcd\\quad\\blacksquare\\)"
+                  "explain": "Check with \\(a=b=c=1\\), so \\(d=3\\).",
+                  "work": "\\(3\\ge1\\times1\\times1\\times3\\ \\checkmark\\)"
                 }
               ],
               "keyPoints": [
@@ -27095,28 +27091,32 @@
           "hint": "Start at \\(n=2\\).",
           "steps": [
             {
-              "explain": "Check the statement for n equal two.",
-              "work": "\\(3^{2}=9>1+4=5\\)"
+              "explain": "Base case: \\(n>1\\), so start at \\(n=2\\).",
+              "work": "\\(\\text{LHS}=3^2=9,\\quad\\text{RHS}=1+2(2)=5,\\quad9>5\\ \\checkmark\\)"
             },
             {
-              "explain": "Assume it holds for integer k.",
-              "work": "\\(3^{k}>1+2k\\)"
+              "explain": "Assume the statement is true for \\(n=k\\), where \\(k>1\\).",
+              "work": "\\(3^k>1+2k\\)"
             },
             {
-              "explain": "Multiply both sides by three here.",
-              "work": "\\(3^{k+1}>3+6k\\)"
+              "explain": "Multiply both sides by 3 to reach \\(3^{k+1}\\).",
+              "work": "\\(3^{k+1}>3(1+2k)=3+6k\\)"
             },
             {
-              "explain": "Split the right side into parts.",
-              "work": "\\(3+6k=(3+2k)+4k\\)"
+              "explain": "The target is \\(1+2(k+1)=2k+3\\). Separate it out from \\(3+6k\\).",
+              "work": "\\(3+6k=(2k+3)+4k\\)"
             },
             {
-              "explain": "Compare with the target for k plus one.",
-              "work": "\\(3+6k>1+2(k+1)\\)"
+              "explain": "\\(k>1\\), so \\(4k\\) is positive.",
+              "work": "\\(3+6k>2k+3=1+2(k+1)\\)"
             },
             {
-              "explain": "So it holds for all n above one.",
-              "work": "\\(\\blacksquare\\)"
+              "explain": "Combine the two inequalities.",
+              "work": "\\(3^{k+1}>1+2(k+1)\\)"
+            },
+            {
+              "explain": "It is true for \\(n=2\\), and truth for \\(k\\) gives truth for \\(k+1\\), so by induction it holds for all integers \\(n>1\\).",
+              "work": "\\(3^n>1+2n\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -31059,24 +31059,24 @@
               "hint": "Cross-multiply.",
               "steps": [
                 {
-                  "explain": "A square of a number is nonnegative.",
-                  "work": "\\((x-2)^{2}\\ge0\\)"
+                  "explain": "Start from a square, which is never negative. We choose \\(x-2\\) because \\(x^2+4\\) and \\(4x\\) appear in it.",
+                  "work": "\\((x-2)^2\\ge0\\)"
                 },
                 {
-                  "explain": "Expand and rearrange the square expression.",
-                  "work": "\\(x^{2}+4\\ge4x\\)"
+                  "explain": "Expand.",
+                  "work": "\\(x^2-4x+4\\ge0\\)"
                 },
                 {
-                  "explain": "Divide by four times the denominator.",
-                  "work": "\\(\\dfrac14\\ge\\dfrac{x}{x^{2}+4}\\)"
+                  "explain": "Add \\(4x\\) to both sides.",
+                  "work": "\\(x^2+4\\ge4x\\)"
                 },
                 {
-                  "explain": "The denominator is always positive here.",
-                  "work": "\\(x^{2}+4>0\\)"
+                  "explain": "Divide by \\(4(x^2+4)\\). It is positive, so the sign stays the same.",
+                  "work": "\\(\\dfrac{x^2+4}{4(x^2+4)}\\ge\\dfrac{4x}{4(x^2+4)}\\)"
                 },
                 {
-                  "explain": "This proves the inequality as required.",
-                  "work": "\\(\\blacksquare\\)"
+                  "explain": "Cancel on both sides.",
+                  "work": "\\(\\dfrac{1}{4}\\ge\\dfrac{x}{x^2+4}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -31105,24 +31105,32 @@
               "hint": "The left side gives a logarithm.",
               "steps": [
                 {
-                  "explain": "Integrate both sides from zero to alpha.",
-                  "work": "\\(\\int_{0}^{\\alpha}\\dfrac{x}{x^{2}+4}dx\\le\\int_{0}^{\\alpha}\\dfrac14dx\\)"
+                  "explain": "Integrate both sides of part (i) from 0 to \\(\\alpha\\ge0\\). Integrating keeps the direction of the inequality.",
+                  "work": "\\(\\int_0^\\alpha\\dfrac{x}{x^2+4}\\,dx\\le\\int_0^\\alpha\\dfrac{1}{4}\\,dx\\)"
                 },
                 {
-                  "explain": "The left side integrates to a logarithm.",
-                  "work": "\\(\\dfrac12\\left[\\ln(x^{2}+4)\\right]_{0}^{\\alpha}\\)"
+                  "explain": "On the left, the top is half the derivative of the bottom, so the integral is half a logarithm.",
+                  "work": "\\(\\dfrac{1}{2}\\left[\\ln(x^2+4)\\right]_0^\\alpha\\le\\left[\\dfrac{x}{4}\\right]_0^\\alpha\\)"
                 },
                 {
-                  "explain": "Substitute both limits into the logarithm.",
-                  "work": "\\(\\dfrac12\\ln\\dfrac{\\alpha^{2}+4}{4}\\le\\dfrac{\\alpha}{4}\\)"
+                  "explain": "Substitute the limits.",
+                  "work": "\\(\\dfrac{1}{2}\\ln(\\alpha^2+4)-\\dfrac{1}{2}\\ln4\\le\\dfrac{\\alpha}{4}\\)"
                 },
                 {
-                  "explain": "Multiply both sides by two here.",
-                  "work": "\\(\\ln\\left(\\dfrac{\\alpha^{2}}{4}+1\\right)\\le\\dfrac{\\alpha}{2}\\)"
+                  "explain": "Combine the logs using \\(\\ln A-\\ln B=\\ln\\dfrac{A}{B}\\).",
+                  "work": "\\(\\dfrac{1}{2}\\ln\\dfrac{\\alpha^2+4}{4}\\le\\dfrac{\\alpha}{4}\\)"
                 },
                 {
-                  "explain": "Take exponentials of both sides now.",
-                  "work": "\\(e^{\\dfrac12\\alpha}\\ge\\dfrac14\\alpha^{2}+1\\quad\\blacksquare\\)"
+                  "explain": "Multiply both sides by 2 and split the fraction.",
+                  "work": "\\(\\ln\\left(\\dfrac{\\alpha^2}{4}+1\\right)\\le\\dfrac{\\alpha}{2}\\)"
+                },
+                {
+                  "explain": "Take exponentials of both sides; \\(e^x\\) is increasing.",
+                  "work": "\\(\\dfrac{\\alpha^2}{4}+1\\le e^{\\frac{\\alpha}{2}}\\)"
+                },
+                {
+                  "explain": "Write it the way the question asks.",
+                  "work": "\\(e^{\\frac12\\alpha}\\ge\\dfrac{1}{4}\\alpha^2+1\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [

@@ -4620,28 +4620,32 @@
           "hint": "A double root also solves \\(P'(z)=0\\).",
           "steps": [
             {
-              "explain": "A double root makes derivative zero too.",
-              "work": "\\(P'(z)=3z^{2}+6=0\\)"
+              "explain": "The factor \\((z-\\alpha)^2\\) means \\(\\alpha\\) is a double root, so it is also a root of the derivative.",
+              "work": "\\(P(z)=z^3+6z-4\\sqrt2i,\\quad P'(z)=3z^2+6\\)"
             },
             {
-              "explain": "Solve for the possible double root.",
-              "work": "\\(z=\\pm\\sqrt2i\\)"
+              "explain": "Solve \\(P'(\\alpha)=0\\).",
+              "work": "\\(3\\alpha^2+6=0\\ \\Rightarrow\\ \\alpha^2=-2\\ \\Rightarrow\\ \\alpha=\\pm\\sqrt2i\\)"
             },
             {
-              "explain": "Test the positive root in the polynomial.",
-              "work": "\\(-2\\sqrt2i+6\\sqrt2i-4\\sqrt2i=0\\)"
+              "explain": "Only one of these is a root of \\(P\\). Test \\(\\sqrt2i\\), using \\((\\sqrt2i)^3=-2\\sqrt2i\\).",
+              "work": "\\(P(\\sqrt2i)=-2\\sqrt2i+6\\sqrt2i-4\\sqrt2i=0\\)"
             },
             {
               "explain": "So the double root is found.",
               "work": "\\(\\alpha=\\sqrt2i\\)"
             },
             {
-              "explain": "The sum of roots equals zero here.",
+              "explain": "There is no \\(z^2\\) term, so the three roots \\(\\alpha,\\alpha,\\beta\\) add to zero.",
               "work": "\\(2\\alpha+\\beta=0\\)"
             },
             {
-              "explain": "Solve for the remaining single root.",
+              "explain": "Solve for \\(\\beta\\).",
               "work": "\\(\\beta=-2\\sqrt2i\\)"
+            },
+            {
+              "explain": "Check with the product of the roots, which is \\(4\\sqrt2i\\).",
+              "work": "\\(\\alpha^2\\beta=(-2)(-2\\sqrt2i)=4\\sqrt2i\\ \\checkmark\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -4679,32 +4683,32 @@
           "hint": "Let \\(u=x+\\dfrac{1}{x}\\).",
           "steps": [
             {
-              "explain": "Take out x squared as a factor.",
-              "work": "\\(P(x)=x^{2}\\left(3x^{2}+\\dfrac{3}{x^{2}}-11x-\\dfrac{11}{x}+14\\right)\\)"
+              "explain": "Take \\(x^2\\) out of every term and pair the terms with the same coefficient.",
+              "work": "\\(P(x)=x^2\\left\\{3\\left(x^2+\\dfrac{1}{x^2}\\right)-11\\left(x+\\dfrac{1}{x}\\right)+14\\right\\}\\)"
             },
             {
-              "explain": "Let u equal x plus reciprocal x.",
-              "work": "\\(x^{2}+\\dfrac{1}{x^{2}}=u^{2}-2\\)"
+              "explain": "Let \\(u=x+\\dfrac{1}{x}\\). Squaring it gives \\(x^2+2+\\dfrac{1}{x^2}\\).",
+              "work": "\\(x^2+\\dfrac{1}{x^2}=u^2-2\\)"
             },
             {
-              "explain": "Substitute to get a quadratic in u.",
-              "work": "\\(P(x)=x^{2}(3u^{2}-11u+8)\\quad\\blacksquare\\)"
+              "explain": "Substitute into the bracket: \\(3(u^2-2)-11u+14\\).",
+              "work": "\\(P(x)=x^2\\left(3u^2-11u+8\\right)\\quad\\blacksquare\\)"
             },
             {
-              "explain": "Factorise the quadratic in u here.",
-              "work": "\\((u-1)(3u-8)=0\\)"
+              "explain": "\\(x=0\\) is not a root because \\(P(0)=3\\), so solve the quadratic in \\(u\\) by factorising.",
+              "work": "\\(3u^2-11u+8=(u-1)(3u-8)=0\\ \\Rightarrow\\ u=1\\ \\text{or}\\ \\dfrac{8}{3}\\)"
             },
             {
-              "explain": "Solve u equals one for x values.",
-              "work": "\\(x^{2}-x+1=0,\\ x=\\dfrac{1\\pm\\sqrt3i}{2}\\)"
+              "explain": "For \\(u=1\\), multiply \\(x+\\dfrac{1}{x}=1\\) by \\(x\\) and use the quadratic formula.",
+              "work": "\\(x^2-x+1=0\\ \\Rightarrow\\ x=\\dfrac{1\\pm\\sqrt{1-4}}{2}=\\dfrac{1\\pm\\sqrt3i}{2}\\)"
             },
             {
-              "explain": "Solve u equals eight thirds for x.",
-              "work": "\\(3x^{2}-8x+3=0,\\ x=\\dfrac{4\\pm\\sqrt7}{3}\\)"
+              "explain": "For \\(u=\\dfrac{8}{3}\\), multiply \\(x+\\dfrac{1}{x}=\\dfrac{8}{3}\\) by \\(3x\\).",
+              "work": "\\(3x^2-8x+3=0\\ \\Rightarrow\\ x=\\dfrac{8\\pm\\sqrt{64-36}}{6}=\\dfrac{4\\pm\\sqrt7}{3}\\)"
             },
             {
-              "explain": "Write the factorisation over the real numbers.",
-              "work": "\\(P(x)=(x^{2}-x+1)(3x^{2}-8x+3)\\)"
+              "explain": "Over the real numbers, \\(x^2-x+1\\) cannot be split (negative discriminant), but the other quadratic can.",
+              "work": "\\(P(x)=(x^2-x+1)\\left(x-\\dfrac{4+\\sqrt7}{3}\\right)\\left(3x-4+\\sqrt7\\right)\\)"
             }
           ],
           "keyPoints": [
@@ -13629,28 +13633,32 @@
               "hint": "Expand and keep the real part.",
               "steps": [
                 {
-                  "explain": "Apply De Moivre to the fifth power.",
-                  "work": "\\(\\cos5\\theta+i\\sin5\\theta=(c+is)^{5}\\)"
+                  "explain": "De Moivre's theorem says \\((\\cos\\theta+i\\sin\\theta)^5=\\cos5\\theta+i\\sin5\\theta\\). Write \\(c=\\cos\\theta\\), \\(s=\\sin\\theta\\).",
+                  "work": "\\(\\cos5\\theta+i\\sin5\\theta=(c+is)^5\\)"
                 },
                 {
-                  "explain": "Expand with the binomial theorem here.",
-                  "work": "\\(c^{5}+5ic^{4}s-10c^{3}s^{2}-10ic^{2}s^{3}+5cs^{4}+is^{5}\\)"
+                  "explain": "Expand with the binomial coefficients 1, 5, 10, 10, 5, 1.",
+                  "work": "\\((c+is)^5=c^5+5c^4(is)+10c^3(is)^2+10c^2(is)^3+5c(is)^4+(is)^5\\)"
                 },
                 {
-                  "explain": "Take only the real parts of each.",
-                  "work": "\\(\\cos5\\theta=c^{5}-10c^{3}s^{2}+5cs^{4}\\)"
+                  "explain": "Simplify the powers of \\(i\\): \\(i^2=-1,\\ i^3=-i,\\ i^4=1,\\ i^5=i\\).",
+                  "work": "\\(=c^5+5ic^4s-10c^3s^2-10ic^2s^3+5cs^4+is^5\\)"
                 },
                 {
-                  "explain": "Replace sine squared using the identity.",
-                  "work": "\\(c^{5}-10c^{3}(1-c^{2})+5c(1-c^{2})^{2}\\)"
+                  "explain": "Equate the real parts.",
+                  "work": "\\(\\cos5\\theta=c^5-10c^3s^2+5cs^4\\)"
                 },
                 {
-                  "explain": "Expand both of the bracketed products.",
-                  "work": "\\(c^{5}-10c^{3}+10c^{5}+5c-10c^{3}+5c^{5}\\)"
+                  "explain": "The answer must be in cosine only, so use \\(s^2=1-c^2\\).",
+                  "work": "\\(=c^5-10c^3(1-c^2)+5c(1-c^2)^2\\)"
                 },
                 {
-                  "explain": "Collect like terms to finish proof.",
-                  "work": "\\(16c^{5}-20c^{3}+5c\\quad\\blacksquare\\)"
+                  "explain": "Expand both brackets.",
+                  "work": "\\(=c^5-10c^3+10c^5+5c-10c^3+5c^5\\)"
+                },
+                {
+                  "explain": "Collect like terms.",
+                  "work": "\\(\\cos5\\theta=16\\cos^5\\theta-20\\cos^3\\theta+5\\cos\\theta\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -13679,32 +13687,36 @@
               "hint": "Turn the equation into a polynomial in \\(\\cos\\theta\\).",
               "steps": [
                 {
-                  "explain": "Solve cosine five theta equals negative one.",
+                  "explain": "\\(0\\le\\theta\\le2\\pi\\) means \\(0\\le5\\theta\\le10\\pi\\). Cosine is \\(-1\\) at odd multiples of \\(\\pi\\).",
                   "work": "\\(5\\theta=\\pi,3\\pi,5\\pi,7\\pi,9\\pi\\)"
                 },
                 {
-                  "explain": "Divide each angle by number five.",
+                  "explain": "Divide each by 5.",
                   "work": "\\(\\theta=\\dfrac{\\pi}{5},\\dfrac{3\\pi}{5},\\pi,\\dfrac{7\\pi}{5},\\dfrac{9\\pi}{5}\\)"
                 },
                 {
-                  "explain": "Write the equation in cosine form.",
-                  "work": "\\(16c^{5}-20c^{3}+5c+1=0\\)"
+                  "explain": "Using part (i) with \\(c=\\cos\\theta\\), \\(\\cos5\\theta=-1\\) becomes a polynomial equation.",
+                  "work": "\\(16c^5-20c^3+5c+1=0\\)"
                 },
                 {
-                  "explain": "Factorise using the repeated quadratic factor.",
-                  "work": "\\((c+1)(4c^{2}-2c-1)^{2}=0\\)"
+                  "explain": "\\(c=-1\\) is a root (from \\(\\theta=\\pi\\)). The other roots occur in equal pairs, so the rest is a perfect square.",
+                  "work": "\\((c+1)(4c^2-2c-1)^2=0\\)"
                 },
                 {
-                  "explain": "The two cosines solve the quadratic.",
-                  "work": "\\(4c^{2}-2c-1=0\\)"
+                  "explain": "Because \\(\\cos\\dfrac{9\\pi}{5}=\\cos\\dfrac{\\pi}{5}\\) and \\(\\cos\\dfrac{7\\pi}{5}=\\cos\\dfrac{3\\pi}{5}\\), these two cosines are the roots of the quadratic.",
+                  "work": "\\(4c^2-2c-1=0\\)"
                 },
                 {
-                  "explain": "Use sum of roots of quadratic.",
-                  "work": "\\(\\cos\\dfrac{\\pi}{5}+\\cos\\dfrac{3\\pi}{5}=\\dfrac12\\quad\\blacksquare\\)"
+                  "explain": "The sum of the roots is \\(-\\dfrac{b}{a}\\).",
+                  "work": "\\(\\cos\\dfrac{\\pi}{5}+\\cos\\dfrac{3\\pi}{5}=-\\dfrac{-2}{4}=\\dfrac{1}{2}\\quad\\blacksquare\\)"
                 },
                 {
-                  "explain": "Use product of roots as well.",
-                  "work": "\\(\\cos\\dfrac{\\pi}{5}\\cos\\dfrac{3\\pi}{5}=-\\dfrac14\\)"
+                  "explain": "The product of the roots is \\(\\dfrac{c}{a}\\).",
+                  "work": "\\(\\cos\\dfrac{\\pi}{5}\\cos\\dfrac{3\\pi}{5}=\\dfrac{-1}{4}=-\\dfrac{1}{4}\\)"
+                },
+                {
+                  "explain": "Check with decimals.",
+                  "work": "\\(0.809+(-0.309)=0.5,\\quad0.809\\times(-0.309)=-0.25\\ \\checkmark\\)"
                 }
               ],
               "keyPoints": [
@@ -13750,24 +13762,24 @@
               "hint": "Use De Moivre.",
               "steps": [
                 {
-                  "explain": "Apply De Moivre to the power n.",
-                  "work": "\\(z^{n}=\\cos n\\theta+i\\sin n\\theta\\)"
+                  "explain": "Since \\(z=e^{i\\theta}\\), De Moivre's theorem gives the power.",
+                  "work": "\\(z^n=e^{in\\theta}=\\cos n\\theta+i\\sin n\\theta\\)"
                 },
                 {
-                  "explain": "The reciprocal is the conjugate here.",
-                  "work": "\\(z^{-n}=\\cos n\\theta-i\\sin n\\theta\\)"
+                  "explain": "The reciprocal has angle \\(-n\\theta\\). Cosine is even and sine is odd.",
+                  "work": "\\(\\dfrac{1}{z^n}=e^{-in\\theta}=\\cos n\\theta-i\\sin n\\theta\\)"
                 },
                 {
-                  "explain": "Subtract the second from the first.",
-                  "work": "\\(z^{n}-z^{-n}\\)"
+                  "explain": "Subtract the second from the first, keeping the signs inside the bracket.",
+                  "work": "\\(z^n-\\dfrac{1}{z^n}=(\\cos n\\theta+i\\sin n\\theta)-(\\cos n\\theta-i\\sin n\\theta)\\)"
                 },
                 {
-                  "explain": "The cosine terms cancel each other.",
-                  "work": "\\(\\cos n\\theta-\\cos n\\theta=0\\)"
+                  "explain": "The cosines cancel.",
+                  "work": "\\(=i\\sin n\\theta+i\\sin n\\theta\\)"
                 },
                 {
-                  "explain": "The sine terms double up together.",
-                  "work": "\\(2i\\sin n\\theta\\quad\\blacksquare\\)"
+                  "explain": "Add the two sine terms.",
+                  "work": "\\(z^n-\\dfrac{1}{z^n}=2i\\sin n\\theta\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -13796,24 +13808,28 @@
               "hint": "Pair terms from the two ends.",
               "steps": [
                 {
-                  "explain": "Expand the bracket using binomial coefficients.",
-                  "work": "\\(z^{5}-5z^{3}+10z-\\dfrac{10}{z}+\\dfrac{5}{z^{3}}-\\dfrac{1}{z^{5}}\\)"
+                  "explain": "Expand with the coefficients 1, 5, 10, 10, 5, 1 and alternating signs; each power of \\(\\dfrac{1}{z}\\) cancels powers of \\(z\\).",
+                  "work": "\\(\\left(z-\\dfrac{1}{z}\\right)^5=z^5-5z^3+10z-\\dfrac{10}{z}+\\dfrac{5}{z^3}-\\dfrac{1}{z^5}\\)"
                 },
                 {
-                  "explain": "Group matching powers into three pairs.",
-                  "work": "\\(\\left(z^{5}-\\dfrac{1}{z^{5}}\\right)-5\\left(z^{3}-\\dfrac{1}{z^{3}}\\right)+10\\left(z-\\dfrac{1}{z}\\right)\\)"
+                  "explain": "Pair the terms with matching powers.",
+                  "work": "\\(=\\left(z^5-\\dfrac{1}{z^5}\\right)-5\\left(z^3-\\dfrac{1}{z^3}\\right)+10\\left(z-\\dfrac{1}{z}\\right)\\)"
                 },
                 {
-                  "explain": "Apply part one to each pair.",
-                  "work": "\\(2i(\\sin5\\theta-5\\sin3\\theta+10\\sin\\theta)\\)"
+                  "explain": "Use part (i) on each bracket with \\(n=5,3,1\\).",
+                  "work": "\\(=2i\\sin5\\theta-10i\\sin3\\theta+20i\\sin\\theta\\)"
                 },
                 {
-                  "explain": "The left side is also this power.",
-                  "work": "\\((2i\\sin\\theta)^{5}=32i\\sin^{5}\\theta\\)"
+                  "explain": "The left side, by part (i) with \\(n=1\\), is a power of \\(2i\\sin\\theta\\).",
+                  "work": "\\(\\left(z-\\dfrac{1}{z}\\right)^5=(2i\\sin\\theta)^5=32i^5\\sin^5\\theta=32i\\sin^5\\theta\\)"
                 },
                 {
-                  "explain": "Equate and divide both by thirty two i.",
-                  "work": "\\(\\sin^{5}\\theta=\\dfrac{1}{16}(\\sin5\\theta-5\\sin3\\theta+10\\sin\\theta)\\quad\\blacksquare\\)"
+                  "explain": "Set the two sides equal.",
+                  "work": "\\(32i\\sin^5\\theta=2i(\\sin5\\theta-5\\sin3\\theta+10\\sin\\theta)\\)"
+                },
+                {
+                  "explain": "Divide both sides by \\(32i\\).",
+                  "work": "\\(\\sin^5\\theta=\\dfrac{1}{16}(\\sin5\\theta-5\\sin3\\theta+10\\sin\\theta)\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -13842,23 +13858,23 @@
               "hint": "Integrate the result of (ii).",
               "steps": [
                 {
-                  "explain": "Substitute the identity into the integral.",
-                  "work": "\\(\\dfrac{1}{16}\\int(\\sin5\\theta-5\\sin3\\theta+10\\sin\\theta)\\,d\\theta\\)"
+                  "explain": "A fifth power of sine is hard to integrate directly, so replace it using part (ii).",
+                  "work": "\\(\\int\\sin^5\\theta\\,d\\theta=\\dfrac{1}{16}\\int(\\sin5\\theta-5\\sin3\\theta+10\\sin\\theta)\\,d\\theta\\)"
                 },
                 {
-                  "explain": "Integrate the first sine term here.",
+                  "explain": "Use \\(\\int\\sin k\\theta\\,d\\theta=-\\dfrac{\\cos k\\theta}{k}\\) for the first term.",
                   "work": "\\(\\int\\sin5\\theta\\,d\\theta=-\\dfrac{\\cos5\\theta}{5}\\)"
                 },
                 {
-                  "explain": "Integrate the second sine term here.",
-                  "work": "\\(\\int-5\\sin3\\theta\\,d\\theta=\\dfrac{5\\cos3\\theta}{3}\\)"
+                  "explain": "The second term: the two minus signs give a plus.",
+                  "work": "\\(\\int-5\\sin3\\theta\\,d\\theta=-5\\times\\left(-\\dfrac{\\cos3\\theta}{3}\\right)=\\dfrac{5\\cos3\\theta}{3}\\)"
                 },
                 {
-                  "explain": "Integrate the third sine term here.",
+                  "explain": "The third term.",
                   "work": "\\(\\int10\\sin\\theta\\,d\\theta=-10\\cos\\theta\\)"
                 },
                 {
-                  "explain": "Combine all the terms and add constant.",
+                  "explain": "Put them together and add the constant.",
                   "work": "\\(\\dfrac{1}{16}\\left(-\\dfrac{\\cos5\\theta}{5}+\\dfrac{5\\cos3\\theta}{3}-10\\cos\\theta\\right)+C\\)"
                 },
                 {

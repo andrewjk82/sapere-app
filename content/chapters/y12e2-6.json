@@ -6842,24 +6842,24 @@
           "hint": "Let \\(u=x^4\\).",
           "steps": [
             {
-              "explain": "Let u equal x to fourth.",
-              "work": "\\(u=x^{4},\\ du=4x^{3}dx\\)"
+              "explain": "The top is the derivative of \\(x^4\\), so substitute \\(u=x^4\\).",
+              "work": "\\(u=x^4,\\quad du=4x^3\\,dx\\)"
             },
             {
-              "explain": "Rewrite the denominator in terms of u.",
-              "work": "\\(x^{8}=u^{2}\\)"
+              "explain": "The bottom becomes \\(1+u^2\\).",
+              "work": "\\(x^8=(x^4)^2=u^2\\)"
             },
             {
-              "explain": "The integral becomes a standard form.",
-              "work": "\\(\\int\\dfrac{du}{1+u^{2}}\\)"
+              "explain": "Rewrite the whole integral in \\(u\\).",
+              "work": "\\(\\int\\dfrac{4x^3}{1+x^8}\\,dx=\\int\\dfrac{du}{1+u^2}\\)"
             },
             {
-              "explain": "Integrate to get the inverse tangent.",
-              "work": "\\(\\tan^{-1}u+C\\)"
+              "explain": "This is the standard inverse tangent integral.",
+              "work": "\\(=\\tan^{-1}u+C\\)"
             },
             {
-              "explain": "Return to x to finish here.",
-              "work": "\\(\\tan^{-1}(x^{4})+C\\)"
+              "explain": "Replace \\(u\\).",
+              "work": "\\(\\tan^{-1}(x^4)+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -6897,23 +6897,23 @@
           "hint": "Find \\(dx\\) in terms of \\(du\\).",
           "steps": [
             {
-              "explain": "Express x and dx using u.",
-              "work": "\\(x=-\\ln u,\\ dx=-\\dfrac{du}{u}\\)"
+              "explain": "Make \\(x\\) the subject of \\(u=\\dfrac{1}{e^x}\\) and differentiate.",
+              "work": "\\(u=e^{-x}\\ \\Rightarrow\\ x=-\\ln u,\\quad dx=-\\dfrac{du}{u}\\)"
             },
             {
-              "explain": "Simplify the square root in u.",
-              "work": "\\(\\sqrt{e^{2x}-1}=\\dfrac{\\sqrt{1-u^{2}}}{u}\\)"
+              "explain": "Since \\(e^x=\\dfrac{1}{u}\\), rewrite the square root.",
+              "work": "\\(\\sqrt{e^{2x}-1}=\\sqrt{\\dfrac{1}{u^2}-1}=\\dfrac{\\sqrt{1-u^2}}{u}\\)"
             },
             {
-              "explain": "Substitute both into the integral here.",
-              "work": "\\(-\\int\\dfrac{du}{\\sqrt{1-u^{2}}}\\)"
+              "explain": "Substitute both; the factor \\(u\\) cancels.",
+              "work": "\\(\\int\\dfrac{u}{\\sqrt{1-u^2}}\\times\\left(-\\dfrac{du}{u}\\right)=-\\int\\dfrac{du}{\\sqrt{1-u^2}}\\)"
             },
             {
-              "explain": "This is the inverse cosine form.",
-              "work": "\\(\\cos^{-1}u+C\\)"
+              "explain": "The derivative of \\(\\cos^{-1}u\\) is \\(-\\dfrac{1}{\\sqrt{1-u^2}}\\).",
+              "work": "\\(=\\cos^{-1}u+C\\)"
             },
             {
-              "explain": "Return to x to finish here.",
+              "explain": "Replace \\(u\\).",
               "work": "\\(\\cos^{-1}(e^{-x})+C\\)"
             },
             {
@@ -6952,28 +6952,28 @@
           "hint": "Change the limits.",
           "steps": [
             {
-              "explain": "Differentiate the substitution for dx.",
-              "work": "\\(x=3\\sin\\theta,\\ dx=3\\cos\\theta\\,d\\theta\\)"
+              "explain": "Substitute \\(x=3\\sin\\theta\\) and differentiate.",
+              "work": "\\(x=3\\sin\\theta,\\quad dx=3\\cos\\theta\\,d\\theta\\)"
             },
             {
-              "explain": "Simplify the power in the denominator.",
-              "work": "\\((9-9\\sin^{2}\\theta)^{\\dfrac32}=27\\cos^{3}\\theta\\)"
+              "explain": "Simplify the denominator with \\(1-\\sin^2\\theta=\\cos^2\\theta\\).",
+              "work": "\\((9-9\\sin^2\\theta)^{\\frac32}=(9\\cos^2\\theta)^{\\frac32}=27\\cos^3\\theta\\)"
             },
             {
-              "explain": "Change both limits into theta values.",
-              "work": "\\(0\\to0,\\ \\dfrac{3}{\\sqrt2}\\to\\dfrac{\\pi}{4}\\)"
+              "explain": "Change the limits: solve \\(3\\sin\\theta=x\\).",
+              "work": "\\(x=0\\Rightarrow\\theta=0,\\quad x=\\dfrac{3}{\\sqrt2}\\Rightarrow\\sin\\theta=\\dfrac{1}{\\sqrt2},\\ \\theta=\\dfrac{\\pi}{4}\\)"
             },
             {
-              "explain": "Cancel to get a secant integral.",
-              "work": "\\(\\dfrac19\\int_{0}^{\\dfrac{\\pi}{4}}\\sec^{2}\\theta\\,d\\theta\\)"
+              "explain": "Substitute and cancel.",
+              "work": "\\(\\int_0^{\\frac{\\pi}{4}}\\dfrac{3\\cos\\theta}{27\\cos^3\\theta}\\,d\\theta=\\dfrac{1}{9}\\int_0^{\\frac{\\pi}{4}}\\sec^2\\theta\\,d\\theta\\)"
             },
             {
-              "explain": "Integrate to get a tangent term.",
-              "work": "\\(\\dfrac19\\left[\\tan\\theta\\right]_{0}^{\\dfrac{\\pi}{4}}\\)"
+              "explain": "Integrate: the derivative of \\(\\tan\\theta\\) is \\(\\sec^2\\theta\\).",
+              "work": "\\(\\dfrac{1}{9}\\left[\\tan\\theta\\right]_0^{\\frac{\\pi}{4}}\\)"
             },
             {
-              "explain": "Substitute the limits to finish here.",
-              "work": "\\(\\dfrac19\\)"
+              "explain": "Evaluate at the limits.",
+              "work": "\\(\\dfrac{1}{9}(1-0)=\\dfrac{1}{9}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -7011,24 +7011,24 @@
           "hint": "Multiply top and bottom by \\(\\sqrt{1-x}\\).",
           "steps": [
             {
-              "explain": "Multiply top and bottom inside root.",
-              "work": "\\(\\sqrt{\\dfrac{(1-x)^{2}}{1-x^{2}}}=\\dfrac{1-x}{\\sqrt{1-x^{2}}}\\)"
+              "explain": "Multiply top and bottom inside the root by \\(1-x\\). For \\(-1<x<1\\), \\(1-x\\) is positive.",
+              "work": "\\(\\sqrt{\\dfrac{1-x}{1+x}}=\\sqrt{\\dfrac{(1-x)^2}{1-x^2}}=\\dfrac{1-x}{\\sqrt{1-x^2}}\\)"
             },
             {
-              "explain": "Split into two separate simpler integrals.",
-              "work": "\\(\\int\\dfrac{dx}{\\sqrt{1-x^{2}}}-\\int\\dfrac{x\\,dx}{\\sqrt{1-x^{2}}}\\)"
+              "explain": "Split into two integrals.",
+              "work": "\\(\\int\\dfrac{dx}{\\sqrt{1-x^2}}-\\int\\dfrac{x}{\\sqrt{1-x^2}}\\,dx\\)"
             },
             {
-              "explain": "The first one is inverse sine.",
-              "work": "\\(\\sin^{-1}x\\)"
+              "explain": "The first is a standard integral.",
+              "work": "\\(\\int\\dfrac{dx}{\\sqrt{1-x^2}}=\\sin^{-1}x\\)"
             },
             {
-              "explain": "The second one gives a square root.",
-              "work": "\\(-\\int\\dfrac{x\\,dx}{\\sqrt{1-x^{2}}}=\\sqrt{1-x^{2}}\\)"
+              "explain": "The derivative of \\(\\sqrt{1-x^2}\\) is \\(\\dfrac{-x}{\\sqrt{1-x^2}}\\), which handles the second.",
+              "work": "\\(-\\int\\dfrac{x}{\\sqrt{1-x^2}}\\,dx=\\sqrt{1-x^2}\\)"
             },
             {
-              "explain": "Add both parts with a constant.",
-              "work": "\\(\\sin^{-1}x+\\sqrt{1-x^{2}}+C\\)"
+              "explain": "Combine and add the constant.",
+              "work": "\\(\\sin^{-1}x+\\sqrt{1-x^2}+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -17804,24 +17804,28 @@
           "hint": "Split off the derivative of the bottom.",
           "steps": [
             {
-              "explain": "Rewrite numerator using derivative of denominator.",
+              "explain": "The derivative of the bottom is \\(2x+2\\). Write the top as a multiple of this plus a constant.",
               "work": "\\(4x-1=2(2x+2)-5\\)"
             },
             {
-              "explain": "Integrate the first part as logarithm.",
-              "work": "\\(2\\int\\dfrac{2x+2}{x^{2}+2x+6}dx=2\\ln(x^{2}+2x+6)\\)"
+              "explain": "Split the integral.",
+              "work": "\\(2\\int\\dfrac{2x+2}{x^2+2x+6}\\,dx-5\\int\\dfrac{dx}{x^2+2x+6}\\)"
             },
             {
-              "explain": "Complete the square in the denominator.",
-              "work": "\\(x^{2}+2x+6=(x+1)^{2}+5\\)"
+              "explain": "The first part is a logarithm, and the bottom is always positive.",
+              "work": "\\(2\\int\\dfrac{2x+2}{x^2+2x+6}\\,dx=2\\ln(x^2+2x+6)\\)"
             },
             {
-              "explain": "Integrate the second part as arctangent.",
-              "work": "\\(5\\int\\dfrac{dx}{(x+1)^{2}+5}=\\sqrt5\\tan^{-1}\\dfrac{x+1}{\\sqrt5}\\)"
+              "explain": "Complete the square for the second part.",
+              "work": "\\(x^2+2x+6=(x+1)^2+5\\)"
             },
             {
-              "explain": "Subtract the two results and add constant.",
-              "work": "\\(2\\ln(x^{2}+2x+6)-\\sqrt5\\tan^{-1}\\dfrac{x+1}{\\sqrt5}+C\\)"
+              "explain": "Use \\(\\int\\dfrac{du}{u^2+a^2}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{u}{a}\\) with \\(a=\\sqrt5\\).",
+              "work": "\\(5\\int\\dfrac{dx}{(x+1)^2+5}=\\sqrt5\\tan^{-1}\\dfrac{x+1}{\\sqrt5}\\)"
+            },
+            {
+              "explain": "Subtract the two results.",
+              "work": "\\(2\\ln(x^2+2x+6)-\\sqrt5\\tan^{-1}\\left(\\dfrac{x+1}{\\sqrt5}\\right)+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -22014,24 +22018,24 @@
           "hint": "Integrate by parts with \\(v'=1\\).",
           "steps": [
             {
-              "explain": "Write the integrand as a product.",
+              "explain": "There is only one function, so write it as a product with 1 and use integration by parts.",
               "work": "\\(\\int1\\times\\ln x\\,dx\\)"
             },
             {
-              "explain": "Choose u and dv for parts.",
-              "work": "\\(u=\\ln x,\\ dv=dx\\)"
+              "explain": "Let \\(u=\\ln x\\) since we can differentiate it, and \\(dv=dx\\).",
+              "work": "\\(du=\\dfrac{dx}{x},\\quad v=x\\)"
             },
             {
-              "explain": "Differentiate and integrate the chosen parts.",
-              "work": "\\(du=\\dfrac{dx}{x},\\ v=x\\)"
-            },
-            {
-              "explain": "Apply the integration by parts formula.",
+              "explain": "Apply \\(\\int u\\,dv=uv-\\int v\\,du\\).",
               "work": "\\(x\\ln x-\\int x\\times\\dfrac{1}{x}\\,dx\\)"
             },
             {
-              "explain": "Integrate the remaining constant one.",
-              "work": "\\(x\\ln x-x+C\\)"
+              "explain": "The new integrand is just 1.",
+              "work": "\\(x\\ln x-\\int1\\,dx=x\\ln x-x+C\\)"
+            },
+            {
+              "explain": "Check by differentiating with the product rule.",
+              "work": "\\(\\ln x+1-1=\\ln x\\ \\checkmark\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -22069,15 +22073,19 @@
           "hint": "Integrate by parts with \\(\\sec^2x\\).",
           "steps": [
             {
-              "explain": "Choose the parts for this integral.",
-              "work": "\\(u=\\sec x,\\ dv=\\sec^{2}x\\,dx\\)"
+              "explain": "Split \\(\\sec^3x\\) as \\(\\sec x\\times\\sec^2x\\) and use parts.",
+              "work": "\\(u=\\sec x,\\ dv=\\sec^2x\\,dx\\ \\Rightarrow\\ du=\\sec x\\tan x\\,dx,\\ v=\\tan x\\)"
             },
             {
-              "explain": "Apply the integration by parts formula.",
-              "work": "\\(I=\\sec x\\tan x-\\int\\sec x\\tan^{2}x\\,dx\\)"
+              "explain": "Apply the formula; call the integral \\(I\\).",
+              "work": "\\(I=\\sec x\\tan x-\\int\\sec x\\tan^2x\\,dx\\)"
             },
             {
-              "explain": "Replace tangent squared using the identity.",
+              "explain": "Use \\(\\tan^2x=\\sec^2x-1\\).",
+              "work": "\\(I=\\sec x\\tan x-\\int(\\sec^3x-\\sec x)\\,dx\\)"
+            },
+            {
+              "explain": "The integral \\(I\\) appears again.",
               "work": "\\(I=\\sec x\\tan x-I+\\int\\sec x\\,dx\\)"
             },
             {
@@ -22085,8 +22093,8 @@
               "work": "\\(\\int\\sec x\\,dx=\\ln|\\sec x+\\tan x|\\)"
             },
             {
-              "explain": "Solve this equation for I now.",
-              "work": "\\(I=\\dfrac12(\\sec x\\tan x+\\ln|\\sec x+\\tan x|)+C\\)"
+              "explain": "Add \\(I\\) to both sides and halve.",
+              "work": "\\(I=\\dfrac{1}{2}\\left(\\sec x\\tan x+\\ln|\\sec x+\\tan x|\\right)+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -22124,32 +22132,32 @@
           "hint": "Integrate by parts with \\(u=\\tan^{-1}\\sqrt x\\).",
           "steps": [
             {
-              "explain": "Choose the parts for this integral.",
-              "work": "\\(du=\\dfrac{dx}{2\\sqrt x(1+x)},\\ v=\\dfrac23x^{\\dfrac32}\\)"
+              "explain": "Use parts, differentiating the inverse tangent (chain rule) and integrating \\(\\sqrt x\\).",
+              "work": "\\(u=\\tan^{-1}\\sqrt x,\\ du=\\dfrac{dx}{2\\sqrt x(1+x)};\\quad dv=\\sqrt x\\,dx,\\ v=\\dfrac{2}{3}x^{\\frac32}\\)"
             },
             {
-              "explain": "Apply parts and simplify the product.",
-              "work": "\\(\\dfrac23x^{\\dfrac32}\\tan^{-1}\\sqrt x-\\dfrac13\\int\\dfrac{x}{1+x}dx\\)"
+              "explain": "Apply the formula; \\(x^{\\frac32}\\div\\sqrt x=x\\).",
+              "work": "\\(\\dfrac{2}{3}x^{\\frac32}\\tan^{-1}\\sqrt x-\\dfrac{1}{3}\\int\\dfrac{x}{1+x}\\,dx\\)"
             },
             {
-              "explain": "Divide the rational function first here.",
+              "explain": "Rewrite the fraction so it can be integrated.",
               "work": "\\(\\dfrac{x}{1+x}=1-\\dfrac{1}{1+x}\\)"
             },
             {
-              "explain": "Integrate both of these simple terms.",
-              "work": "\\(\\dfrac23x^{\\dfrac32}\\tan^{-1}\\sqrt x-\\dfrac13(x-\\ln(1+x))\\)"
+              "explain": "Integrate.",
+              "work": "\\(F(x)=\\dfrac{2}{3}x^{\\frac32}\\tan^{-1}\\sqrt x-\\dfrac{1}{3}\\left(x-\\ln(1+x)\\right)\\)"
             },
             {
-              "explain": "Evaluate at the upper limit one.",
-              "work": "\\(\\dfrac{\\pi}{6}-\\dfrac13+\\dfrac13\\ln2\\)"
+              "explain": "Substitute \\(x=1\\), using \\(\\tan^{-1}1=\\dfrac{\\pi}{4}\\).",
+              "work": "\\(F(1)=\\dfrac{\\pi}{6}-\\dfrac{1}{3}+\\dfrac{1}{3}\\ln2\\)"
             },
             {
-              "explain": "Evaluate at the lower limit too.",
-              "work": "\\(\\dfrac{\\pi\\sqrt3}{81}-\\dfrac19+\\dfrac13\\ln\\dfrac43\\)"
+              "explain": "Substitute \\(x=\\dfrac{1}{3}\\), using \\(\\tan^{-1}\\dfrac{1}{\\sqrt3}=\\dfrac{\\pi}{6}\\).",
+              "work": "\\(F\\left(\\dfrac{1}{3}\\right)=\\dfrac{\\pi\\sqrt3}{81}-\\dfrac{1}{9}+\\dfrac{1}{3}\\ln\\dfrac{4}{3}\\)"
             },
             {
-              "explain": "Subtract the lower from upper value.",
-              "work": "\\(\\dfrac{\\pi}{6}-\\dfrac{\\pi\\sqrt3}{81}-\\dfrac29+\\dfrac13\\ln\\dfrac32\\)"
+              "explain": "Subtract, and combine \\(\\ln2-\\ln\\dfrac{4}{3}=\\ln\\dfrac{3}{2}\\).",
+              "work": "\\(F(1)-F\\left(\\dfrac{1}{3}\\right)=\\dfrac{\\pi}{6}-\\dfrac{\\pi\\sqrt3}{81}-\\dfrac{2}{9}+\\dfrac{1}{3}\\ln\\dfrac{3}{2}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -25244,28 +25252,28 @@
           "hint": "Keep one \\(\\sin x\\) for \\(du\\).",
           "steps": [
             {
-              "explain": "Keep one sine and convert the rest.",
-              "work": "\\(\\sin^{3}x=(1-\\cos^{2}x)\\sin x\\)"
+              "explain": "Sine has an odd power, so keep one \\(\\sin x\\) and change the rest with \\(\\sin^2x=1-\\cos^2x\\).",
+              "work": "\\(\\sin^3x\\cos^7x=(1-\\cos^2x)\\cos^7x\\,\\sin x\\)"
             },
             {
-              "explain": "Let u equal cosine of x.",
-              "work": "\\(u=\\cos x,\\ du=-\\sin x\\,dx\\)"
+              "explain": "Let \\(u=\\cos x\\).",
+              "work": "\\(du=-\\sin x\\,dx\\)"
             },
             {
-              "explain": "Substitute to get a polynomial integral.",
-              "work": "\\(-\\int(1-u^{2})u^{7}du\\)"
+              "explain": "Rewrite the integral in \\(u\\).",
+              "work": "\\(-\\int(1-u^2)u^7\\,du\\)"
             },
             {
-              "explain": "Expand the brackets before integrating now.",
-              "work": "\\(-\\int(u^{7}-u^{9})du\\)"
+              "explain": "Expand the brackets.",
+              "work": "\\(-\\int(u^7-u^9)\\,du\\)"
             },
             {
-              "explain": "Integrate each power term separately here.",
-              "work": "\\(\\dfrac{u^{10}}{10}-\\dfrac{u^{8}}{8}+C\\)"
+              "explain": "Integrate each power.",
+              "work": "\\(\\dfrac{u^{10}}{10}-\\dfrac{u^8}{8}+C\\)"
             },
             {
-              "explain": "Return to x to finish here.",
-              "work": "\\(\\dfrac{\\cos^{10}x}{10}-\\dfrac{\\cos^{8}x}{8}+C\\)"
+              "explain": "Return to \\(x\\).",
+              "work": "\\(\\dfrac{\\cos^{10}x}{10}-\\dfrac{\\cos^8x}{8}+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
