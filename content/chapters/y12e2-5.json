@@ -2923,23 +2923,23 @@
           "hint": "Replace \\(\\tan\\theta\\), \\(\\cos\\theta\\) and \\(d\\theta\\).",
           "steps": [
             {
-              "explain": "Use the \\(t\\) formulas.",
+              "explain": "The substitution \\(t=\\tan\\dfrac{\\theta}{2}\\) turns each part into a fraction in \\(t\\).",
               "work": "\\(\\tan\\theta=\\dfrac{2t}{1-t^2},\\quad\\cos\\theta=\\dfrac{1-t^2}{1+t^2},\\quad d\\theta=\\dfrac{2\\,dt}{1+t^2}\\)"
             },
             {
-              "explain": "Then",
+              "explain": "Simplify the denominator over one common denominator.",
               "work": "\\(1+\\cos\\theta=\\dfrac{2}{1+t^2}\\)"
             },
             {
-              "explain": "Simplify the integral.",
+              "explain": "Divide and multiply by \\(d\\theta\\); the factors of \\(1+t^2\\) and 2 cancel.",
               "work": "\\(\\int\\dfrac{2t}{1-t^2}\\,dt\\)"
             },
             {
-              "explain": "This is a log derivative with a minus.",
+              "explain": "The top is minus the derivative of the bottom, so this is a logarithm.",
               "work": "\\(-\\ln|1-t^2|+C\\)"
             },
             {
-              "explain": "Return to \\(\\theta\\).",
+              "explain": "Replace \\(t\\) to give the answer in terms of \\(\\theta\\).",
               "work": "\\(-\\ln\\left|1-\\tan^2\\dfrac{\\theta}{2}\\right|+C\\)"
             },
             {

@@ -5737,23 +5737,23 @@
           "hint": "The conjugate is also a zero, and the zeros add to 0.",
           "steps": [
             {
-              "explain": "Real coefficients mean the conjugate is also a zero.",
-              "work": "\\(2\\pm3i\\)"
+              "explain": "The coefficients are real, so complex zeros come in conjugate pairs.",
+              "work": "\\(2-3i\\ \\text{and}\\ 2+3i\\)"
             },
             {
-              "explain": "The three zeros add to 0 since there is no \\(z^2\\) term.",
-              "work": "\\(r=-4\\)"
+              "explain": "There is no \\(z^2\\) term, so the three zeros add to zero; call the third one \\(r\\).",
+              "work": "\\((2-3i)+(2+3i)+r=0\\ \\Rightarrow\\ r=-4\\)"
             },
             {
-              "explain": "Product of the pair.",
-              "work": "\\((2-3i)(2+3i)=13\\)"
+              "explain": "Multiply the conjugate pair first, since the result is real.",
+              "work": "\\((2-3i)(2+3i)=4+9=13\\)"
             },
             {
-              "explain": "\\(p\\) is the sum of products in pairs.",
-              "work": "\\(p=13+(-4)(4)=-3\\)"
+              "explain": "The coefficient \\(p\\) is the sum of the zeros taken two at a time.",
+              "work": "\\(p=13+r\\big((2-3i)+(2+3i)\\big)=13+(-4)(4)=-3\\)"
             },
             {
-              "explain": "\\(q\\) is minus the product of the zeros.",
+              "explain": "The constant \\(q\\) is the negative of the product of all three zeros.",
               "work": "\\(q=-(13)(-4)=52\\)"
             },
             {
@@ -14749,23 +14749,23 @@
           "hint": "Shift by \\(\\dfrac{\\pi}{2}\\) and see what happens.",
           "steps": [
             {
-              "explain": "Shift by a quarter turn.",
+              "explain": "Try moving the input forward by a quarter turn.",
               "work": "\\(x\\to x+\\dfrac{\\pi}{2}\\)"
             },
             {
-              "explain": "The sine term becomes this.",
+              "explain": "Sine moved by a quarter turn becomes cosine, so the first term changes to this.",
               "work": "\\(\\left|\\sin\\left(x+\\dfrac{\\pi}{2}\\right)\\right|=|\\cos x|\\)"
             },
             {
-              "explain": "The cosine term becomes this.",
+              "explain": "Cosine moved by a quarter turn becomes negative sine, and the absolute value removes the sign.",
               "work": "\\(\\left|\\cos\\left(x+\\dfrac{\\pi}{2}\\right)\\right|=|\\sin x|\\)"
             },
             {
-              "explain": "The two terms swap, so the value repeats.",
+              "explain": "The two terms simply swap places, so the sum is unchanged.",
               "work": "\\(f\\left(x+\\dfrac{\\pi}{2}\\right)=f(x)\\)"
             },
             {
-              "explain": "No smaller shift works, so",
+              "explain": "The minimum value 1 occurs only at multiples of \\(\\dfrac{\\pi}{2}\\), so no smaller period exists.",
               "work": "\\(T=\\dfrac{\\pi}{2}\\)"
             },
             {

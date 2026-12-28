@@ -7412,23 +7412,23 @@
           "hint": "Divide top and bottom by \\(x^2\\) and let \\(u=x-\\dfrac1x\\).",
           "steps": [
             {
-              "explain": "Divide top and bottom by \\(x^2\\).",
+              "explain": "Divide the numerator and denominator by \\(x^2\\) to expose the pair \\(x\\) and \\(\\dfrac1x\\).",
               "work": "\\(\\dfrac{1+\\dfrac{1}{x^2}}{x^2+1+\\dfrac{1}{x^2}}\\)"
             },
             {
-              "explain": "Let \\(u=x-\\dfrac1x\\).",
-              "work": "\\(du=\\left(1+\\dfrac{1}{x^2}\\right)dx\\)"
+              "explain": "The numerator is the derivative of \\(x-\\dfrac1x\\), so substitute that.",
+              "work": "\\(u=x-\\dfrac1x,\\quad du=\\left(1+\\dfrac{1}{x^2}\\right)dx\\)"
             },
             {
-              "explain": "Rewrite the denominator.",
-              "work": "\\(x^2+\\dfrac{1}{x^2}+1=u^2+3\\)"
+              "explain": "Since \\(u^2=x^2-2+\\dfrac{1}{x^2}\\), rewrite the denominator using \\(u\\).",
+              "work": "\\(x^2+1+\\dfrac{1}{x^2}=u^2+3\\)"
             },
             {
-              "explain": "Integrate.",
-              "work": "\\(\\int\\dfrac{du}{u^2+3}=\\dfrac{1}{\\sqrt3}\\tan^{-1}\\dfrac{u}{\\sqrt3}\\)"
+              "explain": "Use the standard inverse tangent integral with \\(a=\\sqrt3\\).",
+              "work": "\\(\\int\\dfrac{du}{u^2+3}=\\dfrac{1}{\\sqrt3}\\tan^{-1}\\dfrac{u}{\\sqrt3}+C\\)"
             },
             {
-              "explain": "Replace \\(u\\).",
+              "explain": "Replace \\(u\\) and simplify the fraction inside.",
               "work": "\\(\\dfrac{1}{\\sqrt3}\\tan^{-1}\\left(\\dfrac{x^2-1}{\\sqrt3\\,x}\\right)+C\\)"
             },
             {
@@ -14174,24 +14174,24 @@
               "hint": "Substitute \\(x=\\dfrac12\\) and \\(x=-1\\).",
               "steps": [
                 {
-                  "explain": "Multiply out the denominators.",
+                  "explain": "Multiply both sides by \\((2x-1)(x+1)^2\\) to remove all denominators.",
                   "work": "\\(9=A(x+1)^2+B(2x-1)(x+1)+C(2x-1)\\)"
                 },
                 {
-                  "explain": "Put \\(x=\\dfrac12\\).",
+                  "explain": "Choose \\(x=\\dfrac12\\), which removes the terms containing \\(B\\) and \\(C\\).",
                   "work": "\\(9=\\dfrac94A\\ \\Rightarrow\\ A=4\\)"
                 },
                 {
-                  "explain": "Put \\(x=-1\\).",
+                  "explain": "Choose \\(x=-1\\), which removes the terms containing \\(A\\) and \\(B\\).",
                   "work": "\\(9=-3C\\ \\Rightarrow\\ C=-3\\)"
                 },
                 {
-                  "explain": "Compare \\(x^2\\).",
+                  "explain": "There is no \\(x^2\\) on the left, so the \\(x^2\\) coefficients on the right add to zero.",
                   "work": "\\(A+2B=0\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(B=-2\\)"
+                  "explain": "Substitute the value of \\(A\\) to find the last constant.",
+                  "work": "\\(B=-\\dfrac{A}{2}=-2\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -14229,24 +14229,24 @@
               "hint": "\\(\\displaystyle\\int\\dfrac{4}{2x-1}\\,dx=2\\ln|2x-1|\\).",
               "steps": [
                 {
-                  "explain": "Use (i).",
+                  "explain": "Replace the fraction by the three partial fractions found in part (i).",
                   "work": "\\(\\int_1^2\\left(\\dfrac{4}{2x-1}-\\dfrac{2}{x+1}-\\dfrac{3}{(x+1)^2}\\right)dx\\)"
                 },
                 {
-                  "explain": "Integrate.",
-                  "work": "\\(2\\ln(2x-1)-2\\ln(x+1)+\\dfrac{3}{x+1}\\)"
+                  "explain": "Integrate term by term, noting the factor \\(\\dfrac12\\) from the derivative of \\(2x-1\\).",
+                  "work": "\\(\\Big[2\\ln(2x-1)-2\\ln(x+1)+\\dfrac{3}{x+1}\\Big]_1^2\\)"
                 },
                 {
-                  "explain": "At \\(x=2\\).",
+                  "explain": "Substitute the upper limit \\(x=2\\).",
                   "work": "\\(2\\ln3-2\\ln3+1=1\\)"
                 },
                 {
-                  "explain": "At \\(x=1\\).",
-                  "work": "\\(-2\\ln2+\\dfrac32\\)"
+                  "explain": "Substitute the lower limit \\(x=1\\), where \\(\\ln1=0\\).",
+                  "work": "\\(0-2\\ln2+\\dfrac32\\)"
                 },
                 {
-                  "explain": "Subtract.",
-                  "work": "\\(2\\ln2-\\dfrac12\\)"
+                  "explain": "Subtract the lower value from the upper value.",
+                  "work": "\\(1-\\left(\\dfrac32-2\\ln2\\right)=2\\ln2-\\dfrac12\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -18394,19 +18394,19 @@
           "hint": "Complete the square.",
           "steps": [
             {
-              "explain": "Complete the square.",
+              "explain": "Complete the square under the root to match a standard integral.",
               "work": "\\(3+4x-4x^2=4-(2x-1)^2\\)"
             },
             {
-              "explain": "Let \\(u=2x-1\\).",
-              "work": "\\(du=2\\,dx\\)"
+              "explain": "Let \\(u\\) be the linear expression inside the square.",
+              "work": "\\(u=2x-1,\\quad du=2\\,dx\\)"
             },
             {
-              "explain": "Rewrite.",
+              "explain": "Replace \\(dx\\) by half of \\(du\\).",
               "work": "\\(\\dfrac12\\int\\dfrac{du}{\\sqrt{4-u^2}}\\)"
             },
             {
-              "explain": "Integrate.",
+              "explain": "Use the inverse sine integral with \\(a=2\\), then put \\(x\\) back.",
               "work": "\\(\\dfrac12\\sin^{-1}\\dfrac{2x-1}{2}+C\\)"
             },
             {
@@ -22635,23 +22635,23 @@
           "hint": "Take \\(e^t\\) outside and integrate \\(ye^{-y}\\) by parts.",
           "steps": [
             {
-              "explain": "Write out the integral.",
+              "explain": "Substitute the two given functions into the definition of \\(F\\).",
               "work": "\\(F(t)=\\int_0^te^{t-y}y\\,dy\\)"
             },
             {
-              "explain": "Take \\(e^t\\) outside.",
-              "work": "\\(e^t\\int_0^{t}y\\,e^{-y}\\,dy\\)"
+              "explain": "The factor \\(e^t\\) does not depend on \\(y\\), so take it outside.",
+              "work": "\\(F(t)=e^t\\int_0^{t}y\\,e^{-y}\\,dy\\)"
             },
             {
-              "explain": "Use parts.",
+              "explain": "Integrate by parts with \\(u=y\\) and \\(dv=e^{-y}dy\\).",
               "work": "\\(\\int ye^{-y}\\,dy=-ye^{-y}-e^{-y}\\)"
             },
             {
-              "explain": "Evaluate from 0 to \\(t\\).",
-              "work": "\\(1-(1+t)e^{-t}\\)"
+              "explain": "Substitute the limits \\(t\\) and 0.",
+              "work": "\\(\\Big[-ye^{-y}-e^{-y}\\Big]_0^t=1-(1+t)e^{-t}\\)"
             },
             {
-              "explain": "Multiply.",
+              "explain": "Multiply the result by \\(e^t\\).",
               "work": "\\(F(t)=e^t-(1+t)\\)"
             },
             {
@@ -34471,19 +34471,19 @@
               "hint": "Differentiate \\(x^n\\).",
               "steps": [
                 {
-                  "explain": "Use parts.",
+                  "explain": "Choose parts so that the power of \\(x\\) is differentiated and goes down by one.",
                   "work": "\\(u=x^n,\\quad v'=e^{ax}\\)"
                 },
                 {
-                  "explain": "Then",
+                  "explain": "Differentiate \\(u\\) and integrate \\(v'\\).",
                   "work": "\\(u'=nx^{n-1},\\quad v=\\dfrac{e^{ax}}{a}\\)"
                 },
                 {
-                  "explain": "Apply.",
+                  "explain": "Apply \\(\\int uv'\\,dx=uv-\\int u'v\\,dx\\).",
                   "work": "\\(I_n=\\dfrac{x^ne^{ax}}{a}-\\int nx^{n-1}\\dfrac{e^{ax}}{a}\\,dx\\)"
                 },
                 {
-                  "explain": "Recognise \\(I_{n-1}\\).",
+                  "explain": "Take the constant out; the remaining integral is \\(I_{n-1}\\).",
                   "work": "\\(I_n=\\dfrac{x^ne^{ax}}{a}-\\dfrac na I_{n-1}\\ \\blacksquare\\)"
                 }
               ],
@@ -34513,23 +34513,23 @@
               "hint": "Start from \\(I_0\\).",
               "steps": [
                 {
-                  "explain": "With \\(a=2\\) over 0 to 1.",
+                  "explain": "From part (i) with \\(a=2\\), apply the limits 0 and 1.",
                   "work": "\\(I_n=\\dfrac{e^2}{2}-\\dfrac n2I_{n-1}\\)"
                 },
                 {
-                  "explain": "Start.",
-                  "work": "\\(I_0=\\dfrac{e^2-1}{2}\\)"
+                  "explain": "Find the starting integral \\(I_0\\) directly.",
+                  "work": "\\(I_0=\\int_0^1e^{2x}\\,dx=\\dfrac{e^2-1}{2}\\)"
                 },
                 {
-                  "explain": "\\(n=1\\).",
-                  "work": "\\(I_1=\\dfrac{e^2+1}{4}\\)"
+                  "explain": "Use the formula with \\(n=1\\).",
+                  "work": "\\(I_1=\\dfrac{e^2}{2}-\\dfrac12I_0=\\dfrac{e^2+1}{4}\\)"
                 },
                 {
-                  "explain": "\\(n=2\\).",
-                  "work": "\\(I_2=\\dfrac{e^2-1}{4}\\)"
+                  "explain": "Use the formula with \\(n=2\\).",
+                  "work": "\\(I_2=\\dfrac{e^2}{2}-I_1=\\dfrac{e^2-1}{4}\\)"
                 },
                 {
-                  "explain": "\\(n=3\\).",
+                  "explain": "Use the formula with \\(n=3\\) to reach the required integral.",
                   "work": "\\(I_3=\\dfrac{e^2}{2}-\\dfrac32I_2=\\dfrac{e^2+3}{8}\\)"
                 },
                 {
