@@ -2868,16 +2868,24 @@
           "hint": "\\(1+\\cos x=2\\cos^2\\dfrac{x}{2}\\).",
           "steps": [
             {
-              "explain": "Use the double angle identity.",
+              "explain": "Use the double angle identity to turn the denominator into a single square.",
               "work": "\\(1+\\cos x=2\\cos^2\\dfrac x2\\)"
             },
             {
-              "explain": "Rewrite the integrand.",
-              "work": "\\(\\dfrac12\\sec^2\\dfrac x2\\)"
+              "explain": "Rewrite the integrand with \\(\\sec\\).",
+              "work": "\\(\\dfrac{1}{2\\cos^2\\dfrac x2}=\\dfrac12\\sec^2\\dfrac x2\\)"
             },
             {
-              "explain": "The integral of \\(\\sec^2\\) is \\(\\tan\\); divide by the inner derivative \\(\\dfrac12\\).",
-              "work": "\\(\\tan\\dfrac x2+C\\)"
+              "explain": "State the standard integral for \\(\\sec^2\\) with a linear inside.",
+              "work": "\\(\\int\\sec^2(kx)\\,dx=\\dfrac1k\\tan(kx)+C\\)"
+            },
+            {
+              "explain": "Apply it with \\(k=\\dfrac12\\), so the factor \\(\\dfrac12\\) cancels.",
+              "work": "\\(\\dfrac12\\times2\\tan\\dfrac x2+C=\\tan\\dfrac x2+C\\)"
+            },
+            {
+              "explain": "Check by differentiating the answer.",
+              "work": "\\(\\dfrac{d}{dx}\\tan\\dfrac x2=\\dfrac12\\sec^2\\dfrac x2\\ \\checkmark\\)"
             },
             {
               "explain": "Why are the other options wrong?",
