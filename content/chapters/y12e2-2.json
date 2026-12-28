@@ -8581,28 +8581,28 @@
           "hint": "Assume it is a fraction in lowest terms.",
           "steps": [
             {
-              "explain": "Assume the opposite: \\(\\sqrt7\\) is rational in lowest terms.",
-              "work": "\\(\\sqrt7=\\dfrac ab,\\quad\\gcd(a,b)=1\\)"
+              "explain": "To prove it by contradiction, assume the opposite: \\(\\sqrt7\\) is a fraction in lowest terms.",
+              "work": "\\(\\sqrt7=\\dfrac ab,\\quad a,b\\in\\mathbb{Z},\\ b\\ne0,\\ \\gcd(a,b)=1\\)"
             },
             {
-              "explain": "Square and rearrange.",
-              "work": "\\(a^2=7b^2\\)"
+              "explain": "Square both sides and multiply by \\(b^2\\).",
+              "work": "\\(\\begin{aligned}&7=\\dfrac{a^2}{b^2} \\\\ &a^2=7b^2\\end{aligned}\\)"
             },
             {
-              "explain": "7 is prime and divides \\(a^2\\), so it divides \\(a\\).",
-              "work": "\\(a=7c\\)"
+              "explain": "So 7 divides \\(a^2\\). Because 7 is prime, it must also divide \\(a\\), so \\(a\\) can be written as a multiple of 7.",
+              "work": "\\(\\begin{aligned}&7\\mid a^2\\ \\Rightarrow\\ 7\\mid a \\\\ &a=7c,\\quad c\\in\\mathbb{Z}\\end{aligned}\\)"
             },
             {
-              "explain": "Substitute.",
-              "work": "\\(49c^2=7b^2\\ \\Rightarrow\\ b^2=7c^2\\)"
+              "explain": "Substitute \\(a=7c\\) into \\(a^2=7b^2\\) and divide both sides by 7.",
+              "work": "\\(\\begin{aligned}&(7c)^2=7b^2 \\\\ &49c^2=7b^2 \\\\ &b^2=7c^2\\end{aligned}\\)"
             },
             {
-              "explain": "So 7 also divides \\(b\\).",
-              "work": "\\(7\\mid b\\)"
+              "explain": "Now 7 divides \\(b^2\\), and by the same prime argument it divides \\(b\\).",
+              "work": "\\(7\\mid b^2\\ \\Rightarrow\\ 7\\mid b\\)"
             },
             {
-              "explain": "This contradicts lowest terms, so the assumption is false.",
-              "work": "\\(\\sqrt7\\notin\\mathbb{Q}\\ \\blacksquare\\)"
+              "explain": "Both \\(a\\) and \\(b\\) have the factor 7, which contradicts lowest terms. So the assumption is false.",
+              "work": "\\(\\begin{aligned}&\\gcd(a,b)\\ge7 \\\\ &\\sqrt7\\notin\\mathbb{Q}\\ \\blacksquare\\end{aligned}\\)"
             }
           ],
           "keyPoints": [
@@ -12481,24 +12481,24 @@
           "hint": "Negate both parts and swap.",
           "steps": [
             {
-              "explain": "Name the parts.",
-              "work": "\\(P:\\ \\text{all walls are green},\\quad Q:\\ \\text{this is a green room}\\)"
+              "explain": "Name the two parts of the statement \"if \\(P\\), then \\(Q\\)\".",
+              "work": "\\(\\begin{aligned}&P:\\ \\text{all walls are green} \\\\ &Q:\\ \\text{this is a green room}\\end{aligned}\\)"
             },
             {
-              "explain": "The contrapositive is this.",
-              "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
+              "explain": "The contrapositive swaps the two parts and negates both of them.",
+              "work": "\\(P\\Rightarrow Q\\quad\\text{becomes}\\quad\\neg Q\\Rightarrow\\neg P\\)"
             },
             {
-              "explain": "Negate \\(Q\\).",
-              "work": "\\(\\text{this is not a green room}\\)"
+              "explain": "Negate \\(Q\\) by saying that the room is not green.",
+              "work": "\\(\\neg Q:\\ \\text{this is not a green room}\\)"
             },
             {
-              "explain": "Negate \\(P\\): 'all' becomes 'at least one is not'.",
-              "work": "\\(\\text{at least one wall is not green}\\)"
+              "explain": "Negate \\(P\\): the opposite of \"all walls are green\" is that at least one wall is not green, not that no wall is green.",
+              "work": "\\(\\neg P:\\ \\text{at least one wall is not green}\\)"
             },
             {
-              "explain": "Put together.",
-              "work": "\\(\\text{If this is not a green room, then at least one wall is not green.}\\)"
+              "explain": "Put \\(\\neg Q\\) first and \\(\\neg P\\) second to form the contrapositive.",
+              "work": "\\(\\begin{aligned}&\\text{If this is not a green room,} \\\\ &\\text{then at least one wall is not green.}\\end{aligned}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -20823,16 +20823,24 @@
               "hint": "Start from a square.",
               "steps": [
                 {
-                  "explain": "A square is not negative.",
+                  "explain": "The square of any real number is never negative, so start with the square of \\(a-b\\).",
                   "work": "\\((a-b)^2\\ge0\\)"
                 },
                 {
-                  "explain": "Expand.",
+                  "explain": "Expand the square with \\((a-b)^2=a^2-2ab+b^2\\).",
                   "work": "\\(a^2-2ab+b^2\\ge0\\)"
                 },
                 {
-                  "explain": "Add \\(2ab\\).",
-                  "work": "\\(a^2+b^2\\ge2ab\\ \\blacksquare\\)"
+                  "explain": "Add \\(2ab\\) to both sides; adding the same amount keeps the inequality direction.",
+                  "work": "\\(\\begin{aligned}&a^2-2ab+b^2+2ab\\ge0+2ab \\\\ &a^2+b^2\\ge2ab\\ \\blacksquare\\end{aligned}\\)"
+                },
+                {
+                  "explain": "State when the two sides are equal, which happens only if the square is zero.",
+                  "work": "\\(\\begin{aligned}&a^2+b^2=2ab\\iff(a-b)^2=0 \\\\ &\\iff a=b\\end{aligned}\\)"
+                },
+                {
+                  "explain": "Note the form used in part (ii): replace \\(a,b\\) by square roots of positive numbers.",
+                  "work": "\\(\\begin{aligned}&(\\sqrt x)^2+(\\sqrt y)^2\\ge2\\sqrt x\\sqrt y \\\\ &x+y\\ge2\\sqrt{xy}\\end{aligned}\\)"
                 }
               ],
               "keyPoints": [
@@ -20861,24 +20869,24 @@
               "hint": "Apply (i) with square roots.",
               "steps": [
                 {
-                  "explain": "In (i) put \\(a=\\sqrt p\\), \\(b=\\sqrt2\\).",
-                  "work": "\\(p+2\\ge2\\sqrt{2p}\\)"
+                  "explain": "Use part (i) with \\(a=\\sqrt p\\) and \\(b=\\sqrt2\\), which is allowed because \\(p>0\\).",
+                  "work": "\\(\\begin{aligned}&(\\sqrt p)^2+(\\sqrt2)^2\\ge2\\sqrt p\\sqrt2 \\\\ &p+2\\ge2\\sqrt{2p}\\end{aligned}\\)"
                 },
                 {
-                  "explain": "Similarly for \\(q\\).",
+                  "explain": "In the same way put \\(a=\\sqrt q\\) and \\(b=\\sqrt2\\) into part (i).",
                   "work": "\\(q+2\\ge2\\sqrt{2q}\\)"
                 },
                 {
-                  "explain": "And with \\(\\sqrt p\\), \\(\\sqrt q\\).",
+                  "explain": "Finally put \\(a=\\sqrt p\\) and \\(b=\\sqrt q\\) into part (i).",
                   "work": "\\(p+q\\ge2\\sqrt{pq}\\)"
                 },
                 {
-                  "explain": "All sides are positive, so multiply the three.",
-                  "work": "\\((p+2)(q+2)(p+q)\\ge8\\sqrt{4p^2q^2}\\)"
+                  "explain": "All sides are positive, so the three inequalities may be multiplied together.",
+                  "work": "\\(\\begin{aligned}&(p+2)(q+2)(p+q)\\ge2\\sqrt{2p}\\times2\\sqrt{2q}\\times2\\sqrt{pq} \\\\ &=8\\sqrt{4p^2q^2}\\end{aligned}\\)"
                 },
                 {
-                  "explain": "Simplify.",
-                  "work": "\\(8\\times2pq=16pq\\ \\blacksquare\\)"
+                  "explain": "Simplify the root; \\(p\\) and \\(q\\) are positive, so \\(\\sqrt{p^2q^2}=pq\\).",
+                  "work": "\\(\\begin{aligned}&8\\sqrt{4p^2q^2}=8\\times2pq=16pq \\\\ &(p+2)(q+2)(p+q)\\ge16pq\\ \\blacksquare\\end{aligned}\\)"
                 }
               ],
               "keyPoints": [
@@ -27584,32 +27592,32 @@
           "hint": "Use the recursion in the step.",
           "steps": [
             {
-              "explain": "Check \\(n=1\\) using the recursion.",
-              "work": "\\(u_1=2(5)+1=11\\)"
+              "explain": "Base case \\(n=1\\): find \\(u_1\\) from the recursion with \\(u_0=5\\).",
+              "work": "\\(\\begin{aligned}&u_1=2u_0+1 \\\\ &=2(5)+1=11\\end{aligned}\\)"
             },
             {
-              "explain": "The formula gives the same.",
-              "work": "\\(3(2^2)-1=11\\)"
+              "explain": "The formula with \\(n=1\\) gives the same value, so the statement is true for \\(n=1\\).",
+              "work": "\\(\\begin{aligned}&u_1=3(2^{1+1})-1 \\\\ &=3(4)-1=11\\ \\checkmark\\end{aligned}\\)"
             },
             {
-              "explain": "Assume it for \\(n=k\\).",
+              "explain": "Assume the statement is true for \\(n=k\\), where \\(k\\ge1\\).",
               "work": "\\(u_k=3(2^{k+1})-1\\)"
             },
             {
-              "explain": "Use the recursion for the next term.",
+              "explain": "For \\(n=k+1\\) we aim to show \\(u_{k+1}=3(2^{k+2})-1\\). Begin with the recursion.",
               "work": "\\(u_{k+1}=2u_k+1\\)"
             },
             {
-              "explain": "Substitute.",
-              "work": "\\(2\\left(3(2^{k+1})-1\\right)+1\\)"
+              "explain": "Replace \\(u_k\\) using the assumption.",
+              "work": "\\(u_{k+1}=2\\left(3(2^{k+1})-1\\right)+1\\)"
             },
             {
-              "explain": "Simplify.",
-              "work": "\\(3(2^{k+2})-1\\)"
+              "explain": "Expand, use \\(2\\times2^{k+1}=2^{k+2}\\), and collect the constants.",
+              "work": "\\(\\begin{aligned}&u_{k+1}=3(2^{k+2})-2+1 \\\\ &=3(2^{k+2})-1\\end{aligned}\\)"
             },
             {
-              "explain": "This is the formula for \\(k+1\\), so by induction it holds.",
-              "work": "\\(\\blacksquare\\)"
+              "explain": "This is the formula with \\(n=k+1\\). It holds for \\(n=1\\), so by induction it holds for all \\(n\\ge1\\).",
+              "work": "\\(u_n=3(2^{n+1})-1\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -27638,32 +27646,32 @@
           "hint": "Induction from \\(n=0\\).",
           "steps": [
             {
-              "explain": "Check \\(n=0\\).",
-              "work": "\\(9-2=7\\)"
+              "explain": "Base case \\(n=0\\): work out the expression and check that 7 divides it.",
+              "work": "\\(\\begin{aligned}&9^{0+1}-2^{0+1}=9-2=7 \\\\ &7=7\\times1\\ \\checkmark\\end{aligned}\\)"
             },
             {
-              "explain": "Assume it for \\(n=k\\).",
-              "work": "\\(9^{k+1}-2^{k+1}=7m\\)"
+              "explain": "Assume it is true for \\(n=k\\), so the expression is 7 times an integer \\(m\\).",
+              "work": "\\(9^{k+1}-2^{k+1}=7m,\\quad m\\in\\mathbb{Z}\\)"
             },
             {
-              "explain": "Rearrange to use it.",
+              "explain": "Make \\(9^{k+1}\\) the subject so that it can be substituted later.",
               "work": "\\(9^{k+1}=7m+2^{k+1}\\)"
             },
             {
-              "explain": "Write the next case.",
+              "explain": "Write the case \\(n=k+1\\) and split one factor of 9 and one factor of 2 from the powers.",
               "work": "\\(9^{k+2}-2^{k+2}=9\\times9^{k+1}-2\\times2^{k+1}\\)"
             },
             {
-              "explain": "Substitute.",
-              "work": "\\(9(7m+2^{k+1})-2\\times2^{k+1}\\)"
+              "explain": "Substitute the expression for \\(9^{k+1}\\) from the assumption.",
+              "work": "\\(=9(7m+2^{k+1})-2\\times2^{k+1}\\)"
             },
             {
-              "explain": "Collect.",
-              "work": "\\(63m+7\\times2^{k+1}\\)"
+              "explain": "Expand and collect the two multiples of \\(2^{k+1}\\).",
+              "work": "\\(\\begin{aligned}&=63m+9\\times2^{k+1}-2\\times2^{k+1} \\\\ &=63m+7\\times2^{k+1}\\end{aligned}\\)"
             },
             {
-              "explain": "Factor out 7.",
-              "work": "\\(7(9m+2^{k+1})\\ \\blacksquare\\)"
+              "explain": "Take out the common factor 7; the bracket is an integer, so by induction the result holds for all \\(n\\ge0\\).",
+              "work": "\\(=7(9m+2^{k+1})\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
