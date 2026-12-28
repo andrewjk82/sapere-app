@@ -14113,24 +14113,24 @@
           "hint": "Use partial fractions.",
           "steps": [
             {
-              "explain": "Write partial fractions.",
+              "explain": "Factorise the denominator and write partial fractions.",
               "work": "\\(\\dfrac{x+7}{(1-x)(1+x)}=\\dfrac{A}{1-x}+\\dfrac{B}{1+x}\\)"
             },
             {
-              "explain": "Multiply out.",
+              "explain": "Multiply both sides by \\((1-x)(1+x)\\).",
               "work": "\\(x+7=A(1+x)+B(1-x)\\)"
             },
             {
-              "explain": "Put \\(x=1\\).",
+              "explain": "Put \\(x=1\\) so the \\(B\\) term is zero.",
               "work": "\\(8=2A\\ \\Rightarrow\\ A=4\\)"
             },
             {
-              "explain": "Put \\(x=-1\\).",
+              "explain": "Put \\(x=-1\\) so the \\(A\\) term is zero.",
               "work": "\\(6=2B\\ \\Rightarrow\\ B=3\\)"
             },
             {
-              "explain": "Integrate; the first term gets a minus.",
-              "work": "\\(-4\\ln|1-x|+3\\ln|1+x|+C\\)"
+              "explain": "Integrate each fraction; the derivative of \\(1-x\\) is \\(-1\\), which gives a minus sign.",
+              "work": "\\(\\int\\left(\\dfrac{4}{1-x}+\\dfrac{3}{1+x}\\right)dx=-4\\ln|1-x|+3\\ln|1+x|+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -18339,16 +18339,24 @@
           "hint": "Complete the square.",
           "steps": [
             {
-              "explain": "Complete the square.",
-              "work": "\\(3+2x-x^2=4-(x-1)^2\\)"
+              "explain": "Factor \\(-1\\) from the \\(x\\) terms before completing the square.",
+              "work": "\\(x^2-2x=(x-1)^2-1\\)"
             },
             {
-              "explain": "Match the inverse sine form with \\(a=2\\).",
-              "work": "\\(u=x-1\\)"
+              "explain": "Complete the square inside the root.",
+              "work": "\\(3+2x-x^2=3-(x^2-2x)=4-(x-1)^2\\)"
             },
             {
-              "explain": "So",
-              "work": "\\(\\sin^{-1}\\dfrac{x-1}{2}+C\\)"
+              "explain": "Match the form \\(\\int\\dfrac{du}{\\sqrt{a^2-u^2}}\\) with \\(a=2\\).",
+              "work": "\\(u=x-1,\\quad du=dx\\)"
+            },
+            {
+              "explain": "Use the inverse sine integral and replace \\(u\\).",
+              "work": "\\(\\int\\dfrac{du}{\\sqrt{4-u^2}}=\\sin^{-1}\\dfrac{u}{2}+C=\\sin^{-1}\\dfrac{x-1}{2}+C\\)"
+            },
+            {
+              "explain": "Check by differentiating the answer.",
+              "work": "\\(\\dfrac{d}{dx}\\sin^{-1}\\dfrac{x-1}{2}=\\dfrac{1}{\\sqrt{4-(x-1)^2}}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -22572,20 +22580,24 @@
           "hint": "Integrate by parts with \\(u=x^2\\).",
           "steps": [
             {
-              "explain": "Use integration by parts with this choice.",
+              "explain": "Use integration by parts, differentiating \\(x^2\\) to lower its power.",
               "work": "\\(u=x^2,\\quad v'=\\sin x\\)"
             },
             {
-              "explain": "Then",
+              "explain": "Differentiate \\(u\\) and integrate \\(v'\\).",
               "work": "\\(u'=2x,\\quad v=-\\cos x\\)"
             },
             {
-              "explain": "Apply \\(\\int uv'=uv-\\int u'v\\).",
+              "explain": "Apply the formula \\(\\int uv'\\,dx=uv-\\int u'v\\,dx\\).",
               "work": "\\(-x^2\\cos x-\\int2x(-\\cos x)\\,dx\\)"
             },
             {
-              "explain": "Simplify.",
+              "explain": "The two negative signs make the integral positive.",
               "work": "\\(-x^2\\cos x+\\int2x\\cos x\\,dx\\)"
+            },
+            {
+              "explain": "Compare with the options: this matches after one application of integration by parts.",
+              "work": "\\(\\int x^2\\sin x\\,dx=-x^2\\cos x+\\int2x\\cos x\\,dx\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -34250,20 +34262,24 @@
               "hint": "\\(\\tan\\theta=\\dfrac{\\sin\\theta}{\\cos\\theta}\\).",
               "steps": [
                 {
-                  "explain": "Write tan as sine over cosine.",
+                  "explain": "With \\(n=1\\), write \\(\\tan\\theta\\) as sine over cosine.",
                   "work": "\\(I_1=\\int_0^{\\frac{\\pi}{4}}\\dfrac{\\sin\\theta}{\\cos\\theta}\\,d\\theta\\)"
                 },
                 {
-                  "explain": "Integrate.",
-                  "work": "\\(\\left[-\\ln\\cos\\theta\\right]_0^{\\frac{\\pi}{4}}\\)"
+                  "explain": "The top is minus the derivative of the bottom, so the integral is a logarithm.",
+                  "work": "\\(I_1=\\left[-\\ln\\cos\\theta\\right]_0^{\\frac{\\pi}{4}}\\)"
                 },
                 {
-                  "explain": "Evaluate.",
-                  "work": "\\(-\\ln\\dfrac{1}{\\sqrt2}+\\ln1\\)"
+                  "explain": "Substitute the limits, using \\(\\cos\\dfrac{\\pi}{4}=\\dfrac{1}{\\sqrt2}\\) and \\(\\cos0=1\\).",
+                  "work": "\\(I_1=-\\ln\\dfrac{1}{\\sqrt2}+\\ln1\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(\\dfrac12\\ln2\\ \\blacksquare\\)"
+                  "explain": "Since \\(\\dfrac{1}{\\sqrt2}=2^{-\\frac12}\\), use the log power law.",
+                  "work": "\\(I_1=\\dfrac12\\ln2\\quad\\blacksquare\\)"
+                },
+                {
+                  "explain": "The limits lie where \\(\\cos\\theta>0\\), so no absolute value is needed.",
+                  "work": "\\(\\cos\\theta\\ge\\dfrac{1}{\\sqrt2}>0\\)"
                 }
               ],
               "keyPoints": [
@@ -34292,20 +34308,24 @@
               "hint": "Use \\(1+\\tan^2\\theta=\\sec^2\\theta\\).",
               "steps": [
                 {
-                  "explain": "Add the integrals.",
-                  "work": "\\(\\int_0^{\\frac{\\pi}{4}}\\tan^{n-2}\\theta\\left(\\tan^2\\theta+1\\right)d\\theta\\)"
+                  "explain": "Add the two integrals and take out the common factor \\(\\tan^{n-2}\\theta\\).",
+                  "work": "\\(I_n+I_{n-2}=\\int_0^{\\frac{\\pi}{4}}\\tan^{n-2}\\theta\\left(\\tan^2\\theta+1\\right)d\\theta\\)"
                 },
                 {
-                  "explain": "Use the identity.",
+                  "explain": "Replace the bracket using the Pythagorean identity.",
                   "work": "\\(1+\\tan^2\\theta=\\sec^2\\theta\\)"
                 },
                 {
-                  "explain": "Let \\(u=\\tan\\theta\\), limits 0 to 1.",
+                  "explain": "Let \\(u=\\tan\\theta\\), so \\(du=\\sec^2\\theta\\,d\\theta\\) and the limits become 0 and 1.",
                   "work": "\\(\\int_0^1u^{n-2}\\,du\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(\\dfrac{1}{n-1}\\ \\blacksquare\\)"
+                  "explain": "Integrate the power and substitute the limits.",
+                  "work": "\\(\\left[\\dfrac{u^{n-1}}{n-1}\\right]_0^1=\\dfrac{1}{n-1}\\quad\\blacksquare\\)"
+                },
+                {
+                  "explain": "The condition \\(n\\ge2\\) makes the power \\(n-2\\) zero or more, so the integral exists.",
+                  "work": "\\(n-2\\ge0\\)"
                 }
               ],
               "keyPoints": [
@@ -34334,28 +34354,28 @@
               "hint": "Compare the integrands.",
               "steps": [
                 {
-                  "explain": "Inside the interval the tangent is between 0 and 1.",
+                  "explain": "Between the limits the angle is from 0 to \\(\\dfrac{\\pi}{4}\\), so the tangent is between 0 and 1.",
                   "work": "\\(0<\\tan\\theta<1\\)"
                 },
                 {
-                  "explain": "So higher powers are smaller.",
-                  "work": "\\(I_n<I_{n-2}\\)"
+                  "explain": "A number between 0 and 1 gets smaller as its power increases, so the integrals do too.",
+                  "work": "\\(\\tan^n\\theta<\\tan^{n-2}\\theta\\ \\Rightarrow\\ I_n<I_{n-2}\\)"
                 },
                 {
-                  "explain": "Use (ii) for the upper bound.",
+                  "explain": "Add \\(I_n\\) to both sides and use part (ii) for the upper bound.",
                   "work": "\\(2I_n<I_n+I_{n-2}=\\dfrac{1}{n-1}\\)"
                 },
                 {
-                  "explain": "So",
+                  "explain": "Divide by 2.",
                   "work": "\\(I_n<\\dfrac{1}{2(n-1)}\\)"
                 },
                 {
-                  "explain": "Also \\(I_{n+2}<I_n\\).",
+                  "explain": "For the lower bound, use \\(I_{n+2}<I_n\\) and part (ii) with \\(n+2\\).",
                   "work": "\\(2I_n>I_n+I_{n+2}=\\dfrac{1}{n+1}\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(\\dfrac{1}{2(n+1)}<I_n\\ \\blacksquare\\)"
+                  "explain": "Divide by 2 and join the two bounds.",
+                  "work": "\\(\\dfrac{1}{2(n+1)}<I_n\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -34384,28 +34404,28 @@
               "hint": "Climb from \\(I_1\\).",
               "steps": [
                 {
-                  "explain": "Use (ii) with \\(n=3\\).",
+                  "explain": "Use part (ii) with \\(n=3\\) and the value of \\(I_1\\) from part (i).",
                   "work": "\\(I_3=\\dfrac12-I_1=\\dfrac12-\\dfrac12\\ln2\\)"
                 },
                 {
-                  "explain": "Then with \\(n=5\\).",
+                  "explain": "Use part (ii) again with \\(n=5\\).",
                   "work": "\\(I_5=\\dfrac14-I_3\\)"
                 },
                 {
-                  "explain": "Simplify.",
-                  "work": "\\(I_5=\\dfrac12\\ln2-\\dfrac14\\)"
+                  "explain": "Substitute \\(I_3\\) and simplify.",
+                  "work": "\\(I_5=\\dfrac14-\\dfrac12+\\dfrac12\\ln2=\\dfrac12\\ln2-\\dfrac14\\)"
                 },
                 {
-                  "explain": "Apply (iii) with \\(n=5\\).",
-                  "work": "\\(\\dfrac1{12}<\\dfrac12\\ln2-\\dfrac14<\\dfrac18\\)"
+                  "explain": "Apply the bounds of part (iii) with \\(n=5\\).",
+                  "work": "\\(\\dfrac{1}{12}<\\dfrac12\\ln2-\\dfrac14<\\dfrac18\\)"
                 },
                 {
-                  "explain": "Add \\(\\dfrac14\\).",
+                  "explain": "Add \\(\\dfrac14\\) to all three parts.",
                   "work": "\\(\\dfrac13<\\dfrac12\\ln2<\\dfrac38\\)"
                 },
                 {
-                  "explain": "Double.",
-                  "work": "\\(\\dfrac23<\\ln2<\\dfrac34\\ \\blacksquare\\)"
+                  "explain": "Multiply all three parts by 2.",
+                  "work": "\\(\\dfrac23<\\ln2<\\dfrac34\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [

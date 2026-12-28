@@ -4779,20 +4779,24 @@
               "hint": "Swap each quantifier and negate the end.",
               "steps": [
                 {
-                  "explain": "Negating 'for all' gives 'there exists'.",
-                  "work": "\\(\\forall x\\ \\to\\ \\exists x\\)"
+                  "explain": "To negate a 'for all' statement, show there is at least one exception: \\(\\forall\\) becomes \\(\\exists\\).",
+                  "work": "\\(\\neg(\\forall x\\ldots)\\ \\equiv\\ \\exists x\\,\\neg(\\ldots)\\)"
                 },
                 {
-                  "explain": "Negating 'there exists' gives 'for all'.",
-                  "work": "\\(\\exists y\\ \\to\\ \\forall y\\)"
+                  "explain": "To negate a 'there exists' statement, every choice must fail: \\(\\exists\\) becomes \\(\\forall\\).",
+                  "work": "\\(\\neg(\\exists y\\ldots)\\ \\equiv\\ \\forall y\\,\\neg(\\ldots)\\)"
                 },
                 {
-                  "explain": "Negate the condition.",
-                  "work": "\\(y=x-1\\ \\to\\ y\\ne x-1\\)"
+                  "explain": "The quantifiers are done, so negate the condition itself.",
+                  "work": "\\(\\neg(y=x-1)\\ \\equiv\\ y\\ne x-1\\)"
                 },
                 {
-                  "explain": "So",
+                  "explain": "Put the three changes together, keeping the same sets.",
                   "work": "\\(\\exists x\\in\\mathbb{Z}^+,\\ \\forall y\\in\\mathbb{Z}^+,\\ y\\ne x-1\\)"
+                },
+                {
+                  "explain": "Check the negation with \\(x=1\\): every positive integer \\(y\\) differs from \\(x-1=0\\).",
+                  "work": "\\(y\\ne0\\ \\text{for all}\\ y\\in\\mathbb{Z}^+\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -4830,20 +4834,24 @@
               "hint": "Try the smallest positive integer.",
               "steps": [
                 {
-                  "explain": "We need one \\(x\\) with no suitable \\(y\\).",
+                  "explain": "A counterexample is one positive integer \\(x\\) that has no suitable \\(y\\). Try the smallest.",
                   "work": "\\(x=1\\)"
                 },
                 {
-                  "explain": "Then \\(y\\) would be this.",
-                  "work": "\\(y=1-1=0\\)"
+                  "explain": "The equation in \\(P\\) forces the value of \\(y\\).",
+                  "work": "\\(y=x-1=1-1=0\\)"
                 },
                 {
-                  "explain": "0 is not a positive integer.",
+                  "explain": "Zero is not a positive integer, so no \\(y\\) in the required set works.",
                   "work": "\\(0\\notin\\mathbb{Z}^+\\)"
                 },
                 {
-                  "explain": "So \\(P\\) is false.",
-                  "work": "\\(\\blacksquare\\)"
+                  "explain": "One value of \\(x\\) with no \\(y\\) is enough to disprove a 'for all' statement.",
+                  "work": "\\(P\\text{ is false}\\quad\\blacksquare\\)"
+                },
+                {
+                  "explain": "For comparison, any larger \\(x\\) does have a partner, so \\(x=1\\) is the only failure.",
+                  "work": "\\(x=2\\ \\Rightarrow\\ y=1\\in\\mathbb{Z}^+\\)"
                 }
               ],
               "keyPoints": [
@@ -12670,23 +12678,23 @@
           "hint": "Write it as “If \\(P\\), then \\(Q\\)” first.",
           "steps": [
             {
-              "explain": "Name the parts.",
-              "work": "\\(P:\\ \\text{know rules and not overconfident},\\quad Q:\\ \\text{win}\\)"
+              "explain": "Name the two simple statements. 'But' means 'and'.",
+              "work": "\\(\\begin{aligned}&P:\\ \\text{you know the rules and are not overconfident} \\\\ &Q:\\ \\text{you win}\\end{aligned}\\)"
             },
             {
-              "explain": "'You win if P' means P implies Q.",
+              "explain": "The form 'Q if P' means that \\(P\\) implies \\(Q\\).",
               "work": "\\(P\\Rightarrow Q\\)"
             },
             {
-              "explain": "The contrapositive is this.",
+              "explain": "The contrapositive reverses the implication and negates both statements.",
               "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
             },
             {
-              "explain": "Negate \\(P\\) using De Morgan.",
-              "work": "\\(\\neg P:\\ \\text{don't know or overconfident}\\)"
+              "explain": "By De Morgan's law, the negation of an 'and' is an 'or' of the negations.",
+              "work": "\\(\\neg(A\\wedge\\neg B)\\equiv\\neg A\\vee B\\)"
             },
             {
-              "explain": "In words.",
+              "explain": "Write \\(\\neg Q\\Rightarrow\\neg P\\) in words.",
               "work": "\\(\\text{If you lose, then you don't know the rules or you are overconfident.}\\)"
             },
             {
@@ -12731,16 +12739,24 @@
               "hint": "Use the contrapositive.",
               "steps": [
                 {
-                  "explain": "The given form is this.",
+                  "explain": "Name the two parts of the implication as statements.",
+                  "work": "\\(P:\\ x_1\\ne x_2,\\quad Q:\\ f(x_1)\\ne f(x_2)\\)"
+                },
+                {
+                  "explain": "The definition says that different inputs always give different outputs.",
                   "work": "\\(x_1\\ne x_2\\implies f(x_1)\\ne f(x_2)\\)"
                 },
                 {
-                  "explain": "An implication is equivalent to its contrapositive.",
-                  "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
+                  "explain": "An implication \\(P\\Rightarrow Q\\) is logically equivalent to its contrapositive.",
+                  "work": "\\((P\\Rightarrow Q)\\equiv(\\neg Q\\Rightarrow\\neg P)\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(f(x_1)=f(x_2)\\implies x_1=x_2\\)"
+                  "explain": "Negate both sides of the definition and swap them.",
+                  "work": "\\(\\forall x_1,x_2\\in\\mathcal{D},\\ f(x_1)=f(x_2)\\implies x_1=x_2\\)"
+                },
+                {
+                  "explain": "The negations are equalities, which are easier to use in a proof.",
+                  "work": "\\(\\neg Q:\\ f(x_1)=f(x_2),\\quad\\neg P:\\ x_1=x_2\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -12778,20 +12794,24 @@
               "hint": "Start from equal outputs.",
               "steps": [
                 {
-                  "explain": "Start by supposing the outputs are equal.",
+                  "explain": "Using the equivalent form from part (i), suppose two inputs give the same output.",
                   "work": "\\(3x_1+4=3x_2+4\\)"
                 },
                 {
-                  "explain": "Subtract 4.",
+                  "explain": "Subtract 4 from both sides of the equation.",
                   "work": "\\(3x_1=3x_2\\)"
                 },
                 {
-                  "explain": "Divide by 3.",
+                  "explain": "Divide both sides by 3, which is not zero.",
                   "work": "\\(x_1=x_2\\)"
                 },
                 {
-                  "explain": "So by (i), \\(f\\) is injective on \\(\\mathbb{R}\\).",
-                  "work": "\\(\\blacksquare\\)"
+                  "explain": "Equal outputs force equal inputs for all real numbers, so by part (i) \\(f\\) is injective on \\(\\mathbb{R}\\).",
+                  "work": "\\(f\\text{ is injective}\\quad\\blacksquare\\)"
+                },
+                {
+                  "explain": "The natural domain of a linear function is all real numbers, so \\(x_1\\) and \\(x_2\\) are any reals.",
+                  "work": "\\(x_1,x_2\\in\\mathbb{R}\\)"
                 }
               ],
               "keyPoints": [
@@ -21061,16 +21081,24 @@
               "hint": "Start from a square.",
               "steps": [
                 {
-                  "explain": "A square is not negative.",
+                  "explain": "Both numbers are positive, so their square roots are real numbers.",
+                  "work": "\\(x>0,\\ y>0\\ \\Rightarrow\\ \\sqrt x,\\sqrt y\\in\\mathbb{R}\\)"
+                },
+                {
+                  "explain": "Square roots of positive numbers are real, and a real square is never negative.",
                   "work": "\\((\\sqrt x-\\sqrt y)^2\\ge0\\)"
                 },
                 {
-                  "explain": "Expand.",
+                  "explain": "Expand using \\((a-b)^2=a^2-2ab+b^2\\).",
                   "work": "\\(x-2\\sqrt{xy}+y\\ge0\\)"
                 },
                 {
-                  "explain": "Rearrange.",
-                  "work": "\\(x+y\\ge2\\sqrt{xy}\\ \\blacksquare\\)"
+                  "explain": "Add \\(2\\sqrt{xy}\\) to both sides to reach the required inequality.",
+                  "work": "\\(x+y\\ge2\\sqrt{xy}\\quad\\blacksquare\\)"
+                },
+                {
+                  "explain": "Equality happens only when the square is zero.",
+                  "work": "\\(x+y=2\\sqrt{xy}\\iff x=y\\)"
                 }
               ],
               "keyPoints": [
@@ -21099,28 +21127,28 @@
               "hint": "Split into two positive terms.",
               "steps": [
                 {
-                  "explain": "Split the fraction.",
-                  "work": "\\(f(x)=9x\\sin x+\\dfrac{4}{x\\sin x}\\)"
+                  "explain": "Divide each term of the numerator by the denominator.",
+                  "work": "\\(f(x)=\\dfrac{9x^2\\sin^2x}{x\\sin x}+\\dfrac{4}{x\\sin x}=9x\\sin x+\\dfrac{4}{x\\sin x}\\)"
                 },
                 {
-                  "explain": "Both terms are positive for \\(0<x<\\pi\\).",
+                  "explain": "For \\(0<x<\\pi\\) both \\(x\\) and \\(\\sin x\\) are positive, so both terms are positive.",
                   "work": "\\(x\\sin x>0\\)"
                 },
                 {
-                  "explain": "Apply (i).",
+                  "explain": "Apply the inequality from part (i) with these two terms.",
                   "work": "\\(f(x)\\ge2\\sqrt{9x\\sin x\\times\\dfrac{4}{x\\sin x}}\\)"
                 },
                 {
-                  "explain": "Simplify.",
-                  "work": "\\(f(x)\\ge12\\)"
+                  "explain": "The factor \\(x\\sin x\\) cancels inside the square root.",
+                  "work": "\\(f(x)\\ge2\\sqrt{36}=12\\)"
                 },
                 {
-                  "explain": "Equality needs the two terms equal.",
-                  "work": "\\(x\\sin x=\\dfrac23\\)"
+                  "explain": "Equality in part (i) holds when the two terms are equal; solve for \\(x\\sin x\\).",
+                  "work": "\\(\\begin{aligned}&9x\\sin x=\\dfrac{4}{x\\sin x} \\\\ &(x\\sin x)^2=\\dfrac49\\ \\Rightarrow\\ x\\sin x=\\dfrac23\\end{aligned}\\)"
                 },
                 {
-                  "explain": "\\(x\\sin x\\) takes this value in the domain, so the minimum is reached.",
-                  "work": "\\(\\min f=12\\)"
+                  "explain": "The continuous function \\(x\\sin x\\) rises from 0 past 1.5 (at \\(x=\\dfrac{\\pi}{2}\\)), so it takes the value \\(\\dfrac23\\) and the bound is reached.",
+                  "work": "\\(\\min f(x)=12\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -27837,28 +27865,28 @@
           "hint": "Count what one extra vertex adds.",
           "steps": [
             {
-              "explain": "Check \\(n=4\\): a quadrilateral has 2 diagonals.",
-              "work": "\\(\\dfrac12(4)(1)=2\\)"
+              "explain": "Base case: a quadrilateral is a convex polygon with \\(n=4\\) and has 2 diagonals.",
+              "work": "\\(\\dfrac12(4)(4-3)=2\\)"
             },
             {
-              "explain": "Assume it for \\(k\\) vertices.",
+              "explain": "Assume the formula holds for a polygon with \\(k\\) vertices, where \\(k\\ge4\\).",
               "work": "\\(D_k=\\dfrac12k(k-3)\\)"
             },
             {
-              "explain": "Add a vertex. It joins to the \\(k-2\\) vertices not next to it.",
-              "work": "\\(+(k-2)\\)"
+              "explain": "Add one vertex. It joins to every old vertex except its two neighbours.",
+              "work": "\\(\\text{new diagonals from it}=k-2\\)"
             },
             {
-              "explain": "One old side becomes a diagonal.",
-              "work": "\\(+1\\)"
+              "explain": "The side joining those two neighbours is now inside the polygon, so it becomes a diagonal.",
+              "work": "\\(\\text{one more diagonal}=1\\)"
             },
             {
-              "explain": "So",
-              "work": "\\(D_{k+1}=\\dfrac12k(k-3)+k-1\\)"
+              "explain": "Add the new diagonals to the old ones.",
+              "work": "\\(D_{k+1}=\\dfrac12k(k-3)+(k-2)+1=\\dfrac12k(k-3)+k-1\\)"
             },
             {
-              "explain": "Simplify.",
-              "work": "\\(\\dfrac12(k^2-k-2)=\\dfrac12(k+1)(k-2)\\ \\blacksquare\\)"
+              "explain": "Simplify to the formula with \\(k+1\\) in place of \\(k\\); induction then gives all \\(n\\ge4\\).",
+              "work": "\\(\\dfrac12(k^2-k-2)=\\dfrac12(k+1)(k-2)=\\dfrac12(k+1)\\left((k+1)-3\\right)\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -32214,27 +32242,27 @@
           "hint": "Look for counterexamples to each direction.",
           "steps": [
             {
-              "explain": "Test statement I with two constants.",
-              "work": "\\(f=1,\\ g=0\\)"
+              "explain": "To test statement I, choose two constant functions where one is larger.",
+              "work": "\\(f(x)=1,\\quad g(x)=0\\)"
             },
             {
-              "explain": "Their derivatives are equal but \\(f>g\\).",
-              "work": "\\(f'\\le g'\\ \\not\\Rightarrow\\ f\\le g\\)"
+              "explain": "Both derivatives are zero, so the derivative inequality holds although \\(f>g\\).",
+              "work": "\\(f'(x)=0\\le0=g'(x),\\quad f(x)>g(x)\\)"
             },
             {
-              "explain": "So I is false.",
-              "work": "\\(\\text{I false}\\)"
+              "explain": "An 'if and only if' fails when one direction fails, so statement I is false.",
+              "work": "\\(\\text{I is false}\\)"
             },
             {
-              "explain": "Test II with a line and a constant on \\([0,1]\\).",
-              "work": "\\(f=x,\\ g=0.6\\)"
+              "explain": "To test statement II, use a line and a constant on \\([0,1]\\).",
+              "work": "\\(f(x)=x,\\quad g(x)=0.6\\)"
             },
             {
-              "explain": "The integrals satisfy the inequality.",
-              "work": "\\(0.5<0.6\\)"
+              "explain": "Integrate both; the integral inequality is true.",
+              "work": "\\(\\int_0^1x\\,dx=0.5\\le0.6=\\int_0^10.6\\,dx\\)"
             },
             {
-              "explain": "But at the end point it fails, so II is false.",
+              "explain": "Yet \\(f\\) is above \\(g\\) near the right end, so the integrals do not force \\(f\\le g\\).",
               "work": "\\(f(1)=1>0.6\\)"
             },
             {
