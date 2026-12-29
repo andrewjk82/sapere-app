@@ -2837,7 +2837,7 @@
               "work": "\\(\\neg(P\\wedge\\neg Q)=\\neg P\\ \\vee\\ \\neg(\\neg Q)\\)"
             },
             {
-              "explain": "A double negative cancels.",
+              "explain": "A double negative cancels, so not not Q is just Q.",
               "work": "\\(\\neg(\\neg Q)=Q\\)\n\\(\\neg(P\\wedge\\neg Q)=\\neg P\\vee Q\\)"
             },
             {
@@ -18834,11 +18834,11 @@
               "work": "\\((x+y+z)\\left(\\dfrac{1}{x}+\\dfrac{1}{y}+\\dfrac{1}{z}\\right)\\ge9\\)\n\\(2S\\left(\\dfrac{1}{b+c}+\\dfrac{1}{c+a}+\\dfrac{1}{a+b}\\right)\\ge9\\)"
             },
             {
-              "explain": "Divide by 2.",
+              "explain": "Divide both sides of the inequality by 2.",
               "work": "\\(S\\left(\\dfrac{1}{b+c}+\\dfrac{1}{c+a}+\\dfrac{1}{a+b}\\right)\\ge\\dfrac{9}{2}\\)"
             },
             {
-              "explain": "Put this into \\((\\ast)\\).",
+              "explain": "Put this result into the earlier equation marked with a star.",
               "work": "\\(\\dfrac{a}{b+c}+\\dfrac{b}{c+a}+\\dfrac{c}{a+b}\\ge\\dfrac{9}{2}-3\\)\n\\(=\\dfrac{3}{2}\\quad\\text{as required.}\\)"
             }
           ],
@@ -26160,7 +26160,7 @@
               "work": "\\(\\dfrac{1}{(k+1)!}=\\dfrac{k+2}{(k+2)(k+1)!}=\\dfrac{k+2}{(k+2)!}\\)"
             },
             {
-              "explain": "Substitute and combine.",
+              "explain": "Substitute the simplified term back and combine the fractions.",
               "work": "\\(\\text{LHS}=1-\\dfrac{k+2}{(k+2)!}+\\dfrac{k+1}{(k+2)!}\\)\n\\(=1-\\dfrac{(k+2)-(k+1)}{(k+2)!}=1-\\dfrac{1}{(k+2)!}=\\text{RHS}\\)"
             },
             {

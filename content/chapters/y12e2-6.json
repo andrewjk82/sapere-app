@@ -5391,7 +5391,7 @@
               "work": "\\(\\int u^{-3}\\,du=\\dfrac{u^{-2}}{-2}+C=-\\dfrac{1}{2u^{2}}+C\\)"
             },
             {
-              "explain": "Substitute back \\(u=\\tan x\\).",
+              "explain": "Substitute u = tan x back into the result.",
               "work": "\\(-\\dfrac{1}{2\\tan^2x}+C\\)"
             },
             {
@@ -5445,7 +5445,7 @@
               "work": "\\(\\int_0^3u\\sqrt{u+1}\\,du=\\int_1^4(w-1)\\sqrt{w}\\,dw\\)"
             },
             {
-              "explain": "Expand: \\(\\sqrt{w}=w^{\\frac{1}{2}}\\), so \\((w-1)w^{\\frac{1}{2}}=w^{\\frac{3}{2}}-w^{\\frac{1}{2}}\\).",
+              "explain": "Expand the integrand by writing the square root as a half power.",
               "work": "\\(=\\int_1^4\\left(w^{\\frac{3}{2}}-w^{\\frac{1}{2}}\\right)dw\\)"
             },
             {
@@ -12585,11 +12585,11 @@
           "hint": "Integrate the two simpler fractions separately. The first is a log. For \\(\\dfrac{x}{1+x^2}\\) notice the top is half the derivative of the bottom (\\(\\dfrac{d}{dx}(1+x^2)=2x\\)).",
           "steps": [
             {
-              "explain": "Replace the integrand using the identity.",
+              "explain": "From part (i), replace the integrand using the identity.",
               "work": "\\(\\int_0^1\\dfrac{1-x}{(1+x)(1+x^2)}\\,dx=\\int_0^1\\dfrac{1}{1+x}\\,dx-\\int_0^1\\dfrac{x}{1+x^2}\\,dx\\)"
             },
             {
-              "explain": "First integral: \\(\\int\\dfrac{1}{1+x}\\,dx=\\ln|1+x|\\).",
+              "explain": "Evaluate the first integral as a natural logarithm.",
               "work": "\\(\\int_0^1\\dfrac{1}{1+x}\\,dx=\\Big[\\ln(1+x)\\Big]_0^1=\\ln2-\\ln1=\\ln2\\)"
             },
             {
@@ -17624,11 +17624,11 @@
               "work": "\\(\\int\\dfrac{du}{\\sqrt{10-u^2}}=\\sin^{-1}\\left(\\dfrac{u}{\\sqrt{10}}\\right)+C\\)"
             },
             {
-              "explain": "Put \\(u=x-2\\) back in.",
+              "explain": "Put u = x − 2 back into the inverse sine.",
               "work": "\\(\\sin^{-1}\\left(\\dfrac{x-2}{\\sqrt{10}}\\right)+C\\)"
             },
             {
-              "explain": "Check by differentiating: \\(\\dfrac{d}{dx}\\sin^{-1}\\left(\\dfrac{x-2}{\\sqrt{10}}\\right)=\\dfrac{1}{\\sqrt{10}}\\cdot\\dfrac{1}{\\sqrt{1-\\dfrac{(x-2)^2}{10}}}\\).",
+              "explain": "Check the answer by differentiating the inverse sine.",
               "work": "\\(=\\dfrac{1}{\\sqrt{10}}\\cdot\\dfrac{\\sqrt{10}}{\\sqrt{10-(x-2)^2}}=\\dfrac{1}{\\sqrt{6+4x-x^2}}\\ \\checkmark\\)"
             },
             {
@@ -25090,7 +25090,7 @@
               "work": "\\(\\cos^5x=\\cos^4x\\cdot\\cos x=\\left(\\cos^2x\\right)^2\\cos x\\)"
             },
             {
-              "explain": "Use the identity \\(\\cos^2x=1-\\sin^2x\\).",
+              "explain": "Use the identity cos²x = 1 − sin²x inside the bracket.",
               "work": "\\(\\cos^5x=\\left(1-\\sin^2x\\right)^2\\cos x\\)"
             },
             {
@@ -25106,7 +25106,7 @@
               "work": "\\(=u-\\dfrac{2}{3}u^3+\\dfrac{1}{5}u^5+C\\)"
             },
             {
-              "explain": "Put \\(u=\\sin x\\) back.",
+              "explain": "Put u = sin x back to finish.",
               "work": "\\(\\int\\cos^5x\\,dx=\\sin x-\\dfrac{2}{3}\\sin^3x+\\dfrac{1}{5}\\sin^5x+C\\)"
             },
             {
@@ -31373,7 +31373,7 @@
               "work": "\\(\\dfrac{n}{4}\\int_1^ex^3(\\ln x)^{n-1}\\,dx=\\dfrac{n}{4}I_{n-1}\\)"
             },
             {
-              "explain": "Put the pieces together.",
+              "explain": "Put the two pieces together to get the reduction formula.",
               "work": "\\(I_n=\\dfrac{e^4}{4}-\\dfrac{n}{4}I_{n-1}\\quad\\text{as required.}\\)\n(The formula links \\(I_n\\) to \\(I_{n-1}\\), so it is used for \\(n\\ge1\\).)"
             }
           ],
@@ -31418,7 +31418,7 @@
               "work": "\\(I_2=\\dfrac{e^4}{4}-\\dfrac{1}{2}I_1=\\dfrac{e^4}{4}-\\dfrac{1}{2}\\cdot\\dfrac{3e^4+1}{16}=\\dfrac{e^4}{4}-\\dfrac{3e^4+1}{32}\\)"
             },
             {
-              "explain": "Common denominator 32: \\(\\dfrac{e^4}{4}=\\dfrac{8e^4}{32}\\).",
+              "explain": "Write both fractions over the common denominator 32.",
               "work": "\\(I_2=\\dfrac{8e^4}{32}-\\dfrac{3e^4+1}{32}=\\dfrac{8e^4-3e^4-1}{32}=\\dfrac{5e^4-1}{32}\\)"
             },
             {
@@ -31515,7 +31515,7 @@
               "work": "\\(\\lim_{t\\to\\infty}t^pe^{-t}=0\\)\n\\(F(p+1)=\\lim_{t\\to\\infty}\\left(-t^pe^{-t}\\right)+p\\lim_{t\\to\\infty}\\int_0^tx^{p-1}e^{-x}\\,dx=0+pF(p)\\)"
             },
             {
-              "explain": "So the result is shown.",
+              "explain": "So the required result has been shown to be true.",
               "work": "\\(F(p+1)=pF(p)\\quad\\text{as required.}\\)"
             }
           ],
@@ -31544,15 +31544,15 @@
           "hint": "Use \\(F(p+1)=pF(p)\\) with \\(p=1,2,3,\\ldots\\) to find \\(F(2)\\), \\(F(3)\\), \\(F(4)\\) one after another, then spot the pattern and compare with factorials.",
           "steps": [
             {
-              "explain": "Start with the known value and apply the recurrence \\(F(p+1)=pF(p)\\) with \\(p=1\\).",
+              "explain": "From parts (i) and (ii), start with the known value and apply the recurrence \\(F(p+1)=pF(p)\\) with \\(p=1\\).",
               "work": "\\(F(1)=1\\)\n\\(F(2)=1\\times F(1)=1\\times1=1\\)"
             },
             {
-              "explain": "Now \\(p=2\\) and \\(p=3\\).",
+              "explain": "Now apply the recurrence with p = 2 and with p = 3.",
               "work": "\\(F(3)=2\\times F(2)=2\\times1=2\\)\n\\(F(4)=3\\times F(3)=3\\times2=6\\)"
             },
             {
-              "explain": "Continue with \\(p=4\\).",
+              "explain": "Continue the same pattern with p = 4.",
               "work": "\\(F(5)=4\\times F(4)=4\\times6=24\\)"
             },
             {

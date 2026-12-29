@@ -2088,7 +2088,7 @@
               "work": "\\(\\int\\dfrac{1}{1-t}\\,dt=-\\ln|1-t|+C\\)"
             },
             {
-              "explain": "Replace \\(t=\\tan\\dfrac{x}{2}\\).",
+              "explain": "Replace t with tan(x/2) to return to x.",
               "work": "\\(-\\ln\\left|1-\\tan\\dfrac{x}{2}\\right|+C\\)"
             },
             {
