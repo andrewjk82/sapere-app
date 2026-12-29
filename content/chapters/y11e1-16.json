@@ -6192,7 +6192,7 @@
               "work": "\\(\\sin2x=2\\times\\dfrac45\\times\\left(-\\dfrac35\\right)\\)"
             },
             {
-              "explain": "Multiply.",
+              "explain": "Multiply the two ratios by two to get sin 2x.",
               "work": "\\(\\sin2x=-\\dfrac{24}{25}\\)"
             },
             {
@@ -6231,7 +6231,7 @@
           "hint": "Use the limit of sin θ over θ.",
           "steps": [
             {
-              "explain": "Recall the standard limit.",
+              "explain": "Recall the standard limit of sin theta over theta.",
               "work": "\\(\\displaystyle\\lim_{\\theta\\to0}\\dfrac{\\sin\\theta}{\\theta}=1\\)"
             },
             {
@@ -6239,7 +6239,7 @@
               "work": "\\(\\dfrac{\\sin4x}{4x}\\times\\dfrac{\\sin4x}{4x}\\times\\dfrac{16x^2}{4x^2}\\)"
             },
             {
-              "explain": "Simplify the last fraction.",
+              "explain": "Simplify the last fraction to the number four.",
               "work": "\\(\\dfrac{16x^2}{4x^2}=4\\)"
             },
             {
@@ -16268,27 +16268,27 @@
               "work": "\\(R\\sin(\\theta-\\alpha)=R\\sin\\theta\\cos\\alpha-R\\cos\\theta\\sin\\alpha\\)"
             },
             {
-              "explain": "Match the coefficients.",
+              "explain": "Match the coefficients of sine and cosine on both sides.",
               "work": "\\(R\\cos\\alpha=\\sqrt3,\\quad R\\sin\\alpha=1\\)"
             },
             {
-              "explain": "Find R and α.",
+              "explain": "Find R and alpha from the two matching equations.",
               "work": "\\(R=2,\\quad\\alpha=\\dfrac\\pi6\\)"
             },
             {
-              "explain": "Rewrite the equation.",
+              "explain": "Rewrite the equation using the single sine form.",
               "work": "\\(2\\sin\\left(\\theta-\\dfrac\\pi6\\right)=1\\)"
             },
             {
-              "explain": "Divide by 2.",
+              "explain": "Divide both sides of the equation by two.",
               "work": "\\(\\sin\\left(\\theta-\\dfrac\\pi6\\right)=\\dfrac12\\)"
             },
             {
-              "explain": "Find both angles in range.",
+              "explain": "Find both angles that lie within the range.",
               "work": "\\(\\theta-\\dfrac\\pi6=\\dfrac\\pi6,\\ \\dfrac{5\\pi}6\\)"
             },
             {
-              "explain": "Add π/6.",
+              "explain": "Add π/6 to both angles to find theta.",
               "work": "\\(\\theta=\\dfrac\\pi3,\\ \\pi\\)"
             },
             {

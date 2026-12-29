@@ -6290,31 +6290,31 @@
               "work": "\\({}^{n}P_r=\\dfrac{n!}{(n-r)!}\\)"
             },
             {
-              "explain": "Write Sara's number of arrangements.",
+              "explain": "Write the number of Sara's arrangements using factorials.",
               "work": "\\({}^{2n+2}P_n=\\dfrac{(2n+2)!}{(n+2)!}\\)"
             },
             {
-              "explain": "Write Nikki's number of arrangements.",
+              "explain": "Write the number of Nikki's arrangements using factorials.",
               "work": "\\({}^{2n}P_n=\\dfrac{(2n)!}{n!}\\)"
             },
             {
-              "explain": "Form the ratio.",
+              "explain": "Form the ratio of the two arrangements.",
               "work": "\\(\\dfrac{(2n+2)!}{(n+2)!}\\times\\dfrac{n!}{(2n)!}=\\dfrac{18}{5}\\)"
             },
             {
-              "explain": "Cancel the factorials.",
+              "explain": "Cancel the common factorials from the fraction.",
               "work": "\\(\\dfrac{(2n+2)(2n+1)}{(n+2)(n+1)}=\\dfrac{18}{5}\\)"
             },
             {
-              "explain": "Cancel n + 1.",
+              "explain": "Cancel the common factor n plus one.",
               "work": "\\(\\dfrac{2(2n+1)}{n+2}=\\dfrac{18}{5}\\)"
             },
             {
-              "explain": "Cross multiply.",
+              "explain": "Cross multiply to remove both fractions.",
               "work": "\\(10(2n+1)=18(n+2)\\)"
             },
             {
-              "explain": "Solve.",
+              "explain": "Solve the linear equation to find n.",
               "work": "\\(20n+10=18n+36\\Rightarrow n=13\\)"
             },
             {
@@ -12217,11 +12217,11 @@
               "work": "\\(\\dbinom{n}{r}=\\dfrac{n!}{r!\\,(n-r)!}\\)"
             },
             {
-              "explain": "Choose 3 boys from 15.",
+              "explain": "Choose three boys from the fifteen boys available.",
               "work": "\\(\\dbinom{15}{3}=\\dfrac{15\\times14\\times13}{6}=455\\)"
             },
             {
-              "explain": "Choose 2 girls from 10.",
+              "explain": "Choose two girls from the ten girls available.",
               "work": "\\(\\dbinom{10}{2}=\\dfrac{10\\times9}{2}=45\\)"
             },
             {

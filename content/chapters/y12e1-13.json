@@ -3483,11 +3483,11 @@
               "work": "\\(A=\\pi\\left(\\dfrac x2\\right)^2=\\dfrac{\\pi x^2}{4}\\)"
             },
             {
-              "explain": "Differentiate with respect to x.",
+              "explain": "Differentiate the area with respect to the diameter x.",
               "work": "\\(\\dfrac{dA}{dx}=\\dfrac{\\pi x}{2}\\)"
             },
             {
-              "explain": "Use the chain rule.",
+              "explain": "Use the chain rule to link the two rates.",
               "work": "\\(\\dfrac{dA}{dt}=\\dfrac{dA}{dx}\\times\\dfrac{dx}{dt}\\)"
             },
             {

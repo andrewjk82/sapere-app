@@ -11218,7 +11218,7 @@
           "hint": "This is a standard inverse sine integral. Use radians.",
           "steps": [
             {
-              "explain": "Recall the standard integral.",
+              "explain": "Recall the standard integral that gives inverse sine.",
               "work": "\\(\\displaystyle\\int\\dfrac{dx}{\\sqrt{a^2-x^2}}=\\sin^{-1}\\dfrac xa+C\\)"
             },
             {
@@ -11234,7 +11234,7 @@
               "work": "\\(1.5708-0.6155\\)"
             },
             {
-              "explain": "Round to 3 significant figures.",
+              "explain": "Round the answer to three significant figures.",
               "work": "\\(\\approx0.955\\)"
             },
             {
@@ -11293,7 +11293,7 @@
               "work": "\\(C=-\\dfrac\\pi2\\)"
             },
             {
-              "explain": "Write the equation.",
+              "explain": "Write the final equation of the curve.",
               "work": "\\(f(x)=-\\sin^{-1}\\dfrac{3x}{4}-\\dfrac\\pi2\\)"
             },
             {
@@ -13894,19 +13894,19 @@
               "work": "\\(2x=u+1,\\quad dx=\\dfrac{du}{2}\\)"
             },
             {
-              "explain": "Substitute everything.",
+              "explain": "Substitute all expressions into the integral in terms of u.",
               "work": "\\(\\displaystyle\\dfrac12\\int(u+1)u^3\\,du\\)"
             },
             {
-              "explain": "Expand the bracket.",
+              "explain": "Expand the bracket to get two powers of u.",
               "work": "\\(\\displaystyle\\dfrac12\\int(u^4+u^3)\\,du\\)"
             },
             {
-              "explain": "Integrate each power.",
+              "explain": "Integrate each power of u separately.",
               "work": "\\(\\dfrac12\\left(\\dfrac{u^5}{5}+\\dfrac{u^4}{4}\\right)+C\\)"
             },
             {
-              "explain": "Multiply through and replace u.",
+              "explain": "Multiply through and replace u with 2x minus one.",
               "work": "\\(\\dfrac{(2x-1)^5}{10}+\\dfrac{(2x-1)^4}{8}+C\\)"
             },
             {
@@ -13949,15 +13949,15 @@
               "work": "\\(u=\\sin x,\\quad du=\\cos x\\,dx\\)"
             },
             {
-              "explain": "Substitute.",
+              "explain": "Substitute u and du into the integral.",
               "work": "\\(\\displaystyle\\int u^2\\,du\\)"
             },
             {
-              "explain": "Integrate the power.",
+              "explain": "Integrate u squared using the power rule.",
               "work": "\\(\\dfrac{u^3}{3}+C\\)"
             },
             {
-              "explain": "Replace u.",
+              "explain": "Replace u with sin x to finish.",
               "work": "\\(\\dfrac{\\sin^3x}{3}+C\\)"
             },
             {
@@ -14014,11 +14014,11 @@
                   "work": "\\(\\dfrac{1}{\\sin x\\cos x}\\)"
                 },
                 {
-                  "explain": "Split the fraction.",
+                  "explain": "Split the fraction into two separate fractions.",
                   "work": "\\(\\dfrac{1}{\\sin x}\\times\\dfrac{1}{\\cos x}\\)"
                 },
                 {
-                  "explain": "One over sine is cosec.",
+                  "explain": "One over sine x is equal to cosec x.",
                   "work": "\\(\\dfrac{\\text{cosec}\\,x}{\\cos x}\\)"
                 }
               ],
@@ -14052,23 +14052,23 @@
                   "work": "\\(\\displaystyle\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{3}}\\dfrac{\\sec^2x}{\\tan x}\\,dx\\)"
                 },
                 {
-                  "explain": "Let u = tan x.",
+                  "explain": "Let u equal tan x, so du equals sec² x dx.",
                   "work": "\\(du=\\sec^2x\\,dx\\)"
                 },
                 {
-                  "explain": "Change the limits.",
+                  "explain": "Change the limits into values of u.",
                   "work": "\\(u=\\dfrac{1}{\\sqrt3}\\ \\text{to}\\ u=\\sqrt3\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute u and the new limits into the integral.",
                   "work": "\\(\\displaystyle\\int_{\\frac{1}{\\sqrt3}}^{\\sqrt3}\\dfrac{du}{u}\\)"
                 },
                 {
-                  "explain": "Integrate.",
+                  "explain": "Integrate one over u to get a logarithm.",
                   "work": "\\(\\ln\\sqrt3-\\ln\\dfrac{1}{\\sqrt3}\\)"
                 },
                 {
-                  "explain": "Use the log laws.",
+                  "explain": "Use the log laws to simplify the answer.",
                   "work": "\\(2\\ln\\sqrt3=\\ln3\\)"
                 },
                 {
@@ -17730,7 +17730,7 @@
                   "work": "\\(V=\\displaystyle\\pi\\int_{-1}^{0}\\left[(x+1)^2-(x+1)^{2n}\\right]dx\\)"
                 },
                 {
-                  "explain": "Integrate each term.",
+                  "explain": "Integrate each term of the volume separately.",
                   "work": "\\(\\pi\\left[\\dfrac{(x+1)^3}{3}-\\dfrac{(x+1)^{2n+1}}{2n+1}\\right]_{-1}^{0}\\)"
                 },
                 {
@@ -17768,7 +17768,7 @@
                   "work": "\\(\\dfrac{1}{2n+1}\\to0\\)"
                 },
                 {
-                  "explain": "Keep the first term.",
+                  "explain": "As n grows, only the first term remains.",
                   "work": "\\(V_n\\to\\dfrac\\pi3\\)"
                 },
                 {
@@ -17815,15 +17815,24 @@
                 },
                 {
                   "explain": "So the curve presses down onto the x-axis and the region approaches a triangle.",
-                  "work": "\\(\\text{vertices }(-1,0),(0,0),(0,1)\\)"
+                  "work": "\\(\\text{vertices }(-1,0),(0,0),(0,1)\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"231.6\" x2=\"310.0\" y2=\"231.6\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"233.6\" y1=\"280.0\" x2=\"233.6\" y2=\"50.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"318.0\" y=\"235.6\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"221.6\" y=\"60.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polygon points=\"106.4,231.6 233.6,231.6 233.6,110.5\" fill=\"#2563eb\" fill-opacity=\"0.35\"/><line x1=\"42.7\" y1=\"292.1\" x2=\"284.5\" y2=\"62.1\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"70.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">triangle (−1,0), (0,0), (0,1)</text><text x=\"170.0\" y=\"37.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">triangle</text><text x=\"180.0\" y=\"282.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">region</text><text x=\"340.0\" y=\"298.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">sketch</text><text x=\"170.0\" y=\"22.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">region</text><text x=\"170.0\" y=\"70.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text></svg>"
+                  }
                 },
                 {
                   "explain": "Rotating this triangle about the x-axis gives a cone.",
-                  "work": "\\(r=1,\\quad h=1\\)"
+                  "work": "\\(r=1,\\quad h=1\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"231.6\" x2=\"310.0\" y2=\"231.6\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"233.6\" y1=\"280.0\" x2=\"233.6\" y2=\"50.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"318.0\" y=\"235.6\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"221.6\" y=\"60.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polygon points=\"106.4,231.6 233.6,231.6 233.6,110.5\" fill=\"#2563eb\" fill-opacity=\"0.35\"/><line x1=\"42.7\" y1=\"292.1\" x2=\"284.5\" y2=\"62.1\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"251.6\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h = 1</text><text x=\"241.6\" y=\"171.1\" text-anchor=\"start\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r = 1</text><text x=\"170.0\" y=\"70.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r = 1, h = 1</text><text x=\"170.0\" y=\"37.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">cone</text><text x=\"180.0\" y=\"282.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">rotate</text><text x=\"340.0\" y=\"298.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">sketch</text><text x=\"170.0\" y=\"22.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">rotate</text><text x=\"170.0\" y=\"70.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text></svg>"
+                  }
                 },
                 {
-                  "explain": "Use the cone volume.",
-                  "work": "\\(V=\\dfrac13\\pi r^2h=\\dfrac\\pi3\\)"
+                  "explain": "Use the formula for the volume of a cone.",
+                  "work": "\\(V=\\dfrac13\\pi r^2h=\\dfrac\\pi3\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"231.6\" x2=\"310.0\" y2=\"231.6\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"233.6\" y1=\"280.0\" x2=\"233.6\" y2=\"50.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"318.0\" y=\"235.6\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"221.6\" y=\"60.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polygon points=\"106.4,231.6 233.6,231.6 233.6,110.5\" fill=\"#2563eb\" fill-opacity=\"0.35\"/><line x1=\"42.7\" y1=\"292.1\" x2=\"284.5\" y2=\"62.1\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"251.6\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">h = 1</text><text x=\"241.6\" y=\"171.1\" text-anchor=\"start\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">r = 1</text><text x=\"170.0\" y=\"70.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">V = ⅓πr²h = π÷3</text><text x=\"170.0\" y=\"27.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"161.0\" y1=\"31.0\" x2=\"179.0\" y2=\"31.0\" stroke=\"#7c3aed\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"170.0\" y=\"44.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">3</text><text x=\"180.0\" y=\"282.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">volume</text><text x=\"340.0\" y=\"298.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">sketch</text><text x=\"170.0\" y=\"22.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">volume</text><text x=\"170.0\" y=\"70.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text></svg>"
+                  }
                 }
               ],
               "keyPoints": [
