@@ -783,35 +783,35 @@
               "hint": "Substitute, then complete the square.",
               "steps": [
                 {
-                  "explain": "Substitute, changing the limits to zero and one.",
+                  "explain": "Use t = tan(x/2), with sin x = 2t/(1 + t²) and dx = 2dt/(1 + t²), and change the limits to 0 and 1.",
                   "work": "\\(\\int_0^1\\dfrac{1}{1+\\frac{2kt}{1+t^2}}\\cdot\\dfrac{2\\,dt}{1+t^2}\\)"
                 },
                 {
-                  "explain": "Simplify and complete the square.",
+                  "explain": "Multiply out the denominators and complete the square in t.",
                   "work": "\\(2\\int_0^1\\dfrac{dt}{(t+k)^2+(1-k^2)}\\)"
                 },
                 {
-                  "explain": "Integrate.",
+                  "explain": "The integral of 1/(u² + a²) is an inverse tangent, so integrate and keep the limits.",
                   "work": "\\(\\dfrac{2}{\\sqrt{1-k^2}}\\left[\\tan^{-1}\\dfrac{t+k}{\\sqrt{1-k^2}}\\right]_0^1\\)"
                 },
                 {
-                  "explain": "Call the two angles A and B.",
+                  "explain": "Call the angle at the upper limit A and the angle at the lower limit B, then find their tangents.",
                   "work": "\\(\\tan A=\\dfrac{1+k}{\\sqrt{1-k^2}},\\quad\\tan B=\\dfrac{k}{\\sqrt{1-k^2}}\\)"
                 },
                 {
-                  "explain": "Numerator of the difference formula.",
+                  "explain": "Find the numerator of the tangent difference formula, tan A − tan B.",
                   "work": "\\(\\tan A-\\tan B=\\dfrac{1}{\\sqrt{1-k^2}}\\)"
                 },
                 {
-                  "explain": "Denominator.",
+                  "explain": "Find the denominator 1 + tan A tan B using the two tangents.",
                   "work": "\\(1+\\tan A\\tan B=\\dfrac{1+k}{1-k^2}\\)"
                 },
                 {
-                  "explain": "Divide.",
+                  "explain": "Divide the two to get the tangent of the difference A − B.",
                   "work": "\\(\\tan(A-B)=\\sqrt{\\dfrac{1-k}{1+k}}\\)"
                 },
                 {
-                  "explain": "Both angles are acute, which gives the result.",
+                  "explain": "Both angles are acute, so A − B is the inverse tangent of that value, which gives the result.",
                   "work": "\\(\\text{shown}\\)"
                 }
               ],
@@ -841,15 +841,15 @@
               "hint": "Add the integrands.",
               "steps": [
                 {
-                  "explain": "Put both under one integral.",
+                  "explain": "Add the two integrals by putting both numerators over the same denominator 2 + sin x.",
                   "work": "\\(\\int_0^{\\frac{\\pi}{2}}\\dfrac{\\sin^{n+1}x+2\\sin^nx}{2+\\sin x}\\,dx\\)"
                 },
                 {
-                  "explain": "Factorise and cancel.",
+                  "explain": "Take out sinⁿ x from the top, then cancel the factor sin x + 2.",
                   "work": "\\(\\dfrac{\\sin^nx(\\sin x+2)}{2+\\sin x}=\\sin^nx\\)"
                 },
                 {
-                  "explain": "So",
+                  "explain": "So the left side equals the integral of sinⁿ x, which is what we had to show.",
                   "work": "\\(\\int_0^{\\frac{\\pi}{2}}\\sin^nx\\,dx\\)"
                 }
               ],
@@ -879,27 +879,27 @@
               "hint": "Find the first integral with k one half.",
               "steps": [
                 {
-                  "explain": "Take out a factor two.",
+                  "explain": "I₀ has 2 + sin x below, so take out a factor of two to reach the form of part (i).",
                   "work": "\\(I_0=\\dfrac12\\int_0^{\\frac{\\pi}{2}}\\dfrac{dx}{1+\\frac12\\sin x}\\)"
                 },
                 {
-                  "explain": "Use the first part.",
+                  "explain": "Use part (i) with k = 1/2 to evaluate the integral.",
                   "work": "\\(I_0=\\dfrac12\\cdot\\dfrac{4}{\\sqrt3}\\cdot\\dfrac{\\pi}{6}=\\dfrac{\\pi}{3\\sqrt3}\\)"
                 },
                 {
-                  "explain": "Step up once.",
+                  "explain": "Use part (ii) with n = 0, since I₁ + 2I₀ is the integral of 1.",
                   "work": "\\(I_1=\\dfrac{\\pi}{2}-2I_0\\)"
                 },
                 {
-                  "explain": "Step up again.",
+                  "explain": "Use part (ii) with n = 1, since I₂ + 2I₁ is the integral of sin x.",
                   "work": "\\(I_2=1-2I_1\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute I₀ into I₁ and then into I₂.",
                   "work": "\\(I_2=1-\\pi+\\dfrac{4\\pi}{3\\sqrt3}\\)"
                 },
                 {
-                  "explain": "Rationalise.",
+                  "explain": "Rationalise the surd and write the answer in the required form mπ + 1.",
                   "work": "\\(\\left(\\dfrac{4\\sqrt3-9}{9}\\right)\\pi+1\\)"
                 },
                 {
