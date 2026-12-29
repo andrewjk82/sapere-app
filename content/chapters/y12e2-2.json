@@ -18328,7 +18328,7 @@
               "work": "\\(=(1-x)-y(1-x)\\)"
             },
             {
-              "explain": "Take out the common bracket.",
+              "explain": "Take out the common bracket 1-x, leaving a product of two brackets.",
               "work": "\\(=(1-x)(1-y)\\)"
             },
             {
@@ -25616,7 +25616,7 @@
                   "work": "\\(\\dfrac{1}{6!}<\\dfrac{1}{e^{6}},\\quad\\dfrac{1}{7!}<\\dfrac{1}{e^{7}},\\quad\\dfrac{1}{8!}<\\dfrac{1}{e^{8}},\\ \\dots\\)"
                 },
                 {
-                  "explain": "Add all the inequalities together.",
+                  "explain": "Add all these inequalities together, one for each value of n from 6 upwards.",
                   "work": "\\(\\dfrac{1}{6!}+\\dfrac{1}{7!}+\\dots<\\dfrac{1}{e^{6}}+\\dfrac{1}{e^{7}}+\\dots\\)"
                 },
                 {
@@ -25624,15 +25624,15 @@
                   "work": "\\(a=\\dfrac{1}{e^{6}},\\qquad r=\\dfrac1e\\)"
                 },
                 {
-                  "explain": "Use the limiting sum formula.",
+                  "explain": "Use the limiting sum formula for a geometric series, since its ratio is less than 1.",
                   "work": "\\(S_{\\infty}=\\dfrac{a}{1-r}=\\dfrac{\\dfrac{1}{e^{6}}}{1-\\dfrac1e}\\)"
                 },
                 {
-                  "explain": "Simplify the compound fraction.",
+                  "explain": "Simplify the compound fraction by multiplying by the reciprocal of the bottom.",
                   "work": "\\(=\\dfrac{1}{e^{6}}\\times\\dfrac{e}{e-1}=\\dfrac{1}{e^{5}(e-1)}\\)"
                 },
                 {
-                  "explain": "Expand the denominator to finish.",
+                  "explain": "Expand the bracket in the denominator to reach the required form.",
                   "work": "\\(=\\dfrac{1}{e^{6}-e^{5}}\\quad\\blacksquare\\)"
                 }
               ],
@@ -25686,7 +25686,7 @@
               "work": "\\(=1-\\dfrac{1}{n+1}\\)"
             },
             {
-              "explain": "Combine into a single fraction.",
+              "explain": "Combine the two terms into a single fraction over n+1, which finishes the proof.",
               "work": "\\(=\\dfrac{n+1-1}{n+1}=\\dfrac{n}{n+1}\\quad\\blacksquare\\)"
             }
           ],
@@ -25718,7 +25718,7 @@
               "work": "\\(k^{2}>k(k-1)\\)"
             },
             {
-              "explain": "Taking reciprocals reverses the inequality.",
+              "explain": "Taking reciprocals of both sides reverses the direction of the inequality.",
               "work": "\\(\\dfrac{1}{k^{2}}<\\dfrac{1}{(k-1)k}\\)"
             },
             {

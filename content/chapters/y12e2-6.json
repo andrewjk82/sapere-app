@@ -189,7 +189,7 @@
               "work": "\\(-\\int\\dfrac{x\\,dx}{\\sqrt u}=\\dfrac12\\int u^{-\\frac12}du\\)"
             },
             {
-              "explain": "Integrate the power of u.",
+              "explain": "Integrate the power of u, then replace u by the original expression.",
               "work": "\\(\\dfrac12\\times2u^{\\frac12}=\\sqrt{4-x^{2}}\\)"
             },
             {
@@ -4822,7 +4822,7 @@
               "work": "\\(x=0\\to u=a,\\qquad x=a\\to u=0\\)"
             },
             {
-              "explain": "Substitute into the left side.",
+              "explain": "Substitute into the left side, changing the limits as well as the variable.",
               "work": "\\(\\int_{0}^{a}f(x)\\,dx=\\int_{a}^{0}f(a-u)(-du)\\)"
             },
             {
@@ -4874,15 +4874,15 @@
               "work": "\\(I=\\int_{0}^{\\frac{\\pi}{4}}\\dfrac{\\cos x-\\sin x}{2\\cos x}dx=\\dfrac12\\int_{0}^{\\frac{\\pi}{4}}(1-\\tan x)\\,dx\\)"
             },
             {
-              "explain": "Integrate each term.",
+              "explain": "Integrate each term, since the second is a derivative over its function.",
               "work": "\\(I=\\dfrac12\\left[x+\\ln\\cos x\\right]_{0}^{\\frac{\\pi}{4}}\\)"
             },
             {
-              "explain": "Substitute the two limits.",
+              "explain": "Substitute the two limits into the bracket and subtract lower from upper.",
               "work": "\\(=\\dfrac12\\left[\\left(\\dfrac{\\pi}{4}+\\ln\\dfrac{1}{\\sqrt2}\\right)-(0+\\ln1)\\right]\\)"
             },
             {
-              "explain": "Simplify the logarithm.",
+              "explain": "Simplify the logarithm with the log laws and multiply by the half.",
               "work": "\\(=\\dfrac12\\left(\\dfrac{\\pi}{4}-\\dfrac12\\ln2\\right)=\\dfrac{\\pi}{8}-\\dfrac14\\ln2\\quad\\blacksquare\\)"
             }
           ],
@@ -12123,7 +12123,7 @@
               "work": "\\(5=A+B,\\qquad B=3\\)"
             },
             {
-              "explain": "Compare the coefficients of x.",
+              "explain": "Compare the coefficients of x on both sides to find C.",
               "work": "\\(0=C\\)"
             },
             {
@@ -21197,11 +21197,11 @@
               "work": "\\(dv=\\sin x\\,dx,\\qquad v=-\\cos x\\)"
             },
             {
-              "explain": "Substitute into the rule.",
+              "explain": "Substitute these parts into the integration by parts rule.",
               "work": "\\(\\int x\\sin x\\,dx=-x\\cos x-\\int(-\\cos x)\\,dx\\)"
             },
             {
-              "explain": "Remove the double negative sign.",
+              "explain": "Remove the double negative sign to tidy the remaining integral.",
               "work": "\\(=-x\\cos x+\\int\\cos x\\,dx\\)"
             },
             {
@@ -21249,11 +21249,11 @@
               "work": "\\(du=-n(1+x^{2})^{-n-1}(2x)\\,dx=\\dfrac{-2nx}{(1+x^{2})^{n+1}}dx\\)"
             },
             {
-              "explain": "Integrate dv.",
+              "explain": "Integrate dv to find v, which is needed for integration by parts.",
               "work": "\\(v=x\\)"
             },
             {
-              "explain": "Substitute into integration by parts.",
+              "explain": "Substitute u and v into the integration by parts formula.",
               "work": "\\(I_{n}=\\left[\\dfrac{x}{(1+x^{2})^{n}}\\right]_{0}^{1}+2n\\int_{0}^{1}\\dfrac{x^{2}}{(1+x^{2})^{n+1}}dx\\)"
             },
             {
@@ -21261,7 +21261,7 @@
               "work": "\\(\\dfrac{1}{2^{n}}-0=\\dfrac{1}{2^{n}}\\)"
             },
             {
-              "explain": "Write the final statement.",
+              "explain": "Write the final statement, which is exactly the result to be shown.",
               "work": "\\(I_{n}=\\dfrac{1}{2^{n}}+2n\\int_{0}^{1}\\dfrac{x^{2}}{(1+x^{2})^{n+1}}dx\\quad\\blacksquare\\)"
             }
           ],
@@ -30612,15 +30612,15 @@
               "work": "\\(I_{2}=\\dfrac{1}{1\\times2^{2}}+\\dfrac{2(1)-1}{2(1)}I_{1}\\)"
             },
             {
-              "explain": "Simplify the coefficients.",
+              "explain": "Simplify the coefficients after putting n equal to 1 in the formula.",
               "work": "\\(I_{2}=\\dfrac14+\\dfrac12I_{1}\\)"
             },
             {
-              "explain": "Evaluate the first integral directly.",
+              "explain": "Evaluate the first integral directly, because it is a standard inverse tangent.",
               "work": "\\(I_{1}=\\int_{0}^{1}\\dfrac{dx}{1+x^{2}}=\\left[\\tan^{-1}x\\right]_{0}^{1}=\\dfrac{\\pi}{4}\\)"
             },
             {
-              "explain": "Substitute this value.",
+              "explain": "Substitute this value of the first integral into the expression.",
               "work": "\\(I_{2}=\\dfrac14+\\dfrac12\\times\\dfrac{\\pi}{4}\\)"
             },
             {
