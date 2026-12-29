@@ -8216,20 +8216,20 @@
           "hint": "Let \\(u=\\tan^{-1}x\\).",
           "steps": [
             {
-              "explain": "The derivative of \\(\\tan^{-1}x\\) is in the integrand, so substitute it.",
+              "explain": "The derivative of \\(\\tan^{-1}x\\) appears in the integrand, so substitute u for it.",
               "work": "\\(u=\\tan^{-1}x\\)"
             },
             {
-              "explain": "Differentiate.",
-              "work": "\\(du=\\dfrac{dx}{1+x^2}\\)"
+              "explain": "Differentiate the substitution to find du.",
+              "work": "\\(\\dfrac{du}{dx}=\\dfrac{1}{1+x^2}\\ \\Rightarrow\\ du=\\dfrac{dx}{1+x^2}\\)"
             },
             {
-              "explain": "Change the lower limit.",
-              "work": "\\(x=1\\Rightarrow u=\\dfrac{\\pi}{4}\\)"
+              "explain": "Change the lower limit by putting \\(x=1\\) into the substitution.",
+              "work": "\\(x=1\\Rightarrow u=\\tan^{-1}1=\\dfrac{\\pi}{4}\\)"
             },
             {
-              "explain": "Change the upper limit.",
-              "work": "\\(x=\\sqrt3\\Rightarrow u=\\dfrac{\\pi}{3}\\)"
+              "explain": "Change the upper limit by putting \\(x=\\sqrt3\\) into the substitution.",
+              "work": "\\(x=\\sqrt3\\Rightarrow u=\\tan^{-1}\\sqrt3=\\dfrac{\\pi}{3}\\)"
             },
             {
               "explain": "Rewrite the whole integral in \\(u\\).",
@@ -8281,12 +8281,12 @@
                   "work": "\\(\\dfrac{d}{dx}\\left(\\dfrac{u}{v}\\right)=\\dfrac{vu'-uv'}{v^2}\\)"
                 },
                 {
-                  "explain": "Differentiate each part.",
-                  "work": "\\(u'=\\dfrac1x,\\quad v'=1\\)"
+                  "explain": "Differentiate the top and the bottom separately.",
+                  "work": "\\(u'=\\dfrac{1}{x},\\quad v'=1\\)"
                 },
                 {
-                  "explain": "Substitute and simplify.",
-                  "work": "\\(\\dfrac{x\\times\\dfrac1x-\\ln x}{x^2}=\\dfrac{1-\\ln x}{x^2}\\)"
+                  "explain": "Substitute into the quotient rule and simplify the top.",
+                  "work": "\\(\\dfrac{x\\times\\dfrac{1}{x}-\\ln x\\times1}{x^2}=\\dfrac{1-\\ln x}{x^2}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -8328,11 +8328,11 @@
                   "work": "\\(\\dfrac{1-\\ln x}{x\\ln x}=\\dfrac{1-\\ln x}{x^2}\\times\\dfrac{x}{\\ln x}\\)"
                 },
                 {
-                  "explain": "Let \\(w\\) be the function from part (i).",
+                  "explain": "From part (i), let w be the function differentiated there, so its derivative is already known.",
                   "work": "\\(w=\\dfrac{\\ln x}{x},\\quad dw=\\dfrac{1-\\ln x}{x^2}\\,dx\\)"
                 },
                 {
-                  "explain": "The integral becomes a log integral.",
+                  "explain": "Since \\(\\dfrac{x}{\\ln x}=\\dfrac{1}{w}\\), the integral becomes a standard logarithm integral.",
                   "work": "\\(\\int\\dfrac{dw}{w}=\\ln|w|+C\\)"
                 },
                 {
@@ -8386,32 +8386,32 @@
           "hint": "Find \\(x-1\\) and \\(4-x\\).",
           "steps": [
             {
-              "explain": "Find \\(x-1\\) under the substitution.",
-              "work": "\\(x-1=\\cos^2\\theta+4\\sin^2\\theta-1=3\\sin^2\\theta\\)"
+              "explain": "Find x-1 under the substitution, using \\(\\cos^2\\theta-1=-\\sin^2\\theta\\).",
+              "work": "\\(x-1=\\cos^2\\theta+4\\sin^2\\theta-1=4\\sin^2\\theta-\\sin^2\\theta=3\\sin^2\\theta\\)"
             },
             {
-              "explain": "Find \\(4-x\\).",
-              "work": "\\(4-x=4\\cos^2\\theta-\\cos^2\\theta=3\\cos^2\\theta\\)"
+              "explain": "Find 4-x the same way, writing 4 as \\(4\\cos^2\\theta+4\\sin^2\\theta\\).",
+              "work": "\\(4-x=4\\cos^2\\theta+4\\sin^2\\theta-\\cos^2\\theta-4\\sin^2\\theta=3\\cos^2\\theta\\)"
             },
             {
-              "explain": "Differentiate.",
+              "explain": "Differentiate the substitution with the chain rule.",
               "work": "\\(dx=(-2\\cos\\theta\\sin\\theta+8\\sin\\theta\\cos\\theta)\\,d\\theta=6\\sin\\theta\\cos\\theta\\,d\\theta\\)"
             },
             {
-              "explain": "Change the limits.",
-              "work": "\\(x=1\\Rightarrow\\theta=0,\\quad x=4\\Rightarrow\\theta=\\dfrac{\\pi}{2}\\)"
+              "explain": "Change the limits by solving \\(3\\sin^2\\theta=x-1\\) at each end.",
+              "work": "\\(\\begin{aligned}&x=1\\Rightarrow\\sin\\theta=0,\\ \\theta=0\\\\ &x=4\\Rightarrow\\sin\\theta=1,\\ \\theta=\\dfrac{\\pi}{2}\\end{aligned}\\)"
             },
             {
-              "explain": "The square root is \\(3\\sin\\theta\\cos\\theta\\), so it cancels with \\(dx\\).",
-              "work": "\\(\\int_0^{\\frac{\\pi}{2}}2(\\cos^2\\theta+4\\sin^2\\theta)\\,d\\theta\\)"
+              "explain": "The square root equals \\(3\\sin\\theta\\cos\\theta\\), which cancels with dx and leaves a factor of 2.",
+              "work": "\\(\\begin{aligned}&\\sqrt{(x-1)(4-x)}=3\\sin\\theta\\cos\\theta\\\\ &\\int_0^{\\frac{\\pi}{2}}2(\\cos^2\\theta+4\\sin^2\\theta)\\,d\\theta\\end{aligned}\\)"
             },
             {
-              "explain": "Write everything with \\(\\cos2\\theta\\).",
-              "work": "\\(\\int_0^{\\frac{\\pi}{2}}(5-3\\cos2\\theta)\\,d\\theta\\)"
+              "explain": "Use \\(\\cos^2\\theta=\\dfrac{1}{2}(1+\\cos2\\theta)\\) and \\(\\sin^2\\theta=\\dfrac{1}{2}(1-\\cos2\\theta)\\) to remove the squares.",
+              "work": "\\(\\begin{aligned}&2\\cos^2\\theta+8\\sin^2\\theta=(1+\\cos2\\theta)+4(1-\\cos2\\theta)\\\\ &\\int_0^{\\frac{\\pi}{2}}(5-3\\cos2\\theta)\\,d\\theta\\end{aligned}\\)"
             },
             {
-              "explain": "Integrate.",
-              "work": "\\(\\left[5\\theta-\\dfrac32\\sin2\\theta\\right]_0^{\\frac{\\pi}{2}}=\\dfrac{5\\pi}{2}\\ \\blacksquare\\)"
+              "explain": "Integrate and substitute the limits; the sine terms are zero at both ends.",
+              "work": "\\(\\left[5\\theta-\\dfrac{3}{2}\\sin2\\theta\\right]_0^{\\frac{\\pi}{2}}=\\dfrac{5\\pi}{2}\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -8440,24 +8440,24 @@
           "hint": "Factorise \\(2+x-x^2\\).",
           "steps": [
             {
-              "explain": "Factorise the quadratic inside the second log.",
+              "explain": "Factorise the quadratic inside the second logarithm.",
               "work": "\\(2+x-x^2=(1+x)(2-x)\\)"
             },
             {
-              "explain": "Use the log law.",
+              "explain": "Use the law that the log of a product is the sum of the logs.",
               "work": "\\(\\ln(2+x-x^2)=\\ln(1+x)+\\ln(2-x)\\)"
             },
             {
-              "explain": "Choose \\(f(x)=\\ln(1+x)\\) and \\(a=1\\).",
-              "work": "\\(f(a-x)=f(1-x)=\\ln(2-x)\\)"
+              "explain": "Choose \\(f(x)=\\ln(1+x)\\) with \\(a=1\\), and check what \\(f(a-x)\\) becomes.",
+              "work": "\\(f(1-x)=\\ln(1+1-x)=\\ln(2-x)\\)"
             },
             {
               "explain": "So the integral has exactly the given form.",
               "work": "\\(I=\\int_0^1\\dfrac{f(x)}{f(x)+f(1-x)}\\,dx\\)"
             },
             {
-              "explain": "Use the given result.",
-              "work": "\\(I=\\dfrac12\\)"
+              "explain": "Use the given result \\(I=\\dfrac{1}{2}a\\) with \\(a=1\\).",
+              "work": "\\(I=\\dfrac{1}{2}\\times1=\\dfrac{1}{2}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -8495,28 +8495,28 @@
           "hint": "Let \\(x=\\dfrac1t\\).",
           "steps": [
             {
-              "explain": "The limits are reciprocals, so let \\(x=\\dfrac1t\\).",
+              "explain": "The limits are reciprocals of each other, so let \\(x=\\dfrac{1}{t}\\).",
               "work": "\\(dx=-\\dfrac{dt}{t^2},\\quad\\dfrac{dx}{x}=-\\dfrac{dt}{t}\\)"
             },
             {
-              "explain": "Change the limits.",
+              "explain": "Change each limit by taking its reciprocal.",
               "work": "\\(x=0.5\\Rightarrow t=2,\\quad x=2\\Rightarrow t=0.5\\)"
             },
             {
-              "explain": "Swap the limits to absorb the minus sign.",
-              "work": "\\(I=\\int_{0.5}^2\\dfrac{\\sin\\dfrac1t}{t\\left(\\sin\\dfrac1t+\\sin t\\right)}\\,dt\\)"
+              "explain": "Substitute, then swap the limits to absorb the minus sign.",
+              "work": "\\(I=\\int_{2}^{0.5}\\dfrac{\\sin\\dfrac{1}{t}}{\\sin\\dfrac{1}{t}+\\sin t}\\left(-\\dfrac{dt}{t}\\right)=\\int_{0.5}^2\\dfrac{\\sin\\dfrac{1}{t}}{t\\left(\\sin\\dfrac{1}{t}+\\sin t\\right)}\\,dt\\)"
             },
             {
-              "explain": "Rename \\(t\\) as \\(x\\) and add to the original.",
-              "work": "\\(2I=\\int_{0.5}^2\\dfrac1x\\,dx\\)"
+              "explain": "Rename t as x and add this to the original integral; the numerators add up to the denominator.",
+              "work": "\\(2I=\\int_{0.5}^2\\dfrac{\\sin x+\\sin\\dfrac{1}{x}}{x\\left(\\sin x+\\sin\\dfrac{1}{x}\\right)}\\,dx=\\int_{0.5}^2\\dfrac{1}{x}\\,dx\\)"
             },
             {
-              "explain": "Integrate.",
+              "explain": "Integrate one over x and substitute the limits.",
               "work": "\\(2I=\\ln2-\\ln0.5=\\ln4\\)"
             },
             {
-              "explain": "Halve.",
-              "work": "\\(I=\\ln2\\)"
+              "explain": "Divide both sides by 2 to find I.",
+              "work": "\\(I=\\dfrac{1}{2}\\ln4=\\ln2\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -8560,19 +8560,19 @@
               "hint": "Product rule, then a common factor.",
               "steps": [
                 {
-                  "explain": "Differentiate each of the three factors in turn.",
+                  "explain": "Use the product rule, differentiating each of the three factors in turn.",
                   "work": "\\(y'=n(x-a)^{n-1}e^{bx}\\sqrt{1+x^2}+b(x-a)^ne^{bx}\\sqrt{1+x^2}+(x-a)^ne^{bx}\\dfrac{x}{\\sqrt{1+x^2}}\\)"
                 },
                 {
-                  "explain": "Take out the common factor.",
-                  "work": "\\(\\dfrac{(x-a)^{n-1}e^{bx}}{\\sqrt{1+x^2}}\\)"
+                  "explain": "Take out the factor that all three terms share, including one over the square root.",
+                  "work": "\\(y'=\\dfrac{(x-a)^{n-1}e^{bx}}{\\sqrt{1+x^2}}\\,q(x)\\)"
                 },
                 {
-                  "explain": "What is left is \\(q(x)\\).",
+                  "explain": "Whatever is left inside the bracket is \\(q(x)\\).",
                   "work": "\\(q(x)=n(1+x^2)+b(x-a)(1+x^2)+x(x-a)\\)"
                 },
                 {
-                  "explain": "Expand.",
+                  "explain": "Expand each of the three products.",
                   "work": "\\(q(x)=n+nx^2+bx^3-abx^2+bx-ab+x^2-ax\\)"
                 },
                 {
@@ -8606,31 +8606,31 @@
               "hint": "Use \\(n=7\\) and \\(n=8\\) with \\(a=2\\), \\(b=4\\).",
               "steps": [
                 {
-                  "explain": "The integrand matches \\(a=2\\) and \\(b=4\\). The power \\((x-2)^6\\) corresponds to \\(n=7\\).",
-                  "work": "\\(q_7(x)=4x^3+2x-1\\)"
+                  "explain": "From part (i), the integrand matches \\(a=2\\) and \\(b=4\\), and the power \\((x-2)^6\\) corresponds to \\(n=7\\).",
+                  "work": "\\(q_7(x)=4x^3+(7+1-8)x^2+(4-2)x+7-8=4x^3+2x-1\\)"
                 },
                 {
-                  "explain": "We also need \\(n=8\\).",
-                  "work": "\\(q_8(x)=4x^3+x^2+2x\\)"
+                  "explain": "We also need the case \\(n=8\\) from the same formula.",
+                  "work": "\\(q_8(x)=4x^3+(8+1-8)x^2+(4-2)x+8-8=4x^3+x^2+2x\\)"
                 },
                 {
-                  "explain": "Write the given quartic using these two.",
+                  "explain": "Write the given quartic as a combination of these two cubics.",
                   "work": "\\(4x^4+x^3-2=A\\,q_7(x)+B(x-2)q_8(x)\\)"
                 },
                 {
-                  "explain": "Compare coefficients.",
-                  "work": "\\(B=1,\\quad A=2\\)"
+                  "explain": "Compare the \\(x^4\\) coefficients for B, then the constants for A.",
+                  "work": "\\(\\begin{aligned}&x^4:\\ 4B=4\\Rightarrow B=1\\\\ &\\text{constants}:\\ -A=-2\\Rightarrow A=2\\end{aligned}\\)"
                 },
                 {
                   "explain": "So the integral is a combination of the two results of part (i).",
-                  "work": "\\(2y_7+y_8\\)"
+                  "work": "\\(\\int=2y_7+y_8+C\\)"
                 },
                 {
-                  "explain": "Factorise.",
-                  "work": "\\((x-2)^7e^{4x}\\sqrt{1+x^2}\\,(2+x-2)\\)"
+                  "explain": "Take out the common factor of \\(y_7\\) and \\(y_8\\).",
+                  "work": "\\((x-2)^7e^{4x}\\sqrt{1+x^2}\\,(2+(x-2))\\)"
                 },
                 {
-                  "explain": "Simplify.",
+                  "explain": "Simplify the bracket to finish.",
                   "work": "\\(x(x-2)^7e^{4x}\\sqrt{1+x^2}+C\\)"
                 },
                 {
@@ -14826,27 +14826,27 @@
           "steps": [
             {
               "explain": "The top and bottom have the same degree, so divide first.",
-              "work": "\\(\\dfrac{x^2}{4x^2-9}=\\dfrac14+\\dfrac{\\dfrac94}{4x^2-9}\\)"
+              "work": "\\(\\dfrac{x^2}{4x^2-9}=\\dfrac{\\dfrac{1}{4}(4x^2-9)+\\dfrac{9}{4}}{4x^2-9}=\\dfrac{1}{4}+\\dfrac{\\dfrac{9}{4}}{4x^2-9}\\)"
             },
             {
-              "explain": "Split the remainder.",
-              "work": "\\(\\dfrac94=B(2x+3)+C(2x-3)\\)"
+              "explain": "Split the remainder over the two linear factors and clear the denominators.",
+              "work": "\\(\\dfrac{9}{4}=B(2x+3)+C(2x-3)\\)"
             },
             {
-              "explain": "Put \\(x=\\dfrac32\\).",
-              "work": "\\(\\dfrac94=6B\\ \\Rightarrow\\ B=\\dfrac38\\)"
+              "explain": "Put \\(x=\\dfrac{3}{2}\\), which removes the term with C.",
+              "work": "\\(\\dfrac{9}{4}=6B\\ \\Rightarrow\\ B=\\dfrac{3}{8}\\)"
             },
             {
-              "explain": "Put \\(x=-\\dfrac32\\).",
-              "work": "\\(\\dfrac94=-6C\\ \\Rightarrow\\ C=-\\dfrac38\\)"
+              "explain": "Put \\(x=-\\dfrac{3}{2}\\), which removes the term with B.",
+              "work": "\\(\\dfrac{9}{4}=-6C\\ \\Rightarrow\\ C=-\\dfrac{3}{8}\\)"
             },
             {
-              "explain": "Integrate. Each log picks up a factor \\(\\dfrac12\\).",
+              "explain": "Integrate; each logarithm picks up a factor \\(\\dfrac{1}{2}\\) from the 2x inside it.",
               "work": "\\(\\left[\\dfrac{x}{4}+\\dfrac{3}{16}\\ln\\left|\\dfrac{2x-3}{2x+3}\\right|\\right]_0^1\\)"
             },
             {
-              "explain": "Substitute the limits; \\(\\ln1=0\\) at \\(x=0\\).",
-              "work": "\\(\\dfrac14+\\dfrac{3}{16}\\ln\\dfrac15=\\dfrac14-\\dfrac{3}{16}\\ln5\\)"
+              "explain": "Substitute the limits; at \\(x=0\\) the logarithm is \\(\\ln1=0\\).",
+              "work": "\\(\\dfrac{1}{4}+\\dfrac{3}{16}\\ln\\dfrac{1}{5}=\\dfrac{1}{4}-\\dfrac{3}{16}\\ln5\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -23133,27 +23133,27 @@
           "hint": "\\(\\dfrac{d}{dx}\\tan^{-1}\\sqrt{x^2-1}=\\dfrac{1}{x\\sqrt{x^2-1}}\\).",
           "steps": [
             {
-              "explain": "Choose \\(u=\\tan^{-1}\\sqrt{x^2-1}\\) and \\(dv=dx\\).",
-              "work": "\\(v=x\\)"
+              "explain": "Choose u to be the inverse tangent and \\(dv=dx\\), because u is easy to differentiate.",
+              "work": "\\(u=\\tan^{-1}\\sqrt{x^2-1},\\quad v=x\\)"
             },
             {
-              "explain": "Differentiate \\(u\\) with the chain rule.",
+              "explain": "Differentiate u with the chain rule.",
               "work": "\\(\\dfrac{du}{dx}=\\dfrac{1}{1+(x^2-1)}\\times\\dfrac{x}{\\sqrt{x^2-1}}=\\dfrac{1}{x\\sqrt{x^2-1}}\\)"
             },
             {
-              "explain": "Apply integration by parts.",
+              "explain": "Apply integration by parts; the x cancels in the new integral.",
               "work": "\\(\\left[x\\tan^{-1}\\sqrt{x^2-1}\\right]_1^2-\\int_1^2\\dfrac{dx}{\\sqrt{x^2-1}}\\)"
             },
             {
-              "explain": "Evaluate the first term.",
+              "explain": "Evaluate the first term at both limits.",
               "work": "\\(2\\tan^{-1}\\sqrt3-1\\times\\tan^{-1}0=\\dfrac{2\\pi}{3}\\)"
             },
             {
-              "explain": "Use the standard log integral.",
-              "work": "\\(\\int_1^2\\dfrac{dx}{\\sqrt{x^2-1}}=\\left[\\ln\\left(x+\\sqrt{x^2-1}\\right)\\right]_1^2=\\ln(2+\\sqrt3)\\)"
+              "explain": "Use the standard logarithm integral for the remaining part.",
+              "work": "\\(\\left[\\ln\\left(x+\\sqrt{x^2-1}\\right)\\right]_1^2=\\ln(2+\\sqrt3)-\\ln1=\\ln(2+\\sqrt3)\\)"
             },
             {
-              "explain": "Subtract. The paper prints \\(\\ln3\\), which is a misprint.",
+              "explain": "Subtract the two results; the paper prints \\(\\ln3\\), which is a misprint.",
               "work": "\\(\\dfrac{2\\pi}{3}-\\ln(2+\\sqrt3)\\ \\blacksquare\\)"
             }
           ],
@@ -26323,11 +26323,11 @@
           "hint": "Product to sum.",
           "steps": [
             {
-              "explain": "Use the product to sum rule.",
-              "work": "\\(\\sin A\\cos B=\\dfrac12\\left[\\sin(A+B)+\\sin(A-B)\\right]\\)"
+              "explain": "Use the product to sum rule, with A and B the two angles.",
+              "work": "\\(\\sin A\\cos B=\\dfrac{1}{2}\\left[\\sin(A+B)+\\sin(A-B)\\right]\\)"
             },
             {
-              "explain": "Here the two angles add to \\(x\\).",
+              "explain": "Add and subtract the two angles; their sum is simply x.",
               "work": "\\(A+B=x,\\quad A-B=\\dfrac{p-q}{p+q}x\\)"
             },
             {
@@ -26335,16 +26335,16 @@
               "work": "\\(k=\\dfrac12\\left[-\\cos x-\\dfrac{\\cos mx}{m}\\right]_0^{\\frac{\\pi}{2}}\\)"
             },
             {
-              "explain": "Substitute the upper limit.",
-              "work": "\\(-\\dfrac1m\\cos\\dfrac{m\\pi}{2}\\)"
+              "explain": "Substitute the upper limit, where \\(\\cos\\dfrac{\\pi}{2}=0\\).",
+              "work": "\\(-\\cos\\dfrac{\\pi}{2}-\\dfrac{1}{m}\\cos\\dfrac{m\\pi}{2}=-\\dfrac{1}{m}\\cos\\dfrac{m\\pi}{2}\\)"
             },
             {
-              "explain": "Substitute the lower limit.",
-              "work": "\\(-1-\\dfrac1m\\)"
+              "explain": "Substitute the lower limit, where \\(\\cos0=1\\).",
+              "work": "\\(-\\cos0-\\dfrac{\\cos0}{m}=-1-\\dfrac{1}{m}\\)"
             },
             {
-              "explain": "Subtract the lower value from the upper value.",
-              "work": "\\(k=\\dfrac12+\\dfrac{1}{2m}\\left(1-\\cos\\dfrac{m\\pi}{2}\\right)\\)"
+              "explain": "Subtract the lower value from the upper value and keep the factor \\(\\dfrac{1}{2}\\).",
+              "work": "\\(k=\\dfrac{1}{2}\\left(1+\\dfrac{1}{m}-\\dfrac{1}{m}\\cos\\dfrac{m\\pi}{2}\\right)=\\dfrac{1}{2}+\\dfrac{1}{2m}\\left(1-\\cos\\dfrac{m\\pi}{2}\\right)\\)"
             },
             {
               "explain": "Put \\(m\\) back. If \\(p=q\\), the second sine is zero and \\(k=\\dfrac12\\).",
@@ -35252,32 +35252,32 @@
           "hint": "Split \\(x^n=x^{n-2}x^2\\).",
           "steps": [
             {
-              "explain": "Split the power so that one part can be integrated.",
+              "explain": "Split the power of x so that one part can be integrated.",
               "work": "\\(I_n=\\int_0^1x^{n-2}\\times x^2(1+x^3)^7\\,dx\\)"
             },
             {
-              "explain": "Set up integration by parts.",
+              "explain": "Set up integration by parts, integrating \\(x^2(1+x^3)^7\\) by the reverse chain rule.",
               "work": "\\(u=x^{n-2},\\quad v=\\dfrac{(1+x^3)^8}{24}\\)"
             },
             {
-              "explain": "Apply the formula.",
+              "explain": "Apply the integration by parts formula.",
               "work": "\\(I_n=\\left[\\dfrac{x^{n-2}(1+x^3)^8}{24}\\right]_0^1-\\dfrac{n-2}{24}\\int_0^1x^{n-3}(1+x^3)^8\\,dx\\)"
             },
             {
-              "explain": "Evaluate the bracket.",
-              "work": "\\(\\dfrac{2^8}{24}=\\dfrac{256}{24}\\)"
+              "explain": "Evaluate the bracket; it is zero at \\(x=0\\).",
+              "work": "\\(\\dfrac{1^{n-2}\\times2^8}{24}-0=\\dfrac{256}{24}\\)"
             },
             {
-              "explain": "Peel off one factor to create \\(I_{n-3}\\) and \\(I_n\\).",
+              "explain": "Take one factor of \\(1+x^3\\) out to create \\(I_{n-3}\\) and \\(I_n\\).",
               "work": "\\(\\int_0^1x^{n-3}(1+x^3)^7(1+x^3)\\,dx=I_{n-3}+I_n\\)"
             },
             {
-              "explain": "Multiply by 24.",
+              "explain": "Multiply every term by 24 to remove the fractions.",
               "work": "\\(24I_n=256-(n-2)I_{n-3}-(n-2)I_n\\)"
             },
             {
-              "explain": "Make \\(I_n\\) the subject.",
-              "work": "\\(I_n=\\dfrac{256}{n+22}-\\dfrac{n-2}{n+22}I_{n-3}\\ \\blacksquare\\)"
+              "explain": "Collect the \\(I_n\\) terms and divide by \\(n+22\\).",
+              "work": "\\(\\begin{aligned}&(n+22)I_n=256-(n-2)I_{n-3}\\\\ &I_n=\\dfrac{256}{n+22}-\\dfrac{n-2}{n+22}I_{n-3}\\ \\blacksquare\\end{aligned}\\)"
             }
           ],
           "keyPoints": [

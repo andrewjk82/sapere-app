@@ -6392,24 +6392,24 @@
               "work": "\\(2-i\\ \\text{and}\\ 2+i\\)"
             },
             {
-              "explain": "Form the quadratic factor from the sum 4 and the product 5.",
-              "work": "\\(z^2-4z+5\\)"
+              "explain": "Form the quadratic factor from the sum and the product of these two zeros.",
+              "work": "\\(\\begin{aligned}&\\text{sum}=4,\\ \\text{product}=(2-i)(2+i)=5\\\\ &z^2-4z+5\\end{aligned}\\)"
             },
             {
               "explain": "The other factor is monic with constant 3, because \\(5\\times3=15\\).",
               "work": "\\(P(z)=(z^2-4z+5)(z^2+bz+3)\\)"
             },
             {
-              "explain": "Compare the coefficients of \\(z^3\\).",
-              "work": "\\(b-4=-2\\ \\Rightarrow\\ b=2\\)"
+              "explain": "Compare the coefficients of \\(z^3\\) on both sides.",
+              "work": "\\(z^3:\\ b-4=-2\\ \\Rightarrow\\ b=2\\)"
             },
             {
-              "explain": "Check the \\(z^2\\) coefficient, which must be zero.",
-              "work": "\\(3-4b+5=3-8+5=0\\)"
+              "explain": "Check the \\(z^2\\) coefficient, which must be zero because \\(P(z)\\) has no \\(z^2\\) term.",
+              "work": "\\(3-4b+5=3-8+5=0\\ \\checkmark\\)"
             },
             {
-              "explain": "Write the product.",
-              "work": "\\((z^2-4z+5)(z^2+2z+3)\\)"
+              "explain": "Write the polynomial as the product of the two quadratic factors.",
+              "work": "\\(P(z)=(z^2-4z+5)(z^2+2z+3)\\)"
             },
             {
               "explain": "Why are the other options wrong?",

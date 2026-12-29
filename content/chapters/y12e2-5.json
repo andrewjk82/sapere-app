@@ -3184,32 +3184,32 @@
           "hint": "Write in terms of cosine.",
           "steps": [
             {
-              "explain": "Write secant in terms of cosine.",
-              "work": "\\(\\dfrac{1}{1+\\sec\\theta}=\\dfrac{\\cos\\theta}{\\cos\\theta+1}\\)"
+              "explain": "Write the secant in terms of cosine and simplify the double fraction.",
+              "work": "\\(\\dfrac{1}{1+\\dfrac{1}{\\cos\\theta}}=\\dfrac{\\cos\\theta}{\\cos\\theta+1}\\)"
             },
             {
-              "explain": "Separate a 1.",
-              "work": "\\(1-\\dfrac{1}{1+\\cos\\theta}\\)"
+              "explain": "Write the top as \\((1+\\cos\\theta)-1\\) so that a 1 separates out.",
+              "work": "\\(\\dfrac{(1+\\cos\\theta)-1}{1+\\cos\\theta}=1-\\dfrac{1}{1+\\cos\\theta}\\)"
             },
             {
-              "explain": "Use the double angle identity.",
+              "explain": "Use the double angle identity to turn the bottom into a single square.",
               "work": "\\(1+\\cos\\theta=2\\cos^2\\dfrac{\\theta}{2}\\)"
             },
             {
-              "explain": "So the integrand is now standard.",
-              "work": "\\(1-\\dfrac12\\sec^2\\dfrac{\\theta}{2}\\)"
+              "explain": "Substitute it, and write one over cosine squared as secant squared.",
+              "work": "\\(1-\\dfrac{1}{2\\cos^2\\dfrac{\\theta}{2}}=1-\\dfrac{1}{2}\\sec^2\\dfrac{\\theta}{2}\\)"
             },
             {
-              "explain": "Integrate and keep the limits.",
+              "explain": "Integrate each term; the derivative of \\(\\tan\\dfrac{\\theta}{2}\\) is \\(\\dfrac{1}{2}\\sec^2\\dfrac{\\theta}{2}\\).",
               "work": "\\(\\left[\\theta-\\tan\\dfrac{\\theta}{2}\\right]_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}}\\)"
             },
             {
-              "explain": "Substitute, using the exact values of the two tangents.",
+              "explain": "Substitute both limits, using \\(\\tan\\dfrac{\\pi}{6}=\\dfrac{1}{\\sqrt3}\\) and \\(\\tan\\dfrac{\\pi}{8}=\\sqrt2-1\\).",
               "work": "\\(\\left(\\dfrac{\\pi}{3}-\\dfrac{1}{\\sqrt3}\\right)-\\left(\\dfrac{\\pi}{4}-(\\sqrt2-1)\\right)\\)"
             },
             {
-              "explain": "Collect terms.",
-              "work": "\\(\\dfrac{\\pi}{12}+\\sqrt2-1-\\dfrac{1}{\\sqrt3}\\ \\blacksquare\\)"
+              "explain": "Collect the terms in \\(\\pi\\) and the surds.",
+              "work": "\\(\\dfrac{\\pi}{3}-\\dfrac{\\pi}{4}+\\sqrt2-1-\\dfrac{1}{\\sqrt3}=\\dfrac{\\pi}{12}+\\sqrt2-1-\\dfrac{1}{\\sqrt3}\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
