@@ -7467,19 +7467,19 @@
           "hint": "Let \\(u=x^2+1\\).",
           "steps": [
             {
-              "explain": "Let \\(u=x^2+1\\).",
-              "work": "\\(du=2x\\,dx\\)"
+              "explain": "The derivative of \\(x^2+1\\) is \\(2x\\), so substitute for that expression.",
+              "work": "\\(u=x^2+1,\\quad du=2x\\,dx\\)"
             },
             {
-              "explain": "Rewrite.",
+              "explain": "Replace \\(x\\,dx\\) with half of \\(du\\) and write the cube root as a power.",
               "work": "\\(\\dfrac12\\int u^{-\\frac13}\\,du\\)"
             },
             {
-              "explain": "Integrate.",
+              "explain": "Raise the power by one and divide by the new power \\(\\dfrac23\\).",
               "work": "\\(\\dfrac12\\times\\dfrac32u^{\\frac23}+C\\)"
             },
             {
-              "explain": "Simplify.",
+              "explain": "Simplify the constant and go back to \\(x\\).",
               "work": "\\(\\dfrac34\\sqrt[3]{(x^2+1)^2}+C\\)"
             },
             {
@@ -7518,28 +7518,28 @@
           "hint": "\\(1+\\tan^2\\theta=\\sec^2\\theta\\).",
           "steps": [
             {
-              "explain": "Substitute.",
+              "explain": "Use the given substitution and differentiate it to replace \\(dx\\).",
               "work": "\\(x=\\tan^2\\theta,\\quad dx=2\\tan\\theta\\sec^2\\theta\\,d\\theta\\)"
             },
             {
-              "explain": "Change limits.",
-              "work": "\\(0\\to0,\\quad1\\to\\dfrac{\\pi}{4}\\)"
+              "explain": "Change the limits to match the new variable.",
+              "work": "\\(x=0\\to\\theta=0,\\quad x=1\\to\\theta=\\dfrac{\\pi}{4}\\)"
             },
             {
-              "explain": "Simplify.",
+              "explain": "Use \\(1+\\tan^2\\theta=\\sec^2\\theta\\) in the denominator.",
               "work": "\\(\\int_0^{\\frac{\\pi}{4}}\\dfrac{\\tan\\theta\\cdot2\\tan\\theta\\sec^2\\theta}{\\sec^6\\theta}\\,d\\theta\\)"
             },
             {
-              "explain": "In sines and cosines.",
+              "explain": "Cancel and write the integrand in sines and cosines.",
               "work": "\\(2\\int_0^{\\frac{\\pi}{4}}\\sin^2\\theta\\cos^2\\theta\\,d\\theta\\)"
             },
             {
-              "explain": "Use double angles.",
+              "explain": "Use \\(\\sin^2\\theta\\cos^2\\theta=\\dfrac18(1-\\cos4\\theta)\\).",
               "work": "\\(\\dfrac14\\int_0^{\\frac{\\pi}{4}}(1-\\cos4\\theta)\\,d\\theta\\)"
             },
             {
-              "explain": "Evaluate.",
-              "work": "\\(\\dfrac{\\pi}{16}\\)"
+              "explain": "Integrate and substitute the limits, where the sine term vanishes.",
+              "work": "\\(\\dfrac14\\left(\\dfrac{\\pi}{4}-0\\right)=\\dfrac{\\pi}{16}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -7577,19 +7577,19 @@
           "hint": "Write \\(2x-1=\\dfrac23(3x+2)-\\dfrac73\\).",
           "steps": [
             {
-              "explain": "The degrees are equal, so divide.",
+              "explain": "The top and bottom have the same degree, so divide first.",
               "work": "\\(\\dfrac{2x-1}{3x+2}=\\dfrac23-\\dfrac{7}{3(3x+2)}\\)"
             },
             {
-              "explain": "Integrate.",
-              "work": "\\(\\left[\\dfrac{2x}{3}-\\dfrac79\\ln(3x+2)\\right]_3^5\\)"
+              "explain": "Integrate each term, using a logarithm for the fraction.",
+              "work": "\\(\\Big[\\dfrac{2x}{3}-\\dfrac79\\ln(3x+2)\\Big]_3^5\\)"
             },
             {
-              "explain": "Substitute the limits.",
+              "explain": "Substitute both limits and subtract.",
               "work": "\\(\\dfrac43-\\dfrac79\\ln\\dfrac{17}{11}\\)"
             },
             {
-              "explain": "Evaluate to two places.",
+              "explain": "Use a calculator and round to two decimal places.",
               "work": "\\(\\approx0.99\\)"
             },
             {
@@ -14301,23 +14301,23 @@
               "hint": "Clear denominators and compare coefficients.",
               "steps": [
                 {
-                  "explain": "Multiply by \\(x^2(x^2+1)\\).",
+                  "explain": "Multiply both sides by \\(x^2(x^2+1)\\) to clear the fractions.",
                   "work": "\\(5x^3-3x^2+2x-1=Ax(x^2+1)+B(x^2+1)+(Cx+D)x^2\\)"
                 },
                 {
-                  "explain": "Constant term.",
+                  "explain": "Compare the constant terms.",
                   "work": "\\(B=-1\\)"
                 },
                 {
-                  "explain": "Coefficient of \\(x\\).",
+                  "explain": "Compare the coefficients of \\(x\\).",
                   "work": "\\(A=2\\)"
                 },
                 {
-                  "explain": "Coefficient of \\(x^3\\).",
+                  "explain": "Compare the coefficients of \\(x^3\\).",
                   "work": "\\(A+C=5\\ \\Rightarrow\\ C=3\\)"
                 },
                 {
-                  "explain": "Coefficient of \\(x^2\\).",
+                  "explain": "Compare the coefficients of \\(x^2\\).",
                   "work": "\\(B+D=-3\\ \\Rightarrow\\ D=-2\\)"
                 },
                 {
@@ -14356,23 +14356,23 @@
               "hint": "Split the last fraction.",
               "steps": [
                 {
-                  "explain": "Use (i).",
+                  "explain": "Replace the integrand with the partial fractions from part (i).",
                   "work": "\\(\\int\\left(\\dfrac2x-\\dfrac{1}{x^2}+\\dfrac{3x}{x^2+1}-\\dfrac{2}{x^2+1}\\right)dx\\)"
                 },
                 {
-                  "explain": "First two terms.",
+                  "explain": "Integrate the first two terms using a logarithm and a power.",
                   "work": "\\(2\\ln|x|+\\dfrac1x\\)"
                 },
                 {
-                  "explain": "Third term.",
+                  "explain": "The third numerator is a multiple of the derivative of the denominator.",
                   "work": "\\(\\dfrac32\\ln(x^2+1)\\)"
                 },
                 {
-                  "explain": "Fourth term.",
+                  "explain": "The fourth term is a standard inverse tangent.",
                   "work": "\\(-2\\tan^{-1}x\\)"
                 },
                 {
-                  "explain": "Combine.",
+                  "explain": "Add the four results with one constant.",
                   "work": "\\(2\\ln|x|+\\dfrac1x+\\dfrac32\\ln(x^2+1)-2\\tan^{-1}x+C\\)"
                 },
                 {
@@ -18445,15 +18445,15 @@
           "hint": "Complete the square.",
           "steps": [
             {
-              "explain": "Complete the square.",
-              "work": "\\(\\left(x-\\dfrac{\\sqrt3}{2}\\right)^2+\\dfrac14\\)"
+              "explain": "Complete the square in the denominator to match a standard integral.",
+              "work": "\\(x^2-\\sqrt3\\,x+1=\\left(x-\\dfrac{\\sqrt3}{2}\\right)^2+\\dfrac14\\)"
             },
             {
-              "explain": "Match the inverse tangent form.",
-              "work": "\\(a=\\dfrac12\\)"
+              "explain": "This has the form \\(u^2+a^2\\) with these values.",
+              "work": "\\(u=x-\\dfrac{\\sqrt3}{2},\\quad a=\\dfrac12\\)"
             },
             {
-              "explain": "Apply \\(\\dfrac{1}{a}\\tan^{-1}\\dfrac{u}{a}\\).",
+              "explain": "Apply \\(\\int\\dfrac{du}{u^2+a^2}=\\dfrac{1}{a}\\tan^{-1}\\dfrac ua\\) and simplify inside.",
               "work": "\\(2\\tan^{-1}(2x-\\sqrt3)+C\\)"
             },
             {
@@ -18492,23 +18492,23 @@
           "hint": "\\(9x^2+6x+5=(3x+1)^2+4\\).",
           "steps": [
             {
-              "explain": "Complete the square.",
+              "explain": "Complete the square to write the quadratic as a sum of two squares.",
               "work": "\\(9x^2+6x+5=(3x+1)^2+4\\)"
             },
             {
-              "explain": "Let \\(u=3x+1\\).",
-              "work": "\\(du=3\\,dx\\)"
+              "explain": "Let \\(u\\) be the squared expression and differentiate it.",
+              "work": "\\(u=3x+1,\\quad du=3\\,dx\\)"
             },
             {
-              "explain": "Rewrite.",
+              "explain": "Replace \\(dx\\) with one third of \\(du\\).",
               "work": "\\(\\dfrac13\\int\\dfrac{du}{u^2+4}\\)"
             },
             {
-              "explain": "Integrate.",
+              "explain": "Use the inverse tangent integral with \\(a=2\\).",
               "work": "\\(\\dfrac13\\times\\dfrac12\\tan^{-1}\\dfrac u2+C\\)"
             },
             {
-              "explain": "So",
+              "explain": "Multiply the constants and put \\(x\\) back.",
               "work": "\\(\\dfrac16\\tan^{-1}\\dfrac{3x+1}{2}+C\\)"
             },
             {
@@ -22690,23 +22690,23 @@
           "hint": "Integrate by parts twice.",
           "steps": [
             {
-              "explain": "Use parts with \\(u=x^2\\).",
-              "work": "\\(\\left[-x^2\\cos x\\right]_0^{\\pi}+2\\int_0^{\\pi}x\\cos x\\,dx\\)"
+              "explain": "Use integration by parts, differentiating \\(x^2\\) and integrating \\(\\sin x\\).",
+              "work": "\\(\\Big[-x^2\\cos x\\Big]_0^{\\pi}+2\\int_0^{\\pi}x\\cos x\\,dx\\)"
             },
             {
-              "explain": "The bracket.",
-              "work": "\\(\\pi^2\\)"
+              "explain": "Substitute the limits in the first term, using \\(\\cos\\pi=-1\\).",
+              "work": "\\(-\\pi^2(-1)-0=\\pi^2\\)"
             },
             {
-              "explain": "Use parts again.",
-              "work": "\\(\\int_0^{\\pi}x\\cos x\\,dx=\\left[x\\sin x\\right]_0^{\\pi}-\\int_0^{\\pi}\\sin x\\,dx\\)"
+              "explain": "Apply parts once more to the remaining integral.",
+              "work": "\\(\\int_0^{\\pi}x\\cos x\\,dx=\\Big[x\\sin x\\Big]_0^{\\pi}-\\int_0^{\\pi}\\sin x\\,dx\\)"
             },
             {
-              "explain": "Evaluate.",
+              "explain": "The first part is zero and the integral of sine over this range is 2.",
               "work": "\\(0-2=-2\\)"
             },
             {
-              "explain": "So",
+              "explain": "Add twice this value to the first result.",
               "work": "\\(\\pi^2+2(-2)=\\pi^2-4\\)"
             },
             {
@@ -25852,20 +25852,32 @@
           "hint": "Is the integrand odd or even?",
           "steps": [
             {
-              "explain": "Name the integrand.",
-              "work": "\\(g(x)=f(x)-f(-x)\\)"
+              "explain": "Give the integrand a name so that its symmetry can be tested.",
+              "work": "\\(g(x)=f(x)-f(-x)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 290\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\"><line x1=\"26.0\" y1=\"150.0\" x2=\"306.0\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"314.0,150.0 306.0,153.4 306.0,146.6\" fill=\"#94a3b8\"/><line x1=\"170.0\" y1=\"258.0\" x2=\"170.0\" y2=\"50.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"170.0,42.0 173.4,50.0 166.6,50.0\" fill=\"#94a3b8\"/><text x=\"326.0\" y=\"154.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"184.0\" y=\"50.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"50.0,146.8 53.0,151.2 56.0,155.5 59.0,159.8 62.0,164.0 65.0,168.1 68.0,172.1 71.0,176.0 74.0,179.7 77.0,183.2 80.0,186.5 83.0,189.5 86.0,192.4 89.0,194.9 92.0,197.1 95.0,199.1 98.0,200.7 101.0,202.1 104.0,203.0 107.0,203.7 110.0,204.0 113.0,203.9 116.0,203.5 119.0,202.8 122.0,201.7 125.0,200.3 128.0,198.6 131.0,196.6 134.0,194.2 137.0,191.6 140.0,188.7 143.0,185.6 146.0,182.2 149.0,178.7 152.0,174.9 155.0,171.0 158.0,167.0 161.0,162.8 164.0,158.6 167.0,154.3 170.0,150.0 173.0,145.7 176.0,141.4 179.0,137.2 182.0,133.0 185.0,129.0 188.0,125.1 191.0,121.3 194.0,117.8 197.0,114.4 200.0,111.3 203.0,108.4 206.0,105.8 209.0,103.4 212.0,101.4 215.0,99.7 218.0,98.3 221.0,97.2 224.0,96.5 227.0,96.1 230.0,96.0 233.0,96.3 236.0,97.0 239.0,97.9 242.0,99.3 245.0,100.9 248.0,102.9 251.0,105.1 254.0,107.6 257.0,110.5 260.0,113.5 263.0,116.8 266.0,120.3 269.0,124.0 272.0,127.9 275.0,131.9 278.0,136.0 281.0,140.2 284.0,144.5 287.0,148.8 290.0,153.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"50.0\" y1=\"146.0\" x2=\"50.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"170.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−k</text><line x1=\"290.0\" y1=\"146.0\" x2=\"290.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"290.0\" y=\"170.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k</text><text x=\"170.0\" y=\"26.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">g(x) = f(x) − f(−x)</text><text x=\"300.0\" y=\"60.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a sample g</text><text x=\"180.0\" y=\"282.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">name it</text></svg>"
+              }
             },
             {
-              "explain": "Test its symmetry.",
-              "work": "\\(g(-x)=f(-x)-f(x)=-g(x)\\)"
+              "explain": "Replace \\(x\\) with \\(-x\\) and compare with the original.",
+              "work": "\\(g(-x)=f(-x)-f(x)=-g(x)\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 290\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\"><line x1=\"26.0\" y1=\"150.0\" x2=\"306.0\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"314.0,150.0 306.0,153.4 306.0,146.6\" fill=\"#94a3b8\"/><line x1=\"170.0\" y1=\"258.0\" x2=\"170.0\" y2=\"50.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"170.0,42.0 173.4,50.0 166.6,50.0\" fill=\"#94a3b8\"/><text x=\"326.0\" y=\"154.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"184.0\" y=\"50.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polyline points=\"50.0,146.8 53.0,151.2 56.0,155.5 59.0,159.8 62.0,164.0 65.0,168.1 68.0,172.1 71.0,176.0 74.0,179.7 77.0,183.2 80.0,186.5 83.0,189.5 86.0,192.4 89.0,194.9 92.0,197.1 95.0,199.1 98.0,200.7 101.0,202.1 104.0,203.0 107.0,203.7 110.0,204.0 113.0,203.9 116.0,203.5 119.0,202.8 122.0,201.7 125.0,200.3 128.0,198.6 131.0,196.6 134.0,194.2 137.0,191.6 140.0,188.7 143.0,185.6 146.0,182.2 149.0,178.7 152.0,174.9 155.0,171.0 158.0,167.0 161.0,162.8 164.0,158.6 167.0,154.3 170.0,150.0 173.0,145.7 176.0,141.4 179.0,137.2 182.0,133.0 185.0,129.0 188.0,125.1 191.0,121.3 194.0,117.8 197.0,114.4 200.0,111.3 203.0,108.4 206.0,105.8 209.0,103.4 212.0,101.4 215.0,99.7 218.0,98.3 221.0,97.2 224.0,96.5 227.0,96.1 230.0,96.0 233.0,96.3 236.0,97.0 239.0,97.9 242.0,99.3 245.0,100.9 248.0,102.9 251.0,105.1 254.0,107.6 257.0,110.5 260.0,113.5 263.0,116.8 266.0,120.3 269.0,124.0 272.0,127.9 275.0,131.9 278.0,136.0 281.0,140.2 284.0,144.5 287.0,148.8 290.0,153.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"230.0\" y1=\"150.0\" x2=\"230.0\" y2=\"96.0\" stroke=\"#16a34a\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"230.0\" cy=\"96.0\" r=\"5\" fill=\"#16a34a\" stroke=\"#16a34a\" stroke-width=\"2\"/><line x1=\"110.0\" y1=\"150.0\" x2=\"110.0\" y2=\"204.0\" stroke=\"#dc2626\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"110.0\" cy=\"204.0\" r=\"5\" fill=\"#dc2626\" stroke=\"#dc2626\" stroke-width=\"2\"/><line x1=\"50.0\" y1=\"146.0\" x2=\"50.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"170.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−k</text><line x1=\"290.0\" y1=\"146.0\" x2=\"290.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"290.0\" y=\"170.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k</text><text x=\"170.0\" y=\"26.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">g(−x) = −g(x)</text><text x=\"300.0\" y=\"60.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a sample g</text><text x=\"180.0\" y=\"282.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">test symmetry</text></svg>"
+              }
             },
             {
-              "explain": "So \\(g\\) is odd.",
-              "work": "\\(g\\ \\text{odd}\\)"
+              "explain": "This shows that the integrand has odd symmetry.",
+              "work": "\\(g\\ \\text{is odd}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 290\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\"><line x1=\"26.0\" y1=\"150.0\" x2=\"306.0\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"314.0,150.0 306.0,153.4 306.0,146.6\" fill=\"#94a3b8\"/><line x1=\"170.0\" y1=\"258.0\" x2=\"170.0\" y2=\"50.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"170.0,42.0 173.4,50.0 166.6,50.0\" fill=\"#94a3b8\"/><text x=\"326.0\" y=\"154.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"184.0\" y=\"50.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polygon points=\"170.0,150.0 170.0,150.0 173.0,145.7 176.0,141.4 179.0,137.2 182.0,133.0 185.0,129.0 188.0,125.1 191.0,121.3 194.0,117.8 197.0,114.4 200.0,111.3 203.0,108.4 206.0,105.8 209.0,103.4 212.0,101.4 215.0,99.7 218.0,98.3 221.0,97.2 224.0,96.5 227.0,96.1 230.0,96.0 233.0,96.3 236.0,97.0 239.0,97.9 242.0,99.3 245.0,100.9 248.0,102.9 251.0,105.1 254.0,107.6 257.0,110.5 260.0,113.5 263.0,116.8 266.0,120.3 269.0,124.0 272.0,127.9 275.0,131.9 278.0,136.0 281.0,140.2 284.0,144.5 287.0,148.8 290.0,153.2 290.0,150.0\" fill=\"#16a34a\" fill-opacity=\"0.3\"/><polygon points=\"50.0,150.0 50.0,146.8 53.0,151.2 56.0,155.5 59.0,159.8 62.0,164.0 65.0,168.1 68.0,172.1 71.0,176.0 74.0,179.7 77.0,183.2 80.0,186.5 83.0,189.5 86.0,192.4 89.0,194.9 92.0,197.1 95.0,199.1 98.0,200.7 101.0,202.1 104.0,203.0 107.0,203.7 110.0,204.0 113.0,203.9 116.0,203.5 119.0,202.8 122.0,201.7 125.0,200.3 128.0,198.6 131.0,196.6 134.0,194.2 137.0,191.6 140.0,188.7 143.0,185.6 146.0,182.2 149.0,178.7 152.0,174.9 155.0,171.0 158.0,167.0 161.0,162.8 164.0,158.6 167.0,154.3 170.0,150.0 170.0,150.0\" fill=\"#dc2626\" fill-opacity=\"0.3\"/><polyline points=\"50.0,146.8 53.0,151.2 56.0,155.5 59.0,159.8 62.0,164.0 65.0,168.1 68.0,172.1 71.0,176.0 74.0,179.7 77.0,183.2 80.0,186.5 83.0,189.5 86.0,192.4 89.0,194.9 92.0,197.1 95.0,199.1 98.0,200.7 101.0,202.1 104.0,203.0 107.0,203.7 110.0,204.0 113.0,203.9 116.0,203.5 119.0,202.8 122.0,201.7 125.0,200.3 128.0,198.6 131.0,196.6 134.0,194.2 137.0,191.6 140.0,188.7 143.0,185.6 146.0,182.2 149.0,178.7 152.0,174.9 155.0,171.0 158.0,167.0 161.0,162.8 164.0,158.6 167.0,154.3 170.0,150.0 173.0,145.7 176.0,141.4 179.0,137.2 182.0,133.0 185.0,129.0 188.0,125.1 191.0,121.3 194.0,117.8 197.0,114.4 200.0,111.3 203.0,108.4 206.0,105.8 209.0,103.4 212.0,101.4 215.0,99.7 218.0,98.3 221.0,97.2 224.0,96.5 227.0,96.1 230.0,96.0 233.0,96.3 236.0,97.0 239.0,97.9 242.0,99.3 245.0,100.9 248.0,102.9 251.0,105.1 254.0,107.6 257.0,110.5 260.0,113.5 263.0,116.8 266.0,120.3 269.0,124.0 272.0,127.9 275.0,131.9 278.0,136.0 281.0,140.2 284.0,144.5 287.0,148.8 290.0,153.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"50.0\" y1=\"146.0\" x2=\"50.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"170.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−k</text><line x1=\"290.0\" y1=\"146.0\" x2=\"290.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"290.0\" y=\"170.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k</text><text x=\"170.0\" y=\"26.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">g is odd</text><text x=\"300.0\" y=\"60.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a sample g</text><text x=\"180.0\" y=\"282.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">odd</text></svg>"
+              }
             },
             {
-              "explain": "An odd function over a symmetric interval integrates to zero.",
-              "work": "\\(0\\)"
+              "explain": "The areas on the two sides of zero cancel for an odd function.",
+              "work": "\\(\\int_{-k}^{k}g(x)\\,dx=0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 290\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\"><line x1=\"26.0\" y1=\"150.0\" x2=\"306.0\" y2=\"150.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"314.0,150.0 306.0,153.4 306.0,146.6\" fill=\"#94a3b8\"/><line x1=\"170.0\" y1=\"258.0\" x2=\"170.0\" y2=\"50.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"170.0,42.0 173.4,50.0 166.6,50.0\" fill=\"#94a3b8\"/><text x=\"326.0\" y=\"154.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"184.0\" y=\"50.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><polygon points=\"170.0,150.0 170.0,150.0 173.0,145.7 176.0,141.4 179.0,137.2 182.0,133.0 185.0,129.0 188.0,125.1 191.0,121.3 194.0,117.8 197.0,114.4 200.0,111.3 203.0,108.4 206.0,105.8 209.0,103.4 212.0,101.4 215.0,99.7 218.0,98.3 221.0,97.2 224.0,96.5 227.0,96.1 230.0,96.0 233.0,96.3 236.0,97.0 239.0,97.9 242.0,99.3 245.0,100.9 248.0,102.9 251.0,105.1 254.0,107.6 257.0,110.5 260.0,113.5 263.0,116.8 266.0,120.3 269.0,124.0 272.0,127.9 275.0,131.9 278.0,136.0 281.0,140.2 284.0,144.5 287.0,148.8 290.0,153.2 290.0,150.0\" fill=\"#16a34a\" fill-opacity=\"0.3\"/><polygon points=\"50.0,150.0 50.0,146.8 53.0,151.2 56.0,155.5 59.0,159.8 62.0,164.0 65.0,168.1 68.0,172.1 71.0,176.0 74.0,179.7 77.0,183.2 80.0,186.5 83.0,189.5 86.0,192.4 89.0,194.9 92.0,197.1 95.0,199.1 98.0,200.7 101.0,202.1 104.0,203.0 107.0,203.7 110.0,204.0 113.0,203.9 116.0,203.5 119.0,202.8 122.0,201.7 125.0,200.3 128.0,198.6 131.0,196.6 134.0,194.2 137.0,191.6 140.0,188.7 143.0,185.6 146.0,182.2 149.0,178.7 152.0,174.9 155.0,171.0 158.0,167.0 161.0,162.8 164.0,158.6 167.0,154.3 170.0,150.0 170.0,150.0\" fill=\"#dc2626\" fill-opacity=\"0.3\"/><polyline points=\"50.0,146.8 53.0,151.2 56.0,155.5 59.0,159.8 62.0,164.0 65.0,168.1 68.0,172.1 71.0,176.0 74.0,179.7 77.0,183.2 80.0,186.5 83.0,189.5 86.0,192.4 89.0,194.9 92.0,197.1 95.0,199.1 98.0,200.7 101.0,202.1 104.0,203.0 107.0,203.7 110.0,204.0 113.0,203.9 116.0,203.5 119.0,202.8 122.0,201.7 125.0,200.3 128.0,198.6 131.0,196.6 134.0,194.2 137.0,191.6 140.0,188.7 143.0,185.6 146.0,182.2 149.0,178.7 152.0,174.9 155.0,171.0 158.0,167.0 161.0,162.8 164.0,158.6 167.0,154.3 170.0,150.0 173.0,145.7 176.0,141.4 179.0,137.2 182.0,133.0 185.0,129.0 188.0,125.1 191.0,121.3 194.0,117.8 197.0,114.4 200.0,111.3 203.0,108.4 206.0,105.8 209.0,103.4 212.0,101.4 215.0,99.7 218.0,98.3 221.0,97.2 224.0,96.5 227.0,96.1 230.0,96.0 233.0,96.3 236.0,97.0 239.0,97.9 242.0,99.3 245.0,100.9 248.0,102.9 251.0,105.1 254.0,107.6 257.0,110.5 260.0,113.5 263.0,116.8 266.0,120.3 269.0,124.0 272.0,127.9 275.0,131.9 278.0,136.0 281.0,140.2 284.0,144.5 287.0,148.8 290.0,153.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"50.0\" y1=\"146.0\" x2=\"50.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"50.0\" y=\"170.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−k</text><line x1=\"290.0\" y1=\"146.0\" x2=\"290.0\" y2=\"154.0\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><text x=\"290.0\" y=\"170.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">k</text><text x=\"170.0\" y=\"26.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">areas cancel: 0</text><text x=\"300.0\" y=\"60.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a sample g</text><text x=\"180.0\" y=\"282.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">integral</text></svg>"
+              }
             },
             {
               "explain": "Why are the other options wrong?",
