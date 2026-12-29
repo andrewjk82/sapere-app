@@ -466,23 +466,23 @@
               "work": "\\(t=\\tan\\dfrac{\\theta}{2},\\quad d\\theta=\\dfrac{2\\,dt}{1+t^2},\\quad\\sin\\theta=\\dfrac{2t}{1+t^2}\\)"
             },
             {
-              "explain": "Change the limits.",
+              "explain": "Change the limits from values of θ to values of t.",
               "work": "\\(\\theta=0\\Rightarrow t=0\\)\n\\(\\theta=\\dfrac{\\pi}{2}\\Rightarrow t=1\\)"
             },
             {
-              "explain": "Simplify the denominator.",
+              "explain": "Simplify the denominator into a perfect square.",
               "work": "\\(1+\\sin\\theta=\\dfrac{(1+t)^2}{1+t^2}\\)"
             },
             {
-              "explain": "Divide; one factor cancels.",
+              "explain": "Divide the fractions so that one factor cancels.",
               "work": "\\(\\int_0^1\\dfrac{2}{(1+t)^2}\\,dt\\)"
             },
             {
-              "explain": "Integrate.",
+              "explain": "Integrate the power of one plus t.",
               "work": "\\(\\left[-\\dfrac{2}{1+t}\\right]_0^1\\)"
             },
             {
-              "explain": "Substitute the limits.",
+              "explain": "Substitute both limits and subtract the values.",
               "work": "\\(-1-(-2)=1\\)"
             },
             {

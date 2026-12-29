@@ -9065,27 +9065,27 @@
               "work": "\\(u=x+2,\\quad du=dx,\\quad x=u-2\\)"
             },
             {
-              "explain": "Change the limits.",
+              "explain": "Change the limits from values of x to values of u.",
               "work": "\\(x=-1\\Rightarrow u=1\\)\n\\(x=2\\Rightarrow u=4\\)"
             },
             {
-              "explain": "Rewrite the integral.",
+              "explain": "Rewrite the whole integral in terms of u.",
               "work": "\\(\\int_1^4 2(u-2)\\,u^{\\frac12}\\,du=2\\int_1^4\\left(u^{\\frac32}-2u^{\\frac12}\\right)du\\)"
             },
             {
-              "explain": "Integrate each power.",
+              "explain": "Integrate each power of u separately.",
               "work": "\\(2\\left[\\dfrac25u^{\\frac52}-\\dfrac43u^{\\frac32}\\right]_1^4\\)"
             },
             {
-              "explain": "Value at the upper limit.",
+              "explain": "Evaluate the antiderivative at the upper limit.",
               "work": "\\(\\dfrac25(32)-\\dfrac43(8)=\\dfrac{32}{15}\\)"
             },
             {
-              "explain": "Value at the lower limit.",
+              "explain": "Evaluate the antiderivative at the lower limit.",
               "work": "\\(\\dfrac25-\\dfrac43=-\\dfrac{14}{15}\\)"
             },
             {
-              "explain": "Subtract and double.",
+              "explain": "Subtract the lower value and double the result.",
               "work": "\\(2\\left(\\dfrac{32}{15}+\\dfrac{14}{15}\\right)=\\dfrac{92}{15}\\)"
             },
             {
@@ -9128,11 +9128,11 @@
               "work": "\\(u=5-x,\\quad du=-dx\\)"
             },
             {
-              "explain": "Change the limits.",
+              "explain": "Change the limits from values of x to values of u.",
               "work": "\\(x=1\\Rightarrow u=4\\)\n\\(x=4\\Rightarrow u=1\\)"
             },
             {
-              "explain": "Rewrite.",
+              "explain": "Rewrite the integral entirely in terms of u.",
               "work": "\\(\\int_4^1f(u)\\,(-du)\\)"
             },
             {
@@ -9187,15 +9187,15 @@
               "work": "\\(\\int\\dfrac{\\frac{x\\cos x-\\sin x}{x^2}}{1+\\left(\\frac{\\sin x}{x}\\right)^2}\\,dx\\)"
             },
             {
-              "explain": "Let u be the quotient.",
+              "explain": "Let u be the quotient sin x divided by x.",
               "work": "\\(u=\\dfrac{\\sin x}{x}\\)"
             },
             {
-              "explain": "The integral becomes",
+              "explain": "The integral then becomes a standard inverse tangent form.",
               "work": "\\(\\int\\dfrac{du}{1+u^2}\\)"
             },
             {
-              "explain": "Integrate and return to x.",
+              "explain": "Integrate and return to the variable x.",
               "work": "\\(\\tan^{-1}\\left(\\dfrac{\\sin x}{x}\\right)+C\\)"
             },
             {
@@ -15166,7 +15166,7 @@
               "hint": "Clear the denominators and substitute the roots. Note the minus sign before B.",
               "steps": [
                 {
-                  "explain": "Factorise the denominator.",
+                  "explain": "Factorise the cubic in the denominator completely.",
                   "work": "\\(x^3+7x^2+10x=x(x+5)(x+2)\\)"
                 },
                 {
@@ -15174,15 +15174,15 @@
                   "work": "\\(6x^2+19x-10=Ax(x+2)-B(x+5)(x+2)+Cx(x+5)\\)"
                 },
                 {
-                  "explain": "Substitute zero.",
+                  "explain": "Substitute x = 0 to find the constant B.",
                   "work": "\\(-10=-10B\\Rightarrow B=1\\)"
                 },
                 {
-                  "explain": "Substitute negative five.",
+                  "explain": "Substitute x = −5 to find the constant A.",
                   "work": "\\(45=15A\\Rightarrow A=3\\)"
                 },
                 {
-                  "explain": "Substitute negative two.",
+                  "explain": "Substitute x = −2 to find the constant C.",
                   "work": "\\(-24=-6C\\Rightarrow C=4\\)"
                 },
                 {
@@ -15225,7 +15225,7 @@
                   "work": "\\(\\int\\left(\\dfrac{3}{x+5}-\\dfrac1x+\\dfrac{4}{x+2}\\right)dx\\)"
                 },
                 {
-                  "explain": "Integrate each term.",
+                  "explain": "Integrate each of the three terms separately.",
                   "work": "\\(3\\ln|x+5|-\\ln|x|+4\\ln|x+2|+C\\)"
                 },
                 {
@@ -15233,7 +15233,7 @@
                   "work": "\\(\\ln|x+5|^3+\\ln|x+2|^4-\\ln|x|+C\\)"
                 },
                 {
-                  "explain": "Combine into one logarithm.",
+                  "explain": "Combine the three logarithms into a single logarithm.",
                   "work": "\\(\\ln\\left|\\dfrac{(x+5)^3(x+2)^4}{x}\\right|+C\\)"
                 },
                 {
@@ -18887,7 +18887,7 @@
           "hint": "Complete the square under the root.",
           "steps": [
             {
-              "explain": "Complete the square.",
+              "explain": "Complete the square inside the square root.",
               "work": "\\(5+4x-x^2=9-(x-2)^2\\)"
             },
             {
@@ -18895,15 +18895,15 @@
               "work": "\\(\\int\\dfrac{dx}{\\sqrt{9-(x-2)^2}}=\\sin^{-1}\\dfrac{x-2}{3}\\)"
             },
             {
-              "explain": "Upper limit.",
+              "explain": "Evaluate the inverse sine at the upper limit.",
               "work": "\\(\\sin^{-1}1=\\dfrac{\\pi}{2}\\)"
             },
             {
-              "explain": "Lower limit.",
+              "explain": "Evaluate the inverse sine at the lower limit.",
               "work": "\\(\\sin^{-1}0=0\\)"
             },
             {
-              "explain": "Subtract.",
+              "explain": "Subtract the lower value from the upper value.",
               "work": "\\(\\dfrac{\\pi}{2}\\)"
             },
             {
@@ -23580,7 +23580,7 @@
               "work": "\\(u=\\tan^{-1}x,\\quad dv=dx\\)"
             },
             {
-              "explain": "Differentiate and integrate.",
+              "explain": "Differentiate u and integrate dv to find the other parts.",
               "work": "\\(du=\\dfrac{dx}{1+x^2},\\quad v=x\\)"
             },
             {
@@ -23588,7 +23588,7 @@
               "work": "\\(\\int u\\,dv=uv-\\int v\\,du\\)"
             },
             {
-              "explain": "Substitute.",
+              "explain": "Substitute the four parts into the parts formula.",
               "work": "\\(x\\tan^{-1}x-\\int\\dfrac{x}{1+x^2}\\,dx\\)"
             },
             {
@@ -23631,15 +23631,15 @@
               "work": "\\(u=x,\\quad dv=e^x\\,dx\\)"
             },
             {
-              "explain": "Find the other two pieces.",
+              "explain": "Find the other two pieces needed for the parts formula.",
               "work": "\\(du=dx,\\quad v=e^x\\)"
             },
             {
-              "explain": "Apply integration by parts.",
+              "explain": "Apply the integration by parts formula to the integral.",
               "work": "\\(xe^x-\\int e^x\\,dx\\)"
             },
             {
-              "explain": "Finish.",
+              "explain": "Finish by integrating the remaining exponential.",
               "work": "\\(xe^x-e^x+C\\)"
             },
             {
@@ -35895,19 +35895,19 @@
               "hint": "Integrate by parts once.",
               "steps": [
                 {
-                  "explain": "Choose the power to differentiate.",
+                  "explain": "Choose the power of x as the part to differentiate.",
                   "work": "\\(u=x^n,\\quad dv=e^x\\,dx\\)"
                 },
                 {
-                  "explain": "Find the other pieces.",
+                  "explain": "Find the derivative du and the antiderivative v.",
                   "work": "\\(du=nx^{n-1}\\,dx,\\quad v=e^x\\)"
                 },
                 {
-                  "explain": "Apply integration by parts.",
+                  "explain": "Apply the integration by parts formula to the integral.",
                   "work": "\\(\\int x^ne^x\\,dx=x^ne^x-\\int e^x\\,nx^{n-1}\\,dx\\)"
                 },
                 {
-                  "explain": "Take the constant outside.",
+                  "explain": "Take the constant n outside the remaining integral.",
                   "work": "\\(x^ne^x-n\\int x^{n-1}e^x\\,dx\\)"
                 }
               ],
@@ -35937,23 +35937,23 @@
               "hint": "Apply the formula three times.",
               "steps": [
                 {
-                  "explain": "Apply the formula with three, then two, then one.",
+                  "explain": "From part (i), apply the formula with three, then two, then one.",
                   "work": "\\(I_3=x^3e^x-3I_2\\)\n\\(I_2=x^2e^x-2I_1\\)\n\\(I_1=xe^x-e^x\\)"
                 },
                 {
-                  "explain": "Substitute back.",
+                  "explain": "Substitute back each earlier result into the formula.",
                   "work": "\\(I_3=e^x(x^3-3x^2+6x-6)\\)"
                 },
                 {
-                  "explain": "Upper limit.",
+                  "explain": "Evaluate the expression at the upper limit 2.",
                   "work": "\\(e^2(8-12+12-6)=2e^2\\)"
                 },
                 {
-                  "explain": "Lower limit.",
+                  "explain": "Evaluate the expression at the lower limit 0.",
                   "work": "\\(e^0(-6)=-6\\)"
                 },
                 {
-                  "explain": "Subtract.",
+                  "explain": "Subtract the lower value from the upper value.",
                   "work": "\\(2e^2+6\\)"
                 },
                 {
