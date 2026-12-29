@@ -441,11 +441,11 @@
               "work": "\\(\\sqrt{1-9x^2}=\\sqrt{1-(3x)^2}\\)"
             },
             {
-              "explain": "Substitute.",
+              "explain": "Let u = 3x, so du = 3 dx.",
               "work": "\\(u=3x,\\quad du=3\\,dx\\)"
             },
             {
-              "explain": "Rewrite the integral.",
+              "explain": "Rewrite the whole integral in u, taking the constant one third outside.",
               "work": "\\(\\dfrac13\\int\\dfrac{-du}{\\sqrt{1-u^2}}\\)"
             },
             {
@@ -453,7 +453,7 @@
               "work": "\\(\\dfrac13\\cos^{-1}u+C\\)"
             },
             {
-              "explain": "Return to x.",
+              "explain": "Replace u by 3x to give the answer in terms of x.",
               "work": "\\(\\dfrac13\\cos^{-1}3x+C\\)"
             },
             {
@@ -1172,15 +1172,15 @@
           "hint": "Split the top using the bottom.",
           "steps": [
             {
-              "explain": "Rewrite the numerator.",
+              "explain": "Rewrite the numerator so that it contains the factor x² + 1.",
               "work": "\\(x^4+x^2+1=x^2(x^2+1)+1\\)"
             },
             {
-              "explain": "Divide.",
+              "explain": "Divide each part by x² + 1 to split the integrand into two.",
               "work": "\\(\\int\\left(x^2+\\dfrac{1}{x^2+1}\\right)dx\\)"
             },
             {
-              "explain": "Integrate each term.",
+              "explain": "Integrate the power and the inverse tangent term separately.",
               "work": "\\(\\dfrac{x^3}{3}+\\tan^{-1}x+C\\)"
             },
             {
@@ -9548,7 +9548,7 @@
           "hint": "Change the limits and dx.",
           "steps": [
             {
-              "explain": "Change the limits.",
+              "explain": "Change the limits using u = √x, so x = 4 becomes u = 2.",
               "work": "\\(x=0\\Rightarrow u=0,\\quad x=4\\Rightarrow u=2\\)"
             },
             {
@@ -9556,7 +9556,7 @@
               "work": "\\(x=u^2,\\quad dx=2u\\,du\\)"
             },
             {
-              "explain": "Substitute.",
+              "explain": "Substitute x = u² and dx = 2u du into the integral.",
               "work": "\\(\\int_0^2\\dfrac{2u\\,du}{u^2+u}\\)"
             },
             {
@@ -19115,7 +19115,7 @@
               "work": "\\(\\sqrt{\\dfrac{x+1}{x-1}}=\\dfrac{x+1}{\\sqrt{x^2-1}}\\)"
             },
             {
-              "explain": "Split the fraction.",
+              "explain": "Split the fraction into two integrals, one in x and one constant.",
               "work": "\\(\\dfrac{x}{\\sqrt{x^2-1}}+\\dfrac{1}{\\sqrt{x^2-1}}\\)"
             },
             {
@@ -19127,7 +19127,7 @@
               "work": "\\(\\ln\\left(x+\\sqrt{x^2-1}\\right)\\)"
             },
             {
-              "explain": "Add.",
+              "explain": "Add the two results and include the constant of integration.",
               "work": "\\(\\sqrt{x^2-1}+\\ln\\left(x+\\sqrt{x^2-1}\\right)+C\\)"
             },
             {
@@ -23847,15 +23847,15 @@
           "hint": "Treat the integrand as itself times one and integrate by parts.",
           "steps": [
             {
-              "explain": "Choose the parts.",
+              "explain": "Choose the parts for integration by parts, with dv = dx.",
               "work": "\\(u=\\sin^{-1}x,\\quad dv=dx\\)"
             },
             {
-              "explain": "Differentiate and integrate.",
+              "explain": "Differentiate u and integrate dv to find du and v.",
               "work": "\\(du=\\dfrac{dx}{\\sqrt{1-x^2}},\\quad v=x\\)"
             },
             {
-              "explain": "Apply the formula.",
+              "explain": "Substitute into the integration by parts formula uv − ∫v du.",
               "work": "\\(x\\sin^{-1}x-\\int\\dfrac{x}{\\sqrt{1-x^2}}\\,dx\\)"
             },
             {
@@ -23863,7 +23863,7 @@
               "work": "\\(\\int\\dfrac{x}{\\sqrt{1-x^2}}\\,dx=-\\sqrt{1-x^2}\\)"
             },
             {
-              "explain": "So",
+              "explain": "Put the two results together and add the constant.",
               "work": "\\(x\\sin^{-1}x+\\sqrt{1-x^2}+C\\)"
             },
             {

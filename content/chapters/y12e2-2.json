@@ -5893,7 +5893,7 @@
               "work": "\\(\\neg(P\\ \\text{and}\\ Q)=\\neg P\\ \\text{or}\\ \\neg Q\\)"
             },
             {
-              "explain": "Negate the first part.",
+              "explain": "The negation of P and Q is not P or not Q, so negate the first part.",
               "work": "\\(n\\ \\text{is not divisible by}\\ 4\\)"
             },
             {
@@ -5901,7 +5901,7 @@
               "work": "\\(n\\ \\text{is divisible by}\\ 8\\)"
             },
             {
-              "explain": "Join with or.",
+              "explain": "Join the two negated statements with or, which matches choice C.",
               "work": "\\(\\text{choice C}\\)"
             },
             {
@@ -9317,7 +9317,7 @@
           "hint": "Factorise into consecutive integers.",
           "steps": [
             {
-              "explain": "Factorise.",
+              "explain": "Factorise n³ − n into three consecutive integers.",
               "work": "\\(n^3-n=(n-1)n(n+1)\\)"
             },
             {
@@ -9325,7 +9325,7 @@
               "work": "\\(3\\ \\text{divides the product}\\)"
             },
             {
-              "explain": "Write the odd number as",
+              "explain": "Because n is odd, write it as 2m + 1 for an integer m.",
               "work": "\\(n=2m+1\\)"
             },
             {
@@ -14214,7 +14214,7 @@
               "work": "\\(p\\ \\text{composite}\\)"
             },
             {
-              "explain": "It must break the conclusion.",
+              "explain": "A counterexample must keep the hypothesis but break the conclusion, so test divisibility.",
               "work": "\\(p\\ \\text{divides}\\ (p-1)!+1\\)"
             },
             {
@@ -14306,19 +14306,19 @@
               "hint": "Look for two irrationals that cancel.",
               "steps": [
                 {
-                  "explain": "Swap the two parts.",
+                  "explain": "The converse swaps the hypothesis and the conclusion of the proposition.",
                   "work": "\\(\\text{at least one irrational}\\Rightarrow a+b\\ \\text{irrational}\\)"
                 },
                 {
-                  "explain": "Try two opposite surds.",
+                  "explain": "Test the converse with the two opposite irrational numbers √2 and −√2.",
                   "work": "\\(a=\\sqrt2,\\ b=-\\sqrt2\\)"
                 },
                 {
-                  "explain": "Their sum is rational.",
+                  "explain": "Their sum is zero, which is a rational number.",
                   "work": "\\(a+b=0\\)"
                 },
                 {
-                  "explain": "One counterexample is enough.",
+                  "explain": "One counterexample is enough to show that the converse is false.",
                   "work": "\\(\\text{false}\\)"
                 }
               ],
@@ -29131,7 +29131,7 @@
           "hint": "Put the assumption into the recurrence.",
           "steps": [
             {
-              "explain": "First case.",
+              "explain": "Check the first case n = 1 against the given value of T₁.",
               "work": "\\(3^1-2=1=T_1\\)"
             },
             {
@@ -29139,15 +29139,15 @@
               "work": "\\(T_k=3^k-2\\)"
             },
             {
-              "explain": "Use the recurrence.",
+              "explain": "Use the recurrence relation to write the next term from T_k.",
               "work": "\\(T_{k+1}=3T_k+4\\)"
             },
             {
-              "explain": "Substitute the assumption.",
+              "explain": "Substitute the assumed formula for T_k into that expression.",
               "work": "\\(3(3^k-2)+4\\)"
             },
             {
-              "explain": "Simplify.",
+              "explain": "Expand and simplify to reach the formula with k + 1.",
               "work": "\\(3^{k+1}-2\\)"
             },
             {

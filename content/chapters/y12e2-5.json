@@ -949,27 +949,27 @@
           "hint": "The denominator becomes a perfect square.",
           "steps": [
             {
-              "explain": "Change variable.",
+              "explain": "Use t = tan(x/2) and replace dx and sin x in terms of t.",
               "work": "\\(dx=\\dfrac{2\\,dt}{1+t^2},\\quad\\sin x=\\dfrac{2t}{1+t^2}\\)"
             },
             {
-              "explain": "Change the limits.",
+              "explain": "Change the limits: x = 0 gives t = 0 and x = π/3 gives t = 1/√3.",
               "work": "\\(x=0\\Rightarrow t=0,\\quad x=\\dfrac{\\pi}{3}\\Rightarrow t=\\dfrac{1}{\\sqrt3}\\)"
             },
             {
-              "explain": "Simplify the integrand.",
+              "explain": "Multiply out the denominator, which becomes a perfect square (1 + t)².",
               "work": "\\(\\int_0^{\\frac{1}{\\sqrt3}}\\dfrac{2\\,dt}{(1+t)^2}\\)"
             },
             {
-              "explain": "Integrate.",
+              "explain": "Integrate 2/(1 + t)² as a power of the bracket.",
               "work": "\\(\\left[-\\dfrac{2}{1+t}\\right]_0^{\\frac{1}{\\sqrt3}}\\)"
             },
             {
-              "explain": "Substitute.",
+              "explain": "Substitute the upper and lower limits into the result.",
               "work": "\\(2-\\dfrac{2\\sqrt3}{\\sqrt3+1}\\)"
             },
             {
-              "explain": "Rationalise.",
+              "explain": "Rationalise the denominator to write the answer in simplest surd form.",
               "work": "\\(2-\\sqrt3(\\sqrt3-1)=\\sqrt3-1\\)"
             },
             {

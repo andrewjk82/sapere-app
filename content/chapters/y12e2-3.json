@@ -6919,7 +6919,7 @@
           "hint": "Substitute a zero of the divisor.",
           "steps": [
             {
-              "explain": "Write the division.",
+              "explain": "Write the division: P(z) equals the divisor times a quotient plus the remainder.",
               "work": "\\(P(z)=(z^2+1)Q(z)+6z-6i\\)"
             },
             {
@@ -6927,15 +6927,15 @@
               "work": "\\(P(i)=6i-6i=0\\)"
             },
             {
-              "explain": "Evaluate the polynomial there.",
+              "explain": "Also evaluate P(i) from the polynomial itself using i² = −1.",
               "work": "\\(P(i)=-2i-3i+ki-3i\\)"
             },
             {
-              "explain": "Set equal to zero.",
+              "explain": "The two expressions for P(i) must be equal, so set the difference to zero.",
               "work": "\\((k-8)i=0\\)"
             },
             {
-              "explain": "So",
+              "explain": "Since i is not zero, the bracket must be zero, giving k.",
               "work": "\\(k=8\\)"
             },
             {
@@ -16817,19 +16817,19 @@
           "hint": "Use the sum of the three cube roots.",
           "steps": [
             {
-              "explain": "Factorise the cube equation.",
+              "explain": "Since ω is a cube root of unity, factorise ω³ − 1.",
               "work": "\\(\\omega^3-1=(\\omega-1)(\\omega^2+\\omega+1)=0\\)"
             },
             {
-              "explain": "Omega is not one, so",
+              "explain": "Because ω is not one, the second factor must be zero.",
               "work": "\\(1+\\omega+\\omega^2=0\\)"
             },
             {
-              "explain": "Rearrange.",
+              "explain": "Rearrange this identity to replace 1 + ω² by a single term.",
               "work": "\\(1+\\omega^2=-\\omega\\)"
             },
             {
-              "explain": "Cube.",
+              "explain": "Cube the replacement and use ω³ = 1 to finish.",
               "work": "\\((-\\omega)^3=-\\omega^3=-1\\)"
             },
             {
