@@ -238,23 +238,23 @@
           "hint": "Replace \\(dx\\), \\(\\sin x\\) and both limits.",
           "steps": [
             {
-              "explain": "Write the t-formulae needed.",
+              "explain": "Write sin x and dx in terms of t, using the half-angle (t) formulae.",
               "work": "\\(\\sin x=\\dfrac{2t}{1+t^2},\\quad dx=\\dfrac{2\\,dt}{1+t^2}\\)"
             },
             {
-              "explain": "Change the limits.",
+              "explain": "Change the limits of integration from values of x to values of t.",
               "work": "\\(x=0\\Rightarrow t=0\\)\n\\(x=\\dfrac{\\pi}{2}\\Rightarrow t=\\tan\\dfrac{\\pi}{4}=1\\)"
             },
             {
-              "explain": "Simplify the denominator.",
+              "explain": "Simplify the denominator 1 + sin x into a single fraction in terms of t.",
               "work": "\\(1+\\sin x=\\dfrac{1+t^2+2t}{1+t^2}=\\dfrac{(1+t)^2}{1+t^2}\\)"
             },
             {
-              "explain": "Substitute everything.",
+              "explain": "Substitute the denominator, dx and the new limits into the integral.",
               "work": "\\(\\int_0^1\\dfrac{1+t^2}{(1+t)^2}\\cdot\\dfrac{2}{1+t^2}\\,dt\\)"
             },
             {
-              "explain": "Cancel \\(1+t^2\\).",
+              "explain": "Cancel the common factor 1 + t² from the numerator and the denominator.",
               "work": "\\(=\\int_0^1\\dfrac{2}{(1+t)^2}\\,dt\\)"
             },
             {

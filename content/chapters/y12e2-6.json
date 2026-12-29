@@ -1066,11 +1066,11 @@
               "work": "\\(\\int\\dfrac{dx}{\\sqrt{x^2+a^2}}=\\ln\\left(x+\\sqrt{x^2+a^2}\\right)+c\\)"
             },
             {
-              "explain": "Here \\(a=1\\).",
+              "explain": "Use the standard integral ∫dx/√(x² + a²) with a = 1.",
               "work": "\\(\\ln\\left(x+\\sqrt{x^2+1}\\right)+c\\)"
             },
             {
-              "explain": "Check by differentiating.",
+              "explain": "Check the answer by differentiating it, which should give the original integrand.",
               "work": "\\(\\dfrac{1+\\dfrac{x}{\\sqrt{x^2+1}}}{x+\\sqrt{x^2+1}}\\)"
             },
             {
@@ -14899,19 +14899,19 @@
           "hint": "Clear the fractions, then substitute easy values of \\(x\\).",
           "steps": [
             {
-              "explain": "Multiply both sides by \\(x(1+x^2)\\).",
+              "explain": "Multiply both sides by x(1 + x²) to clear every fraction.",
               "work": "\\(1=A(1+x^2)+(Bx+C)x\\)"
             },
             {
-              "explain": "Put \\(x=0\\).",
+              "explain": "Put x = 0 into the identity, which leaves only the constant A.",
               "work": "\\(A=1\\)"
             },
             {
-              "explain": "Compare the coefficients of \\(x^2\\).",
+              "explain": "Compare the coefficients of x² on both sides to find B.",
               "work": "\\(0=A+B\\ \\Rightarrow\\ B=-1\\)"
             },
             {
-              "explain": "Compare the coefficients of \\(x\\).",
+              "explain": "Compare the coefficients of x on both sides to find C.",
               "work": "\\(C=0\\)"
             },
             {
@@ -14919,15 +14919,15 @@
               "work": "\\(\\int_{0.5}^2\\left(\\dfrac1x-\\dfrac{x}{1+x^2}\\right)dx=\\left[\\ln x-\\dfrac12\\ln(1+x^2)\\right]_{0.5}^{2}\\)"
             },
             {
-              "explain": "Upper limit.",
+              "explain": "Substitute the upper limit x = 2 into the integrated expression.",
               "work": "\\(\\ln2-\\dfrac12\\ln5\\)"
             },
             {
-              "explain": "Lower limit.",
+              "explain": "Substitute the lower limit x = ½ into the integrated expression.",
               "work": "\\(\\ln\\dfrac12-\\dfrac12\\ln\\dfrac54\\)"
             },
             {
-              "explain": "Subtract.",
+              "explain": "Subtract the lower value from the upper value and combine the logarithms.",
               "work": "\\(\\ln4-\\dfrac12\\ln\\left(5\\div\\dfrac54\\right)=\\ln4-\\dfrac12\\ln4\\)\n\\(=\\ln 2\\)"
             },
             {
@@ -18761,7 +18761,7 @@
           "hint": "Split the numerator into a log part and an inverse tan part.",
           "steps": [
             {
-              "explain": "Split the fraction.",
+              "explain": "Split the fraction into one part for a logarithm and one part for an inverse tangent.",
               "work": "\\(\\int_{\\sqrt3}^3\\dfrac{6x}{x^2+9}\\,dx+\\int_{\\sqrt3}^3\\dfrac{18}{x^2+9}\\,dx\\)"
             },
             {
@@ -18769,7 +18769,7 @@
               "work": "\\(\\left[3\\ln(x^2+9)\\right]_{\\sqrt3}^3\\)"
             },
             {
-              "explain": "Evaluate it.",
+              "explain": "Evaluate the logarithm part by substituting the two limits and subtracting.",
               "work": "\\(3(\\ln18-\\ln12)=3\\ln\\dfrac32\\)"
             },
             {
@@ -18777,11 +18777,11 @@
               "work": "\\(\\left[18\\times\\dfrac13\\tan^{-1}\\dfrac x3\\right]_{\\sqrt3}^3\\)"
             },
             {
-              "explain": "Evaluate it.",
+              "explain": "Evaluate the inverse tangent part by substituting the two limits and subtracting.",
               "work": "\\(6\\left(\\dfrac{\\pi}{4}-\\dfrac{\\pi}{6}\\right)=\\dfrac{\\pi}{2}\\)"
             },
             {
-              "explain": "Add.",
+              "explain": "Add the logarithm part and the inverse tangent part to get the total.",
               "work": "\\(3\\ln\\dfrac32+\\dfrac{\\pi}{2}\\)"
             },
             {
@@ -23391,27 +23391,27 @@
           "hint": "Integrate by parts with \\(u=\\cos^{-1}x\\) and \\(dv=dx\\). Use radians.",
           "steps": [
             {
-              "explain": "Choose the parts.",
+              "explain": "Choose the parts for integration by parts: differentiate cos⁻¹x and integrate 1.",
               "work": "\\(u=\\cos^{-1}x,\\quad dv=dx\\)\n\\(du=-\\dfrac{dx}{\\sqrt{1-x^2}},\\quad v=x\\)"
             },
             {
-              "explain": "Apply integration by parts.",
+              "explain": "Apply the integration by parts formula uv − ∫v du, noting the sign changes to plus.",
               "work": "\\(\\left[x\\cos^{-1}x\\right]_0^{\\frac{\\pi}{4}}+\\int_0^{\\frac{\\pi}{4}}\\dfrac{x}{\\sqrt{1-x^2}}\\,dx\\)"
             },
             {
-              "explain": "Integrate the remaining term.",
+              "explain": "Integrate the remaining term, noticing that x is close to the derivative of 1 − x².",
               "work": "\\(\\int\\dfrac{x}{\\sqrt{1-x^2}}\\,dx=-\\sqrt{1-x^2}\\)"
             },
             {
-              "explain": "So the integral is",
+              "explain": "Put the two pieces together to write the whole antiderivative with its limits.",
               "work": "\\(\\left[x\\cos^{-1}x-\\sqrt{1-x^2}\\right]_0^{\\frac{\\pi}{4}}\\)"
             },
             {
-              "explain": "Substitute the limits, in radians.",
+              "explain": "Substitute both limits, remembering that the inverse cosine is measured in radians.",
               "work": "\\(\\dfrac{\\pi}{4}\\cos^{-1}\\dfrac{\\pi}{4}-\\sqrt{1-\\dfrac{\\pi^2}{16}}+1\\)"
             },
             {
-              "explain": "Evaluate.",
+              "explain": "Evaluate each term with a calculator and round the total to two decimal places.",
               "work": "\\(0.5242-0.6190+1\\approx0.91\\)"
             },
             {
@@ -26500,23 +26500,23 @@
               "work": "\\(x=\\dfrac{\\pi}{6}\\Rightarrow u=\\dfrac12\\)\n\\(x=\\dfrac{\\pi}{3}\\Rightarrow u=\\dfrac{\\sqrt3}{2}\\)"
             },
             {
-              "explain": "Rewrite the integral.",
+              "explain": "Rewrite the integral in terms of u using the new limits and the simplified integrand.",
               "work": "\\(\\int_{\\frac12}^{\\frac{\\sqrt3}{2}}\\dfrac{1-u^2}{u^2}\\,du=\\int_{\\frac12}^{\\frac{\\sqrt3}{2}}\\left(u^{-2}-1\\right)du\\)"
             },
             {
-              "explain": "Integrate.",
+              "explain": "Integrate each term of the simplified integrand with the power rule.",
               "work": "\\(\\left[-\\dfrac{1}{u}-u\\right]_{\\frac12}^{\\frac{\\sqrt3}{2}}\\)"
             },
             {
-              "explain": "Upper limit.",
+              "explain": "Substitute the upper limit u = √3/2 into the antiderivative.",
               "work": "\\(-\\dfrac{2}{\\sqrt3}-\\dfrac{\\sqrt3}{2}=-\\dfrac{7\\sqrt3}{6}\\)"
             },
             {
-              "explain": "Lower limit.",
+              "explain": "Substitute the lower limit u = ½ into the antiderivative.",
               "work": "\\(-2-\\dfrac12=-\\dfrac52\\)"
             },
             {
-              "explain": "Subtract.",
+              "explain": "Subtract the lower value from the upper value and write over a common denominator.",
               "work": "\\(-\\dfrac{7\\sqrt3}{6}+\\dfrac52=\\dfrac{15-7\\sqrt3}{6}\\)"
             },
             {
@@ -26561,19 +26561,19 @@
               "hint": "Expand both sines with the compound angle formulas.",
               "steps": [
                 {
-                  "explain": "Combine over the common denominator.",
+                  "explain": "Combine the two fractions, since they already have the common denominator sin 3x.",
                   "work": "\\(\\dfrac{\\sin(5ax+3x)-\\sin(5ax-3x)}{\\sin3x}\\)"
                 },
                 {
-                  "explain": "Expand the first sine.",
+                  "explain": "Expand the first sine with the compound angle formula sin(A + B).",
                   "work": "\\(\\sin(5ax+3x)=\\sin5ax\\cos3x+\\cos5ax\\sin3x\\)"
                 },
                 {
-                  "explain": "Expand the second sine.",
+                  "explain": "Expand the second sine with the compound angle formula sin(A − B).",
                   "work": "\\(\\sin(5ax-3x)=\\sin5ax\\cos3x-\\cos5ax\\sin3x\\)"
                 },
                 {
-                  "explain": "Subtract.",
+                  "explain": "Subtract the second expansion from the first, so the sin 5ax cos 3x terms cancel.",
                   "work": "\\(2\\cos5ax\\sin3x\\)"
                 },
                 {
@@ -26611,11 +26611,11 @@
                   "work": "\\(\\int_0^{\\frac{\\pi}{5}}2\\cos5ax\\,dx\\)"
                 },
                 {
-                  "explain": "Integrate, for \\(a\\ne0\\).",
+                  "explain": "For a not equal to 0, integrate 2 cos 5ax using the reverse chain rule.",
                   "work": "\\(\\left[\\dfrac{2\\sin5ax}{5a}\\right]_0^{\\frac{\\pi}{5}}\\)"
                 },
                 {
-                  "explain": "Substitute the limits.",
+                  "explain": "Substitute the limits π/5 and 0; sin of any multiple of π is zero.",
                   "work": "\\(\\dfrac{2}{5a}(\\sin a\\pi-\\sin0)\\)"
                 },
                 {
@@ -35469,23 +35469,23 @@
               "hint": "Add the integrals and take out the common power of \\(\\tan x\\).",
               "steps": [
                 {
-                  "explain": "Write both integrals as one.",
+                  "explain": "Write the two integrals as a single integral of the sum of the two powers.",
                   "work": "\\(I_n+I_{n-2}=\\int\\left(\\tan^nx+\\tan^{n-2}x\\right)dx\\)"
                 },
                 {
-                  "explain": "Take out the common factor.",
+                  "explain": "Take out the common factor tanⁿ⁻²x from both terms of the integrand.",
                   "work": "\\(=\\int\\tan^{n-2}x\\left(\\tan^2x+1\\right)dx\\)"
                 },
                 {
-                  "explain": "Use the identity \\(1+\\tan^2x=\\sec^2x\\).",
+                  "explain": "Use the identity 1 + tan²x = sec²x to simplify the bracket.",
                   "work": "\\(=\\int\\tan^{n-2}x\\sec^2x\\,dx\\)"
                 },
                 {
-                  "explain": "Let \\(u=\\tan x\\), so \\(du=\\sec^2x\\,dx\\).",
+                  "explain": "Substitute u = tan x, because its derivative sec²x appears in the integrand.",
                   "work": "\\(=\\int u^{n-2}\\,du\\)"
                 },
                 {
-                  "explain": "Integrate and return to \\(x\\).",
+                  "explain": "Integrate the power of u and then replace u by tan x.",
                   "work": "\\(=\\dfrac{\\tan^{n-1}x}{n-1}+c\\)"
                 }
               ],
@@ -35519,11 +35519,11 @@
                   "work": "\\(I_7+I_5\\)"
                 },
                 {
-                  "explain": "Use part (i) with limits.",
+                  "explain": "Use part (i) with n = 7 and put in the limits of integration.",
                   "work": "\\(\\left[\\dfrac{\\tan^6x}{6}\\right]_0^{\\frac{\\pi}{4}}\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute the limits, using tan(π/4) = 1 and tan 0 = 0.",
                   "work": "\\(\\dfrac{1}{6}-0=\\dfrac16\\)"
                 },
                 {
