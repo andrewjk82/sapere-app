@@ -9238,11 +9238,11 @@
               "work": "\\(I=\\int_0^{\\pi}\\dfrac{(\\pi-x)\\sin x}{1+\\cos^2x}\\,dx\\)"
             },
             {
-              "explain": "Split it.",
+              "explain": "Split the integral into two separate integrals.",
               "work": "\\(I=\\pi\\int_0^{\\pi}\\dfrac{\\sin x}{1+\\cos^2x}\\,dx-I\\)"
             },
             {
-              "explain": "Add I to both sides.",
+              "explain": "Add the integral I to both sides of the equation.",
               "work": "\\(2I=\\pi\\int_0^{\\pi}\\dfrac{\\sin x}{1+\\cos^2x}\\,dx\\)"
             },
             {
@@ -9250,11 +9250,11 @@
               "work": "\\(2I=\\pi\\left[-\\tan^{-1}(\\cos x)\\right]_0^{\\pi}\\)"
             },
             {
-              "explain": "Substitute the limits.",
+              "explain": "Substitute both limits into the inverse tangent.",
               "work": "\\(2I=\\pi\\left(\\dfrac{\\pi}{4}+\\dfrac{\\pi}{4}\\right)=\\dfrac{\\pi^2}{2}\\)"
             },
             {
-              "explain": "Halve.",
+              "explain": "Halve both sides to find the value of I.",
               "work": "\\(I=\\dfrac{\\pi^2}{4}\\)"
             },
             {
@@ -15289,15 +15289,15 @@
               "hint": "Clear denominators and substitute.",
               "steps": [
                 {
-                  "explain": "Multiply through by both denominators.",
+                  "explain": "Multiply through by both denominators to clear fractions.",
                   "work": "\\(9x-2=a(x-6)+b(2x+1)\\)"
                 },
                 {
-                  "explain": "Put x equal to six.",
+                  "explain": "Put x equal to six to find b.",
                   "work": "\\(52=13b\\Rightarrow b=4\\)"
                 },
                 {
-                  "explain": "Compare the coefficients of x.",
+                  "explain": "Compare the coefficients of x to find a.",
                   "work": "\\(9=a+2b\\Rightarrow a=1\\)"
                 },
                 {
@@ -15336,7 +15336,7 @@
               "hint": "Integrate each fraction; watch the coefficient of x.",
               "steps": [
                 {
-                  "explain": "Use the values found.",
+                  "explain": "Use the values of a and b found in part (i).",
                   "work": "\\(\\int\\left(\\dfrac{1}{2x+1}+\\dfrac{4}{x-6}\\right)dx\\)"
                 },
                 {
@@ -15344,11 +15344,11 @@
                   "work": "\\(\\dfrac12\\ln|2x+1|\\)"
                 },
                 {
-                  "explain": "Integrate the second term.",
+                  "explain": "Integrate the second term as a natural logarithm.",
                   "work": "\\(4\\ln|x-6|\\)"
                 },
                 {
-                  "explain": "Add the constant.",
+                  "explain": "Add the constant of integration to finish.",
                   "work": "\\(\\dfrac12\\ln|2x+1|+4\\ln|x-6|+C\\)"
                 },
                 {
@@ -18950,7 +18950,7 @@
               "work": "\\(2x+10=(2x+2)+8\\)"
             },
             {
-              "explain": "Integrate the one.",
+              "explain": "Integrate the constant term, which gives x.",
               "work": "\\(\\int1\\,dx=x\\)"
             },
             {
@@ -18962,11 +18962,11 @@
               "work": "\\(x^2+2x+10=(x+1)^2+9\\)"
             },
             {
-              "explain": "It gives an inverse tangent.",
+              "explain": "The last integral gives an inverse tangent.",
               "work": "\\(\\int\\dfrac{8\\,dx}{(x+1)^2+9}=\\dfrac83\\tan^{-1}\\dfrac{x+1}{3}\\)"
             },
             {
-              "explain": "Combine with the minus signs.",
+              "explain": "Combine the three parts, keeping the minus signs.",
               "work": "\\(x-\\ln(x^2+2x+10)-\\dfrac83\\tan^{-1}\\dfrac{x+1}{3}+C\\)"
             },
             {
@@ -23686,11 +23686,11 @@
               "work": "\\(du=dx,\\quad v=2e^{\\frac x2}\\)"
             },
             {
-              "explain": "Apply the formula.",
+              "explain": "Apply the integration by parts formula.",
               "work": "\\(2xe^{\\frac x2}-\\int2e^{\\frac x2}\\,dx\\)"
             },
             {
-              "explain": "Integrate the remaining term.",
+              "explain": "Integrate the remaining exponential term.",
               "work": "\\(2xe^{\\frac x2}-4e^{\\frac x2}+C\\)"
             },
             {
@@ -23729,19 +23729,19 @@
           "hint": "Integrate by parts with 1 as the second factor.",
           "steps": [
             {
-              "explain": "Choose the parts.",
+              "explain": "Choose the parts for integration by parts.",
               "work": "\\(u=\\sin^{-1}x,\\quad dv=dx\\)"
             },
             {
-              "explain": "Differentiate and integrate.",
+              "explain": "Differentiate u and integrate dv.",
               "work": "\\(du=\\dfrac{dx}{\\sqrt{1-x^2}},\\quad v=x\\)"
             },
             {
-              "explain": "Apply the formula.",
+              "explain": "Apply the integration by parts formula.",
               "work": "\\(\\left[x\\sin^{-1}x\\right]_0^1-\\int_0^1\\dfrac{x}{\\sqrt{1-x^2}}\\,dx\\)"
             },
             {
-              "explain": "The first term.",
+              "explain": "Evaluate the first term at both limits.",
               "work": "\\(\\dfrac{\\pi}{2}\\)"
             },
             {
@@ -23749,7 +23749,7 @@
               "work": "\\(\\int_0^1\\dfrac{x}{\\sqrt{1-x^2}}\\,dx=\\left[-\\sqrt{1-x^2}\\right]_0^1=1\\)"
             },
             {
-              "explain": "Subtract.",
+              "explain": "Subtract the two results to get the exact value.",
               "work": "\\(\\dfrac{\\pi}{2}-1\\)"
             },
             {
@@ -26788,23 +26788,23 @@
               "hint": "Put the right side over one denominator.",
               "steps": [
                 {
-                  "explain": "The common denominator is",
+                  "explain": "Find the common denominator of the two fractions.",
                   "work": "\\((1-\\sin x)(1+\\sin x)=\\cos^2x\\)"
                 },
                 {
-                  "explain": "Multiply through by it.",
+                  "explain": "Multiply every term by this common denominator.",
                   "work": "\\(\\cos x=A\\cos x(1+\\sin x)+B\\cos x(1-\\sin x)\\)"
                 },
                 {
-                  "explain": "Cancel the cosine.",
+                  "explain": "Cancel the common factor of cos x.",
                   "work": "\\(1=(A+B)+(A-B)\\sin x\\)"
                 },
                 {
-                  "explain": "Match both sides.",
+                  "explain": "Match the constants and the coefficients of sin x.",
                   "work": "\\(A+B=1,\\quad A-B=0\\)"
                 },
                 {
-                  "explain": "So",
+                  "explain": "So solve the two equations for A and B.",
                   "work": "\\(A=B=\\dfrac12\\)"
                 },
                 {
@@ -26843,11 +26843,11 @@
               "hint": "Each fraction is a logarithmic integral; one has a minus sign.",
               "steps": [
                 {
-                  "explain": "Use the split form.",
+                  "explain": "Use the split form of sec x from part (i).",
                   "work": "\\(\\dfrac12\\int_0^{\\frac{\\pi}{6}}\\left(\\dfrac{\\cos x}{1-\\sin x}+\\dfrac{\\cos x}{1+\\sin x}\\right)dx\\)"
                 },
                 {
-                  "explain": "Integrate.",
+                  "explain": "Integrate each fraction as a logarithm.",
                   "work": "\\(\\dfrac12\\left[\\ln(1+\\sin x)-\\ln(1-\\sin x)\\right]_0^{\\frac{\\pi}{6}}\\)"
                 },
                 {
@@ -36009,7 +36009,7 @@
               "hint": "Differentiate the logarithm.",
               "steps": [
                 {
-                  "explain": "Choose the parts.",
+                  "explain": "Choose the parts for integration by parts.",
                   "work": "\\(u=(\\ln x)^n,\\quad dv=x\\,dx\\)"
                 },
                 {
@@ -36017,11 +36017,11 @@
                   "work": "\\(du=\\dfrac{n(\\ln x)^{n-1}}{x}\\,dx,\\quad v=\\dfrac12x^2\\)"
                 },
                 {
-                  "explain": "Apply the formula.",
+                  "explain": "Apply the integration by parts formula.",
                   "work": "\\(I_n=\\dfrac12x^2(\\ln x)^n-\\int\\dfrac12x^2\\cdot\\dfrac{n(\\ln x)^{n-1}}{x}\\,dx\\)"
                 },
                 {
-                  "explain": "Cancel one power of x.",
+                  "explain": "Cancel one power of x inside the integral.",
                   "work": "\\(I_n=\\dfrac12x^2(\\ln x)^n-\\dfrac12nI_{n-1}\\)"
                 }
               ],
@@ -36051,19 +36051,19 @@
               "hint": "Start from the integral with no logarithm.",
               "steps": [
                 {
-                  "explain": "The starting integral.",
+                  "explain": "From part (i), find the starting integral I₀ directly.",
                   "work": "\\(I_0=\\int_1^3x\\,dx=4\\)"
                 },
                 {
-                  "explain": "One step up.",
+                  "explain": "Use the formula once to find I₁.",
                   "work": "\\(I_1=\\dfrac92\\ln3-\\dfrac12(4)=\\dfrac92\\ln3-2\\)"
                 },
                 {
-                  "explain": "Another step.",
+                  "explain": "Use the formula again to find I₂.",
                   "work": "\\(I_2=\\dfrac92(\\ln3)^2-I_1\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute I₁ into the expression for I₂.",
                   "work": "\\(\\dfrac92(\\ln3)^2-\\dfrac92\\ln3+2\\)"
                 },
                 {

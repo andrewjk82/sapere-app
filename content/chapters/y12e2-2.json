@@ -14064,11 +14064,11 @@
               "work": "\\(k\\ \\text{even}\\Rightarrow3k+1\\ \\text{odd}\\)"
             },
             {
-              "explain": "Let k be even.",
+              "explain": "Suppose that k is even, so k equals 2a.",
               "work": "\\(k=2a,\\quad a\\in\\mathbb{Z}\\)"
             },
             {
-              "explain": "Substitute.",
+              "explain": "Substitute this into the expression 3k + 1.",
               "work": "\\(3k+1=6a+1\\)"
             },
             {
@@ -14110,7 +14110,7 @@
               "work": "\\(\\log_612=\\dfrac ab,\\quad a,b\\in\\mathbb{Z}^+\\)"
             },
             {
-              "explain": "Write in index form.",
+              "explain": "Rewrite the logarithm equation in index form.",
               "work": "\\(6^{\\frac ab}=12\\)"
             },
             {
@@ -14118,7 +14118,7 @@
               "work": "\\(6^a=12^b\\)"
             },
             {
-              "explain": "Write each side in primes.",
+              "explain": "Write each side as a product of primes.",
               "work": "\\(2^a3^a=2^{2b}3^b\\)"
             },
             {
@@ -14130,7 +14130,7 @@
               "work": "\\(2b=b\\Rightarrow b=0\\)"
             },
             {
-              "explain": "So the assumption is false.",
+              "explain": "So the assumption is false and the statement holds.",
               "work": "\\(\\log_612\\ \\text{is irrational}\\)"
             }
           ],
@@ -14160,15 +14160,15 @@
           "hint": "Prove the contrapositive.",
           "steps": [
             {
-              "explain": "The contrapositive is easier.",
+              "explain": "Prove the contrapositive, which is easier to do.",
               "work": "\\(\\sqrt r\\ \\text{rational}\\Rightarrow r\\ \\text{rational}\\)"
             },
             {
-              "explain": "Assume the root is rational.",
+              "explain": "Assume that the square root of r is rational.",
               "work": "\\(\\sqrt r=\\dfrac ab,\\quad a,b\\in\\mathbb{Z},\\ b\\ne0\\)"
             },
             {
-              "explain": "Square both sides.",
+              "explain": "Square both sides to find an expression for r.",
               "work": "\\(r=\\dfrac{a^2}{b^2}\\)"
             },
             {
@@ -22321,15 +22321,15 @@
           "hint": "Expand and use the sum, then bound the product ab.",
           "steps": [
             {
-              "explain": "Expand the product.",
+              "explain": "Expand the product of the two brackets.",
               "work": "\\(1+\\dfrac{1}{a}+\\dfrac{1}{b}+\\dfrac{1}{ab}\\)"
             },
             {
-              "explain": "Add the two middle fractions.",
+              "explain": "Add the two middle fractions over one denominator.",
               "work": "\\(\\dfrac{1}{a}+\\dfrac{1}{b}=\\dfrac{a+b}{ab}=\\dfrac{4}{ab}\\)"
             },
             {
-              "explain": "So the expression is",
+              "explain": "So the expression simplifies to one plus 5/ab.",
               "work": "\\(1+\\dfrac{5}{ab}\\)"
             },
             {
@@ -22394,7 +22394,7 @@
                   "work": "\\((a+b)(b+c)(c+a)\\ge8\\sqrt{a^2b^2c^2}\\)"
                 },
                 {
-                  "explain": "Simplify.",
+                  "explain": "Simplify the right side to reach the required result.",
                   "work": "\\(\\ge8abc\\)"
                 }
               ],
@@ -22424,7 +22424,7 @@
               "hint": "Choose a, b, c so that their pair sums are the sides.",
               "steps": [
                 {
-                  "explain": "Define three new numbers.",
+                  "explain": "Define three new numbers in terms of x, y and z.",
                   "work": "\\(a=\\dfrac{y+z-x}{2},\\ b=\\dfrac{z+x-y}{2},\\ c=\\dfrac{x+y-z}{2}\\)"
                 },
                 {
@@ -22432,15 +22432,15 @@
                   "work": "\\(a,b,c>0\\)"
                 },
                 {
-                  "explain": "Add them in pairs.",
+                  "explain": "Add the new numbers in pairs to recover x, y and z.",
                   "work": "\\(a+b=z,\\quad b+c=x,\\quad c+a=y\\)"
                 },
                 {
-                  "explain": "Substitute into the first result.",
+                  "explain": "Substitute these into the result of part (i).",
                   "work": "\\(xyz\\ge8abc\\)"
                 },
                 {
-                  "explain": "Replace a, b and c.",
+                  "explain": "Replace a, b and c with their expressions.",
                   "work": "\\(xyz\\ge(y+z-x)(z+x-y)(x+y-z)\\)"
                 }
               ],
