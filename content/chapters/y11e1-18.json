@@ -63,11 +63,11 @@
               "work": "\\({}^{2n}C_2=\\dfrac{2n(2n-1)}{2}=n(2n-1)=2n^2-n\\)"
             },
             {
-              "explain": "Expand \\({}^{n}C_2\\) and double it.",
+              "explain": "Expand ⁿC₂ and multiply it by two before subtracting.",
               "work": "\\(2\\times{}^nC_2=2\\times\\dfrac{n(n-1)}{2}=n^2-n\\)"
             },
             {
-              "explain": "Subtract.",
+              "explain": "Subtract the two expanded expressions and simplify.",
               "work": "\\((2n^2-n)-(n^2-n)=n^2\\) = RHS ∎"
             }
           ],

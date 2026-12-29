@@ -3139,7 +3139,7 @@
               "work": "\\(6! = 720\\)"
             },
             {
-              "explain": "Multiply (multiplication principle).",
+              "explain": "Multiply the vowel choices by the arrangements of the other letters.",
               "work": "\\(3 \\times 6! = 3 \\times 720 = 2160\\)  ✓"
             }
           ],
@@ -3181,7 +3181,7 @@
               "work": "\\(\\dfrac{3!}{2!}=3\\)"
             },
             {
-              "explain": "Multiply.",
+              "explain": "Multiply the number of choices at each stage together.",
               "work": "\\(3\\times3=9\\) → <span style=\"color:#047857;font-weight:700\">B</span>"
             }
           ],
@@ -3223,7 +3223,7 @@
               "work": "\\(4\\times3\\times2\\)"
             },
             {
-              "explain": "Calculate.",
+              "explain": "Calculate the product to get the number of codes.",
               "work": "\\(=24\\) → <span style=\"color:#047857;font-weight:700\">B</span>"
             }
           ],
@@ -3307,7 +3307,7 @@
               "work": "\\(10\\times9\\times\\cdots\\times1=10!\\)"
             },
             {
-              "explain": "Calculate.",
+              "explain": "Calculate the factorial to count all seating arrangements.",
               "work": "\\(10!=3\\,628\\,800\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
             }
           ],
@@ -3353,11 +3353,11 @@
               "work": "\\(7!=5040\\)"
             },
             {
-              "explain": "Case 1 total.",
+              "explain": "Multiply the two counts for the first case together.",
               "work": "\\(24\\times5040=120\\,960\\)"
             },
             {
-              "explain": "Case 2 total.",
+              "explain": "Multiply the two counts for the second case together.",
               "work": "\\(12\\times5040=60\\,480\\)"
             },
             {
@@ -7746,7 +7746,7 @@
               "work": "\\(\\dfrac{9!}{2!\\,2!}\\)"
             },
             {
-              "explain": "Calculate.",
+              "explain": "Calculate the value, dividing by the repeated letter factorials.",
               "work": "\\(\\dfrac{362\\,880}{2 \\times 2} = 90\\,720\\)  ✓"
             }
           ],
@@ -9311,7 +9311,7 @@
               "work": "\\(\\dfrac{24!}{9!\\,6!}\\)"
             },
             {
-              "explain": "Multiply the two stages.",
+              "explain": "Multiply the number of ways for the two independent stages.",
               "work": "\\(10 \\times \\dfrac{24!}{9!\\,6!}\\)  ✓ → <span style=\"color:#047857;font-weight:700\">D</span>"
             }
           ],
@@ -9353,7 +9353,7 @@
               "work": "\\({}^{10}C_1=10\\)"
             },
             {
-              "explain": "Multiply.",
+              "explain": "Multiply the two independent choices to get the total.",
               "work": "\\(1\\times10=10\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
             }
           ],
@@ -9387,7 +9387,7 @@
           "hint": "Choose 2 DIFFERENT numbers from the 10 small numbers (each number has two tiles, but the tile used is interchangeable).",
           "steps": [
             {
-              "explain": "Four large numbers.",
+              "explain": "There is only one way to take all four large numbers.",
               "work": "\\(1\\)"
             },
             {
@@ -9395,7 +9395,7 @@
               "work": "\\({}^{10}C_2=\\dfrac{10\\times9}{2}=45\\)"
             },
             {
-              "explain": "Multiply.",
+              "explain": "Multiply the large and small selections to find the total.",
               "work": "\\(1\\times45=45\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
             }
           ],
@@ -9429,7 +9429,7 @@
           "hint": "Choose 2 of the 4 large tiles, then count the ways to take four small numbers from the numbers 1–10 with at most two of each: split by repeats.",
           "steps": [
             {
-              "explain": "Two large numbers from four.",
+              "explain": "Choose the two large numbers from the four available ones.",
               "work": "\\({}^4C_2=6\\)"
             },
             {
@@ -9445,11 +9445,11 @@
               "work": "\\(10\\times{}^9C_2=10\\times36=360\\)"
             },
             {
-              "explain": "Total small selections.",
+              "explain": "Add the three small-number cases to get the total selections.",
               "work": "\\(210+45+360=615\\)"
             },
             {
-              "explain": "Multiply by the large selections.",
+              "explain": "Multiply by the number of large selections found first.",
               "work": "\\(6\\times615=3690\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
             }
           ],
