@@ -5221,7 +5221,7 @@
           "hint": "A statement is equivalent to its contrapositive.",
           "steps": [
             {
-              "explain": "Name the two simple statements.",
+              "explain": "Name the two simple statements, so the sentence can be written in symbols.",
               "work": "\\(P:\\ \\text{you eat your meat}\\)\n\\(Q:\\ \\text{you get pudding}\\)"
             },
             {
@@ -5233,11 +5233,11 @@
               "work": "\\(\\neg(\\neg Q)\\Rightarrow\\neg(\\neg P)\\)"
             },
             {
-              "explain": "Two negatives cancel.",
+              "explain": "The two negations cancel, because not not P is the same as P.",
               "work": "\\(Q\\Rightarrow P\\)"
             },
             {
-              "explain": "Put it back into words.",
+              "explain": "Put the symbols back into everyday words to match an option.",
               "work": "\\(\\text{If you had pudding then you ate your meat.}\\)"
             },
             {
@@ -6755,7 +6755,7 @@
           "hint": "Negating “for all” gives “there exists”; negating “A implies B” gives “A and not B”.",
           "steps": [
             {
-              "explain": "Split \\(S\\) into its pieces.",
+              "explain": "Split the statement S into its two pieces before negating it.",
               "work": "\\(A:\\ p=4m+1\\)\n\\(B:\\ p\\ \\text{is a sum of two squares}\\)\n\\(S:\\ \\forall p\\in P\\,(A\\Rightarrow B)\\)"
             },
             {
@@ -6767,7 +6767,7 @@
               "work": "\\(\\neg(A\\Rightarrow B)\\equiv A\\wedge\\neg B\\)"
             },
             {
-              "explain": "Put the two together.",
+              "explain": "Put the two negated pieces together to state the negation of S.",
               "work": "\\(\\exists p\\in P,\\ p=4m+1\\ \\text{and}\\ p\\ \\text{is not a sum of two squares}\\)"
             },
             {
@@ -13510,7 +13510,7 @@
               "hint": "Swap the two parts and negate both.",
               "steps": [
                 {
-                  "explain": "Name the parts of \\(S\\).",
+                  "explain": "Name the two parts of the statement S as P and Q.",
                   "work": "\\(P:\\ x^2-6x+5\\ \\text{is even},\\quad Q:\\ x\\ \\text{is odd}\\)"
                 },
                 {
@@ -13561,11 +13561,11 @@
                   "work": "\\(x\\ \\text{even}\\Rightarrow x^2-6x+5\\ \\text{odd}\\)"
                 },
                 {
-                  "explain": "Let \\(x\\) be even.",
+                  "explain": "Let x be an even number, written as twice an integer.",
                   "work": "\\(x=2k,\\quad k\\in\\mathbb{Z}\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute this form of x into the quadratic expression.",
                   "work": "\\(x^2-6x+5=(2k)^2-6(2k)+5\\)\n\\(=4k^2-12k+5\\)"
                 },
                 {
@@ -13626,11 +13626,11 @@
               "work": "\\(p^2+q^2<2pq\\)"
             },
             {
-              "explain": "Bring everything to one side.",
+              "explain": "Bring every term to one side of the inequality.",
               "work": "\\(p^2-2pq+q^2<0\\)"
             },
             {
-              "explain": "Factorise.",
+              "explain": "Factorise the left side, which is a perfect square.",
               "work": "\\((p-q)^2<0\\)"
             },
             {
@@ -13638,7 +13638,7 @@
               "work": "\\((p-q)^2\\ge0\\)"
             },
             {
-              "explain": "Therefore the assumption is false.",
+              "explain": "This is a contradiction, therefore the assumption is false and the statement is true.",
               "work": "\\(\\dfrac pq+\\dfrac qp\\ge2\\ \\blacksquare\\)"
             }
           ],
@@ -21900,7 +21900,7 @@
                   "work": "\\(=\\dfrac12\\left(\\dfrac16-\\dfrac{1}{n(n+1)}\\right)\\)"
                 },
                 {
-                  "explain": "Expand.",
+                  "explain": "Expand by multiplying the half through both terms in the bracket.",
                   "work": "\\(=\\dfrac{1}{12}-\\dfrac{1}{2n(n+1)}\\)"
                 },
                 {
@@ -28390,7 +28390,7 @@
               "work": "\\(4^{k+1}=4\\times4^k>4(3k+7)\\)"
             },
             {
-              "explain": "Expand.",
+              "explain": "Expand the bracket by multiplying 4 through both terms.",
               "work": "\\(4(3k+7)=12k+28\\)"
             },
             {
@@ -28402,7 +28402,7 @@
               "work": "\\(4^{k+1}>12k+28>3k+10\\ \\blacksquare\\)"
             },
             {
-              "explain": "Conclusion.",
+              "explain": "State the conclusion of the induction, combining the base case and the inductive step.",
               "work": "True for \\(n=2\\), and true for \\(k+1\\) whenever true for \\(k\\), so by induction it is true for all integers \\(n>1\\)."
             }
           ],
@@ -28448,15 +28448,15 @@
               "work": "\\(4^{k+1}=10M-6^k\\)"
             },
             {
-              "explain": "Substitute.",
+              "explain": "Substitute this expression for the power of 4 into the new case.",
               "work": "\\(16(10M-6^k)+36\\times6^k\\)"
             },
             {
-              "explain": "Simplify.",
+              "explain": "Simplify by expanding the bracket and collecting the powers of 6.",
               "work": "\\(=160M+20\\times6^k\\)"
             },
             {
-              "explain": "Take out 10.",
+              "explain": "Take out a factor of 10 to show the expression is divisible by 10.",
               "work": "\\(=10(16M+2\\times6^k)\\)"
             },
             {
@@ -32581,21 +32581,21 @@
               "hint": "Find the gradient at x = 1, then use concavity.",
               "steps": [
                 {
-                  "explain": "Find the point of contact.",
+                  "explain": "Find the point of contact by putting x equal to 1 into the curve.",
                   "work": "\\(x=1\\Rightarrow y=\\log_e1=0\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 250\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"32.0\" y1=\"130.0\" x2=\"307.6\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"314.0,130.0 306.0,133.2 306.0,126.8\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"226.0\" x2=\"50.0\" y2=\"16.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"50.0,10.0 53.2,18.0 46.8,18.0\" fill=\"#1e293b\"/><text x=\"322.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"60.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"40.0\" y=\"144.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><polyline points=\"63.2,220.8 67.1,205.3 71.0,193.0 74.9,182.8 78.8,174.0 82.7,166.4 86.6,159.7 90.5,153.6 94.4,148.1 98.3,143.0 102.2,138.4 106.1,134.0 110.0,130.0 113.9,126.2 117.8,122.7 121.7,119.3 125.6,116.1 129.5,113.1 133.4,110.2 137.3,107.5 141.2,104.9 145.1,102.4 149.0,100.0 152.9,97.6 156.8,95.4 160.7,93.3 164.6,91.2 168.5,89.2 172.4,87.2 176.3,85.3 180.2,83.5 184.1,81.7 188.0,80.0 191.9,78.4 195.8,76.7 199.7,75.1 203.6,73.6 207.5,72.1 211.4,70.6 215.3,69.2 219.2,67.8 223.1,66.4 227.0,65.1 230.9,63.8 234.8,62.5 238.7,61.3 242.6,60.0 246.5,58.8 250.4,57.6 254.3,56.5 258.2,55.4 262.1,54.2 266.0,53.1 269.9,52.1 273.8,51.0 277.7,50.0 281.6,49.0 285.5,48.0 289.4,47.0 293.3,46.0 297.2,45.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"266.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = ln x</text><line x1=\"32.0\" y1=\"208.0\" x2=\"218.0\" y2=\"22.0\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"152.0\" y=\"31.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = x − 1</text><circle cx=\"110.0\" cy=\"130.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"118.0\" y=\"146.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text></svg>"
                   }
                 },
                 {
-                  "explain": "Differentiate and evaluate the gradient.",
+                  "explain": "Differentiate the curve and evaluate the gradient at the point of contact.",
                   "work": "\\(y'=\\dfrac1x,\\quad y'(1)=1\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 250\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"32.0\" y1=\"130.0\" x2=\"307.6\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"314.0,130.0 306.0,133.2 306.0,126.8\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"226.0\" x2=\"50.0\" y2=\"16.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"50.0,10.0 53.2,18.0 46.8,18.0\" fill=\"#1e293b\"/><text x=\"322.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"60.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"40.0\" y=\"144.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><polyline points=\"63.2,220.8 67.1,205.3 71.0,193.0 74.9,182.8 78.8,174.0 82.7,166.4 86.6,159.7 90.5,153.6 94.4,148.1 98.3,143.0 102.2,138.4 106.1,134.0 110.0,130.0 113.9,126.2 117.8,122.7 121.7,119.3 125.6,116.1 129.5,113.1 133.4,110.2 137.3,107.5 141.2,104.9 145.1,102.4 149.0,100.0 152.9,97.6 156.8,95.4 160.7,93.3 164.6,91.2 168.5,89.2 172.4,87.2 176.3,85.3 180.2,83.5 184.1,81.7 188.0,80.0 191.9,78.4 195.8,76.7 199.7,75.1 203.6,73.6 207.5,72.1 211.4,70.6 215.3,69.2 219.2,67.8 223.1,66.4 227.0,65.1 230.9,63.8 234.8,62.5 238.7,61.3 242.6,60.0 246.5,58.8 250.4,57.6 254.3,56.5 258.2,55.4 262.1,54.2 266.0,53.1 269.9,52.1 273.8,51.0 277.7,50.0 281.6,49.0 285.5,48.0 289.4,47.0 293.3,46.0 297.2,45.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"266.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = ln x</text><line x1=\"32.0\" y1=\"208.0\" x2=\"218.0\" y2=\"22.0\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"152.0\" y=\"31.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = x − 1</text><circle cx=\"110.0\" cy=\"130.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"118.0\" y=\"146.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text></svg>"
                   }
                 },
                 {
-                  "explain": "Write the tangent.",
+                  "explain": "Write the equation of the tangent using the point and the gradient.",
                   "work": "\\(y-0=1(x-1)\\ \\Rightarrow\\ y=x-1\\)",
                   "figure": {
                     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 250\" width=\"100%\" height=\"auto\" style=\"max-width:360px\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\"><line x1=\"32.0\" y1=\"130.0\" x2=\"307.6\" y2=\"130.0\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"314.0,130.0 306.0,133.2 306.0,126.8\" fill=\"#1e293b\"/><line x1=\"50.0\" y1=\"226.0\" x2=\"50.0\" y2=\"16.4\" stroke=\"#1e293b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><polygon points=\"50.0,10.0 53.2,18.0 46.8,18.0\" fill=\"#1e293b\"/><text x=\"322.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x</text><text x=\"60.0\" y=\"14.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y</text><text x=\"40.0\" y=\"144.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><polyline points=\"63.2,220.8 67.1,205.3 71.0,193.0 74.9,182.8 78.8,174.0 82.7,166.4 86.6,159.7 90.5,153.6 94.4,148.1 98.3,143.0 102.2,138.4 106.1,134.0 110.0,130.0 113.9,126.2 117.8,122.7 121.7,119.3 125.6,116.1 129.5,113.1 133.4,110.2 137.3,107.5 141.2,104.9 145.1,102.4 149.0,100.0 152.9,97.6 156.8,95.4 160.7,93.3 164.6,91.2 168.5,89.2 172.4,87.2 176.3,85.3 180.2,83.5 184.1,81.7 188.0,80.0 191.9,78.4 195.8,76.7 199.7,75.1 203.6,73.6 207.5,72.1 211.4,70.6 215.3,69.2 219.2,67.8 223.1,66.4 227.0,65.1 230.9,63.8 234.8,62.5 238.7,61.3 242.6,60.0 246.5,58.8 250.4,57.6 254.3,56.5 258.2,55.4 262.1,54.2 266.0,53.1 269.9,52.1 273.8,51.0 277.7,50.0 281.6,49.0 285.5,48.0 289.4,47.0 293.3,46.0 297.2,45.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"266.0\" y=\"76.0\" text-anchor=\"middle\" fill=\"#2563eb\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = ln x</text><line x1=\"32.0\" y1=\"208.0\" x2=\"218.0\" y2=\"22.0\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><text x=\"152.0\" y=\"31.0\" text-anchor=\"middle\" fill=\"#dc2626\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"12\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">y = x − 1</text><circle cx=\"110.0\" cy=\"130.0\" r=\"4\" fill=\"#1e293b\"/><text x=\"118.0\" y=\"146.0\" text-anchor=\"middle\" fill=\"#1e293b\" font-family=\"KaTeX_Math,'Times New Roman',serif\" font-size=\"14\" font-weight=\"500\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text></svg>"
@@ -32654,7 +32654,7 @@
                   "work": "\\(\\sum a_k\\ln b_k\\le\\sum a_kb_k-\\sum a_k\\)"
                 },
                 {
-                  "explain": "Use the two given sums.",
+                  "explain": "Use the two sums given in the question to simplify the right side.",
                   "work": "\\(\\sum a_k\\ln b_k\\le1-1=0\\)"
                 },
                 {

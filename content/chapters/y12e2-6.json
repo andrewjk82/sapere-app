@@ -8684,11 +8684,11 @@
               "work": "\\(\\sin x=\\dfrac{2t}{1+t^2},\\quad\\cos x=\\dfrac{1-t^2}{1+t^2},\\quad dx=\\dfrac{2\\,dt}{1+t^2}\\)"
             },
             {
-              "explain": "Change the limits.",
+              "explain": "Change both limits by putting them into the substitution t.",
               "work": "\\(x=\\dfrac{\\pi}{3}\\Rightarrow t=\\tan\\dfrac{\\pi}{6}=\\dfrac{1}{\\sqrt3}\\)\n\\(x=\\dfrac{\\pi}{2}\\Rightarrow t=\\tan\\dfrac{\\pi}{4}=1\\)"
             },
             {
-              "explain": "Put the denominator over \\(1+t^2\\).",
+              "explain": "Put the whole denominator over the common bottom 1 plus t squared.",
               "work": "\\(3\\sin x-4\\cos x+5=\\dfrac{6t-4(1-t^2)+5(1+t^2)}{1+t^2}\\)"
             },
             {
@@ -8696,7 +8696,7 @@
               "work": "\\(6t-4+4t^2+5+5t^2=9t^2+6t+1=(3t+1)^2\\)"
             },
             {
-              "explain": "The factors \\(1+t^2\\) cancel.",
+              "explain": "The factors of 1 plus t squared cancel between the integrand and dx.",
               "work": "\\(\\int_{\\frac{1}{\\sqrt3}}^1\\dfrac{2\\,dt}{(3t+1)^2}\\)"
             },
             {
@@ -8708,11 +8708,11 @@
               "work": "\\(-\\dfrac{1}{6}+\\dfrac{2}{3(\\sqrt3+1)}\\)"
             },
             {
-              "explain": "Rationalise.",
+              "explain": "Rationalise the denominator by multiplying by the conjugate surd.",
               "work": "\\(\\dfrac{2}{3(\\sqrt3+1)}=\\dfrac{\\sqrt3-1}{3}\\)"
             },
             {
-              "explain": "Combine.",
+              "explain": "Combine the two terms over a common denominator to finish.",
               "work": "\\(\\dfrac{\\sqrt3-1}{3}-\\dfrac16=\\dfrac{2\\sqrt3-3}{6}\\)"
             },
             {
@@ -18695,7 +18695,7 @@
               "work": "\\(\\int\\dfrac{dx}{(x-1)^2+3^2}=\\dfrac13\\tan^{-1}\\left(\\dfrac{x-1}{3}\\right)\\)"
             },
             {
-              "explain": "Put the pieces together.",
+              "explain": "Put the two integrals together and add the constant of integration.",
               "work": "\\(x-\\dfrac{10}{3}\\tan^{-1}\\left(\\dfrac{x-1}{3}\\right)+C\\)"
             },
             {
@@ -23187,7 +23187,7 @@
               "work": "\\(u=\\ln x,\\quad dv=x^2\\,dx\\)"
             },
             {
-              "explain": "Differentiate \\(u\\) and integrate \\(dv\\).",
+              "explain": "Differentiate u and integrate dv to get the other two pieces.",
               "work": "\\(du=\\dfrac{1}{x}\\,dx,\\quad v=\\dfrac{x^3}{3}\\)"
             },
             {
@@ -23195,11 +23195,11 @@
               "work": "\\(\\dfrac{x^3}{3}\\ln x-\\int\\dfrac{x^3}{3}\\cdot\\dfrac1x\\,dx\\)"
             },
             {
-              "explain": "Simplify the new integrand.",
+              "explain": "Simplify the new integrand by cancelling one power of x.",
               "work": "\\(\\dfrac{x^3}{3}\\ln x-\\dfrac13\\int x^2\\,dx\\)"
             },
             {
-              "explain": "Integrate.",
+              "explain": "Integrate the remaining power of x and add the constant.",
               "work": "\\(\\dfrac{x^3}{3}\\ln x-\\dfrac{x^3}{9}+C\\)"
             },
             {
@@ -23278,7 +23278,7 @@
               "hint": "The left side becomes the derivative of f(x)/x.",
               "steps": [
                 {
-                  "explain": "Multiply both sides by \\(\\dfrac1x\\).",
+                  "explain": "Multiply both sides of the equation by one over x, as the question suggests.",
                   "work": "\\(\\dfrac1x f'(x)-\\dfrac{1}{x^2}f(x)=x\\cos2x\\)"
                 },
                 {
@@ -23286,7 +23286,7 @@
                   "work": "\\(\\dfrac{d}{dx}\\left(\\dfrac{f(x)}{x}\\right)=x\\cos2x\\)"
                 },
                 {
-                  "explain": "Integrate both sides.",
+                  "explain": "Integrate both sides with respect to x to undo the derivative.",
                   "work": "\\(\\dfrac{f(x)}{x}=\\int x\\cos2x\\,dx\\)"
                 },
                 {
@@ -23294,7 +23294,7 @@
                   "work": "\\(du=dx,\\quad v=\\dfrac12\\sin2x\\)\n\\(\\dfrac x2\\sin2x-\\dfrac12\\int\\sin2x\\,dx\\)"
                 },
                 {
-                  "explain": "Finish the integral.",
+                  "explain": "Finish the integral by integrating the remaining sine term.",
                   "work": "\\(\\dfrac{f(x)}{x}=\\dfrac x2\\sin2x+\\dfrac14\\cos2x+C\\)"
                 },
                 {
@@ -23302,7 +23302,7 @@
                   "work": "\\(2=0+\\dfrac14+C\\ \\Rightarrow\\ C=\\dfrac74\\)"
                 },
                 {
-                  "explain": "Multiply by \\(x\\).",
+                  "explain": "Multiply both sides by x to obtain the function itself.",
                   "work": "\\(f(x)=\\dfrac{x^2}{2}\\sin2x+\\dfrac x4\\cos2x+\\dfrac{7x}{4}\\)"
                 },
                 {
@@ -26394,19 +26394,19 @@
               "work": "\\(=(1+\\tan^2x)\\tan^2x\\,\\sec^2x\\)"
             },
             {
-              "explain": "Let \\(u=\\tan x\\).",
+              "explain": "Let u equal tan x, because its derivative appears in the integrand.",
               "work": "\\(du=\\sec^2x\\,dx\\)"
             },
             {
-              "explain": "Change the limits.",
+              "explain": "Change both limits by putting them into the substitution.",
               "work": "\\(x=\\dfrac{\\pi}{4}\\Rightarrow u=1,\\quad x=\\dfrac{\\pi}{3}\\Rightarrow u=\\sqrt3\\)"
             },
             {
-              "explain": "Rewrite the integral.",
+              "explain": "Rewrite the whole integral in terms of u with the new limits.",
               "work": "\\(\\int_1^{\\sqrt3}(u^2+u^4)\\,du\\)"
             },
             {
-              "explain": "Integrate.",
+              "explain": "Integrate each power of u separately with the power rule.",
               "work": "\\(\\left[\\dfrac{u^3}{3}+\\dfrac{u^5}{5}\\right]_1^{\\sqrt3}\\)"
             },
             {
@@ -26414,7 +26414,7 @@
               "work": "\\(\\dfrac{3\\sqrt3}{3}+\\dfrac{9\\sqrt3}{5}=\\sqrt3+\\dfrac{9\\sqrt3}{5}=\\dfrac{14\\sqrt3}{5}\\)"
             },
             {
-              "explain": "Subtract the lower limit.",
+              "explain": "Subtract the value at the lower limit from the upper value.",
               "work": "\\(\\dfrac13+\\dfrac15=\\dfrac{8}{15}\\)\n\\(\\dfrac{14\\sqrt3}{5}-\\dfrac{8}{15}\\)"
             },
             {
@@ -35320,15 +35320,15 @@
                   "work": "\\(=\\int_0^1\\dfrac{x^{2n-2}(x^2+1)}{1+x^2}\\,dx\\)"
                 },
                 {
-                  "explain": "Cancel.",
+                  "explain": "Cancel the common factor from the top and bottom of the fraction.",
                   "work": "\\(=\\int_0^1x^{2n-2}\\,dx\\)"
                 },
                 {
-                  "explain": "Integrate.",
+                  "explain": "Integrate the power of x with the power rule.",
                   "work": "\\(=\\left[\\dfrac{x^{2n-1}}{2n-1}\\right]_0^1\\)"
                 },
                 {
-                  "explain": "Substitute the limits.",
+                  "explain": "Substitute the two limits; the lower limit contributes nothing.",
                   "work": "\\(=\\dfrac{1}{2n-1}\\ \\blacksquare\\)"
                 }
               ],
@@ -35362,19 +35362,19 @@
                   "work": "\\(I_2\\)"
                 },
                 {
-                  "explain": "Find the starting value.",
+                  "explain": "Find the starting value of the sequence, which is a standard inverse tangent integral.",
                   "work": "\\(I_0=\\int_0^1\\dfrac{dx}{1+x^2}=\\left[\\tan^{-1}x\\right]_0^1=\\dfrac{\\pi}{4}\\)"
                 },
                 {
-                  "explain": "Use (i) with \\(n=1\\).",
+                  "explain": "Use the result of part (i) with n equal to 1.",
                   "work": "\\(I_1=1-I_0=1-\\dfrac{\\pi}{4}\\)"
                 },
                 {
-                  "explain": "Use (i) with \\(n=2\\).",
+                  "explain": "Use the result of part (i) again, this time with n equal to 2.",
                   "work": "\\(I_2=\\dfrac13-I_1\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute the value of the previous integral to finish.",
                   "work": "\\(I_2=\\dfrac13-1+\\dfrac{\\pi}{4}=\\dfrac{\\pi}{4}-\\dfrac23\\)"
                 },
                 {
