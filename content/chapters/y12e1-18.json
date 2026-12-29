@@ -1404,7 +1404,7 @@
               "work": "\\(1-0.55^n>0.9\\)"
             },
             {
-              "explain": "Rearrange.",
+              "explain": "Rearrange the inequality to isolate the power.",
               "work": "\\(0.55^n<0.1\\)"
             },
             {
@@ -1412,7 +1412,7 @@
               "work": "\\(n>\\dfrac{\\ln0.1}{\\ln0.55}\\)"
             },
             {
-              "explain": "Evaluate.",
+              "explain": "Evaluate the logarithm ratio numerically.",
               "work": "\\(n>3.85\\)"
             },
             {
@@ -1461,7 +1461,7 @@
               "hint": "Every one of the five items must be good.",
               "steps": [
                 {
-                  "explain": "The chance a DVD is good.",
+                  "explain": "Find the probability that each item is not faulty.",
                   "work": "\\(1-0.025=0.975\\)"
                 },
                 {
@@ -1473,7 +1473,7 @@
                   "work": "\\(0.975^2\\times0.892^3\\)"
                 },
                 {
-                  "explain": "Evaluate.",
+                  "explain": "Evaluate the product of the probabilities.",
                   "work": "\\(\\approx0.675\\)"
                 },
                 {
@@ -1516,7 +1516,7 @@
                   "work": "\\(1-P(\\text{none})\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute the probability of none from part (i).",
                   "work": "\\(1-0.675=0.325\\)"
                 },
                 {
@@ -3290,15 +3290,15 @@
               "work": "\\(p(1-p)=\\dfrac3{16}\\)"
             },
             {
-              "explain": "Rearrange into a quadratic.",
+              "explain": "Rearrange into a quadratic equation in p.",
               "work": "\\(16p^2-16p+3=0\\)"
             },
             {
-              "explain": "Factorise.",
+              "explain": "Factorise the quadratic expression.",
               "work": "\\((4p-1)(4p-3)=0\\)"
             },
             {
-              "explain": "Solve. The mean equals p.",
+              "explain": "Solve it, noting the mean equals p.",
               "work": "\\(p=\\dfrac14\\ \\text{or}\\ \\dfrac34\\)"
             },
             {
