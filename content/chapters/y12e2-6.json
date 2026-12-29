@@ -274,7 +274,7 @@
           "hint": "Differentiate the two terms separately (chain rule for the square root), add the fractions, then factorise \\(1-x^2\\).",
           "steps": [
             {
-              "explain": "Differentiate the inverse sine.",
+              "explain": "Differentiate the first term using the derivative of inverse sine.",
               "work": "\\(\\dfrac{d}{dx}\\sin^{-1}x=\\dfrac{1}{\\sqrt{1-x^2}}\\)"
             },
             {
@@ -678,11 +678,11 @@
                   "work": "\\(\\int\\dfrac{2}{\\sqrt{2^2-(3x)^2}}\\,dx\\)"
                 },
                 {
-                  "explain": "Let \\(u=3x\\), so \\(du=3\\,dx\\).",
+                  "explain": "Let u = 3x, so that du = 3 dx and dx = du/3.",
                   "work": "\\(dx=\\dfrac{du}{3}\\)\n\\(\\int\\dfrac{2}{\\sqrt{4-u^2}}\\cdot\\dfrac{du}{3}=\\dfrac23\\int\\dfrac{du}{\\sqrt{4-u^2}}\\)"
                 },
                 {
-                  "explain": "Apply \\(\\displaystyle\\int\\dfrac{du}{\\sqrt{a^2-u^2}}=\\sin^{-1}\\dfrac{u}{a}\\) and replace \\(u\\).",
+                  "explain": "Apply the inverse sine integral formula and then replace u by 3x.",
                   "work": "\\(=\\dfrac23\\sin^{-1}\\dfrac{3x}{2}+c\\)"
                 },
                 {
@@ -725,15 +725,15 @@
                   "work": "\\(u=4-9x^2,\\quad du=-18x\\,dx\\)"
                 },
                 {
-                  "explain": "Express \\(2x\\,dx\\) with \\(du\\).",
+                  "explain": "Rewrite 2x dx in terms of du using du = −18x dx.",
                   "work": "\\(2x\\,dx=-\\dfrac19\\,du\\)"
                 },
                 {
-                  "explain": "Integrate the power.",
+                  "explain": "Integrate the power of u by adding one to the index.",
                   "work": "\\(-\\dfrac19\\int u^{-\\frac12}\\,du=-\\dfrac19\\times2u^{\\frac12}+c\\)"
                 },
                 {
-                  "explain": "Replace \\(u\\).",
+                  "explain": "Replace u by 4 − 9x² to return to the variable x.",
                   "work": "\\(=-\\dfrac29\\sqrt{4-9x^2}+c\\)"
                 },
                 {
@@ -5896,7 +5896,7 @@
                   "work": "\\(I=\\int_a^0(a-u)f(a-u)\\,(-du)=\\int_0^a(a-u)f(a-u)\\,du\\)"
                 },
                 {
-                  "explain": "Use \\(f(a-u)=f(u)\\).",
+                  "explain": "Since f(x) = f(a − x), we can replace f(a − u) by f(u).",
                   "work": "\\(I=\\int_0^a(a-u)f(u)\\,du\\)"
                 },
                 {
@@ -5904,7 +5904,7 @@
                   "work": "\\(I=a\\int_0^a f(x)\\,dx-\\int_0^a xf(x)\\,dx=a\\int_0^af(x)\\,dx-I\\)"
                 },
                 {
-                  "explain": "Solve for \\(I\\).",
+                  "explain": "Add I to both sides and divide by two to solve for I.",
                   "work": "\\(2I=a\\int_0^af(x)\\,dx\\ \\Rightarrow\\ I=\\dfrac a2\\int_0^af(x)\\,dx\\ \\blacksquare\\)"
                 }
               ],
@@ -5934,11 +5934,11 @@
               "hint": "Check that \\(f(x)=\\dfrac{\\sin x}{1+\\cos^2x}\\) satisfies \\(f(x)=f(\\pi-x)\\), then use part (i).",
               "steps": [
                 {
-                  "explain": "Check the condition with \\(a=\\pi\\).",
+                  "explain": "Check that the integrand factor satisfies the condition of part (i) with a = π.",
                   "work": "\\(\\sin(\\pi-x)=\\sin x,\\qquad\\cos^2(\\pi-x)=\\cos^2x\\ \\Rightarrow\\ f(\\pi-x)=f(x)\\)"
                 },
                 {
-                  "explain": "Apply part (i).",
+                  "explain": "Apply part (i) with a = π to remove the factor x from the integral.",
                   "work": "\\(I=\\dfrac{\\pi}{2}\\int_0^{\\pi}\\dfrac{\\sin x}{1+\\cos^2x}\\,dx\\)"
                 },
                 {
@@ -5946,7 +5946,7 @@
                   "work": "\\(I=\\dfrac{\\pi}{2}\\int_{-1}^{1}\\dfrac{du}{1+u^2}\\)"
                 },
                 {
-                  "explain": "Evaluate.",
+                  "explain": "Integrate to an inverse tangent and substitute the two limits.",
                   "work": "\\(=\\dfrac{\\pi}{2}\\left[\\tan^{-1}u\\right]_{-1}^{1}=\\dfrac{\\pi}{2}\\left(\\dfrac{\\pi}{4}+\\dfrac{\\pi}{4}\\right)=\\dfrac{\\pi^2}{4}\\)"
                 },
                 {
@@ -12706,7 +12706,7 @@
               "hint": "Multiply through by \\(x(x-2)^2\\) and substitute \\(x=0\\) and \\(x=2\\). Use one more value for \\(B\\).",
               "steps": [
                 {
-                  "explain": "Clear the denominators.",
+                  "explain": "Multiply both sides by x(x − 2)² to clear the denominators.",
                   "work": "\\(8-x=A(x-2)^2+Bx(x-2)+Cx\\)"
                 },
                 {
@@ -12718,7 +12718,7 @@
                   "work": "\\(6=2C\\ \\Rightarrow\\ C=3\\)"
                 },
                 {
-                  "explain": "Compare the coefficients of \\(x^2\\).",
+                  "explain": "Compare the coefficients of x² on both sides to find B.",
                   "work": "\\(0=A+B\\ \\Rightarrow\\ B=-2\\)"
                 },
                 {
@@ -12757,11 +12757,11 @@
               "hint": "Integrate term by term. The last fraction is a power, not a logarithm.",
               "steps": [
                 {
-                  "explain": "Use part (i).",
+                  "explain": "Use part (i) to write the integrand as three simpler fractions.",
                   "work": "\\(\\int\\left(\\dfrac2x-\\dfrac{2}{x-2}+\\dfrac{3}{(x-2)^2}\\right)dx\\)"
                 },
                 {
-                  "explain": "The first two give logarithms.",
+                  "explain": "The first two fractions integrate to logarithms, which combine into one.",
                   "work": "\\(2\\ln|x|-2\\ln|x-2|=2\\ln\\left|\\dfrac{x}{x-2}\\right|\\)"
                 },
                 {
@@ -12769,7 +12769,7 @@
                   "work": "\\(\\int3(x-2)^{-2}\\,dx=\\dfrac{3(x-2)^{-1}}{-1}=-\\dfrac{3}{x-2}\\)"
                 },
                 {
-                  "explain": "Combine.",
+                  "explain": "Add the logarithm and the power term, with the constant of integration.",
                   "work": "\\(=2\\ln\\left|\\dfrac{x}{x-2}\\right|-\\dfrac{3}{x-2}+c\\)"
                 },
                 {
@@ -21763,15 +21763,15 @@
               "work": "\\(u=\\log_e x,\\ du=\\dfrac{1}{x}dx;\\qquad dv=x^4\\,dx,\\ v=\\dfrac{x^5}{5}\\)"
             },
             {
-              "explain": "Apply \\(\\displaystyle\\int u\\,dv=uv-\\int v\\,du\\).",
+              "explain": "Apply the integration by parts formula ∫u dv = uv − ∫v du.",
               "work": "\\(\\int x^4\\log_e x\\,dx=\\dfrac{x^5}{5}\\log_e x-\\int\\dfrac{x^5}{5}\\cdot\\dfrac1x\\,dx\\)"
             },
             {
-              "explain": "Simplify the new integral.",
+              "explain": "Simplify the integrand of the new integral by cancelling one power of x.",
               "work": "\\(=\\dfrac{x^5\\log_e x}{5}-\\dfrac15\\int x^4\\,dx\\)"
             },
             {
-              "explain": "Integrate.",
+              "explain": "Integrate x⁴ and keep the constant of integration.",
               "work": "\\(=\\dfrac{x^5\\log_e x}{5}-\\dfrac{x^5}{25}+c\\)"
             },
             {
@@ -25201,11 +25201,11 @@
               "work": "\\(\\cos^4x=\\left(1-\\sin^2x\\right)^2\\)"
             },
             {
-              "explain": "Substitute \\(u=\\sin x\\), \\(du=\\cos x\\,dx\\).",
+              "explain": "Let u = sin x, so du = cos x dx, and expand the square.",
               "work": "\\(\\int u^2(1-u^2)^2\\,du=\\int\\left(u^2-2u^4+u^6\\right)du\\)"
             },
             {
-              "explain": "Integrate and replace \\(u\\).",
+              "explain": "Integrate each power of u and then replace u by sin x.",
               "work": "\\(=\\dfrac{\\sin^3x}{3}-\\dfrac{2\\sin^5x}{5}+\\dfrac{\\sin^7x}{7}+c\\)"
             },
             {
@@ -31794,7 +31794,7 @@
                   "work": "\\(\\left(1-\\sqrt x\\right)^{n-1}\\left[1-\\left(1-\\sqrt x\\right)\\right]\\)"
                 },
                 {
-                  "explain": "Simplify the bracket.",
+                  "explain": "Simplify inside the bracket, which leaves √x and gives the left side.",
                   "work": "\\(=\\left(1-\\sqrt x\\right)^{n-1}\\sqrt x=\\text{LHS}\\ \\blacksquare\\)"
                 }
               ],
@@ -31824,11 +31824,11 @@
               "hint": "Integrate by parts with \\(u=(1-\\sqrt x)^n\\), then use part (i).",
               "steps": [
                 {
-                  "explain": "Choose the parts.",
+                  "explain": "Choose the parts for integration by parts, with dv = dx.",
                   "work": "\\(u=\\left(1-\\sqrt x\\right)^n,\\qquad dv=dx,\\quad v=x\\)"
                 },
                 {
-                  "explain": "Differentiate \\(u\\).",
+                  "explain": "Differentiate u using the chain rule on (1 − √x) to the power n.",
                   "work": "\\(du=n\\left(1-\\sqrt x\\right)^{n-1}\\times\\left(-\\dfrac{1}{2\\sqrt x}\\right)dx\\)"
                 },
                 {
@@ -31836,15 +31836,15 @@
                   "work": "\\(I_n=\\left[x\\left(1-\\sqrt x\\right)^n\\right]_0^1+\\dfrac n2\\int_0^1\\dfrac{x}{\\sqrt x}\\left(1-\\sqrt x\\right)^{n-1}dx\\)"
                 },
                 {
-                  "explain": "Simplify.",
+                  "explain": "Simplify the product of x and 1/√x to √x and take out n/2.",
                   "work": "\\(I_n=\\dfrac n2\\int_0^1\\sqrt x\\left(1-\\sqrt x\\right)^{n-1}dx\\)"
                 },
                 {
-                  "explain": "Use part (i).",
+                  "explain": "Use part (i) to split the integral into two integrals of the same type.",
                   "work": "\\(I_n=\\dfrac n2\\left(I_{n-1}-I_n\\right)\\)"
                 },
                 {
-                  "explain": "Solve for \\(I_n\\).",
+                  "explain": "Multiply by two and then collect the I_n terms on one side.",
                   "work": "\\(2I_n=nI_{n-1}-nI_n\\)\n\\((n+2)I_n=nI_{n-1}\\ \\Rightarrow\\ I_n=\\dfrac{n}{n+2}I_{n-1}\\ \\blacksquare\\)"
                 }
               ],
@@ -31874,11 +31874,11 @@
               "hint": "Find \\(I_0\\), then apply the reduction formula repeatedly and watch the factors cancel.",
               "steps": [
                 {
-                  "explain": "Starting value.",
+                  "explain": "From part (ii), find the starting value I₀, the integral of 1 from 0 to 1.",
                   "work": "\\(I_0=\\int_0^11\\,dx=1\\)"
                 },
                 {
-                  "explain": "Apply the formula repeatedly.",
+                  "explain": "Apply the reduction formula again and again down to I₀.",
                   "work": "\\(I_{100}=\\dfrac{100}{102}\\times\\dfrac{99}{101}\\times\\dfrac{98}{100}\\times\\dots\\times\\dfrac{2}{4}\\times\\dfrac13\\times I_0\\)"
                 },
                 {
@@ -31886,7 +31886,7 @@
                   "work": "\\(I_{100}=\\dfrac{1\\times2}{101\\times102}\\)"
                 },
                 {
-                  "explain": "Simplify.",
+                  "explain": "Cancel the fraction to lowest terms for the final value.",
                   "work": "\\(=\\dfrac{2}{10302}=\\dfrac{1}{5151}\\)"
                 },
                 {

@@ -2943,7 +2943,7 @@
               "work": "\\(\\text{take }y=x^2:\\quad x^2>x^2+1\\ \\text{is false}\\)\n\\(\\therefore\\ \\text{no such }x\\text{ exists, so }(C)\\ \\text{is false}\\)"
             },
             {
-              "explain": "(D) only needs one pair.",
+              "explain": "Option D only needs one pair that works, so test x = 0 and y = 0.",
               "work": "\\(x=0,\\ y=0:\\quad 0<1\\ \\checkmark\\qquad\\therefore\\ (D)\\ \\text{is true}\\)"
             },
             {
@@ -8222,7 +8222,7 @@
               "hint": "Take the smallest perfect number and one of its multiples, then add the factors.",
               "steps": [
                 {
-                  "explain": "6 is perfect.",
+                  "explain": "First confirm that 6 is perfect by adding its proper factors.",
                   "work": "\\(1+2+3=6\\)"
                 },
                 {
@@ -8230,7 +8230,7 @@
                   "work": "\\(\\text{factors of }12\\text{ excluding }12:\\ 1,2,3,4,6\\)"
                 },
                 {
-                  "explain": "Add them.",
+                  "explain": "Add the proper factors of 12 and compare the total with 12.",
                   "work": "\\(1+2+3+4+6=16\\neq12\\)"
                 },
                 {
@@ -8272,7 +8272,7 @@
                   "work": "\\(\\text{Each }kf_i\\text{ divides }kp\\text{ and }kf_i<kp\\)"
                 },
                 {
-                  "explain": "Add these factors.",
+                  "explain": "Add all these factors and take out the common factor k.",
                   "work": "\\(kf_1+kf_2+\\dots+kf_n=k(f_1+\\dots+f_n)=kp\\)"
                 },
                 {
@@ -18872,15 +18872,15 @@
               "hint": "Start from a square, which is never negative.",
               "steps": [
                 {
-                  "explain": "A square is never negative.",
+                  "explain": "The square of any real number is never negative, so start with this square.",
                   "work": "\\(\\left(\\sqrt x-\\sqrt y\\right)^2\\ge0\\)"
                 },
                 {
-                  "explain": "Expand.",
+                  "explain": "Expand the square using (a − b)² = a² − 2ab + b².",
                   "work": "\\(x-2\\sqrt{xy}+y\\ge0\\)"
                 },
                 {
-                  "explain": "Rearrange.",
+                  "explain": "Add 2√(xy) to both sides to make it the subject of the inequality.",
                   "work": "\\(2\\sqrt{xy}\\le x+y\\ \\blacksquare\\)"
                 }
               ],
@@ -18918,7 +18918,7 @@
                   "work": "\\(8\\sqrt{x^2y^2z^2}\\le(x+y)(x+z)(y+z)\\)"
                 },
                 {
-                  "explain": "Simplify the root (all positive).",
+                  "explain": "All numbers are positive, so simplify the square root of the squares to xyz.",
                   "work": "\\(8xyz\\le(x+y)(x+z)(y+z)\\ \\blacksquare\\)"
                 }
               ],
@@ -18948,7 +18948,7 @@
               "hint": "Choose \\(x\\), \\(y\\), \\(z\\) so that \\(x+y=a\\), \\(x+z=b\\) and \\(y+z=c\\).",
               "steps": [
                 {
-                  "explain": "Choose",
+                  "explain": "Choose x, y and z as half of each combination of the sides.",
                   "work": "\\(x=\\dfrac{a+b-c}{2},\\quad y=\\dfrac{a-b+c}{2},\\quad z=\\dfrac{-a+b+c}{2}\\)"
                 },
                 {
@@ -18956,15 +18956,15 @@
                   "work": "\\(a+b>c,\\ \\ a+c>b,\\ \\ b+c>a\\)"
                 },
                 {
-                  "explain": "Add in pairs.",
+                  "explain": "Add the new variables in pairs to recover the sides a, b and c.",
                   "work": "\\(x+y=a,\\qquad x+z=b,\\qquad y+z=c\\)"
                 },
                 {
-                  "explain": "Substitute into part (ii).",
+                  "explain": "Substitute these values into the inequality from part (ii).",
                   "work": "\\(8xyz\\le abc\\)"
                 },
                 {
-                  "explain": "Since \\(8xyz=(a+b-c)(a-b+c)(-a+b+c)\\):",
+                  "explain": "Expand 8xyz back into the three brackets to finish the proof.",
                   "work": "\\((a+b-c)(a-b+c)(-a+b+c)\\le abc\\ \\blacksquare\\)"
                 }
               ],
@@ -26447,11 +26447,11 @@
           "hint": "Check \\(n=2\\), assume for \\(n=k\\), add the next term to both sides and compare with \\(\\dfrac{(k+1)^2}{k+2}\\).",
           "steps": [
             {
-              "explain": "Base case \\(n=2\\).",
+              "explain": "Check the first case n = 2 by evaluating both sides separately.",
               "work": "\\(\\text{LHS}=\\dfrac12+\\dfrac23=\\dfrac76,\\quad\\text{RHS}=\\dfrac43=\\dfrac86\\)\n\\(\\dfrac76<\\dfrac86\\ \\checkmark\\)"
             },
             {
-              "explain": "Assume true for \\(n=k\\).",
+              "explain": "Assume the statement is true for some integer n = k.",
               "work": "\\(\\dfrac12+\\dots+\\dfrac{k}{k+1}<\\dfrac{k^2}{k+1}\\)"
             },
             {
@@ -26463,7 +26463,7 @@
               "work": "\\(\\text{LHS}<\\dfrac{k^2}{k+1}+\\dfrac{k+1}{k+2}\\)"
             },
             {
-              "explain": "Put over one denominator.",
+              "explain": "Put the two fractions over one common denominator and expand the top.",
               "work": "\\(=\\dfrac{k^2(k+2)+(k+1)^2}{(k+1)(k+2)}=\\dfrac{k^3+3k^2+2k+1}{(k+1)(k+2)}\\)"
             },
             {
@@ -26475,7 +26475,7 @@
               "work": "\\(k^3+3k^2+2k+1<k^3+3k^2+3k+1\\quad(k\\ge2)\\)\n\\(\\therefore\\ \\text{LHS}<\\dfrac{(k+1)^2}{k+2}\\)"
             },
             {
-              "explain": "Conclude.",
+              "explain": "State the conclusion of the induction from the base case and the inductive step.",
               "work": "\\(\\text{True for }n=2,\\text{ and true for }k\\Rightarrow\\text{true for }k+1.\\ \\text{By induction, true for all }n\\ge2.\\ \\blacksquare\\)"
             }
           ],

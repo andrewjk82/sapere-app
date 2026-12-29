@@ -176,11 +176,11 @@
                   "work": "\\(2\\sin\\dfrac{k\\pi}{6}\\cos\\dfrac{k\\pi}{6}=\\sin\\dfrac{k\\pi}{3}\\)"
                 },
                 {
-                  "explain": "Compare with \\(\\sin2k\\theta\\).",
+                  "explain": "Comparing with sin 2kθ gives the value of θ and the number of terms.",
                   "work": "\\(\\theta=\\dfrac{\\pi}{6},\\quad n=302\\)"
                 },
                 {
-                  "explain": "Apply part (i). Note \\(2\\sin\\dfrac{\\pi}{6}=1\\).",
+                  "explain": "Apply part (i), noting that 2 sin(π/6) equals one, to get the sum.",
                   "work": "\\(\\sum_{k=1}^{302}\\sin\\dfrac{k\\pi}{3}=\\cos\\dfrac{\\pi}{6}-\\cos\\dfrac{605\\pi}{6}\\)"
                 },
                 {
@@ -188,7 +188,7 @@
                   "work": "\\(\\dfrac{605\\pi}{6}-100\\pi=\\dfrac{5\\pi}{6}\\)"
                 },
                 {
-                  "explain": "Evaluate.",
+                  "explain": "Subtract the two exact cosine values to evaluate the sum.",
                   "work": "\\(\\dfrac{\\sqrt3}{2}-\\left(-\\dfrac{\\sqrt3}{2}\\right)=\\sqrt3\\)"
                 },
                 {
@@ -2179,11 +2179,17 @@
               "steps": [
                 {
                   "explain": "From part (i), for every \\(x\\):",
-                  "work": "\\(\\dfrac18\\le\\dfrac{1}{5+3\\cos x}\\le\\dfrac12\\)"
+                  "work": "\\(\\dfrac18\\le\\dfrac{1}{5+3\\cos x}\\le\\dfrac12\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\"><line x1=\"35.0\" y1=\"235.0\" x2=\"330.0\" y2=\"235.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"250.0\" x2=\"60.0\" y2=\"50.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polyline points=\"60.0,197.5 68.4,197.5 76.8,197.4 85.1,197.3 93.5,197.2 101.9,197.0 110.3,196.8 118.6,196.5 127.0,196.2 135.4,195.9 143.8,195.5 152.2,195.1 160.5,194.6 168.9,194.1 177.3,193.5 185.7,192.9 194.0,192.2 202.4,191.4 210.8,190.6 219.2,189.8 227.6,188.8 235.9,187.8 244.3,186.8 252.7,185.6 261.1,184.4 269.4,183.1 277.8,181.7 286.2,180.1 294.6,178.5 303.0,176.8 311.3,175.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><text x=\"311.3\" y=\"243.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"302.3\" y1=\"247.0\" x2=\"320.3\" y2=\"247.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"311.3\" y=\"260.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"170.0\" y=\"37.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">⅛ ≤ 1/(5 + 3 cos x) ≤ ½</text><text x=\"180.0\" y=\"282.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">bounds</text><text x=\"340.0\" y=\"298.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">sketch</text><text x=\"170.0\" y=\"22.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">bounds</text><text x=\"170.0\" y=\"292.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text></svg>"
+                  }
                 },
                 {
                   "explain": "Integrate all three over \\(\\left[0,\\dfrac{\\pi}{2}\\right]\\); the order is kept.",
-                  "work": "\\(\\int_0^{\\frac{\\pi}{2}}\\dfrac18\\,dx\\le\\int_0^{\\frac{\\pi}{2}}\\dfrac{dx}{5+3\\cos x}\\le\\int_0^{\\frac{\\pi}{2}}\\dfrac12\\,dx\\)"
+                  "work": "\\(\\int_0^{\\frac{\\pi}{2}}\\dfrac18\\,dx\\le\\int_0^{\\frac{\\pi}{2}}\\dfrac{dx}{5+3\\cos x}\\le\\int_0^{\\frac{\\pi}{2}}\\dfrac12\\,dx\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\"><line x1=\"35.0\" y1=\"235.0\" x2=\"330.0\" y2=\"235.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"250.0\" x2=\"60.0\" y2=\"50.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"60.0,235.0 60.0,197.5 311.3,197.5 311.3,235.0\" fill=\"#16a34a\" fill-opacity=\"0.25\"/><polyline points=\"60.0,197.5 68.4,197.5 76.8,197.4 85.1,197.3 93.5,197.2 101.9,197.0 110.3,196.8 118.6,196.5 127.0,196.2 135.4,195.9 143.8,195.5 152.2,195.1 160.5,194.6 168.9,194.1 177.3,193.5 185.7,192.9 194.0,192.2 202.4,191.4 210.8,190.6 219.2,189.8 227.6,188.8 235.9,187.8 244.3,186.8 252.7,185.6 261.1,184.4 269.4,183.1 277.8,181.7 286.2,180.1 294.6,178.5 303.0,176.8 311.3,175.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><text x=\"311.3\" y=\"243.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"302.3\" y1=\"247.0\" x2=\"320.3\" y2=\"247.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"311.3\" y=\"260.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"170.0\" y=\"37.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">∫⅛ ≤ ∫ ≤ ∫½</text><text x=\"180.0\" y=\"282.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">integrate</text><text x=\"340.0\" y=\"298.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">sketch</text><text x=\"170.0\" y=\"22.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">integrate</text><text x=\"170.0\" y=\"292.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text></svg>"
+                  }
                 },
                 {
                   "explain": "The outer integrals are areas of rectangles of width \\(\\dfrac{\\pi}{2}\\).",
@@ -2193,8 +2199,11 @@
                   }
                 },
                 {
-                  "explain": "Conclude.",
-                  "work": "\\(\\therefore\\ \\dfrac{\\pi}{16}\\le\\int_0^{\\frac{\\pi}{2}}\\dfrac{dx}{5+3\\cos x}\\le\\dfrac{\\pi}{4}\\ \\blacksquare\\)"
+                  "explain": "Both constant integrals are computed, so the required inequality follows.",
+                  "work": "\\(\\therefore\\ \\dfrac{\\pi}{16}\\le\\int_0^{\\frac{\\pi}{2}}\\dfrac{dx}{5+3\\cos x}\\le\\dfrac{\\pi}{4}\\ \\blacksquare\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\"><line x1=\"35.0\" y1=\"235.0\" x2=\"330.0\" y2=\"235.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"250.0\" x2=\"60.0\" y2=\"50.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"60.0,235.0 60.0,197.5 311.3,197.5 311.3,235.0\" fill=\"#16a34a\" fill-opacity=\"0.25\"/><line x1=\"60.0\" y1=\"85.0\" x2=\"311.3\" y2=\"85.0\" stroke=\"#d97706\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"319.3\" y=\"85.0\" text-anchor=\"start\" font-size=\"13\" font-weight=\"600\" fill=\"#d97706\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">½</text><text x=\"319.3\" y=\"197.5\" text-anchor=\"start\" font-size=\"13\" font-weight=\"600\" fill=\"#16a34a\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">⅛</text><polyline points=\"60.0,197.5 68.4,197.5 76.8,197.4 85.1,197.3 93.5,197.2 101.9,197.0 110.3,196.8 118.6,196.5 127.0,196.2 135.4,195.9 143.8,195.5 152.2,195.1 160.5,194.6 168.9,194.1 177.3,193.5 185.7,192.9 194.0,192.2 202.4,191.4 210.8,190.6 219.2,189.8 227.6,188.8 235.9,187.8 244.3,186.8 252.7,185.6 261.1,184.4 269.4,183.1 277.8,181.7 286.2,180.1 294.6,178.5 303.0,176.8 311.3,175.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><text x=\"311.3\" y=\"243.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π</text><line x1=\"302.3\" y1=\"247.0\" x2=\"320.3\" y2=\"247.0\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><text x=\"311.3\" y=\"260.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2</text><text x=\"170.0\" y=\"37.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π÷16 ≤ integral ≤ π÷4</text><text x=\"180.0\" y=\"282.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">result</text><text x=\"340.0\" y=\"298.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">sketch</text><text x=\"170.0\" y=\"22.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">result</text><text x=\"170.0\" y=\"292.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text></svg>"
+                  }
                 }
               ],
               "keyPoints": [
@@ -2223,11 +2232,11 @@
               "hint": "Let \\(t=\\tan\\dfrac x2\\), and change \\(dx\\), \\(\\cos x\\) and the limits. Keep radians.",
               "steps": [
                 {
-                  "explain": "The substitutions.",
+                  "explain": "Use t = tan(x/2) and replace dx and cos x in terms of t.",
                   "work": "\\(t=\\tan\\dfrac x2,\\quad dx=\\dfrac{2\\,dt}{1+t^2},\\quad\\cos x=\\dfrac{1-t^2}{1+t^2}\\)"
                 },
                 {
-                  "explain": "Limits.",
+                  "explain": "Change the limits: x = 0 gives t = 0 and x = π/2 gives t = 1.",
                   "work": "\\(x=0\\Rightarrow t=0,\\qquad x=\\dfrac{\\pi}{2}\\Rightarrow t=\\tan\\dfrac{\\pi}{4}=1\\)"
                 },
                 {
@@ -2235,11 +2244,11 @@
                   "work": "\\(\\int_0^1\\dfrac{2\\,dt}{5(1+t^2)+3(1-t^2)}=\\int_0^1\\dfrac{2\\,dt}{8+2t^2}=\\int_0^1\\dfrac{dt}{4+t^2}\\)"
                 },
                 {
-                  "explain": "Inverse tangent integral.",
+                  "explain": "Integrate using the inverse tangent formula with a = 2.",
                   "work": "\\(=\\left[\\dfrac12\\tan^{-1}\\dfrac t2\\right]_0^1=\\dfrac12\\tan^{-1}\\dfrac12\\)"
                 },
                 {
-                  "explain": "Evaluate in radians.",
+                  "explain": "Evaluate the inverse tangent in radians and round to three decimals.",
                   "work": "\\(\\approx0.232\\)"
                 },
                 {
