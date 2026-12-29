@@ -1113,15 +1113,15 @@
           "hint": "Divide first.",
           "steps": [
             {
-              "explain": "Rewrite the numerator.",
+              "explain": "Rewrite the numerator so that the division by x + 1 becomes easy.",
               "work": "\\(x^2=(x+1)(x-1)+1\\)"
             },
             {
-              "explain": "Divide.",
+              "explain": "Divide each part of the numerator by x + 1.",
               "work": "\\(\\dfrac{x^2}{x+1}=x-1+\\dfrac{1}{x+1}\\)"
             },
             {
-              "explain": "Integrate term by term.",
+              "explain": "Integrate the resulting expression term by term.",
               "work": "\\(\\dfrac{x^2}{2}-x+\\ln|x+1|+c\\)"
             },
             {
@@ -15089,27 +15089,27 @@
           "hint": "Use A over the linear factor and Bx+C over the quadratic factor.",
           "steps": [
             {
-              "explain": "Write the form.",
+              "explain": "Write the form of the partial fractions for these two factors.",
               "work": "\\(x^2+8x+11=A(x^2+2)+(B\\,x+C)(x-3)\\)"
             },
             {
-              "explain": "Put \\(x=3\\).",
+              "explain": "Put x = 3 into the identity to find the first constant.",
               "work": "\\(44=11A\\Rightarrow A=4\\)"
             },
             {
-              "explain": "Put \\(x=0\\).",
+              "explain": "Put x = 0 into the identity to find the next constant.",
               "work": "\\(11=8-3C\\Rightarrow C=-1\\)"
             },
             {
-              "explain": "Compare the squared terms.",
+              "explain": "Compare the coefficients of x² on both sides.",
               "work": "\\(1=A+B\\Rightarrow B=-3\\)"
             },
             {
-              "explain": "Split the integral.",
+              "explain": "Split the integral into the separate partial fractions.",
               "work": "\\(\\int\\dfrac{4}{x-3}\\,dx-\\dfrac32\\int\\dfrac{2x}{x^2+2}\\,dx-\\int\\dfrac{dx}{x^2+2}\\)"
             },
             {
-              "explain": "Integrate each part.",
+              "explain": "Integrate each part, using a logarithm and an inverse tangent.",
               "work": "\\(4\\ln|x-3|-\\dfrac32\\ln(x^2+2)-\\dfrac{1}{\\sqrt2}\\tan^{-1}\\dfrac{x}{\\sqrt2}+c\\)"
             },
             {
@@ -18820,23 +18820,23 @@
           "hint": "Split the numerator into a derivative part and a constant.",
           "steps": [
             {
-              "explain": "Split the numerator.",
+              "explain": "Split the numerator into a multiple of the derivative plus a constant.",
               "work": "\\(x+1=-\\dfrac12(3-2x)+\\dfrac52\\)"
             },
             {
-              "explain": "First part.",
+              "explain": "Integrate the first part with a substitution.",
               "work": "\\(-\\dfrac12\\int_1^2\\dfrac{3-2x}{\\sqrt{-2+3x-x^2}}\\,dx=-\\left[\\sqrt{-2+3x-x^2}\\right]_1^2=0\\)"
             },
             {
-              "explain": "Complete the square.",
+              "explain": "Complete the square under the square root.",
               "work": "\\(-2+3x-x^2=\\dfrac14-\\left(x-\\dfrac32\\right)^2\\)"
             },
             {
-              "explain": "Second part.",
+              "explain": "Integrate the second part using the inverse sine formula.",
               "work": "\\(\\dfrac52\\left[\\sin^{-1}(2x-3)\\right]_1^2\\)"
             },
             {
-              "explain": "Evaluate.",
+              "explain": "Evaluate both parts at the two limits and add.",
               "work": "\\(\\dfrac52\\left(\\dfrac{\\pi}{2}+\\dfrac{\\pi}{2}\\right)=\\dfrac{5\\pi}{2}\\)"
             },
             {
@@ -23450,23 +23450,23 @@
           "hint": "Integrate by parts, differentiating x.",
           "steps": [
             {
-              "explain": "Choose the parts.",
+              "explain": "Choose the parts for integration by parts: u = x and dv = e^(−2x) dx.",
               "work": "\\(u=x,\\quad dv=e^{-2x}\\,dx\\)"
             },
             {
-              "explain": "Differentiate and integrate.",
+              "explain": "Differentiate u and integrate dv to obtain du and v.",
               "work": "\\(du=dx,\\quad v=-\\dfrac12e^{-2x}\\)"
             },
             {
-              "explain": "Apply the formula.",
+              "explain": "Apply the integration by parts formula uv − ∫v du.",
               "work": "\\(-\\dfrac x2e^{-2x}+\\dfrac12\\int e^{-2x}\\,dx\\)"
             },
             {
-              "explain": "Integrate the last term.",
+              "explain": "Integrate the last term, which is another exponential.",
               "work": "\\(-\\dfrac x2e^{-2x}-\\dfrac14e^{-2x}+c\\)"
             },
             {
-              "explain": "Factorise.",
+              "explain": "Factorise the common exponential to tidy the answer.",
               "work": "\\(-\\dfrac14e^{-2x}(2x+1)+c\\)"
             },
             {
@@ -35687,11 +35687,11 @@
           "hint": "Integrate by parts with dv = dx.",
           "steps": [
             {
-              "explain": "Choose the parts.",
+              "explain": "Choose the parts for integration by parts.",
               "work": "\\(u=(1-x^2)^{\\frac{n-1}{2}},\\quad v=x\\)"
             },
             {
-              "explain": "Differentiate.",
+              "explain": "Differentiate the power of (1 − x²) with the chain rule.",
               "work": "\\(du=-(n-1)x(1-x^2)^{\\frac{n-3}{2}}\\,dx\\)"
             },
             {
@@ -35699,19 +35699,19 @@
               "work": "\\(\\left[x(1-x^2)^{\\frac{n-1}{2}}\\right]_0^1=0\\)"
             },
             {
-              "explain": "So",
+              "explain": "So the integral becomes an integral containing x².",
               "work": "\\(I_n=(n-1)\\int_0^1x^2(1-x^2)^{\\frac{n-3}{2}}\\,dx\\)"
             },
             {
-              "explain": "Rewrite the square.",
+              "explain": "Rewrite x² as 1 − (1 − x²) to get back to the original form.",
               "work": "\\(x^2=1-(1-x^2)\\)"
             },
             {
-              "explain": "Split the integral.",
+              "explain": "Split the integral into two integrals of the same type.",
               "work": "\\(I_n=(n-1)(I_{n-2}-I_n)\\)"
             },
             {
-              "explain": "Collect.",
+              "explain": "Collect the Iₙ terms on one side to obtain the reduction formula.",
               "work": "\\(n\\,I_n=(n-1)\\,I_{n-2}\\)"
             }
           ],
