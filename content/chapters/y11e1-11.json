@@ -4399,7 +4399,7 @@
           "hint": "A DOUBLE factor \\((x-1)^{2}\\) means \\(x=1\\) is a double root: both \\(P(1)=0\\) AND \\(P'(1)=0\\). Use the two equations to find \\(a\\) and \\(b\\).",
           "steps": [
             {
-              "explain": "\\(x=1\\) is a root: \\(P(1)=0\\).",
+              "explain": "Since x = 1 is a root, substitute to get P(1) = 0.",
               "work": "\\(1+a+b+5=0\\ \\Rightarrow\\ a+b=-6\\qquad(1)\\)"
             },
             {
@@ -4411,7 +4411,7 @@
               "work": "\\(a=3\\)"
             },
             {
-              "explain": "Substitute \\(a=3\\) into (1).",
+              "explain": "Substitute a = 3 into equation one.",
               "work": "\\(3+b=-6\\ \\Rightarrow\\ b=-9\\)"
             },
             {

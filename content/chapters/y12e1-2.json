@@ -3720,7 +3720,7 @@
           "hint": "Induction has 3 parts: (1) BASE CASE \\(n=1\\); (2) ASSUME \\(n=k\\): \\(3^{2k+1}+2^{k+2}=7p\\); (3) STEP: prove \\(n=k+1\\) by rewriting \\(3^{2(k+1)+1}=3^{2k+3}=3^{2}\\times3^{2k+1}\\) and substituting the assumption.",
           "steps": [
             {
-              "explain": "Base case \\(n=1\\): evaluate \\(3^{2(1)+1}+2^{1+2}=3^{3}+2^{3}=27+8\\).",
+              "explain": "Check the base case by substituting n = 1.",
               "work": "\\(27+8=35=7\\times5\\ \\checkmark\\)"
             },
             {

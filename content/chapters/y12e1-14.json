@@ -13896,11 +13896,11 @@
               "work": "\\(\\dfrac{dT}{dt}=A\\times(-k)e^{-kt}=-kAe^{-kt}\\)"
             },
             {
-              "explain": "From \\(T=3+Ae^{-kt}\\) we get \\(Ae^{-kt}=T-3\\).",
+              "explain": "Rearrange the given temperature equation first.",
               "work": "\\(T-3=Ae^{-kt}\\)"
             },
             {
-              "explain": "Substitute \\(Ae^{-kt}=T-3\\).",
+              "explain": "Substitute this expression into the derivative.",
               "work": "\\(\\dfrac{dT}{dt}=-k\\left(Ae^{-kt}\\right)=-k(T-3)\\ \\checkmark\\)"
             }
           ],
@@ -13938,7 +13938,7 @@
               "work": "\\(25=3+A\\ \\Rightarrow\\ A=22\\ \\Rightarrow\\ T=3+22e^{-kt}\\)"
             },
             {
-              "explain": "Find \\(k\\): \\(t=10\\), \\(T=11\\).",
+              "explain": "Use the reading T = 11 at t = 10 to find k.",
               "work": "\\(11=3+22e^{-10k}\\ \\Rightarrow\\ 8=22e^{-10k}\\ \\Rightarrow\\ e^{-10k}=\\dfrac{4}{11}\\)"
             },
             {
@@ -13950,7 +13950,7 @@
               "work": "\\(T=3+22e^{-15(0.1011\\ldots)}=3+22(0.2194\\ldots)=7.82\\ldots\\)"
             },
             {
-              "explain": "Round to 1 decimal place.",
+              "explain": "Round the temperature to one decimal place.",
               "work": "\\(T\\approx7.8^{\\circ}\\text{C}\\)"
             },
             {

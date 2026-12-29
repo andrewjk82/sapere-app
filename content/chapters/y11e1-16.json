@@ -886,7 +886,7 @@
               "work": "\\(2\\sin\\alpha\\cos\\beta=a+b\\)"
             },
             {
-              "explain": "Divide by 2.",
+              "explain": "Divide both sides of the equation by two.",
               "work": "\\(\\sin\\alpha\\cos\\beta=\\dfrac{a+b}{2}\\)"
             },
             {
@@ -932,11 +932,11 @@
               "work": "\\(\\cos(A-B)-\\cos(A+B)=2\\sin A\\sin B\\)"
             },
             {
-              "explain": "Divide by 2.",
+              "explain": "Divide both sides of the identity by two.",
               "work": "\\(\\sin A\\sin B=\\dfrac{1}{2}\\left[\\cos(A-B)-\\cos(A+B)\\right]\\)"
             },
             {
-              "explain": "Substitute \\(A=3x\\) and \\(B=4y\\).",
+              "explain": "Substitute A = 3x and B = 4y into it.",
               "work": "\\(\\sin3x\\sin4y=\\dfrac{1}{2}\\left[\\cos(3x-4y)-\\cos(3x+4y)\\right]\\)"
             },
             {
@@ -4444,8 +4444,11 @@
           "hint": "Use the double angle formula \\(\\sin2x=2\\sin x\\cos x\\). You know \\(\\sin x\\); find \\(\\cos x\\) with a triangle. \\(x\\) is OBTUSE (2nd quadrant), so \\(\\cos x\\) is NEGATIVE.",
           "steps": [
             {
-              "explain": "Double angle formula.",
-              "work": "\\(\\sin2x=2\\sin x\\cos x\\)"
+              "explain": "Start from the double angle formula for sine.",
+              "work": "\\(\\sin2x=2\\sin x\\cos x\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\"><line x1=\"60.0\" y1=\"185.0\" x2=\"280.0\" y2=\"185.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"80.0\" x2=\"170.0\" y2=\"290.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"170.0\" cy=\"185.0\" r=\"85\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"\"/><line x1=\"170.0\" y1=\"185.0\" x2=\"127.5\" y2=\"111.4\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"127.5\" cy=\"111.4\" r=\"6\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"117.5\" y=\"105.4\" text-anchor=\"end\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = 120°</text><text x=\"170.0\" y=\"70.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">sin 2x = 2 sin x cos x</text><text x=\"170.0\" y=\"37.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">double angle</text><text x=\"180.0\" y=\"282.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">formula</text><text x=\"340.0\" y=\"298.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">sketch</text><text x=\"170.0\" y=\"22.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">formula</text><text x=\"170.0\" y=\"70.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text></svg>"
+              }
             },
             {
               "explain": "\\(\\sin x=\\dfrac{\\sqrt{3}}{2}\\): opposite \\(=\\sqrt{3}\\), hypotenuse \\(=2\\), so adjacent \\(=\\sqrt{2^{2}-(\\sqrt{3})^{2}}=1\\). In the 2nd quadrant the adjacent side points LEFT, so it is \\(-1\\).",
@@ -4455,12 +4458,18 @@
               }
             },
             {
-              "explain": "Substitute.",
-              "work": "\\(\\sin2x=2\\times\\dfrac{\\sqrt{3}}{2}\\times\\left(-\\dfrac{1}{2}\\right)=-\\dfrac{\\sqrt{3}}{2}\\)"
+              "explain": "Substitute both values into the double angle formula.",
+              "work": "\\(\\sin2x=2\\times\\dfrac{\\sqrt{3}}{2}\\times\\left(-\\dfrac{1}{2}\\right)=-\\dfrac{\\sqrt{3}}{2}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\"><line x1=\"60.0\" y1=\"185.0\" x2=\"280.0\" y2=\"185.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"80.0\" x2=\"170.0\" y2=\"290.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"170.0\" cy=\"185.0\" r=\"85\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"\"/><line x1=\"170.0\" y1=\"185.0\" x2=\"127.5\" y2=\"111.4\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"127.5\" cy=\"111.4\" r=\"6\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"117.5\" y=\"105.4\" text-anchor=\"end\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = 120°</text><line x1=\"127.5\" y1=\"111.4\" x2=\"127.5\" y2=\"185.0\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"185.0\" x2=\"127.5\" y2=\"185.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"121.5\" y=\"150.0\" text-anchor=\"end\" font-size=\"13\" font-weight=\"600\" fill=\"#d97706\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√3/2</text><text x=\"148.0\" y=\"202.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1/2</text><text x=\"170.0\" y=\"70.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2 (√3/2)(−1/2)</text><text x=\"170.0\" y=\"37.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">values</text><text x=\"180.0\" y=\"282.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">substitute</text><text x=\"340.0\" y=\"298.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">sketch</text><text x=\"170.0\" y=\"22.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">substitute</text><text x=\"170.0\" y=\"70.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text></svg>"
+              }
             },
             {
               "explain": "Check: \\(x=120^{\\circ}\\), \\(2x=240^{\\circ}\\), and \\(\\sin240^{\\circ}=-\\dfrac{\\sqrt{3}}{2}\\) ✓. Why not the others: C and D use \\(\\cos x=+\\dfrac{1}{2}\\) (acute); A and C divide by a wrong factor.",
-              "work": ""
+              "work": "",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\"><line x1=\"60.0\" y1=\"185.0\" x2=\"280.0\" y2=\"185.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"80.0\" x2=\"170.0\" y2=\"290.0\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><circle cx=\"170.0\" cy=\"185.0\" r=\"85\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"\"/><line x1=\"170.0\" y1=\"185.0\" x2=\"127.5\" y2=\"111.4\" stroke=\"#2563eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"127.5\" cy=\"111.4\" r=\"6\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"117.5\" y=\"105.4\" text-anchor=\"end\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = 120°</text><line x1=\"127.5\" y1=\"111.4\" x2=\"127.5\" y2=\"185.0\" stroke=\"#d97706\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"170.0\" y1=\"185.0\" x2=\"127.5\" y2=\"185.0\" stroke=\"#dc2626\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"121.5\" y=\"150.0\" text-anchor=\"end\" font-size=\"13\" font-weight=\"600\" fill=\"#d97706\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√3/2</text><text x=\"148.0\" y=\"202.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1/2</text><text x=\"170.0\" y=\"70.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">sin 2x = −√3/2</text><text x=\"170.0\" y=\"37.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−√3/2</text><text x=\"180.0\" y=\"282.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">result</text><text x=\"340.0\" y=\"298.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">sketch</text><text x=\"170.0\" y=\"22.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">result</text><text x=\"170.0\" y=\"70.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text></svg>"
+              }
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
@@ -4495,11 +4504,11 @@
               "work": "\\(\\sin2x=2\\sin x\\cos x,\\qquad\\cos2x=1-2\\sin^{2}x\\)"
             },
             {
-              "explain": "Substitute into the left side.",
+              "explain": "Substitute both identities into the left side.",
               "work": "\\(\\text{LHS}=2(2\\sin x\\cos x)-3\\left(1-2\\sin^{2}x\\right)-3\\sin x+3\\)"
             },
             {
-              "explain": "Expand: \\(-3(1-2\\sin^{2}x)=-3+6\\sin^{2}x\\).",
+              "explain": "Expand the bracket multiplied by minus three.",
               "work": "\\(=4\\sin x\\cos x-3+6\\sin^{2}x-3\\sin x+3\\)"
             },
             {
@@ -4507,7 +4516,7 @@
               "work": "\\(=4\\sin x\\cos x+6\\sin^{2}x-3\\sin x\\)"
             },
             {
-              "explain": "Factor out \\(\\sin x\\).",
+              "explain": "Factorise out the common factor of sin x.",
               "work": "\\(=\\sin x\\left(6\\sin x+4\\cos x-3\\right)=\\text{RHS}\\ \\checkmark\\)"
             }
           ],
@@ -13289,7 +13298,7 @@
           "hint": "Expand \\(R\\sin(x+\\alpha)=R\\sin x\\cos\\alpha+R\\cos x\\sin\\alpha\\) and match the coefficients of \\(\\sin x\\) and \\(\\cos x\\): \\(R\\cos\\alpha=6\\) and \\(R\\sin\\alpha=4\\). Square and add for \\(R\\); divide for \\(\\tan\\alpha\\).",
           "steps": [
             {
-              "explain": "Expand the target form.",
+              "explain": "Expand the target form using the compound angle formula.",
               "work": "\\(R\\sin(x+\\alpha)=R\\cos\\alpha\\,\\sin x+R\\sin\\alpha\\,\\cos x\\)"
             },
             {
@@ -13305,7 +13314,7 @@
               "work": "\\(\\tan\\alpha=\\dfrac{4}{6}=\\dfrac{2}{3}\\ \\Rightarrow\\ \\alpha=\\tan^{-1}\\left(\\dfrac{2}{3}\\right)=0.588\\ \\text{rad}\\)"
             },
             {
-              "explain": "Write the result.",
+              "explain": "Write the final single sine expression.",
               "work": "\\(6\\sin x+4\\cos x=\\sqrt{52}\\sin(x+0.588)\\)"
             },
             {
@@ -13355,7 +13364,7 @@
               "work": "\\(x=0\\)"
             },
             {
-              "explain": "Factor 2: use part (ii).",
+              "explain": "Set the second factor to zero using part (ii).",
               "work": "\\(\\sqrt{52}\\sin(x+0.588)=3\\ \\Rightarrow\\ \\sin(x+0.588)=\\dfrac{3}{\\sqrt{52}}=0.4160\\)"
             },
             {
@@ -13363,7 +13372,7 @@
               "work": "\\(x+0.588=2.7125\\)"
             },
             {
-              "explain": "Subtract 0.588.",
+              "explain": "Subtract 0.588 from both sides.",
               "work": "\\(x=2.7125-0.588=2.12\\)"
             },
             {
