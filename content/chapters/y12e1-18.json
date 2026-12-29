@@ -125,7 +125,7 @@
               "work": "\\(P(\\text{both miss})=(1-p)(1-p)=(1-p)^{2}\\)"
             },
             {
-              "explain": "Subtract from 1 and expand.",
+              "explain": "Subtract from one and expand the square.",
               "work": "\\(1-(1-p)^{2}=1-\\left(1-2p+p^{2}\\right)=2p-p^{2}\\)"
             },
             {
@@ -161,11 +161,11 @@
               "work": "\\(P(2)=\\binom{3}{2}p^{2}(1-p)=3p^{2}(1-p)\\)"
             },
             {
-              "explain": "All 3 balls through.",
+              "explain": "Find the probability that all three balls go through.",
               "work": "\\(P(3)=\\binom{3}{3}p^{3}=p^{3}\\)"
             },
             {
-              "explain": "Add and expand.",
+              "explain": "Add the two probabilities and simplify.",
               "work": "\\(3p^{2}(1-p)+p^{3}=3p^{2}-3p^{3}+p^{3}=3p^{2}-2p^{3}\\)"
             }
           ],
@@ -207,7 +207,7 @@
               "work": "\\(2p-p^{2}=9p^{2}-6p^{3}\\ \\Rightarrow\\ 6p^{3}-10p^{2}+2p=0\\)"
             },
             {
-              "explain": "Factorise (common factor \\(2p\\)).",
+              "explain": "Take out the common factor 2p.",
               "work": "\\(2p\\left(3p^{2}-5p+1\\right)=0\\)"
             },
             {
@@ -269,7 +269,7 @@
               "work": "\\(E(X)=p=\\dfrac{18}{37}\\)"
             },
             {
-              "explain": "Variance is \\(p(1-p)\\).",
+              "explain": "The variance of a Bernoulli variable is p(1 − p).",
               "work": "\\(\\text{Var}(X)=\\dfrac{18}{37}\\times\\dfrac{19}{37}=\\dfrac{342}{1369}\\)"
             },
             {
@@ -315,15 +315,15 @@
               "work": "\\(P(Y\\ge3)=P(Y=3)+P(Y=4)+P(Y=5)\\)"
             },
             {
-              "explain": "\\(P(Y=3)\\): \\(\\binom{5}{3}=10\\) arrangements.",
+              "explain": "Count the arrangements for exactly three successes.",
               "work": "\\(10\\left(\\dfrac{18}{37}\\right)^{3}\\left(\\dfrac{19}{37}\\right)^{2}=0.3036\\)"
             },
             {
-              "explain": "\\(P(Y=4)\\) and \\(P(Y=5)\\).",
+              "explain": "Calculate the other two probabilities in the same way.",
               "work": "\\(5\\left(\\dfrac{18}{37}\\right)^{4}\\left(\\dfrac{19}{37}\\right)=0.1438,\\qquad\\left(\\dfrac{18}{37}\\right)^{5}=0.0272\\)"
             },
             {
-              "explain": "Add the three probabilities.",
+              "explain": "Add all three probabilities together.",
               "work": "\\(0.3036+0.1438+0.0272=0.4747\\ldots\\approx0.475\\)"
             },
             {
@@ -2130,11 +2130,11 @@
               "work": "\\(p=\\dfrac{1}{5}\\)"
             },
             {
-              "explain": "There are \\(n=30\\) independent questions.",
+              "explain": "There are thirty independent questions in this test.",
               "work": "\\(X\\sim\\text{Bin}\\left(30,\\dfrac{1}{5}\\right)\\)"
             },
             {
-              "explain": "Mean (expected value) of a binomial: \\(E(X)=np\\).",
+              "explain": "Multiply the number of trials by the probability.",
               "work": "\\(E(X)=30\\times\\dfrac{1}{5}=6\\)"
             },
             {
@@ -2180,15 +2180,15 @@
               "work": "\\(P(X\\ge2)=1-\\left[P(X=0)+P(X=1)\\right]\\)"
             },
             {
-              "explain": "\\(P(X=0)\\): no wet days.",
+              "explain": "Find the probability of no wet days at all.",
               "work": "\\(P(X=0)=\\binom{30}{0}\\left(\\dfrac{1}{6}\\right)^{0}\\left(\\dfrac{5}{6}\\right)^{30}=0.00421\\)"
             },
             {
-              "explain": "\\(P(X=1)\\): exactly one wet day.",
+              "explain": "Find the probability of exactly one wet day.",
               "work": "\\(P(X=1)=\\binom{30}{1}\\left(\\dfrac{1}{6}\\right)^{1}\\left(\\dfrac{5}{6}\\right)^{29}=30\\times\\dfrac{1}{6}\\times0.005056=0.02528\\)"
             },
             {
-              "explain": "Add and subtract from 1.",
+              "explain": "Add these two and subtract from one.",
               "work": "\\(P(X\\ge2)=1-(0.00421+0.02528)=1-0.0295=0.97\\)"
             },
             {
@@ -2234,11 +2234,11 @@
               "work": "\\(Y\\sim\\text{Bin}\\left(5,\\dfrac{18}{37}\\right)\\)"
             },
             {
-              "explain": "Mean \\(=np\\).",
+              "explain": "The mean of a binomial variable is np.",
               "work": "\\(E(Y)=5\\times\\dfrac{18}{37}=\\dfrac{90}{37}\\)"
             },
             {
-              "explain": "Variance \\(=np(1-p)\\).",
+              "explain": "The variance of a binomial variable is np(1 − p).",
               "work": "\\(\\text{Var}(Y)=5\\times\\dfrac{18}{37}\\times\\dfrac{19}{37}=\\dfrac{1710}{1369}\\)"
             },
             {

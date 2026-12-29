@@ -468,7 +468,7 @@
               "work": "\\(2^{0}+\\cdots+2^{k-1}+2^{k}=\\left(2^{k}-1\\right)+2^{k}\\)"
             },
             {
-              "explain": "Simplify: \\(2^{k}+2^{k}=2\\times2^{k}=2^{k+1}\\).",
+              "explain": "Add the powers of two to reach the required form.",
               "work": "\\(=2\\times2^{k}-1=2^{k+1}-1=\\text{RHS for }n=k+1\\)"
             },
             {
