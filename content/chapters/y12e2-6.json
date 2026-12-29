@@ -2807,23 +2807,23 @@
           "hint": "Let \\(u=e^{x}\\): the numerator \\(e^{x}\\,dx\\) is exactly \\(du\\) and \\(e^{2x}=u^{2}\\).",
           "steps": [
             {
-              "explain": "Substitute u equals e to the x.",
-              "work": "\\(u=e^{x},\\quad du=e^{x}dx\\)"
+              "explain": "Let \\(u=e^{x}\\), since its derivative appears on top.",
+              "work": "\\(u=e^{x},\\quad du=e^{x}\\,dx\\)"
             },
             {
-              "explain": "Rewrite the square.",
+              "explain": "The square of \\(e^{x}\\) is \\(u^{2}\\).",
               "work": "\\(e^{2x}=u^{2}\\)"
             },
             {
-              "explain": "Write the integral in u.",
+              "explain": "Rewrite the whole integral.",
               "work": "\\(\\int\\dfrac{du}{\\sqrt{1-u^{2}}}\\)"
             },
             {
-              "explain": "Apply the inverse sine integral.",
+              "explain": "This is the standard inverse sine integral.",
               "work": "\\(\\sin^{-1}u+C\\)"
             },
             {
-              "explain": "Return to x.",
+              "explain": "Return to \\(x\\).",
               "work": "\\(\\sin^{-1}(e^{x})+C\\)"
             },
             {
@@ -10786,23 +10786,23 @@
           "hint": "Integrate the three partial fractions separately: the first is a power \\((x+1)^{-2}\\), the others are logarithms.",
           "steps": [
             {
-              "explain": "Use the partial fractions found.",
+              "explain": "Use the partial fractions from part (i).",
               "work": "\\(\\int\\left[-\\dfrac{1}{(x+1)^{2}}+\\dfrac{4}{x+1}-\\dfrac{4}{x-2}\\right]dx\\)"
             },
             {
-              "explain": "Integrate the squared term.",
-              "work": "\\(\\dfrac{1}{x+1}\\)"
+              "explain": "The first term is a negative power, integrated by the power rule.",
+              "work": "\\(\\int-\\dfrac{dx}{(x+1)^{2}}=\\dfrac{1}{x+1}\\)"
             },
             {
-              "explain": "Integrate the second term.",
-              "work": "\\(4\\ln|x+1|\\)"
+              "explain": "The second is a logarithm.",
+              "work": "\\(\\int\\dfrac{4\\,dx}{x+1}=4\\ln|x+1|\\)"
             },
             {
-              "explain": "Integrate the third term.",
-              "work": "\\(-4\\ln|x-2|\\)"
+              "explain": "The third is also a logarithm.",
+              "work": "\\(\\int-\\dfrac{4\\,dx}{x-2}=-4\\ln|x-2|\\)"
             },
             {
-              "explain": "Add them with a constant.",
+              "explain": "Add the three results and a constant.",
               "work": "\\(\\dfrac{1}{x+1}+4\\ln|x+1|-4\\ln|x-2|+C\\)"
             },
             {
@@ -28134,7 +28134,7 @@
           "hint": "Write \\(\\cot x=\\dfrac{\\cos x}{\\sin x}\\) and use the quotient rule \\(\\dfrac{u'v-uv'}{v^{2}}\\).",
           "steps": [
             {
-              "explain": "Write cotangent as cosine over sine.",
+              "explain": "Write cotangent as a quotient.",
               "work": "\\(\\cot x=\\dfrac{\\cos x}{\\sin x}\\)"
             },
             {
@@ -28142,15 +28142,15 @@
               "work": "\\(\\dfrac{(-\\sin x)(\\sin x)-(\\cos x)(\\cos x)}{\\sin^{2}x}\\)"
             },
             {
-              "explain": "Factor the negative sign.",
+              "explain": "Take out the minus sign in the numerator.",
               "work": "\\(-\\dfrac{\\sin^{2}x+\\cos^{2}x}{\\sin^{2}x}\\)"
             },
             {
-              "explain": "Use the Pythagorean identity.",
+              "explain": "The top equals 1 by the Pythagorean identity.",
               "work": "\\(-\\dfrac{1}{\\sin^{2}x}\\)"
             },
             {
-              "explain": "Write with cosecant.",
+              "explain": "This is the negative of cosecant squared.",
               "work": "\\(-\\mathrm{cosec}^{2}x\\quad\\blacksquare\\)"
             }
           ],
@@ -28178,23 +28178,23 @@
           "hint": "Write \\(\\cot^{n}x=\\cot^{n-2}x\\cdot\\cot^{2}x\\), replace \\(\\cot^{2}x=\\operatorname{cosec}^{2}x-1\\), then use part (i). Remember \\(\\cot\\dfrac{\\pi}{2}=0\\) and \\(\\cot\\dfrac{\\pi}{4}=1\\).",
           "steps": [
             {
-              "explain": "Replace cot squared using the identity.",
-              "work": "\\(I_{n}=\\int\\cot^{n-2}x(\\mathrm{cosec}^{2}x-1)dx\\)"
+              "explain": "Take two powers of cotangent and use \\(\\cot^{2}x=\\mathrm{cosec}^{2}x-1\\).",
+              "work": "\\(I_{n}=\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{2}}\\cot^{n-2}x(\\mathrm{cosec}^{2}x-1)\\,dx\\)"
             },
             {
-              "explain": "Split into two integrals.",
+              "explain": "Split into two integrals; the second is \\(I_{n-2}\\).",
               "work": "\\(I_{n}=\\int\\cot^{n-2}x\\,\\mathrm{cosec}^{2}x\\,dx-I_{n-2}\\)"
             },
             {
-              "explain": "Integrate the first with a substitution.",
-              "work": "\\(-\\dfrac{\\cot^{n-1}x}{n-1}\\)"
+              "explain": "By part (i), \\(\\mathrm{cosec}^{2}x\\) is minus the derivative of cotangent.",
+              "work": "\\(\\int\\cot^{n-2}x\\,\\mathrm{cosec}^{2}x\\,dx=-\\dfrac{\\cot^{n-1}x}{n-1}\\)"
             },
             {
-              "explain": "Evaluate at the limits.",
-              "work": "\\(\\left[-\\dfrac{\\cot^{n-1}x}{n-1}\\right]_{\\dfrac{\\pi}{4}}^{\\dfrac{\\pi}{2}}=\\dfrac{1}{n-1}\\)"
+              "explain": "At \\(\\dfrac{\\pi}{2}\\) cotangent is 0 and at \\(\\dfrac{\\pi}{4}\\) it is 1.",
+              "work": "\\(\\left[-\\dfrac{\\cot^{n-1}x}{n-1}\\right]_{\\frac{\\pi}{4}}^{\\frac{\\pi}{2}}=\\dfrac{1}{n-1}\\)"
             },
             {
-              "explain": "Write the reduction formula.",
+              "explain": "Put the two pieces together.",
               "work": "\\(I_{n}=\\dfrac{1}{n-1}-I_{n-2}\\quad\\blacksquare\\)"
             }
           ],
@@ -28228,23 +28228,23 @@
           "hint": "Start from \\(I_{0}=\\displaystyle\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{2}}1\\,dx\\) and apply the reduction formula for \\(n=2,4,6\\).",
           "steps": [
             {
-              "explain": "Find the starting integral.",
+              "explain": "The starting integral is the length of the interval.",
               "work": "\\(I_{0}=\\dfrac{\\pi}{2}-\\dfrac{\\pi}{4}=\\dfrac{\\pi}{4}\\)"
             },
             {
-              "explain": "Apply the formula with n two.",
+              "explain": "Use the formula from part (ii) with \\(n=2\\).",
               "work": "\\(I_{2}=1-\\dfrac{\\pi}{4}\\)"
             },
             {
-              "explain": "Apply it with n four.",
-              "work": "\\(I_{4}=\\dfrac13-I_{2}=-\\dfrac23+\\dfrac{\\pi}{4}\\)"
+              "explain": "Apply it again with \\(n=4\\).",
+              "work": "\\(I_{4}=\\dfrac{1}{3}-I_{2}=-\\dfrac{2}{3}+\\dfrac{\\pi}{4}\\)"
             },
             {
-              "explain": "Apply it with n six.",
-              "work": "\\(I_{6}=\\dfrac15-I_{4}\\)"
+              "explain": "Apply it with \\(n=6\\).",
+              "work": "\\(I_{6}=\\dfrac{1}{5}-I_{4}\\)"
             },
             {
-              "explain": "Simplify.",
+              "explain": "Substitute and collect the fractions.",
               "work": "\\(I_{6}=\\dfrac{13}{15}-\\dfrac{\\pi}{4}\\)"
             },
             {

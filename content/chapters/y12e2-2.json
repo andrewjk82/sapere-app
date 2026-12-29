@@ -7006,27 +7006,27 @@
           "hint": "Make \\(y\\) the subject of \\(10x+y=17k\\), substitute into \\(3y-4x\\) and take out a factor of 17.",
           "steps": [
             {
-              "explain": "Start from the given divisibility.",
+              "explain": "Start from what is given: the number is a multiple of 17.",
               "work": "\\(10x+y=17k\\)"
             },
             {
-              "explain": "Make y the subject.",
+              "explain": "Make \\(y\\) the subject so it can be replaced.",
               "work": "\\(y=17k-10x\\)"
             },
             {
-              "explain": "Substitute into the second expression.",
+              "explain": "Substitute into the other expression.",
               "work": "\\(3y-4x=3(17k-10x)-4x\\)"
             },
             {
-              "explain": "Expand and collect like terms.",
-              "work": "\\(51k-34x\\)"
+              "explain": "Expand and collect the \\(x\\) terms.",
+              "work": "\\(3y-4x=51k-34x\\)"
             },
             {
-              "explain": "Take out the factor seventeen.",
-              "work": "\\(17(3k-2x)\\)"
+              "explain": "Take out the common factor 17.",
+              "work": "\\(3y-4x=17(3k-2x)\\)"
             },
             {
-              "explain": "So it is divisible by seventeen.",
+              "explain": "Since \\(3k-2x\\) is an integer, the expression is divisible by 17.",
               "work": "\\(17\\mid3y-4x\\quad\\blacksquare\\)"
             }
           ],
@@ -10085,24 +10085,24 @@
           "hint": "The contrapositive of \\(P\\Rightarrow Q\\) is \\(\\neg Q\\Rightarrow\\neg P\\): swap the two parts AND negate both.",
           "steps": [
             {
-              "explain": "Name the two parts.",
+              "explain": "Name the two parts of the statement.",
               "work": "\\(P:\\ \\text{it barks},\\quad Q:\\ \\text{it is a dog}\\)"
             },
             {
-              "explain": "The statement is an implication.",
+              "explain": "The statement says that \\(P\\) leads to \\(Q\\).",
               "work": "\\(P\\Rightarrow Q\\)"
             },
             {
-              "explain": "The contrapositive negates and swaps.",
+              "explain": "The contrapositive swaps the two parts and negates both.",
               "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
             },
             {
-              "explain": "Negate each part.",
-              "work": "\\(\\neg Q:\\ \\text{not a dog},\\ \\neg P:\\ \\text{does not bark}\\)"
+              "explain": "Negate each part separately.",
+              "work": "\\(\\neg Q:\\ \\text{not a dog},\\quad\\neg P:\\ \\text{does not bark}\\)"
             },
             {
-              "explain": "State the sentence.",
-              "work": "\\(\\text{not a dog}\\Rightarrow\\text{does not bark}\\)"
+              "explain": "Write the new sentence.",
+              "work": "\\(\\neg Q\\Rightarrow\\neg P:\\ \\text{if it is not a dog then it does not bark}\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">D</span>.",
@@ -10133,28 +10133,28 @@
           "hint": "The contrapositive of \\(P\\Rightarrow Q\\) is \\(\\neg Q\\Rightarrow\\neg P\\). Here \\(\\neg Q\\) is '\\(n\\) is odd' and \\(\\neg P\\) is '\\(n^{2}+6n\\) is odd'.",
           "steps": [
             {
-              "explain": "The contrapositive negates and swaps.",
+              "explain": "Proving the contrapositive means showing that an odd \\(n\\) gives an odd \\(n^{2}+6n\\).",
               "work": "\\(n\\ \\text{odd}\\Rightarrow n^{2}+6n\\ \\text{odd}\\)"
             },
             {
-              "explain": "Write an odd number as two k minus one.",
+              "explain": "Write an odd number as \\(2k-1\\) with \\(k\\) an integer.",
               "work": "\\(n=2k-1\\)"
             },
             {
               "explain": "Substitute into the expression.",
-              "work": "\\((2k-1)^{2}+6(2k-1)\\)"
+              "work": "\\(n^{2}+6n=(2k-1)^{2}+6(2k-1)\\)"
             },
             {
-              "explain": "Expand and collect terms.",
-              "work": "\\(4k^{2}+8k-5\\)"
+              "explain": "Expand and collect like terms.",
+              "work": "\\(n^{2}+6n=4k^{2}+8k-5\\)"
             },
             {
-              "explain": "Write as an odd number.",
+              "explain": "Write it as twice an integer minus one, which shows it is odd.",
               "work": "\\(2(2k^{2}+4k-2)-1\\)"
             },
             {
-              "explain": "So the original statement is true.",
-              "work": "\\(\\blacksquare\\)"
+              "explain": "The contrapositive is true, so the original statement is true.",
+              "work": "\\(n^{2}+6n\\ \\text{even}\\Rightarrow n\\ \\text{even}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -15391,28 +15391,46 @@
           "hint": "Write \\(a=xi\\) and \\(b=yi\\) with \\(x,y\\) real, then compare \\(a^{2}+b^{2}\\) with \\(2ab\\).",
           "steps": [
             {
-              "explain": "Write both numbers as real multiples of i.",
-              "work": "\\(a=xi,\\quad b=yi\\)"
+              "explain": "An entirely imaginary number is a real multiple of \\(i\\).",
+              "work": "\\(a=xi,\\quad b=yi\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 310\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\"><line x1=\"27.0\" y1=\"170.0\" x2=\"305.0\" y2=\"170.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"313.0,170.0 305.0,173.4 305.0,166.6\" fill=\"#94a3b8\"/><line x1=\"170.0\" y1=\"302.0\" x2=\"170.0\" y2=\"46.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"170.0,38.0 173.4,46.0 166.6,46.0\" fill=\"#94a3b8\"/><text x=\"325.0\" y=\"174.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"184.0\" y=\"46.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><circle cx=\"170.0\" cy=\"104.0\" r=\"7\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"180.0\" y=\"104.0\" text-anchor=\"start\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a = xi</text><circle cx=\"170.0\" cy=\"258.0\" r=\"7\" fill=\"#d97706\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"180.0\" y=\"258.0\" text-anchor=\"start\" font-size=\"13\" font-weight=\"600\" fill=\"#d97706\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b = yi</text><text x=\"170.0\" y=\"18.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">pure imaginary</text><text x=\"170.0\" y=\"302.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">write</text></svg>"
+              }
             },
             {
-              "explain": "Square and add them.",
-              "work": "\\(a^{2}+b^{2}=-(x^{2}+y^{2})\\)"
+              "explain": "Square each and add, using \\(i^{2}=-1\\).",
+              "work": "\\(a^{2}+b^{2}=-(x^{2}+y^{2})\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 310\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\"><line x1=\"27.0\" y1=\"170.0\" x2=\"305.0\" y2=\"170.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"313.0,170.0 305.0,173.4 305.0,166.6\" fill=\"#94a3b8\"/><line x1=\"170.0\" y1=\"302.0\" x2=\"170.0\" y2=\"46.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"170.0,38.0 173.4,46.0 166.6,46.0\" fill=\"#94a3b8\"/><text x=\"325.0\" y=\"174.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"184.0\" y=\"46.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><circle cx=\"170.0\" cy=\"104.0\" r=\"7\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"180.0\" y=\"104.0\" text-anchor=\"start\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a = xi</text><circle cx=\"170.0\" cy=\"258.0\" r=\"7\" fill=\"#d97706\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"180.0\" y=\"258.0\" text-anchor=\"start\" font-size=\"13\" font-weight=\"600\" fill=\"#d97706\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b = yi</text><circle cx=\"60.0\" cy=\"170.0\" r=\"6\" fill=\"#16a34a\" stroke=\"#16a34a\" stroke-width=\"2\"/><text x=\"60.0\" y=\"158.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#16a34a\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a² + b²</text><text x=\"170.0\" y=\"18.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a² + b² = −(x² + y²)</text><text x=\"170.0\" y=\"302.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">square</text></svg>"
+              }
             },
             {
               "explain": "Find twice the product.",
-              "work": "\\(2ab=-2xy\\)"
+              "work": "\\(2ab=2xyi^{2}=-2xy\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 310\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\"><line x1=\"27.0\" y1=\"170.0\" x2=\"305.0\" y2=\"170.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"313.0,170.0 305.0,173.4 305.0,166.6\" fill=\"#94a3b8\"/><line x1=\"170.0\" y1=\"302.0\" x2=\"170.0\" y2=\"46.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"170.0,38.0 173.4,46.0 166.6,46.0\" fill=\"#94a3b8\"/><text x=\"325.0\" y=\"174.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"184.0\" y=\"46.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><circle cx=\"170.0\" cy=\"104.0\" r=\"7\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"180.0\" y=\"104.0\" text-anchor=\"start\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a = xi</text><circle cx=\"170.0\" cy=\"258.0\" r=\"7\" fill=\"#d97706\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"180.0\" y=\"258.0\" text-anchor=\"start\" font-size=\"13\" font-weight=\"600\" fill=\"#d97706\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b = yi</text><circle cx=\"60.0\" cy=\"170.0\" r=\"6\" fill=\"#16a34a\" stroke=\"#16a34a\" stroke-width=\"2\"/><text x=\"60.0\" y=\"158.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#16a34a\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a² + b²</text><circle cx=\"274.5\" cy=\"170.0\" r=\"6\" fill=\"#dc2626\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"274.5\" y=\"158.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2ab</text><text x=\"170.0\" y=\"18.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2ab = −2xy</text><text x=\"170.0\" y=\"302.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">product</text></svg>"
+              }
             },
             {
-              "explain": "Use the square of a difference.",
-              "work": "\\(x^{2}+y^{2}\\ge2xy\\)"
+              "explain": "A square is never negative, which gives this inequality.",
+              "work": "\\((x-y)^{2}\\ge0\\ \\Rightarrow\\ x^{2}+y^{2}\\ge2xy\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 310\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\"><line x1=\"27.0\" y1=\"170.0\" x2=\"305.0\" y2=\"170.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"313.0,170.0 305.0,173.4 305.0,166.6\" fill=\"#94a3b8\"/><line x1=\"170.0\" y1=\"302.0\" x2=\"170.0\" y2=\"46.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"170.0,38.0 173.4,46.0 166.6,46.0\" fill=\"#94a3b8\"/><text x=\"325.0\" y=\"174.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"184.0\" y=\"46.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><circle cx=\"170.0\" cy=\"104.0\" r=\"7\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"180.0\" y=\"104.0\" text-anchor=\"start\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a = xi</text><circle cx=\"170.0\" cy=\"258.0\" r=\"7\" fill=\"#d97706\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"180.0\" y=\"258.0\" text-anchor=\"start\" font-size=\"13\" font-weight=\"600\" fill=\"#d97706\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b = yi</text><circle cx=\"60.0\" cy=\"170.0\" r=\"6\" fill=\"#16a34a\" stroke=\"#16a34a\" stroke-width=\"2\"/><text x=\"60.0\" y=\"158.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#16a34a\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a² + b²</text><circle cx=\"274.5\" cy=\"170.0\" r=\"6\" fill=\"#dc2626\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"274.5\" y=\"158.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2ab</text><text x=\"170.0\" y=\"18.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x² + y² ≥ 2xy</text><text x=\"170.0\" y=\"302.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">inequality</text></svg>"
+              }
             },
             {
-              "explain": "Multiply by negative one, flipping the sign.",
-              "work": "\\(-(x^{2}+y^{2})\\le-2xy\\)"
+              "explain": "Multiply by \\(-1\\), which reverses the sign.",
+              "work": "\\(-(x^{2}+y^{2})\\le-2xy\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 310\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\"><line x1=\"27.0\" y1=\"170.0\" x2=\"305.0\" y2=\"170.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"313.0,170.0 305.0,173.4 305.0,166.6\" fill=\"#94a3b8\"/><line x1=\"170.0\" y1=\"302.0\" x2=\"170.0\" y2=\"46.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"170.0,38.0 173.4,46.0 166.6,46.0\" fill=\"#94a3b8\"/><text x=\"325.0\" y=\"174.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"184.0\" y=\"46.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><circle cx=\"170.0\" cy=\"104.0\" r=\"7\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"180.0\" y=\"104.0\" text-anchor=\"start\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a = xi</text><circle cx=\"170.0\" cy=\"258.0\" r=\"7\" fill=\"#d97706\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"180.0\" y=\"258.0\" text-anchor=\"start\" font-size=\"13\" font-weight=\"600\" fill=\"#d97706\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b = yi</text><circle cx=\"60.0\" cy=\"170.0\" r=\"6\" fill=\"#16a34a\" stroke=\"#16a34a\" stroke-width=\"2\"/><text x=\"60.0\" y=\"158.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#16a34a\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a² + b²</text><circle cx=\"274.5\" cy=\"170.0\" r=\"6\" fill=\"#dc2626\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"274.5\" y=\"158.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2ab</text><text x=\"170.0\" y=\"18.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">multiply by −1</text><text x=\"170.0\" y=\"302.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">flip</text></svg>"
+              }
             },
             {
-              "explain": "So the inequality holds.",
-              "work": "\\(a^{2}+b^{2}\\le2ab\\)"
+              "explain": "Replace both sides by the expressions in \\(a\\) and \\(b\\).",
+              "work": "\\(a^{2}+b^{2}\\le2ab\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 310\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\"><line x1=\"27.0\" y1=\"170.0\" x2=\"305.0\" y2=\"170.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"313.0,170.0 305.0,173.4 305.0,166.6\" fill=\"#94a3b8\"/><line x1=\"170.0\" y1=\"302.0\" x2=\"170.0\" y2=\"46.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"170.0,38.0 173.4,46.0 166.6,46.0\" fill=\"#94a3b8\"/><text x=\"325.0\" y=\"174.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Re</text><text x=\"184.0\" y=\"46.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">Im</text><circle cx=\"170.0\" cy=\"104.0\" r=\"7\" fill=\"#2563eb\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"180.0\" y=\"104.0\" text-anchor=\"start\" font-size=\"13\" font-weight=\"600\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a = xi</text><circle cx=\"170.0\" cy=\"258.0\" r=\"7\" fill=\"#d97706\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"180.0\" y=\"258.0\" text-anchor=\"start\" font-size=\"13\" font-weight=\"600\" fill=\"#d97706\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">b = yi</text><circle cx=\"60.0\" cy=\"170.0\" r=\"8\" fill=\"#16a34a\" stroke=\"#16a34a\" stroke-width=\"2\"/><text x=\"60.0\" y=\"158.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#16a34a\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a² + b²</text><circle cx=\"274.5\" cy=\"170.0\" r=\"6\" fill=\"#dc2626\" stroke=\"#dc2626\" stroke-width=\"2\"/><text x=\"274.5\" y=\"158.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2ab</text><text x=\"170.0\" y=\"18.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a² + b² ≤ 2ab</text><text x=\"170.0\" y=\"302.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">conclude</text></svg>"
+              }
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
@@ -15443,7 +15461,7 @@
           "hint": "A real number squared is never negative. Which square, when expanded, contains \\(a^{2}+b^{2}-2ab\\)?",
           "steps": [
             {
-              "explain": "A square of a real number is never negative.",
+              "explain": "The square of any real number is zero or positive.",
               "work": "\\((a-b)^{2}\\ge0\\)"
             },
             {
@@ -15451,16 +15469,16 @@
               "work": "\\(a^{2}-2ab+b^{2}\\ge0\\)"
             },
             {
-              "explain": "Add twice the product to both sides.",
+              "explain": "Add \\(2ab\\) to both sides.",
               "work": "\\(a^{2}+b^{2}\\ge2ab\\)"
             },
             {
-              "explain": "Equality holds when the numbers match.",
+              "explain": "Equality holds exactly when the two numbers are equal.",
               "work": "\\(a=b\\)"
             },
             {
-              "explain": "This proves the result.",
-              "work": "\\(\\blacksquare\\)"
+              "explain": "This proves the result for all real numbers.",
+              "work": "\\(a^{2}+b^{2}\\ge2ab\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -15493,11 +15511,11 @@
           "hint": "Apply part (i) with \\(a\\to a^{2}\\), \\(b\\to b^{2}\\) (and \\(c\\to c^{2}\\), \\(d\\to d^{2}\\)), then use part (i) once more on \\(a^{2}b^{2}+c^{2}d^{2}\\).",
           "steps": [
             {
-              "explain": "Apply the result to the fourth powers.",
+              "explain": "From part (i), use \\(a^{2}\\) and \\(b^{2}\\) in place of \\(a\\) and \\(b\\).",
               "work": "\\(a^{4}+b^{4}\\ge2a^{2}b^{2}\\)"
             },
             {
-              "explain": "Apply it to the other pair.",
+              "explain": "Do the same for the other two letters.",
               "work": "\\(c^{4}+d^{4}\\ge2c^{2}d^{2}\\)"
             },
             {
@@ -15505,12 +15523,12 @@
               "work": "\\(a^{4}+b^{4}+c^{4}+d^{4}\\ge2(a^{2}b^{2}+c^{2}d^{2})\\)"
             },
             {
-              "explain": "Apply the result again to the products.",
+              "explain": "Apply part (i) again to the products \\(ab\\) and \\(cd\\).",
               "work": "\\(a^{2}b^{2}+c^{2}d^{2}\\ge2abcd\\)"
             },
             {
-              "explain": "Combine the two steps.",
-              "work": "\\(\\ge4abcd\\quad\\blacksquare\\)"
+              "explain": "Chain the two inequalities together.",
+              "work": "\\(a^{4}+b^{4}+c^{4}+d^{4}\\ge4abcd\\quad\\blacksquare\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">B</span>.",
@@ -15547,11 +15565,11 @@
           "hint": "Make the left side of the previous inequality look like \\(w+x+y+z\\): let each of \\(w,x,y,z\\) be a fourth power.",
           "steps": [
             {
-              "explain": "Choose each letter as a fourth root.",
+              "explain": "From part (ii), choose each letter to be a fourth root.",
               "work": "\\(a=\\sqrt[4]{w},\\ b=\\sqrt[4]{x},\\ c=\\sqrt[4]{y},\\ d=\\sqrt[4]{z}\\)"
             },
             {
-              "explain": "These are real since all are positive.",
+              "explain": "The fourth roots are real because every number is positive.",
               "work": "\\(w,x,y,z>0\\)"
             },
             {
@@ -15559,12 +15577,12 @@
               "work": "\\(w+x+y+z\\ge4\\sqrt[4]{wxyz}\\)"
             },
             {
-              "explain": "Divide both sides by four.",
+              "explain": "Divide both sides by 4.",
               "work": "\\(\\dfrac{w+x+y+z}{4}\\ge\\sqrt[4]{wxyz}\\)"
             },
             {
-              "explain": "This is the required inequality.",
-              "work": "\\(\\blacksquare\\)"
+              "explain": "This is the arithmetic and geometric mean inequality.",
+              "work": "\\(\\dfrac{w+x+y+z}{4}\\ge\\sqrt[4]{wxyz}\\quad\\blacksquare\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">C</span>.",
@@ -23548,28 +23566,28 @@
           "hint": "Solve \\(3k^{2}\\ge(k+1)^{2}\\), i.e. \\(2k^{2}-2k-1\\ge0\\), and see which integers \\(k\\) satisfy it. Check small cases separately.",
           "steps": [
             {
-              "explain": "Check the first case.",
-              "work": "\\(3^{1}=3\\ge1\\)"
+              "explain": "Check the first case \\(n=1\\).",
+              "work": "\\(3^{1}=3\\ge1^{2}\\)"
             },
             {
-              "explain": "Assume the statement for n equals k.",
+              "explain": "Assume the statement is true for \\(n=k\\).",
               "work": "\\(3^{k}\\ge k^{2}\\)"
             },
             {
-              "explain": "Multiply by three.",
+              "explain": "Multiply both sides by 3.",
               "work": "\\(3^{k+1}\\ge3k^{2}\\)"
             },
             {
-              "explain": "We need this to exceed the next square.",
+              "explain": "To reach \\((k+1)^{2}\\) we need \\(3k^{2}\\) to be at least as large.",
               "work": "\\(3k^{2}-(k+1)^{2}=2k^{2}-2k-1\\)"
             },
             {
-              "explain": "This is positive for k at least two.",
-              "work": "\\(k\\ge2\\)"
+              "explain": "This difference is positive when \\(k\\ge2\\).",
+              "work": "\\(k\\ge2:\\ 2k^{2}-2k-1>0\\)"
             },
             {
-              "explain": "So also check n equals two directly.",
-              "work": "\\(9\\ge4\\)"
+              "explain": "The step only works from 2, so check \\(n=2\\) directly.",
+              "work": "\\(3^{2}=9\\ge4\\)"
             }
           ],
           "keyPoints": [
