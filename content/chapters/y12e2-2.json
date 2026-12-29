@@ -5587,15 +5587,15 @@
           "hint": "Swap both quantifiers and negate the equation.",
           "steps": [
             {
-              "explain": "'For all' becomes 'there exists'.",
+              "explain": "The words \"for all\" become \"there exists\" when negating.",
               "work": "\\(\\exists\\ p<q\\)"
             },
             {
-              "explain": "'There exists' becomes 'for all'.",
+              "explain": "The words \"there exists\" become \"for all\" when negating.",
               "work": "\\(\\forall\\ r<s\\)"
             },
             {
-              "explain": "Negate the equation.",
+              "explain": "Negate the equation, so \"equals\" becomes \"does not equal\".",
               "work": "\\(p^2+q^2\\ne r^2+s^2\\)"
             },
             {
@@ -6806,7 +6806,7 @@
           "hint": "Find a number where the first statement is true and the second is false.",
           "steps": [
             {
-              "explain": "Solve the first inequality.",
+              "explain": "Solve the first inequality to find the allowed values of x.",
               "work": "\\(-5\\le2x+1\\le5\\Rightarrow-3\\le x\\le2\\)"
             },
             {
@@ -6814,11 +6814,11 @@
               "work": "\\(x=-3\\)"
             },
             {
-              "explain": "Check the first statement.",
+              "explain": "Check that the first statement holds for this value.",
               "work": "\\(|2(-3)+1|=5\\le5\\)"
             },
             {
-              "explain": "Check the second.",
+              "explain": "Check that the second statement fails for this value.",
               "work": "\\(|-3|=3>2\\)"
             },
             {
@@ -13727,19 +13727,19 @@
           "hint": "Negate both parts and swap them; 'and' becomes 'or'.",
           "steps": [
             {
-              "explain": "Name the two parts.",
+              "explain": "Name the two parts of the statement as P and Q.",
               "work": "\\(P:\\ x+y\\ \\text{rational},\\quad Q:\\ x\\ \\text{and}\\ y\\ \\text{rational}\\)"
             },
             {
-              "explain": "The contrapositive reverses and negates.",
+              "explain": "The contrapositive reverses the statement and negates both parts.",
               "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
             },
             {
-              "explain": "Negating 'and' gives 'or'.",
+              "explain": "Negating a statement joined by \"and\" gives one joined by \"or\".",
               "work": "\\(\\neg Q:\\ x\\ \\text{irrational or}\\ y\\ \\text{irrational}\\)"
             },
             {
-              "explain": "Negate the first part.",
+              "explain": "Negate the first part to finish the contrapositive.",
               "work": "\\(\\neg P:\\ x+y\\ \\text{irrational}\\)"
             },
             {
@@ -13778,11 +13778,11 @@
           "hint": "Factorise the difference of squares.",
           "steps": [
             {
-              "explain": "Assume such positive integers exist.",
+              "explain": "Assume that such positive integers m and n do exist.",
               "work": "\\(m^2-n^2=1\\)"
             },
             {
-              "explain": "Factorise.",
+              "explain": "Factorise the left side as a difference of two squares.",
               "work": "\\((m-n)(m+n)=1\\)"
             },
             {
@@ -28841,23 +28841,23 @@
           "hint": "Use the recurrence to build the next term.",
           "steps": [
             {
-              "explain": "Base case.",
+              "explain": "Check the base case n = 1 with the given value.",
               "work": "\\(T_1=2^2-1=3\\)"
             },
             {
-              "explain": "Assume true for \\(n=k\\).",
+              "explain": "Assume the formula is true for n = k.",
               "work": "\\(T_k=2^{k+1}-1\\)"
             },
             {
-              "explain": "Use the recurrence.",
+              "explain": "Use the recurrence relation to write the next term.",
               "work": "\\(T_{k+1}=T_k+2^{k+1}\\)"
             },
             {
-              "explain": "Substitute.",
+              "explain": "Substitute the assumption into the recurrence.",
               "work": "\\(2^{k+1}-1+2^{k+1}\\)"
             },
             {
-              "explain": "Simplify.",
+              "explain": "Simplify to obtain the formula for n = k + 1.",
               "work": "\\(2^{k+2}-1\\)"
             },
             {
@@ -32968,15 +32968,15 @@
           "hint": "Show that f is increasing and find f(0).",
           "steps": [
             {
-              "explain": "The logarithm is always defined.",
+              "explain": "The logarithm is always defined, since its argument is positive.",
               "work": "\\(1+x+\\dfrac12x^2=\\dfrac12(x+1)^2+\\dfrac12>0\\)"
             },
             {
-              "explain": "Differentiate.",
+              "explain": "Differentiate f(x) using the chain rule.",
               "work": "\\(f'(x)=1-\\dfrac{1+x}{1+x+\\frac{x^2}{2}}\\)"
             },
             {
-              "explain": "Combine.",
+              "explain": "Combine the two terms over a common denominator.",
               "work": "\\(f'(x)=\\dfrac{\\frac{x^2}{2}}{1+x+\\frac{x^2}{2}}\\)"
             },
             {
@@ -32984,7 +32984,7 @@
               "work": "\\(f'(x)>0,\\ x<0\\)"
             },
             {
-              "explain": "Value at zero.",
+              "explain": "Find the value of the function at x = 0.",
               "work": "\\(f(0)=0\\)"
             },
             {
@@ -32992,7 +32992,7 @@
               "work": "\\(x<\\ln\\left(1+x+\\dfrac12x^2\\right)\\)"
             },
             {
-              "explain": "Take exponentials.",
+              "explain": "Take exponentials of both sides to finish the proof.",
               "work": "\\(e^x<1+x+\\dfrac12x^2\\)"
             }
           ],

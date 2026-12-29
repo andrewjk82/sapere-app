@@ -6686,15 +6686,15 @@
           "hint": "Factorise the quartic.",
           "steps": [
             {
-              "explain": "Group the terms.",
+              "explain": "Group the terms of the quartic in pairs.",
               "work": "\\((x^4-1)-p\\,x(x^2-1)=0\\)"
             },
             {
-              "explain": "Common factor.",
+              "explain": "Take out the common factor from the two groups.",
               "work": "\\((x^2-1)(x^2-p\\,x+1)=0\\)"
             },
             {
-              "explain": "Two roots are real.",
+              "explain": "Two roots of the quartic are real for every p.",
               "work": "\\(x=\\pm1\\)"
             },
             {
@@ -6702,7 +6702,7 @@
               "work": "\\(p^2-4<0\\)"
             },
             {
-              "explain": "So",
+              "explain": "So find the values of p for which the other roots are complex.",
               "work": "\\(-2<p<2\\)"
             },
             {
@@ -15798,11 +15798,11 @@
               "hint": "Odd powers cancel when you add.",
               "steps": [
                 {
-                  "explain": "The standard results.",
+                  "explain": "Write the standard results for a power plus or minus its reciprocal.",
                   "work": "\\(z^n+\\dfrac{1}{z^n}=2\\cos n\\theta,\\quad z^n-\\dfrac{1}{z^n}=2i\\sin n\\theta\\)"
                 },
                 {
-                  "explain": "Left side using \\(n=1\\).",
+                  "explain": "Evaluate the left side using these results with n = 1.",
                   "work": "\\((2\\cos\\theta)^4+(2i\\sin\\theta)^4=16(\\cos^4\\theta+\\sin^4\\theta)\\)"
                 },
                 {
@@ -15810,11 +15810,11 @@
                   "work": "\\(2z^4+12+\\dfrac{2}{z^4}\\)"
                 },
                 {
-                  "explain": "Use \\(n=4\\).",
+                  "explain": "Use the results again with n = 4 to simplify the right side.",
                   "work": "\\(4\\cos4\\theta+12\\)"
                 },
                 {
-                  "explain": "Divide by 16.",
+                  "explain": "Divide both sides by 16 to reach the identity.",
                   "work": "\\(\\cos^4\\theta+\\sin^4\\theta=\\dfrac14(\\cos4\\theta+3)\\)"
                 }
               ],
@@ -15844,15 +15844,15 @@
               "hint": "Turn the equation into one for cos 4θ.",
               "steps": [
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute x = cos θ into the equation.",
                   "work": "\\(8\\cos^4\\theta+8\\sin^4\\theta=7\\)"
                 },
                 {
-                  "explain": "Use part (i).",
+                  "explain": "Use the identity from part (i) on the left side.",
                   "work": "\\(2(\\cos4\\theta+3)=7\\)"
                 },
                 {
-                  "explain": "So",
+                  "explain": "So solve the simpler equation for cos 4θ.",
                   "work": "\\(\\cos4\\theta=\\dfrac12\\)"
                 },
                 {

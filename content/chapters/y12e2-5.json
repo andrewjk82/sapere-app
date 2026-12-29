@@ -415,15 +415,15 @@
           "hint": "Replace sin, cos and dθ by their t-forms.",
           "steps": [
             {
-              "explain": "Write the t-formulae.",
+              "explain": "Write sin θ and cos θ using the t-formulae.",
               "work": "\\(\\sin\\theta=\\dfrac{2t}{1+t^2},\\ \\cos\\theta=\\dfrac{1-t^2}{1+t^2},\\ d\\theta=\\dfrac{2\\,dt}{1+t^2}\\)"
             },
             {
-              "explain": "Denominator.",
+              "explain": "Work out the denominator in terms of t.",
               "work": "\\(4\\sin\\theta-3\\cos\\theta=\\dfrac{8t-3+3t^2}{1+t^2}\\)"
             },
             {
-              "explain": "Divide; the factors \\(1+t^2\\) cancel.",
+              "explain": "Divide by dθ in terms of t, so the factors 1 + t² cancel.",
               "work": "\\(\\int\\dfrac{2\\,dt}{3t^2+8t-3}\\)"
             },
             {

@@ -8955,11 +8955,11 @@
           "hint": "Look for the product rule.",
           "steps": [
             {
-              "explain": "Name two functions.",
+              "explain": "Name the two functions whose product appears in the integrand.",
               "work": "\\(u=x^{17},\\quad v=e^{-x^2}\\)"
             },
             {
-              "explain": "Differentiate each.",
+              "explain": "Differentiate each of the two functions.",
               "work": "\\(u'=17x^{16},\\quad v'=-2x\\,e^{-x^2}\\)"
             },
             {
@@ -8967,7 +8967,7 @@
               "work": "\\(u\\,v'+u'\\,v=(u\\,v)'\\)"
             },
             {
-              "explain": "So a primitive is",
+              "explain": "So a primitive is the product of the two functions.",
               "work": "\\(x^{17}e^{-x^2}\\)"
             },
             {
@@ -9006,23 +9006,23 @@
           "hint": "Find dp in terms of √x dx.",
           "steps": [
             {
-              "explain": "Differentiate.",
+              "explain": "Differentiate the substitution to link dp with dx.",
               "work": "\\(dp=\\dfrac32\\sqrt x\\,dx\\)"
             },
             {
-              "explain": "So",
+              "explain": "So rewrite √x dx in terms of dp.",
               "work": "\\(\\sqrt x\\,dx=\\dfrac23\\,dp\\)"
             },
             {
-              "explain": "Rewrite.",
+              "explain": "Rewrite the whole integral in terms of p.",
               "work": "\\(\\dfrac23\\int p^{-\\frac12}\\,dp\\)"
             },
             {
-              "explain": "Integrate.",
+              "explain": "Integrate the power of p using the power rule.",
               "work": "\\(\\dfrac43\\sqrt p+C\\)"
             },
             {
-              "explain": "Return to \\(x\\).",
+              "explain": "Return to the variable x to finish.",
               "work": "\\(\\dfrac43\\sqrt{1+x^{\\frac32}}+C\\)"
             },
             {
@@ -23517,27 +23517,27 @@
           "hint": "Integrate by parts and differentiate ln x.",
           "steps": [
             {
-              "explain": "Choose the parts.",
+              "explain": "Choose the two parts for integration by parts.",
               "work": "\\(u=\\ln x,\\quad v=-\\dfrac{1}{2x^2}\\)"
             },
             {
-              "explain": "Apply the formula.",
+              "explain": "Apply the integration by parts formula.",
               "work": "\\(-\\dfrac{\\ln x}{2x^2}+\\int\\dfrac{1}{2x^3}\\,dx\\)"
             },
             {
-              "explain": "Integrate.",
+              "explain": "Integrate the remaining term using the power rule.",
               "work": "\\(-\\dfrac{\\ln x}{2x^2}-\\dfrac{1}{4x^2}\\)"
             },
             {
-              "explain": "Upper limit.",
+              "explain": "Substitute the upper limit into the result.",
               "work": "\\(-\\dfrac{1}{e^4}-\\dfrac{1}{4e^4}=-\\dfrac{5}{4e^4}\\)"
             },
             {
-              "explain": "Lower limit.",
+              "explain": "Substitute the lower limit into the result.",
               "work": "\\(-\\dfrac14\\)"
             },
             {
-              "explain": "Subtract.",
+              "explain": "Subtract the lower value from the upper value.",
               "work": "\\(\\dfrac14-\\dfrac{5}{4e^4}\\)"
             },
             {
@@ -26676,19 +26676,19 @@
           "hint": "Replace cos² with 1 − sin².",
           "steps": [
             {
-              "explain": "Use the identity.",
+              "explain": "Use the Pythagorean identity to rewrite cos² x.",
               "work": "\\(\\cos^2x=1-\\sin^2x\\)"
             },
             {
-              "explain": "Factorise.",
+              "explain": "Factorise the expression as a difference of two squares.",
               "work": "\\((1-\\sin x)(1+\\sin x)\\)"
             },
             {
-              "explain": "Cancel.",
+              "explain": "Cancel the common factor with the denominator.",
               "work": "\\(\\int(1+\\sin x)\\,dx\\)"
             },
             {
-              "explain": "Integrate.",
+              "explain": "Integrate each term separately and add a constant.",
               "work": "\\(x-\\cos x+C\\)"
             },
             {
@@ -26727,23 +26727,23 @@
           "hint": "Keep one sec² for du.",
           "steps": [
             {
-              "explain": "Split the power.",
+              "explain": "Split the power into a part in tan x and one sec² x.",
               "work": "\\(\\sec^6x=(1+\\tan^2x)^2\\sec^2x\\)"
             },
             {
-              "explain": "Let \\(u=\\tan x\\).",
+              "explain": "Let u = tan x, so that du = sec² x dx.",
               "work": "\\(\\int(1+u^2)^2\\,du\\)"
             },
             {
-              "explain": "Expand.",
+              "explain": "Expand the square inside the integral.",
               "work": "\\(\\int(1+2u^2+u^4)\\,du\\)"
             },
             {
-              "explain": "Integrate.",
+              "explain": "Integrate each term using the power rule.",
               "work": "\\(u+\\dfrac23u^3+\\dfrac15u^5\\)"
             },
             {
-              "explain": "Return to \\(x\\).",
+              "explain": "Return to the variable x to finish.",
               "work": "\\(\\tan x+\\dfrac23\\tan^3x+\\dfrac15\\tan^5x\\)"
             },
             {
@@ -35777,27 +35777,27 @@
               "hint": "Integrate I_n by parts with dv = dx.",
               "steps": [
                 {
-                  "explain": "Choose the parts.",
+                  "explain": "Choose the two parts for integration by parts.",
                   "work": "\\(u=(1+x^2)^{-n},\\quad v=x\\)"
                 },
                 {
-                  "explain": "Differentiate.",
+                  "explain": "Differentiate u using the chain rule.",
                   "work": "\\(du=-2n\\,x(1+x^2)^{-n-1}\\,dx\\)"
                 },
                 {
-                  "explain": "Apply the formula.",
+                  "explain": "Apply the integration by parts formula to the integral.",
                   "work": "\\(I_n=\\dfrac{t}{(1+t^2)^n}+2n\\int_0^t\\dfrac{x^2}{(1+x^2)^{n+1}}\\,dx\\)"
                 },
                 {
-                  "explain": "Rewrite the numerator.",
+                  "explain": "Rewrite the numerator x² as (1 + x²) − 1.",
                   "work": "\\(x^2=(1+x^2)-1\\)"
                 },
                 {
-                  "explain": "Split the integral.",
+                  "explain": "Split the integral into two integrals of the same type.",
                   "work": "\\(I_n=\\dfrac{t}{(1+t^2)^n}+2n(I_n-I_{n+1})\\)"
                 },
                 {
-                  "explain": "Rearrange.",
+                  "explain": "Rearrange to make the next integral the subject.",
                   "work": "\\(2n\\,I_{n+1}=(2n-1)I_n+\\dfrac{t}{(1+t^2)^n}\\)"
                 }
               ],
@@ -35827,19 +35827,19 @@
               "hint": "Start from I_1 and apply the formula twice.",
               "steps": [
                 {
-                  "explain": "First integral.",
+                  "explain": "From part (i), first find the integral with n = 1, which is an inverse tangent.",
                   "work": "\\(I_1=\\tan^{-1}t\\)"
                 },
                 {
-                  "explain": "Formula with \\(n=1\\).",
+                  "explain": "Use the reduction formula with n = 1.",
                   "work": "\\(I_2=\\dfrac12\\tan^{-1}t+\\dfrac{t}{2(1+t^2)}\\)"
                 },
                 {
-                  "explain": "Formula with \\(n=2\\).",
+                  "explain": "Use the reduction formula with n = 2.",
                   "work": "\\(I_3=\\dfrac34I_2+\\dfrac{t}{4(1+t^2)^2}\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute the earlier result to finish.",
                   "work": "\\(\\dfrac38\\tan^{-1}t+\\dfrac{3t}{8(1+t^2)}+\\dfrac{t}{4(1+t^2)^2}\\)"
                 },
                 {
