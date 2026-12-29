@@ -3778,7 +3778,7 @@
           "hint": "Check each line: Line 1 is the base case, Line 2 is the assumption, Line 3 just splits \\(2^{k+1}=2\\cdot2^{k}\\). In Line 4 she replaces \\(2^{k}\\). From Line 2, \\(2^{k}=3m-(-1)^{k+1}\\) — look carefully at the SIGN of the \\((-1)^{k+1}\\) term she used.",
           "steps": [
             {
-              "explain": "Line 1: \\(n=1\\): \\(2^{1}+(-1)^{2}=2+1=3=3\\times1\\). Correct.",
+              "explain": "Check line 1 of the given proof first.",
               "work": "\\(2+1=3\\times1\\ \\checkmark\\)"
             },
             {
@@ -3794,7 +3794,7 @@
               "work": "\\(\\text{correct: }2^{k}=3m-(-1)^{k+1}\\qquad\\text{Emma: }2^{k}=3m+(-1)^{k+1}\\ \\times\\)"
             },
             {
-              "explain": "Fix it: \\(2\\left[3m-(-1)^{k+1}\\right]+(-1)^{k+2}=6m-2(-1)^{k+1}+(-1)^{k+2}\\). Since \\((-1)^{k+2}=-(-1)^{k+1}\\), this is \\(6m+2(-1)^{k+2}+(-1)^{k+2}=6m+3(-1)^{k+2}=3\\left[2m+(-1)^{k+2}\\right]\\) — the same final result, so the proof can be repaired, but Line 4 as written is wrong.",
+              "explain": "Fix the faulty line using the correct substitution.",
               "work": "\\(=3\\left[2m+(-1)^{k+2}\\right]\\)"
             },
             {
@@ -3848,7 +3848,7 @@
               "work": "\\(15\\cdot15^{k}+8\\cdot2^{3k}-2\\)"
             },
             {
-              "explain": "Substitute \\(15^{k}=7q-2^{3k}+2\\).",
+              "explain": "Substitute the assumption for 15ᵏ here.",
               "work": "\\(=15\\left(7q-2^{3k}+2\\right)+8\\cdot2^{3k}-2=105q-15\\cdot2^{3k}+30+8\\cdot2^{3k}-2\\)"
             },
             {

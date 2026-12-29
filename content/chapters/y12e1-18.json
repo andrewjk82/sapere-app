@@ -377,7 +377,7 @@
               "work": "\\(\\mu=\\dfrac{18}{37}\\)"
             },
             {
-              "explain": "Variance: \\(\\sigma^{2}=p(1-p)=\\dfrac{18}{37}\\times\\dfrac{19}{37}\\).",
+              "explain": "Use the variance formula p(1 − p) for Bernoulli.",
               "work": "\\(\\sigma^{2}=\\dfrac{18\\times19}{37^{2}}=\\dfrac{342}{1369}\\)"
             },
             {
@@ -423,7 +423,7 @@
               "work": "\\(P(W\\ge3)=P(W=3)+P(W=4)+P(W=5)\\)"
             },
             {
-              "explain": "Binomial formula for each term.",
+              "explain": "Apply the binomial formula to each term.",
               "work": "\\(=\\binom53\\left(\\dfrac{18}{37}\\right)^{3}\\left(\\dfrac{19}{37}\\right)^{2}+\\binom54\\left(\\dfrac{18}{37}\\right)^{4}\\left(\\dfrac{19}{37}\\right)+\\binom55\\left(\\dfrac{18}{37}\\right)^{5}\\)"
             },
             {
@@ -2330,7 +2330,7 @@
               "work": "\\(Y\\sim\\mathrm{Bin}\\left(5,\\dfrac{18}{37}\\right)\\)"
             },
             {
-              "explain": "Mean \\(=np\\).",
+              "explain": "The mean of a binomial variable is np.",
               "work": "\\(E(Y)=5\\times\\dfrac{18}{37}=\\dfrac{90}{37}\\approx2.43\\)"
             },
             {
