@@ -2685,24 +2685,24 @@
           "hint": "Use the substitution \\(u=x^3\\) (then \\(du=3x^2dx\\)).",
           "steps": [
             {
-              "explain": "Substitute u equals x cubed.",
-              "work": "\\(u=x^{3},\\quad du=3x^{2}dx\\)"
+              "explain": "Let \\(u=x^{3}\\), because \\(x^{2}\\) is a multiple of its derivative.",
+              "work": "\\(u=x^{3},\\quad du=3x^{2}\\,dx\\)"
             },
             {
-              "explain": "Rewrite the integral.",
-              "work": "\\(\\dfrac13\\int\\sin u\\,du\\)"
+              "explain": "Replace \\(x^{2}dx\\) with \\(\\dfrac{1}{3}du\\).",
+              "work": "\\(\\dfrac{1}{3}\\int\\sin u\\,du\\)"
             },
             {
               "explain": "Integrate the sine.",
-              "work": "\\(-\\dfrac13\\cos u+C\\)"
+              "work": "\\(-\\dfrac{1}{3}\\cos u+C\\)"
             },
             {
-              "explain": "Return to x.",
-              "work": "\\(-\\dfrac13\\cos(x^{3})+C\\)"
+              "explain": "Return to \\(x\\).",
+              "work": "\\(-\\dfrac{1}{3}\\cos(x^{3})+C\\)"
             },
             {
-              "explain": "Check by differentiating.",
-              "work": "\\(x^{2}\\sin(x^{3})\\ \\checkmark\\)"
+              "explain": "Check by differentiating: the original integrand returns.",
+              "work": "\\(\\dfrac{d}{dx}\\left(-\\dfrac{1}{3}\\cos x^{3}\\right)=x^{2}\\sin(x^{3})\\)"
             }
           ],
           "keyPoints": [
@@ -2735,28 +2735,46 @@
           "hint": "Use the substitution \\(x=2\\sin\\theta\\): then \\(\\sqrt{4-x^2}=2\\cos\\theta\\) and \\(dx=2\\cos\\theta\\,d\\theta\\). Change the limits.",
           "steps": [
             {
-              "explain": "Substitute x equals two sine theta.",
-              "work": "\\(x=2\\sin\\theta,\\quad dx=2\\cos\\theta\\,d\\theta\\)"
+              "explain": "Let \\(x=2\\sin\\theta\\) to remove the square root.",
+              "work": "\\(x=2\\sin\\theta,\\quad dx=2\\cos\\theta\\,d\\theta\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 310\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\"><line x1=\"25.0\" y1=\"240.0\" x2=\"307.5\" y2=\"240.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"317.5,240.0 307.5,244.2 307.5,235.8\" fill=\"#94a3b8\"/><line x1=\"160.0\" y1=\"255.0\" x2=\"160.0\" y2=\"55.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"160.0,45.0 164.2,55.0 155.8,55.0\" fill=\"#94a3b8\"/><polyline points=\"40.0,80.0 44.3,99.7 48.6,116.4 52.9,130.7 57.2,143.1 61.4,154.1 65.7,163.8 70.0,172.5 74.3,180.3 78.6,187.4 82.9,193.8 87.2,199.5 91.5,204.8 95.7,209.5 100.0,213.8 104.3,217.7 108.6,221.3 112.9,224.4 117.2,227.2 121.5,229.8 125.8,232.0 130.0,233.9 134.3,235.5 138.6,236.9 142.9,238.0 147.2,238.9 151.5,239.5 155.8,239.9 160.0,240.0 164.3,239.9 168.6,239.5 172.9,238.9 177.2,238.0 181.5,236.9 185.8,235.5 190.1,233.9 194.4,231.9 198.6,229.7 202.9,227.2 207.2,224.3 211.5,221.2 215.8,217.6 220.1,213.7 224.4,209.4 228.7,204.7 232.9,199.4 237.2,193.6 241.5,187.2 245.8,180.2 250.1,172.3 254.4,163.6 258.7,153.8 263.0,142.8 267.2,130.4 271.5,116.0 275.8,99.3 280.1,79.5 284.4,55.4 288.7,25.2 293.0,-14.6 297.2,-71.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><polygon points=\"85.0,240.0 85.0,196.7 90.1,203.2 95.2,209.0 100.4,214.2 105.5,218.7 110.6,222.8 115.7,226.3 120.9,229.4 126.0,232.1 131.1,234.3 136.2,236.2 141.3,237.7 146.5,238.8 151.6,239.5 156.7,239.9 161.8,240.0 167.0,239.7 172.1,239.0 177.2,238.0 182.3,236.6 187.5,234.9 192.6,232.8 197.7,230.2 202.8,227.2 207.9,223.8 213.1,219.9 218.2,215.5 223.3,210.5 228.4,204.9 233.6,198.6 238.7,191.5 243.8,183.6 248.9,174.5 254.0,164.3 259.2,152.6 264.3,139.1 269.4,123.3 274.5,104.6 279.7,81.7 284.8,53.0 289.9,15.0 289.9,240.0\" fill=\"#16a34a\" fill-opacity=\"0.4\"/><text x=\"85.0\" y=\"256.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><text x=\"289.9\" y=\"256.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√3</text><text x=\"170.0\" y=\"18.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">x = 2 sin θ</text><text x=\"170.0\" y=\"302.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">substitute</text></svg>"
+              }
             },
             {
-              "explain": "Simplify the integrand.",
-              "work": "\\(4\\sin^{2}\\theta\\,d\\theta\\)"
+              "explain": "The root becomes \\(2\\cos\\theta\\), which cancels with \\(dx\\).",
+              "work": "\\(\\dfrac{4\\sin^{2}\\theta}{2\\cos\\theta}\\times2\\cos\\theta\\,d\\theta=4\\sin^{2}\\theta\\,d\\theta\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 310\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\"><line x1=\"25.0\" y1=\"240.0\" x2=\"307.5\" y2=\"240.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"317.5,240.0 307.5,244.2 307.5,235.8\" fill=\"#94a3b8\"/><line x1=\"160.0\" y1=\"255.0\" x2=\"160.0\" y2=\"55.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"160.0,45.0 164.2,55.0 155.8,55.0\" fill=\"#94a3b8\"/><polyline points=\"40.0,80.0 44.3,99.7 48.6,116.4 52.9,130.7 57.2,143.1 61.4,154.1 65.7,163.8 70.0,172.5 74.3,180.3 78.6,187.4 82.9,193.8 87.2,199.5 91.5,204.8 95.7,209.5 100.0,213.8 104.3,217.7 108.6,221.3 112.9,224.4 117.2,227.2 121.5,229.8 125.8,232.0 130.0,233.9 134.3,235.5 138.6,236.9 142.9,238.0 147.2,238.9 151.5,239.5 155.8,239.9 160.0,240.0 164.3,239.9 168.6,239.5 172.9,238.9 177.2,238.0 181.5,236.9 185.8,235.5 190.1,233.9 194.4,231.9 198.6,229.7 202.9,227.2 207.2,224.3 211.5,221.2 215.8,217.6 220.1,213.7 224.4,209.4 228.7,204.7 232.9,199.4 237.2,193.6 241.5,187.2 245.8,180.2 250.1,172.3 254.4,163.6 258.7,153.8 263.0,142.8 267.2,130.4 271.5,116.0 275.8,99.3 280.1,79.5 284.4,55.4 288.7,25.2 293.0,-14.6 297.2,-71.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><polygon points=\"85.0,240.0 85.0,196.7 90.1,203.2 95.2,209.0 100.4,214.2 105.5,218.7 110.6,222.8 115.7,226.3 120.9,229.4 126.0,232.1 131.1,234.3 136.2,236.2 141.3,237.7 146.5,238.8 151.6,239.5 156.7,239.9 161.8,240.0 167.0,239.7 172.1,239.0 177.2,238.0 182.3,236.6 187.5,234.9 192.6,232.8 197.7,230.2 202.8,227.2 207.9,223.8 213.1,219.9 218.2,215.5 223.3,210.5 228.4,204.9 233.6,198.6 238.7,191.5 243.8,183.6 248.9,174.5 254.0,164.3 259.2,152.6 264.3,139.1 269.4,123.3 274.5,104.6 279.7,81.7 284.8,53.0 289.9,15.0 289.9,240.0\" fill=\"#16a34a\" fill-opacity=\"0.4\"/><text x=\"85.0\" y=\"256.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><text x=\"289.9\" y=\"256.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">√3</text><text x=\"170.0\" y=\"18.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">4 sin²θ dθ</text><text x=\"170.0\" y=\"302.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">simplify</text></svg>"
+              }
             },
             {
-              "explain": "Change the limits of integration.",
-              "work": "\\(-\\dfrac{\\pi}{6}\\ \\text{to}\\ \\dfrac{\\pi}{3}\\)"
+              "explain": "Change the limits to angles.",
+              "work": "\\(x=-1\\to\\theta=-\\dfrac{\\pi}{6},\\quad x=\\sqrt{3}\\to\\theta=\\dfrac{\\pi}{3}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 310\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\"><line x1=\"25.0\" y1=\"240.0\" x2=\"307.5\" y2=\"240.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"317.5,240.0 307.5,244.2 307.5,235.8\" fill=\"#94a3b8\"/><line x1=\"160.0\" y1=\"255.0\" x2=\"160.0\" y2=\"55.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"160.0,45.0 164.2,55.0 155.8,55.0\" fill=\"#94a3b8\"/><polyline points=\"40.0,80.0 44.3,99.7 48.6,116.4 52.9,130.7 57.2,143.1 61.4,154.1 65.7,163.8 70.0,172.5 74.3,180.3 78.6,187.4 82.9,193.8 87.2,199.5 91.5,204.8 95.7,209.5 100.0,213.8 104.3,217.7 108.6,221.3 112.9,224.4 117.2,227.2 121.5,229.8 125.8,232.0 130.0,233.9 134.3,235.5 138.6,236.9 142.9,238.0 147.2,238.9 151.5,239.5 155.8,239.9 160.0,240.0 164.3,239.9 168.6,239.5 172.9,238.9 177.2,238.0 181.5,236.9 185.8,235.5 190.1,233.9 194.4,231.9 198.6,229.7 202.9,227.2 207.2,224.3 211.5,221.2 215.8,217.6 220.1,213.7 224.4,209.4 228.7,204.7 232.9,199.4 237.2,193.6 241.5,187.2 245.8,180.2 250.1,172.3 254.4,163.6 258.7,153.8 263.0,142.8 267.2,130.4 271.5,116.0 275.8,99.3 280.1,79.5 284.4,55.4 288.7,25.2 293.0,-14.6 297.2,-71.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><polygon points=\"85.0,240.0 85.0,196.7 90.1,203.2 95.2,209.0 100.4,214.2 105.5,218.7 110.6,222.8 115.7,226.3 120.9,229.4 126.0,232.1 131.1,234.3 136.2,236.2 141.3,237.7 146.5,238.8 151.6,239.5 156.7,239.9 161.8,240.0 167.0,239.7 172.1,239.0 177.2,238.0 182.3,236.6 187.5,234.9 192.6,232.8 197.7,230.2 202.8,227.2 207.9,223.8 213.1,219.9 218.2,215.5 223.3,210.5 228.4,204.9 233.6,198.6 238.7,191.5 243.8,183.6 248.9,174.5 254.0,164.3 259.2,152.6 264.3,139.1 269.4,123.3 274.5,104.6 279.7,81.7 284.8,53.0 289.9,15.0 289.9,240.0\" fill=\"#16a34a\" fill-opacity=\"0.4\"/><text x=\"85.0\" y=\"256.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−π÷6</text><text x=\"289.9\" y=\"256.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π÷3</text><text x=\"170.0\" y=\"18.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">limits −π÷6 to π÷3</text><text x=\"170.0\" y=\"302.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">limits</text></svg>"
+              }
             },
             {
-              "explain": "Use the double angle identity.",
-              "work": "\\(\\int(2-2\\cos2\\theta)d\\theta\\)"
+              "explain": "Use \\(\\sin^{2}\\theta=\\dfrac{1}{2}(1-\\cos2\\theta)\\).",
+              "work": "\\(\\int(2-2\\cos2\\theta)\\,d\\theta\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 310\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\"><line x1=\"25.0\" y1=\"240.0\" x2=\"307.5\" y2=\"240.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"317.5,240.0 307.5,244.2 307.5,235.8\" fill=\"#94a3b8\"/><line x1=\"160.0\" y1=\"255.0\" x2=\"160.0\" y2=\"55.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"160.0,45.0 164.2,55.0 155.8,55.0\" fill=\"#94a3b8\"/><polyline points=\"40.0,80.0 44.3,99.7 48.6,116.4 52.9,130.7 57.2,143.1 61.4,154.1 65.7,163.8 70.0,172.5 74.3,180.3 78.6,187.4 82.9,193.8 87.2,199.5 91.5,204.8 95.7,209.5 100.0,213.8 104.3,217.7 108.6,221.3 112.9,224.4 117.2,227.2 121.5,229.8 125.8,232.0 130.0,233.9 134.3,235.5 138.6,236.9 142.9,238.0 147.2,238.9 151.5,239.5 155.8,239.9 160.0,240.0 164.3,239.9 168.6,239.5 172.9,238.9 177.2,238.0 181.5,236.9 185.8,235.5 190.1,233.9 194.4,231.9 198.6,229.7 202.9,227.2 207.2,224.3 211.5,221.2 215.8,217.6 220.1,213.7 224.4,209.4 228.7,204.7 232.9,199.4 237.2,193.6 241.5,187.2 245.8,180.2 250.1,172.3 254.4,163.6 258.7,153.8 263.0,142.8 267.2,130.4 271.5,116.0 275.8,99.3 280.1,79.5 284.4,55.4 288.7,25.2 293.0,-14.6 297.2,-71.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><polygon points=\"85.0,240.0 85.0,196.7 90.1,203.2 95.2,209.0 100.4,214.2 105.5,218.7 110.6,222.8 115.7,226.3 120.9,229.4 126.0,232.1 131.1,234.3 136.2,236.2 141.3,237.7 146.5,238.8 151.6,239.5 156.7,239.9 161.8,240.0 167.0,239.7 172.1,239.0 177.2,238.0 182.3,236.6 187.5,234.9 192.6,232.8 197.7,230.2 202.8,227.2 207.9,223.8 213.1,219.9 218.2,215.5 223.3,210.5 228.4,204.9 233.6,198.6 238.7,191.5 243.8,183.6 248.9,174.5 254.0,164.3 259.2,152.6 264.3,139.1 269.4,123.3 274.5,104.6 279.7,81.7 284.8,53.0 289.9,15.0 289.9,240.0\" fill=\"#16a34a\" fill-opacity=\"0.4\"/><text x=\"85.0\" y=\"256.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−π÷6</text><text x=\"289.9\" y=\"256.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π÷3</text><text x=\"170.0\" y=\"18.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">∫ (2 − 2 cos 2θ) dθ</text><text x=\"170.0\" y=\"302.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">identity</text></svg>"
+              }
             },
             {
-              "explain": "Integrate.",
-              "work": "\\([2\\theta-\\sin2\\theta]_{-\\dfrac{\\pi}{6}}^{\\dfrac{\\pi}{3}}\\)"
+              "explain": "Integrate each term.",
+              "work": "\\(\\left[2\\theta-\\sin2\\theta\\right]_{-\\frac{\\pi}{6}}^{\\frac{\\pi}{3}}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 310\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\"><line x1=\"25.0\" y1=\"240.0\" x2=\"307.5\" y2=\"240.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"317.5,240.0 307.5,244.2 307.5,235.8\" fill=\"#94a3b8\"/><line x1=\"160.0\" y1=\"255.0\" x2=\"160.0\" y2=\"55.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"160.0,45.0 164.2,55.0 155.8,55.0\" fill=\"#94a3b8\"/><polyline points=\"40.0,80.0 44.3,99.7 48.6,116.4 52.9,130.7 57.2,143.1 61.4,154.1 65.7,163.8 70.0,172.5 74.3,180.3 78.6,187.4 82.9,193.8 87.2,199.5 91.5,204.8 95.7,209.5 100.0,213.8 104.3,217.7 108.6,221.3 112.9,224.4 117.2,227.2 121.5,229.8 125.8,232.0 130.0,233.9 134.3,235.5 138.6,236.9 142.9,238.0 147.2,238.9 151.5,239.5 155.8,239.9 160.0,240.0 164.3,239.9 168.6,239.5 172.9,238.9 177.2,238.0 181.5,236.9 185.8,235.5 190.1,233.9 194.4,231.9 198.6,229.7 202.9,227.2 207.2,224.3 211.5,221.2 215.8,217.6 220.1,213.7 224.4,209.4 228.7,204.7 232.9,199.4 237.2,193.6 241.5,187.2 245.8,180.2 250.1,172.3 254.4,163.6 258.7,153.8 263.0,142.8 267.2,130.4 271.5,116.0 275.8,99.3 280.1,79.5 284.4,55.4 288.7,25.2 293.0,-14.6 297.2,-71.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><polygon points=\"85.0,240.0 85.0,196.7 90.1,203.2 95.2,209.0 100.4,214.2 105.5,218.7 110.6,222.8 115.7,226.3 120.9,229.4 126.0,232.1 131.1,234.3 136.2,236.2 141.3,237.7 146.5,238.8 151.6,239.5 156.7,239.9 161.8,240.0 167.0,239.7 172.1,239.0 177.2,238.0 182.3,236.6 187.5,234.9 192.6,232.8 197.7,230.2 202.8,227.2 207.9,223.8 213.1,219.9 218.2,215.5 223.3,210.5 228.4,204.9 233.6,198.6 238.7,191.5 243.8,183.6 248.9,174.5 254.0,164.3 259.2,152.6 264.3,139.1 269.4,123.3 274.5,104.6 279.7,81.7 284.8,53.0 289.9,15.0 289.9,240.0\" fill=\"#16a34a\" fill-opacity=\"0.4\"/><text x=\"85.0\" y=\"256.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−π÷6</text><text x=\"289.9\" y=\"256.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π÷3</text><text x=\"170.0\" y=\"18.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">[2θ − sin 2θ]</text><text x=\"170.0\" y=\"302.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">integrate</text></svg>"
+              }
             },
             {
-              "explain": "Evaluate both limits.",
-              "work": "\\(\\pi-\\sqrt3\\)"
+              "explain": "Substitute both limits and subtract.",
+              "work": "\\(\\left(\\dfrac{2\\pi}{3}-\\dfrac{\\sqrt{3}}{2}\\right)-\\left(-\\dfrac{\\pi}{3}+\\dfrac{\\sqrt{3}}{2}\\right)=\\pi-\\sqrt{3}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 310\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\"><line x1=\"25.0\" y1=\"240.0\" x2=\"307.5\" y2=\"240.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"317.5,240.0 307.5,244.2 307.5,235.8\" fill=\"#94a3b8\"/><line x1=\"160.0\" y1=\"255.0\" x2=\"160.0\" y2=\"55.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"160.0,45.0 164.2,55.0 155.8,55.0\" fill=\"#94a3b8\"/><polyline points=\"40.0,80.0 44.3,99.7 48.6,116.4 52.9,130.7 57.2,143.1 61.4,154.1 65.7,163.8 70.0,172.5 74.3,180.3 78.6,187.4 82.9,193.8 87.2,199.5 91.5,204.8 95.7,209.5 100.0,213.8 104.3,217.7 108.6,221.3 112.9,224.4 117.2,227.2 121.5,229.8 125.8,232.0 130.0,233.9 134.3,235.5 138.6,236.9 142.9,238.0 147.2,238.9 151.5,239.5 155.8,239.9 160.0,240.0 164.3,239.9 168.6,239.5 172.9,238.9 177.2,238.0 181.5,236.9 185.8,235.5 190.1,233.9 194.4,231.9 198.6,229.7 202.9,227.2 207.2,224.3 211.5,221.2 215.8,217.6 220.1,213.7 224.4,209.4 228.7,204.7 232.9,199.4 237.2,193.6 241.5,187.2 245.8,180.2 250.1,172.3 254.4,163.6 258.7,153.8 263.0,142.8 267.2,130.4 271.5,116.0 275.8,99.3 280.1,79.5 284.4,55.4 288.7,25.2 293.0,-14.6 297.2,-71.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><polygon points=\"85.0,240.0 85.0,196.7 90.1,203.2 95.2,209.0 100.4,214.2 105.5,218.7 110.6,222.8 115.7,226.3 120.9,229.4 126.0,232.1 131.1,234.3 136.2,236.2 141.3,237.7 146.5,238.8 151.6,239.5 156.7,239.9 161.8,240.0 167.0,239.7 172.1,239.0 177.2,238.0 182.3,236.6 187.5,234.9 192.6,232.8 197.7,230.2 202.8,227.2 207.9,223.8 213.1,219.9 218.2,215.5 223.3,210.5 228.4,204.9 233.6,198.6 238.7,191.5 243.8,183.6 248.9,174.5 254.0,164.3 259.2,152.6 264.3,139.1 269.4,123.3 274.5,104.6 279.7,81.7 284.8,53.0 289.9,15.0 289.9,240.0\" fill=\"#16a34a\" fill-opacity=\"0.4\"/><text x=\"85.0\" y=\"256.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−π÷6</text><text x=\"289.9\" y=\"256.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π÷3</text><text x=\"170.0\" y=\"18.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">π − √3</text><text x=\"170.0\" y=\"302.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">evaluate</text></svg>"
+              }
             }
           ],
           "keyPoints": [
@@ -10610,23 +10628,23 @@
           "hint": "Multiply both sides by \\((x-2)(x^2+2x+3)\\) and substitute \\(x=2\\) to find \\(A\\). Then compare the \\(x^2\\) terms.",
           "steps": [
             {
-              "explain": "Multiply through by the denominator.",
+              "explain": "Multiply both sides by the common denominator.",
               "work": "\\(3x^{2}-x+12=A(x^{2}+2x+3)+(Bx-3)(x-2)\\)"
             },
             {
-              "explain": "Put x equal to two.",
+              "explain": "Put \\(x=2\\) to remove the second term.",
               "work": "\\(22=11A\\)"
             },
             {
-              "explain": "Solve for A.",
+              "explain": "Solve for \\(A\\).",
               "work": "\\(A=2\\)"
             },
             {
-              "explain": "Compare the x squared coefficient.",
+              "explain": "Compare the coefficients of \\(x^{2}\\).",
               "work": "\\(3=A+B\\)"
             },
             {
-              "explain": "Solve for B.",
+              "explain": "Solve for \\(B\\).",
               "work": "\\(B=1\\)"
             }
           ],
@@ -10660,24 +10678,24 @@
           "hint": "Use \\(A=2\\), \\(B=1\\). Split \\(\\dfrac{x-3}{x^2+2x+3}\\) into a log part (\\(2x+2\\) is the derivative of the denominator) and an inverse-tangent part (complete the square).",
           "steps": [
             {
-              "explain": "Split the integral using the fractions.",
-              "work": "\\(\\int\\dfrac{2}{x-2}dx+\\int\\dfrac{x-3}{x^{2}+2x+3}dx\\)"
+              "explain": "Using part (i), split the integral into two.",
+              "work": "\\(\\int\\dfrac{2}{x-2}\\,dx+\\int\\dfrac{x-3}{x^{2}+2x+3}\\,dx\\)"
             },
             {
-              "explain": "Integrate the first.",
-              "work": "\\(2\\ln|x-2|\\)"
+              "explain": "The first integral is a logarithm.",
+              "work": "\\(\\int\\dfrac{2}{x-2}\\,dx=2\\ln|x-2|\\)"
             },
             {
-              "explain": "Split the second numerator.",
-              "work": "\\(\\dfrac12\\ln(x^{2}+2x+3)-4\\int\\dfrac{dx}{(x+1)^{2}+2}\\)"
+              "explain": "Write \\(x-3=(x+1)-4\\) to split the second.",
+              "work": "\\(\\dfrac{1}{2}\\ln(x^{2}+2x+3)-4\\int\\dfrac{dx}{(x+1)^{2}+2}\\)"
             },
             {
-              "explain": "Integrate with inverse tangent.",
-              "work": "\\(\\dfrac{1}{\\sqrt2}\\tan^{-1}\\dfrac{x+1}{\\sqrt2}\\)"
+              "explain": "The last integral is an inverse tangent with \\(a=\\sqrt{2}\\).",
+              "work": "\\(\\int\\dfrac{dx}{(x+1)^{2}+2}=\\dfrac{1}{\\sqrt{2}}\\tan^{-1}\\dfrac{x+1}{\\sqrt{2}}\\)"
             },
             {
-              "explain": "Multiply by the factor four.",
-              "work": "\\(2\\ln|x-2|+\\dfrac12\\ln(x^{2}+2x+3)-2\\sqrt2\\tan^{-1}\\dfrac{x+1}{\\sqrt2}+C\\)"
+              "explain": "Put the parts together, using \\(\\dfrac{4}{\\sqrt{2}}=2\\sqrt{2}\\).",
+              "work": "\\(2\\ln|x-2|+\\dfrac{1}{2}\\ln(x^{2}+2x+3)-2\\sqrt{2}\\tan^{-1}\\dfrac{x+1}{\\sqrt{2}}+C\\)"
             }
           ],
           "keyPoints": [
@@ -16064,24 +16082,24 @@
           "hint": "Complete the square: \\(x^2+6x+13=(x+3)^2+4\\), then use \\(\\int\\dfrac{dx}{u^2+a^2}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{u}{a}\\).",
           "steps": [
             {
-              "explain": "Complete the square.",
+              "explain": "Complete the square in the denominator.",
               "work": "\\(x^{2}+6x+13=(x+3)^{2}+4\\)"
             },
             {
-              "explain": "Identify u and a.",
+              "explain": "This matches \\(u^{2}+a^{2}\\).",
               "work": "\\(u=x+3,\\quad a=2\\)"
             },
             {
-              "explain": "Apply the inverse tangent integral.",
-              "work": "\\(\\dfrac{1}{a}\\tan^{-1}\\dfrac{u}{a}\\)"
+              "explain": "Use the standard inverse tangent integral.",
+              "work": "\\(\\int\\dfrac{du}{u^{2}+a^{2}}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{u}{a}\\)"
             },
             {
-              "explain": "Substitute the values.",
-              "work": "\\(\\dfrac12\\tan^{-1}\\dfrac{x+3}{2}\\)"
+              "explain": "Substitute \\(u\\) and \\(a\\).",
+              "work": "\\(\\dfrac{1}{2}\\tan^{-1}\\dfrac{x+3}{2}\\)"
             },
             {
-              "explain": "Add the constant.",
-              "work": "\\(\\dfrac12\\tan^{-1}\\dfrac{x+3}{2}+C\\)"
+              "explain": "Add the constant of integration.",
+              "work": "\\(\\dfrac{1}{2}\\tan^{-1}\\dfrac{x+3}{2}+C\\)"
             }
           ],
           "keyPoints": [
@@ -19976,15 +19994,15 @@
           "hint": "Integrate by parts with \\(u=x\\) and \\(dv=\\cos x\\,dx\\).",
           "steps": [
             {
-              "explain": "Choose u and dv for parts.",
+              "explain": "Use integration by parts with \\(x\\) as \\(u\\), so that it becomes simpler.",
               "work": "\\(u=x,\\quad dv=\\cos x\\,dx\\)"
             },
             {
-              "explain": "Find du and v.",
+              "explain": "Differentiate \\(u\\) and integrate \\(dv\\).",
               "work": "\\(du=dx,\\quad v=\\sin x\\)"
             },
             {
-              "explain": "Apply the parts formula.",
+              "explain": "Apply \\(\\int u\\,dv=uv-\\int v\\,du\\).",
               "work": "\\(x\\sin x-\\int\\sin x\\,dx\\)"
             },
             {
@@ -19992,7 +20010,7 @@
               "work": "\\(\\int\\sin x\\,dx=-\\cos x\\)"
             },
             {
-              "explain": "Combine.",
+              "explain": "Combine; the two minus signs make a plus.",
               "work": "\\(x\\sin x+\\cos x\\)"
             }
           ],
@@ -28067,28 +28085,28 @@
           "hint": "Integrate by parts with \\(u=(1+x^4)^{-n}\\) and \\(dv=dx\\), then write \\(x^4=(1+x^4)-1\\).",
           "steps": [
             {
-              "explain": "Use parts with u as the power.",
+              "explain": "Use parts with the whole power as \\(u\\) and \\(dv=dx\\).",
               "work": "\\(u=(1+x^{4})^{-n},\\quad dv=dx\\)"
             },
             {
-              "explain": "Evaluate the boundary term.",
-              "work": "\\(I_{n}=2^{-n}+4n\\int_{0}^{1}\\dfrac{x^{4}}{(1+x^{4})^{n+1}}dx\\)"
+              "explain": "The product \\(uv\\) is \\(2^{-n}\\) at the limits, leaving a new integral.",
+              "work": "\\(I_{n}=2^{-n}+4n\\int_{0}^{1}\\dfrac{x^{4}}{(1+x^{4})^{n+1}}\\,dx\\)"
             },
             {
-              "explain": "Write x to the fourth using the bracket.",
+              "explain": "Write the top using the bracket.",
               "work": "\\(x^{4}=(1+x^{4})-1\\)"
             },
             {
-              "explain": "Split into two integrals.",
+              "explain": "Split into the two integrals \\(I_{n}\\) and \\(I_{n+1}\\).",
               "work": "\\(I_{n}=2^{-n}+4n(I_{n}-I_{n+1})\\)"
             },
             {
-              "explain": "Collect the new integral.",
-              "work": "\\(4nI_{n+1}=2^{-n}+(4n-1)I_{n}\\)"
+              "explain": "Move the \\(I_{n+1}\\) term to the left.",
+              "work": "\\(4n\\,I_{n+1}=2^{-n}+(4n-1)I_{n}\\)"
             },
             {
-              "explain": "Divide by four n.",
-              "work": "\\(I_{n+1}=\\dfrac{4n-1}{4n}I_{n}+\\dfrac{1}{n2^{n+2}}\\quad\\blacksquare\\)"
+              "explain": "Divide both sides by \\(4n\\).",
+              "work": "\\(I_{n+1}=\\dfrac{4n-1}{4n}I_{n}+\\dfrac{1}{n\\,2^{n+2}}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -36550,23 +36568,23 @@
           "hint": "Substitute \\(u=\\sin x\\) (the cosine is the derivative).",
           "steps": [
             {
-              "explain": "Substitute u equals sine x.",
+              "explain": "Let \\(u=\\sin x\\), since its derivative \\(\\cos x\\) is present.",
               "work": "\\(u=\\sin x,\\quad du=\\cos x\\,dx\\)"
             },
             {
-              "explain": "Change the limits.",
+              "explain": "Change the limits to values of \\(u\\).",
               "work": "\\(x=0\\to u=0,\\quad x=\\dfrac{\\pi}{2}\\to u=1\\)"
             },
             {
-              "explain": "Write the integral in u.",
-              "work": "\\(\\int_{0}^{1}u^{2k}du\\)"
+              "explain": "Rewrite the integral in \\(u\\).",
+              "work": "\\(\\int_{0}^{1}u^{2k}\\,du\\)"
             },
             {
-              "explain": "Integrate the power.",
+              "explain": "Integrate with the power rule.",
               "work": "\\(\\left[\\dfrac{u^{2k+1}}{2k+1}\\right]_{0}^{1}\\)"
             },
             {
-              "explain": "Evaluate the limits.",
+              "explain": "Evaluate at the limits.",
               "work": "\\(\\dfrac{1}{2k+1}\\quad\\blacksquare\\)"
             }
           ],
@@ -36596,24 +36614,24 @@
           "hint": "Write \\((\\cos x)^{2n+1}=(\\cos x)^{2n}\\cos x\\), expand with the binomial theorem, then use part (i).",
           "steps": [
             {
-              "explain": "Split one cosine factor.",
+              "explain": "Take one factor of cosine out of the odd power.",
               "work": "\\(\\cos^{2n+1}x=\\cos^{2n}x\\cos x\\)"
             },
             {
-              "explain": "Replace cosine squared.",
+              "explain": "Replace \\(\\cos^{2}x\\) with \\(1-\\sin^{2}x\\).",
               "work": "\\((1-\\sin^{2}x)^{n}\\cos x\\)"
             },
             {
               "explain": "Expand with the binomial theorem.",
-              "work": "\\(\\sum_{k=0}^{n}\\binom nk(-1)^{k}\\sin^{2k}x\\cos x\\)"
+              "work": "\\(\\sum_{k=0}^{n}\\binom{n}{k}(-1)^{k}\\sin^{2k}x\\cos x\\)"
             },
             {
-              "explain": "Integrate term by term.",
-              "work": "\\(\\int_{0}^{\\dfrac{\\pi}{2}}\\sin^{2k}x\\cos x\\,dx=\\dfrac{1}{2k+1}\\)"
+              "explain": "Using part (i), integrate each term.",
+              "work": "\\(\\int_{0}^{\\frac{\\pi}{2}}\\sin^{2k}x\\cos x\\,dx=\\dfrac{1}{2k+1}\\)"
             },
             {
-              "explain": "Combine into the sum.",
-              "work": "\\(\\sum_{k=0}^{n}\\dfrac{(-1)^{k}}{2k+1}\\binom nk\\quad\\blacksquare\\)"
+              "explain": "Add the results with their coefficients.",
+              "work": "\\(\\sum_{k=0}^{n}\\dfrac{(-1)^{k}}{2k+1}\\binom{n}{k}\\quad\\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -36647,24 +36665,24 @@
           "hint": "\\((\\cos x)^5\\) is \\((\\cos x)^{2n+1}\\) with \\(n=2\\). Use the sum from part (ii).",
           "steps": [
             {
-              "explain": "Here two n plus one equals five.",
-              "work": "\\(n=2\\)"
+              "explain": "The required power is 5, so match it with \\(2n+1\\).",
+              "work": "\\(2n+1=5\\ \\Rightarrow\\ n=2\\)"
             },
             {
-              "explain": "Write the sum with n equals two.",
-              "work": "\\(\\sum_{k=0}^{2}\\dfrac{(-1)^{k}}{2k+1}\\binom2k\\)"
+              "explain": "Use the sum from part (ii) with \\(n=2\\).",
+              "work": "\\(\\sum_{k=0}^{2}\\dfrac{(-1)^{k}}{2k+1}\\binom{2}{k}\\)"
             },
             {
-              "explain": "Write out the three terms.",
-              "work": "\\(1-\\dfrac23+\\dfrac15\\)"
+              "explain": "Write out the three terms with coefficients 1, 2, 1.",
+              "work": "\\(1-\\dfrac{2}{3}+\\dfrac{1}{5}\\)"
             },
             {
-              "explain": "Use a common denominator.",
+              "explain": "Use the common denominator 15.",
               "work": "\\(\\dfrac{15-10+3}{15}\\)"
             },
             {
               "explain": "Simplify.",
-              "work": "\\(\\dfrac8{15}\\)"
+              "work": "\\(\\dfrac{8}{15}\\)"
             }
           ],
           "keyPoints": [
