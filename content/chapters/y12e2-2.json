@@ -4955,24 +4955,24 @@
           "hint": "Negating “for every” gives “there exists”.",
           "steps": [
             {
-              "explain": "Name the parts.",
-              "work": "\\(P\\Rightarrow(Q\\wedge R)\\)"
+              "explain": "Name the parts: \\(P\\) is having only three real roots, \\(Q\\) is degree three, \\(R\\) is real coefficients. The statement is \\(P\\) implies both \\(Q\\) and \\(R\\).",
+              "work": "\\(\\forall\\ \\text{polynomials}:\\ P\\Rightarrow(Q\\wedge R)\\)"
             },
             {
-              "explain": "The negation of an implication is this.",
-              "work": "\\(P\\wedge\\neg(Q\\wedge R)\\)"
+              "explain": "An implication is false only when the condition holds and the conclusion fails, so that is its negation.",
+              "work": "\\(\\neg\\left(P\\Rightarrow(Q\\wedge R)\\right)\\equiv P\\wedge\\neg(Q\\wedge R)\\)"
             },
             {
-              "explain": "Use De Morgan.",
+              "explain": "De Morgan's law turns the negation of “and” into “or” with each part negated.",
               "work": "\\(P\\wedge(\\neg Q\\vee\\neg R)\\)"
             },
             {
-              "explain": "Negate the quantifier.",
-              "work": "\\(\\forall\\ \\to\\ \\exists\\)"
+              "explain": "The negation of “for every” is “there is”, so the quantifier changes as well.",
+              "work": "\\(\\neg\\,\\forall\\ \\equiv\\ \\exists\\)"
             },
             {
-              "explain": "In words.",
-              "work": "\\(\\text{There is such a polynomial whose degree is not three or whose coefficients are not real.}\\)"
+              "explain": "In words: some polynomial has only three real roots but fails at least one of the two conclusions.",
+              "work": "\\(\\text{There is a polynomial with only three real roots whose degree is not three or whose coefficients are not real.}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -8803,24 +8803,24 @@
           "hint": "Write the converse, then put \\(n=2p+1\\).",
           "steps": [
             {
-              "explain": "The converse swaps the two parts.",
-              "work": "\\(n\\ \\text{odd}\\Rightarrow n^3+n\\ \\text{even}\\)"
+              "explain": "The statement is “if \\(n^{3}+n\\) is even then \\(n\\) is odd”, so the converse swaps the two parts.",
+              "work": "\\(n\\ \\text{odd}\\ \\Rightarrow\\ n^{3}+n\\ \\text{even}\\)"
             },
             {
-              "explain": "Write \\(n\\) as odd.",
-              "work": "\\(n=2p+1\\)"
+              "explain": "Start from the condition: every odd natural number can be written as one more than an even number.",
+              "work": "\\(n=2p+1,\\quad p\\ \\text{a whole number}\\)"
             },
             {
-              "explain": "Expand.",
-              "work": "\\((2p+1)^3+(2p+1)=8p^3+12p^2+8p+2\\)"
+              "explain": "Substitute into \\(n^{3}+n\\) and expand the cube.",
+              "work": "\\(\\begin{aligned}&(2p+1)^{3}+(2p+1)=(8p^{3}+12p^{2}+6p+1)+(2p+1) \\\\ &=8p^{3}+12p^{2}+8p+2\\end{aligned}\\)"
             },
             {
-              "explain": "Factor out 2.",
-              "work": "\\(2(4p^3+6p^2+4p+1)\\)"
+              "explain": "Every coefficient is even, so take out the factor 2.",
+              "work": "\\(2(4p^{3}+6p^{2}+4p+1)\\)"
             },
             {
-              "explain": "This is even, so the converse is true.",
-              "work": "\\(\\blacksquare\\)"
+              "explain": "The bracket is a whole number, so \\(n^{3}+n\\) is twice a whole number.",
+              "work": "\\(n^{3}+n\\ \\text{is even, so the converse is true}\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -8849,24 +8849,24 @@
           "hint": "Assume it is a fraction.",
           "steps": [
             {
-              "explain": "Assume the number is rational.",
-              "work": "\\(\\log_75=\\dfrac pq,\\quad p,q\\ \\text{positive integers}\\)"
+              "explain": "Use proof by contradiction: suppose \\(\\log_{7}5\\) is rational. It is positive, so it is a ratio of positive integers.",
+              "work": "\\(\\log_{7}5=\\dfrac{p}{q},\\quad p,q\\ \\text{positive integers}\\)"
             },
             {
-              "explain": "In index form.",
-              "work": "\\(7^{\\frac pq}=5\\)"
+              "explain": "Rewrite the logarithm as a power, using \\(\\log_{b}a=c\\iff b^{c}=a\\).",
+              "work": "\\(7^{\\frac{p}{q}}=5\\)"
             },
             {
-              "explain": "Raise to the power \\(q\\).",
-              "work": "\\(7^p=5^q\\)"
+              "explain": "Raise both sides to the power \\(q\\) to remove the fraction in the index.",
+              "work": "\\(7^{p}=5^{q}\\)"
             },
             {
-              "explain": "The left side has only the prime 7, the right only 5.",
-              "work": "\\(\\text{two factorisations of one number}\\)"
+              "explain": "Both sides are the same integer: the left factorises only into 7s and the right only into 5s.",
+              "work": "\\(7\\times7\\times\\cdots\\times7=5\\times5\\times\\cdots\\times5\\)"
             },
             {
-              "explain": "This contradicts uniqueness.",
-              "work": "\\(\\log_75\\notin\\mathbb{Q}\\ \\blacksquare\\)"
+              "explain": "That gives two different prime factorisations of one number, which the Fundamental Theorem of Arithmetic forbids. So the assumption is false.",
+              "work": "\\(\\log_{7}5\\notin\\mathbb{Q}\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -8901,20 +8901,20 @@
               "hint": "A geometric series with ratio \\(-\\dfrac yx\\).",
               "steps": [
                 {
-                  "explain": "The terms form a geometric series with ratio \\(-\\dfrac yx\\) and \\(n\\) terms.",
-                  "work": "\\(r=-\\dfrac yx\\)"
+                  "explain": "The signs alternate and each term replaces one \\(x\\) by one \\(y\\), so this is geometric with \\(n\\) terms.",
+                  "work": "\\(a=x^{n-1},\\quad r=-\\dfrac{y}{x}\\)"
                 },
                 {
-                  "explain": "Sum formula.",
-                  "work": "\\(\\dfrac{x^{n-1}\\left(1-r^n\\right)}{1-r}\\)"
+                  "explain": "Apply the sum of \\(n\\) terms of a geometric series.",
+                  "work": "\\(S_n=\\dfrac{a(1-r^{n})}{1-r}=\\dfrac{x^{n-1}\\left(1-r^{n}\\right)}{1-r}\\)"
                 },
                 {
-                  "explain": "For odd \\(n\\), \\(r^n=-\\left(\\dfrac yx\\right)^n\\).",
-                  "work": "\\(1+\\dfrac{y^n}{x^n}\\)"
+                  "explain": "Because \\(n\\) is odd, \\(r^{n}=-\\left(\\dfrac{y}{x}\\right)^{n}\\), so the bracket becomes a sum, and \\(1-r\\) becomes \\(1+\\dfrac{y}{x}\\).",
+                  "work": "\\(1-r^{n}=1+\\dfrac{y^{n}}{x^{n}},\\quad 1-r=\\dfrac{x+y}{x}\\)"
                 },
                 {
-                  "explain": "Simplify.",
-                  "work": "\\(\\dfrac{x^n+y^n}{x+y}\\)"
+                  "explain": "Divide: \\(x^{n-1}\\times x=x^{n}\\) multiplies the bracket.",
+                  "work": "\\(S_n=\\dfrac{x^{n}\\left(1+\\dfrac{y^{n}}{x^{n}}\\right)}{x+y}=\\dfrac{x^{n}+y^{n}}{x+y}\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -8952,20 +8952,20 @@
               "hint": "Put \\(x=4\\), \\(y=2\\).",
               "steps": [
                 {
-                  "explain": "Put \\(x=4\\), \\(y=2\\) in (i).",
-                  "work": "\\(\\dfrac{4^n+2^n}{4+2}=4^{n-1}-4^{n-2}\\cdot2+\\cdots+2^{n-1}\\)"
+                  "explain": "Part (i) holds for every \\(x\\) and \\(y\\), so put \\(x=4\\) and \\(y=2\\), which makes \\(x+y=6\\).",
+                  "work": "\\(\\dfrac{4^{n}+2^{n}}{4+2}=4^{n-1}-4^{n-2}\\cdot2+\\cdots+2^{n-1}\\)"
                 },
                 {
-                  "explain": "The right side is a sum of integers.",
-                  "work": "\\(\\text{integer}\\)"
+                  "explain": "Every term on the right is a product of whole powers of 4 and 2, so the whole right side is an integer.",
+                  "work": "\\(4^{n-1}-4^{n-2}\\cdot2+\\cdots+2^{n-1}=k,\\quad k\\in\\mathbb{Z}\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(4^n+2^n=6k\\)"
+                  "explain": "Multiply both sides by 6 to make \\(4^{n}+2^{n}\\) the subject.",
+                  "work": "\\(4^{n}+2^{n}=6k\\)"
                 },
                 {
-                  "explain": "Hence divisible by 6.",
-                  "work": "\\(\\blacksquare\\)"
+                  "explain": "This is 6 times an integer, so it is divisible by 6 for every positive odd \\(n\\).",
+                  "work": "\\(6\\mid(4^{n}+2^{n})\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -9005,24 +9005,24 @@
           "hint": "Use place value.",
           "steps": [
             {
-              "explain": "Write the number with place values.",
+              "explain": "Write the three-digit number with place values: \\(\\alpha\\) hundreds, \\(\\beta\\) tens and \\(\\delta\\) units.",
               "work": "\\(N=100\\alpha+10\\beta+\\delta\\)"
             },
             {
-              "explain": "Split off the digit sum.",
+              "explain": "Split 100 into \\(99+1\\) and 10 into \\(9+1\\), so that the digit sum appears on its own.",
               "work": "\\(N=99\\alpha+9\\beta+(\\alpha+\\beta+\\delta)\\)"
             },
             {
-              "explain": "The first part is a multiple of 3.",
-              "work": "\\(3(33\\alpha+3\\beta)\\)"
+              "explain": "The first two terms share a factor of 3.",
+              "work": "\\(99\\alpha+9\\beta=3(33\\alpha+3\\beta)\\)"
             },
             {
-              "explain": "The second is given divisible by 3.",
+              "explain": "We are given that the digit sum is divisible by 3, so write it as 3 times a whole number.",
               "work": "\\(\\alpha+\\beta+\\delta=3m\\)"
             },
             {
-              "explain": "So",
-              "work": "\\(3\\mid N\\ \\blacksquare\\)"
+              "explain": "Add the two multiples of 3 and take out the factor.",
+              "work": "\\(N=3(33\\alpha+3\\beta+m)\\ \\Rightarrow\\ 3\\mid N\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -9051,24 +9051,24 @@
           "hint": "Subtract the two expressions.",
           "steps": [
             {
-              "explain": "Subtract the given expression from the target.",
+              "explain": "We are told \\(ab-gh\\) divides \\(abef+cdgh\\), so subtract that expression from the target and study what is left.",
               "work": "\\((abcd+efgh)-(abef+cdgh)\\)"
             },
             {
-              "explain": "Group.",
-              "work": "\\(ab(cd-ef)-gh(cd-ef)\\)"
+              "explain": "Collect the terms containing \\(ab\\) and the terms containing \\(gh\\).",
+              "work": "\\(abcd-abef+efgh-cdgh=ab(cd-ef)-gh(cd-ef)\\)"
             },
             {
-              "explain": "Factorise.",
+              "explain": "Both groups contain the same bracket, so factorise it out.",
               "work": "\\((ab-gh)(cd-ef)\\)"
             },
             {
-              "explain": "So",
+              "explain": "Rearrange to write the target as the given expression plus this product.",
               "work": "\\(abcd+efgh=(abef+cdgh)+(ab-gh)(cd-ef)\\)"
             },
             {
-              "explain": "Both terms on the right are divisible by \\(ab-gh\\).",
-              "work": "\\(\\blacksquare\\)"
+              "explain": "The first term is divisible by \\(ab-gh\\) as given, and the second has it as a factor, so their sum is divisible too.",
+              "work": "\\((ab-gh)\\mid(abcd+efgh)\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -13172,20 +13172,20 @@
           "hint": "Negate both parts and swap them.",
           "steps": [
             {
-              "explain": "Name the parts.",
+              "explain": "Name the parts of the statement: \\(P\\) is “the four sides are equal” and \\(Q\\) is “it is a rhombus”.",
               "work": "\\(P:\\ \\text{four equal sides},\\quad Q:\\ \\text{rhombus}\\)"
             },
             {
-              "explain": "The contrapositive is this.",
+              "explain": "The contrapositive of \\(P\\Rightarrow Q\\) swaps the two parts and negates both.",
               "work": "\\(\\neg Q\\Rightarrow\\neg P\\)"
             },
             {
-              "explain": "The quantifier stays.",
-              "work": "\\(\\forall\\ \\text{quadrilaterals}\\)"
+              "explain": "Unlike a negation, a contrapositive keeps the same quantifier, so it still begins with “for all”.",
+              "work": "\\(\\forall\\ \\text{quadrilaterals}:\\ \\neg Q\\Rightarrow\\neg P\\)"
             },
             {
-              "explain": "In words.",
-              "work": "\\(\\text{If it is not a rhombus, then the four sides are not equal.}\\)"
+              "explain": "Write it in words for all quadrilaterals.",
+              "work": "\\(\\text{If a quadrilateral is not a rhombus, then its four sides are not all equal.}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -21477,24 +21477,24 @@
           "hint": "Regroup in pairs.",
           "steps": [
             {
-              "explain": "Split each fraction.",
-              "work": "\\(\\dfrac ba+\\dfrac ca+\\dfrac cb+\\dfrac ab+\\dfrac ac+\\dfrac bc\\)"
+              "explain": "Split each fraction into two, giving six simpler fractions.",
+              "work": "\\(\\dfrac{b}{a}+\\dfrac{c}{a}+\\dfrac{c}{b}+\\dfrac{a}{b}+\\dfrac{a}{c}+\\dfrac{b}{c}\\)"
             },
             {
-              "explain": "Pair reciprocals.",
-              "work": "\\(\\left(\\dfrac ab+\\dfrac ba\\right)+\\left(\\dfrac bc+\\dfrac cb\\right)+\\left(\\dfrac ca+\\dfrac ac\\right)\\)"
+              "explain": "Group each fraction with its reciprocal, so there are three pairs.",
+              "work": "\\(\\left(\\dfrac{a}{b}+\\dfrac{b}{a}\\right)+\\left(\\dfrac{b}{c}+\\dfrac{c}{b}\\right)+\\left(\\dfrac{c}{a}+\\dfrac{a}{c}\\right)\\)"
             },
             {
-              "explain": "Since \\((a-b)^2\\ge0\\) and \\(ab>0\\).",
-              "work": "\\(\\dfrac ab+\\dfrac ba\\ge2\\)"
+              "explain": "For positive \\(a,b\\), \\((a-b)^{2}\\ge0\\) gives \\(a^{2}+b^{2}\\ge2ab\\); divide by \\(ab>0\\).",
+              "work": "\\(\\dfrac{a}{b}+\\dfrac{b}{a}\\ge2\\)"
             },
             {
-              "explain": "The same for the other pairs.",
-              "work": "\\(\\ge2+2+2\\)"
+              "explain": "The same argument applies to the other two pairs, so add the three inequalities.",
+              "work": "\\(\\text{LHS}\\ge2+2+2\\)"
             },
             {
-              "explain": "So",
-              "work": "\\(\\ge6\\ \\blacksquare\\)"
+              "explain": "This is the required result, with equality when \\(a=b=c\\).",
+              "work": "\\(\\dfrac{b+c}{a}+\\dfrac{c+a}{b}+\\dfrac{a+b}{c}\\ge6\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -28039,28 +28039,28 @@
           "hint": "Prove \\(n=1\\), then multiply by 3.",
           "steps": [
             {
-              "explain": "Check \\(n=1\\).",
-              "work": "\\(3\\ge1+3-1=3\\)"
+              "explain": "Check the first case \\(n=1\\): the left side is \\(3\\) and the right side is \\(1+3-1=3\\).",
+              "work": "\\(3^{1}=3\\ge 1^{2}+3(1)-1=3\\)"
             },
             {
-              "explain": "Assume it for \\(n=k\\).",
-              "work": "\\(3^k\\ge k^2+3k-1\\)"
+              "explain": "Assume the inequality is true for \\(n=k\\), where \\(k\\ge1\\).",
+              "work": "\\(3^{k}\\ge k^{2}+3k-1\\)"
             },
             {
-              "explain": "Multiply by 3.",
-              "work": "\\(3^{k+1}\\ge3k^2+9k-3\\)"
+              "explain": "Multiply both sides by 3 to build \\(3^{k+1}\\).",
+              "work": "\\(3^{k+1}\\ge 3(k^{2}+3k-1)=3k^{2}+9k-3\\)"
             },
             {
-              "explain": "The target is this.",
-              "work": "\\((k+1)^2+3(k+1)-1=k^2+5k+3\\)"
+              "explain": "The statement we must reach for \\(n=k+1\\) has this right side; expand it.",
+              "work": "\\((k+1)^{2}+3(k+1)-1=k^{2}+5k+3\\)"
             },
             {
-              "explain": "The difference is not negative for \\(k\\ge1\\).",
-              "work": "\\(2k^2+4k-6=2(k+3)(k-1)\\ge0\\)"
+              "explain": "Show our bound is at least as big as the target by subtracting and factorising; both factors are not negative when \\(k\\ge1\\).",
+              "work": "\\(\\begin{aligned}&(3k^{2}+9k-3)-(k^{2}+5k+3)=2k^{2}+4k-6 \\\\ &=2(k+3)(k-1)\\ge0\\end{aligned}\\)"
             },
             {
-              "explain": "So it holds for \\(k+1\\).",
-              "work": "\\(\\blacksquare\\)"
+              "explain": "So \\(3^{k+1}\\ge(k+1)^{2}+3(k+1)-1\\), and by induction the result holds for all \\(n\\ge1\\).",
+              "work": "\\(3^{n}\\ge n^{2}+3n-1\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
