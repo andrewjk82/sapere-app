@@ -1,5 +1,20 @@
 # Sapere — project rules
 
+## ⚠️ `main` changes only after the teacher approves (2026-12-29)
+
+`main` deploys straight to students, so no AI pushes or merges to `main` on its own. This overrides every
+"merge and push to main" line elsewhere in this file, in skills, or in a reused import prompt.
+
+1. Commit and push to a working branch only.
+2. Show the teacher before/after images of what changed (figures and steps: rendered old next to new), and say
+   what was not checked.
+3. Wait for the teacher to approve **that** change. Only then merge it into `main`. One approval covers only
+   the work it was shown for.
+4. One paper per approval, so the images can really be read.
+5. Figures: look at the question's own figure first, draw on that geometry, and look at every new figure.
+   Never bulk-generate figures from step text, and never overwrite a figure that is already correct.
+   (Incident 2026-12-29: bulk-redrawn Ext1 step figures went live wrong.)
+
 ## ⚠️ Question content lives in git now, not Firestore or seed files (2026-09 migration)
 
 **If you are an AI (any assistant, any tool) about to edit a math question, read this first — it
