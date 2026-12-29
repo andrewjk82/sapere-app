@@ -7615,7 +7615,7 @@
                   "work": "\\(-\\ln|1-y|=t+c\\)"
                 },
                 {
-                  "explain": "Multiply by −1.",
+                  "explain": "Multiply both sides of the equation by minus one.",
                   "work": "\\(\\ln|1-y|=-c-t\\)"
                 },
                 {
@@ -7657,7 +7657,7 @@
                   "work": "\\(\\ln(1-y)=-t\\)"
                 },
                 {
-                  "explain": "Exponentiate and solve for y.",
+                  "explain": "Exponentiate both sides and solve for y.",
                   "work": "\\(y=1-e^{-t}\\)"
                 },
                 {
@@ -7665,11 +7665,11 @@
                   "work": "\\(y=1-e^{-3}\\)"
                 },
                 {
-                  "explain": "Substitute into the velocity vector.",
+                  "explain": "Substitute y into the velocity vector formula.",
                   "work": "\\(\\underset{\\sim}{\\dot r}=\\dfrac1y\\underset{\\sim}{i}+(1-y)\\underset{\\sim}{j}\\)"
                 },
                 {
-                  "explain": "Simplify the j component.",
+                  "explain": "Simplify the j component of the velocity.",
                   "work": "\\(\\underset{\\sim}{\\dot r}=\\dfrac{1}{1-e^{-3}}\\underset{\\sim}{i}+e^{-3}\\underset{\\sim}{j}\\)"
                 },
                 {

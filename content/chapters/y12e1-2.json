@@ -1818,15 +1818,15 @@
                   "work": "\\(\\text{LHS}=\\dfrac12\\left(k+\\dfrac12\\right)^2+(k+1)\\)"
                 },
                 {
-                  "explain": "Expand the square.",
+                  "explain": "Expand the square inside the left side.",
                   "work": "\\(\\dfrac12\\left(k^2+k+\\dfrac14\\right)+k+1\\)"
                 },
                 {
-                  "explain": "Collect like terms.",
+                  "explain": "Collect like terms in k on the left side.",
                   "work": "\\(\\dfrac12k^2+\\dfrac32k+\\dfrac98\\)"
                 },
                 {
-                  "explain": "Expand the right side.",
+                  "explain": "Expand the right side of the claim in the same way.",
                   "work": "\\(\\dfrac12\\left(k+\\dfrac32\\right)^2=\\dfrac12k^2+\\dfrac32k+\\dfrac98\\)"
                 },
                 {
@@ -1868,11 +1868,11 @@
                   "work": "\\(\\text{RHS}=\\dfrac12\\left(1+\\dfrac12\\right)^2\\)"
                 },
                 {
-                  "explain": "Evaluate the bracket and square.",
+                  "explain": "Evaluate the bracket and square the result.",
                   "work": "\\(\\dfrac12\\times\\dfrac94=\\dfrac98\\)"
                 },
                 {
-                  "explain": "Compare.",
+                  "explain": "Compare the two sides to see they differ.",
                   "work": "\\(1\\ne\\dfrac98\\)"
                 }
               ],
