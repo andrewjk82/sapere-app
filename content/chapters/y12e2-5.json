@@ -1077,24 +1077,24 @@
           "hint": "The t-formulae: \\(\\cos x=\\dfrac{1-t^2}{1+t^2}\\) and \\(dx=\\dfrac{2\\,dt}{1+t^2}\\). Substitute into the denominator and the differential, simplify, and change the limits.",
           "steps": [
             {
-              "explain": "Use the half angle substitution.",
+              "explain": "With \\(t=\\tan\\dfrac{x}{2}\\), express \\(\\cos x\\) and \\(dx\\) in terms of \\(t\\).",
               "work": "\\(\\cos x=\\dfrac{1-t^{2}}{1+t^{2}},\\quad dx=\\dfrac{2\\,dt}{1+t^{2}}\\)"
             },
             {
-              "explain": "Change the limits of integration.",
+              "explain": "Change the limits to \\(t\\) values.",
               "work": "\\(x=0\\to t=0,\\quad x=\\dfrac{\\pi}{2}\\to t=1\\)"
             },
             {
-              "explain": "Simplify the denominator.",
-              "work": "\\(3+5\\cos x=\\dfrac{8-2t^{2}}{1+t^{2}}\\)"
+              "explain": "Put the denominator over one fraction.",
+              "work": "\\(3+5\\cos x=\\dfrac{3(1+t^{2})+5(1-t^{2})}{1+t^{2}}=\\dfrac{8-2t^{2}}{1+t^{2}}\\)"
             },
             {
-              "explain": "Substitute into the integral.",
-              "work": "\\(\\int_{0}^{1}\\dfrac{4}{8-2t^{2}}dt\\)"
+              "explain": "Substitute; the factors \\(1+t^{2}\\) cancel.",
+              "work": "\\(\\int_{0}^{1}\\dfrac{4}{8-2t^{2}}\\,dt\\)"
             },
             {
-              "explain": "Cancel the common factor two.",
-              "work": "\\(\\int_{0}^{1}\\dfrac{2}{4-t^{2}}dt\\)"
+              "explain": "Divide the top and bottom by 2.",
+              "work": "\\(\\int_{0}^{1}\\dfrac{2}{4-t^{2}}\\,dt\\)"
             }
           ],
           "keyPoints": [
