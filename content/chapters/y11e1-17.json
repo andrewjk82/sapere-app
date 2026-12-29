@@ -1281,15 +1281,15 @@
               "work": "\\(r=4\\)"
             },
             {
-              "explain": "Substitute \\(r = 4\\).",
+              "explain": "Substitute r = 4 into the general term of the expansion.",
               "work": "\\(T_5=\\binom{6}{4}2^4y^4\\)"
             },
             {
-              "explain": "Work out each number.",
+              "explain": "Evaluate the binomial coefficient and the power of two separately.",
               "work": "\\(\\binom{6}{4}=15,\\qquad 2^4=16\\)"
             },
             {
-              "explain": "Multiply to get the coefficient.",
+              "explain": "Multiply the two numbers to get the coefficient of y⁴.",
               "work": "\\(15\\times16=240\\)"
             },
             {
@@ -1336,7 +1336,7 @@
               "work": "\\(T_{k+1}=\\binom{12}{k}2^{12-k}(-1)^k x^{-(12-k)}x^{2k}\\)"
             },
             {
-              "explain": "Add the indices of x.",
+              "explain": "Add the powers of x from both factors to get one power.",
               "work": "\\(x^{-12+k+2k}=x^{3k-12}\\)"
             },
             {
@@ -1348,7 +1348,7 @@
               "work": "\\(T_5=\\binom{12}{4}2^8\\)"
             },
             {
-              "explain": "Evaluate.",
+              "explain": "Evaluate the coefficient and the power of two, then multiply them.",
               "work": "\\(495\\times256=126720\\)"
             },
             {
@@ -8700,7 +8700,7 @@
               "work": "\\(\\dfrac{11!}{2!\\,2!\\,2!\\,2!}\\)"
             },
             {
-              "explain": "Evaluate the bottom and divide.",
+              "explain": "Work out the repeated-letter factorials and divide the total by them.",
               "work": "\\(\\dfrac{39916800}{16}=2494800\\)"
             },
             {
@@ -11316,7 +11316,7 @@
                   "work": "\\(\\binom{25}{6}=\\dfrac{25\\times24\\times23\\times22\\times21\\times20}{6!}\\)"
                 },
                 {
-                  "explain": "Evaluate.",
+                  "explain": "Evaluate the combination to get the number of possible groups.",
                   "work": "\\(\\binom{25}{6}=177100\\)"
                 },
                 {
@@ -11371,7 +11371,7 @@
                   "work": "\\(1820\\times36\\)"
                 },
                 {
-                  "explain": "Evaluate.",
+                  "explain": "Multiply the two independent choices to count every such group.",
                   "work": "\\(65520\\)"
                 },
                 {
