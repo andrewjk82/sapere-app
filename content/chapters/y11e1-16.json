@@ -4162,7 +4162,7 @@
               "work": "\\(\\tan\\theta\\sin\\theta=\\dfrac{2t}{1-t^{2}}\\times\\dfrac{2t}{1+t^{2}}=\\dfrac{4t^{2}}{\\left(1-t^{2}\\right)\\left(1+t^{2}\\right)}\\)"
             },
             {
-              "explain": "Use the difference of two squares \\((1-t^{2})(1+t^{2})=1-t^{4}\\).",
+              "explain": "Simplify the product into a single fraction in t.",
               "work": "\\(=\\dfrac{4t^{2}}{1-t^{4}}\\)"
             },
             {
@@ -8638,7 +8638,7 @@
               "work": "\\(\\dfrac{1-t^{2}}{1+t^{2}}-\\dfrac{2t}{1+t^{2}}=1\\)"
             },
             {
-              "explain": "Multiply by \\(1+t^{2}\\) (never zero).",
+              "explain": "Multiply both sides by 1 + t², which is never zero.",
               "work": "\\(1-t^{2}-2t=1+t^{2}\\)"
             },
             {

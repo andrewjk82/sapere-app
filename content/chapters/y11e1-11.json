@@ -308,7 +308,7 @@
               "work": "\\(Q(x)=x^{2}+x+2,\\qquad R(x)=3x\\)"
             },
             {
-              "explain": "Check by expanding: \\((x^{2}-4x)(x^{2}+x+2)+3x=x^{4}-3x^{3}-2x^{2}-8x+3x=x^{4}-3x^{3}-2x^{2}-5x\\). ✓",
+              "explain": "Check by expanding the product and adding the remainder.",
               "work": ""
             },
             {
@@ -354,7 +354,7 @@
               "work": "\\(\\text{remainder}=P(-1)\\)"
             },
             {
-              "explain": "\\(P\\) is odd, so \\(P(-x)=-P(x)\\). Put \\(x=1\\).",
+              "explain": "Since P is odd, P(−1) equals minus P(1).",
               "work": "\\(P(-1)=-P(1)=-3\\)"
             },
             {

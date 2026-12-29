@@ -7853,7 +7853,7 @@
               "work": "\\(\\int 2x\\cos\\left(x^{2}-1\\right)dx=\\int\\cos u\\,du\\)"
             },
             {
-              "explain": "Integrate.",
+              "explain": "Integrate the cosine of u with respect to u.",
               "work": "\\(=\\sin u+C\\)"
             },
             {
@@ -13323,7 +13323,7 @@
               "work": "\\(u=1+2\\tan x,\\qquad du=\\dfrac{2}{\\cos^{2}x}dx\\ \\Rightarrow\\ \\dfrac{1}{\\cos^{2}x}dx=\\dfrac{1}{2}du\\)"
             },
             {
-              "explain": "Change the limits.",
+              "explain": "Change both limits into values of u.",
               "work": "\\(x=0:\\ u=1+2\\tan 0=1;\\qquad x=\\dfrac{\\pi}{4}:\\ u=1+2\\tan\\dfrac{\\pi}{4}=3\\)"
             },
             {
@@ -13381,7 +13381,7 @@
               "work": "\\(=2\\left[\\left(\\dfrac{\\pi}{2}+0\\right)-\\left(0+1\\right)\\right]\\)"
             },
             {
-              "explain": "Simplify.",
+              "explain": "Simplify the expression to get the exact value.",
               "work": "\\(=2\\left(\\dfrac{\\pi}{2}-1\\right)=\\pi-2\\)"
             },
             {
@@ -15247,7 +15247,7 @@
               "work": "\\(-1=-\\dfrac{1}{2}(1)+C\\ \\Rightarrow\\ C=-\\dfrac{1}{2}\\)"
             },
             {
-              "explain": "So the gradient function is",
+              "explain": "So the gradient function is the following expression.",
               "work": "\\(y'=-\\dfrac{1}{2}\\tan 2x-\\dfrac{1}{2}\\)"
             },
             {
