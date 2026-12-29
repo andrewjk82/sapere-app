@@ -1688,7 +1688,7 @@
           "hint": "Add the next term and collect the powers of 2.",
           "steps": [
             {
-              "explain": "Check n = 1.",
+              "explain": "Check the statement for the first case, n = 1.",
               "work": "\\(\\text{LHS}=2,\\quad\\text{RHS}=2+0=2\\)"
             },
             {
@@ -1696,19 +1696,19 @@
               "work": "\\(1\\times2+\\ldots+k\\times2^k=2+(k-1)2^{k+1}\\)"
             },
             {
-              "explain": "State what must be proved.",
+              "explain": "State the result that must be proved for n = k + 1.",
               "work": "\\(\\ldots+(k+1)2^{k+1}=2+k\\times2^{k+2}\\)"
             },
             {
-              "explain": "Use the assumption.",
+              "explain": "Use the induction assumption on the first k terms.",
               "work": "\\(\\text{LHS}=2+(k-1)2^{k+1}+(k+1)2^{k+1}\\)"
             },
             {
-              "explain": "Collect the powers.",
+              "explain": "Collect the two terms containing the power of two.",
               "work": "\\(=2+2k\\times2^{k+1}\\)"
             },
             {
-              "explain": "Combine the factor of 2.",
+              "explain": "Combine the factor of two with the power.",
               "work": "\\(=2+k\\times2^{k+2}\\)"
             },
             {

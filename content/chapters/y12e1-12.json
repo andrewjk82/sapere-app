@@ -4180,7 +4180,7 @@
               "work": "\\(u=2x,\\quad u'=2\\)"
             },
             {
-              "explain": "Substitute.",
+              "explain": "Substitute u = 2x into the derivative formula.",
               "work": "\\(\\dfrac{d}{dx}\\cos^{-1}2x=\\dfrac{-2}{\\sqrt{1-4x^2}}\\)"
             },
             {
@@ -4227,7 +4227,7 @@
               "work": "\\(y=\\cos^{-1}x\\iff x=\\cos y\\)"
             },
             {
-              "explain": "Differentiating cosine gives minus sine.",
+              "explain": "Differentiate x = cos y, which gives minus sine y.",
               "work": "\\(\\dfrac{dx}{dy}=-\\sin y\\)"
             },
             {
@@ -11155,31 +11155,31 @@
           "hint": "Differentiate u to replace dx over root x.",
           "steps": [
             {
-              "explain": "Differentiate the substitution.",
+              "explain": "Differentiate the substitution u = √x with respect to x.",
               "work": "\\(\\dfrac{du}{dx}=\\dfrac{1}{2\\sqrt x}\\)"
             },
             {
-              "explain": "Rearrange to match the integral.",
+              "explain": "Rearrange to match the dx over root x in the integral.",
               "work": "\\(\\dfrac{dx}{\\sqrt x}=2\\,du\\)"
             },
             {
-              "explain": "Change the lower limit.",
+              "explain": "Change the lower limit into a value of u.",
               "work": "\\(x=0\\Rightarrow u=0\\)"
             },
             {
-              "explain": "Change the upper limit.",
+              "explain": "Change the upper limit into a value of u.",
               "work": "\\(x=\\pi^2\\Rightarrow u=\\pi\\)"
             },
             {
-              "explain": "Rewrite the integral.",
+              "explain": "Rewrite the whole integral in terms of u.",
               "work": "\\(2\\int_0^{\\pi}\\sin u\\,du\\)"
             },
             {
-              "explain": "Integrate.",
+              "explain": "Integrate sin u, which gives negative cos u.",
               "work": "\\(2\\left[-\\cos u\\right]_0^{\\pi}\\)"
             },
             {
-              "explain": "Substitute the limits.",
+              "explain": "Substitute both limits and evaluate the result.",
               "work": "\\(2(1+1)=4\\)"
             },
             {

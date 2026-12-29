@@ -11780,7 +11780,7 @@
               "hint": "Write P in factored form.",
               "steps": [
                 {
-                  "explain": "Factorise P using its zeros.",
+                  "explain": "Factorise P(x) using its three zeros alpha, beta and gamma.",
                   "work": "\\(P(x)=(x-\\alpha)(x-\\beta)(x-\\gamma)\\)"
                 },
                 {
@@ -11834,11 +11834,11 @@
                   "work": "\\(-P(x)P(-x)=(x^3+mx)^2-(kx^2+n)^2\\)"
                 },
                 {
-                  "explain": "Expand.",
+                  "explain": "Expand both squares and collect the powers of x.",
                   "work": "\\(x^6+(2m-k^2)x^4+(m^2-2kn)x^2-n^2\\)"
                 },
                 {
-                  "explain": "Replace x² by x.",
+                  "explain": "Replace x squared by x to obtain the polynomial Q(x).",
                   "work": "\\(Q(x)=x^3-(k^2-2m)x^2+(m^2-2kn)x-n^2\\)"
                 }
               ],
@@ -11889,11 +11889,11 @@
                   "work": "\\(Q(x)=x^3-(k^2-2m)x^2+(m^2-2kn)x-n^2\\)"
                 },
                 {
-                  "explain": "Read the coefficients of P.",
+                  "explain": "Read the coefficients k, m and n from the polynomial.",
                   "work": "\\(k=-3,\\ m=-1,\\ n=1\\)"
                 },
                 {
-                  "explain": "Apply the result once.",
+                  "explain": "Apply the result from part (b)(ii) once to these coefficients.",
                   "work": "\\(x^3-11x^2+7x-1\\)"
                 },
                 {
@@ -11901,11 +11901,11 @@
                   "work": "\\(k=-11,\\ m=7,\\ n=-1\\)"
                 },
                 {
-                  "explain": "Apply the result again.",
+                  "explain": "Apply the same result again to the new coefficients.",
                   "work": "\\(x^3-107x^2+27x-1\\)"
                 },
                 {
-                  "explain": "Squaring twice gives fourth powers.",
+                  "explain": "Squaring the zeros twice gives their fourth powers.",
                   "work": "\\(\\alpha^4,\\ \\beta^4,\\ \\gamma^4\\)"
                 }
               ],
@@ -11981,15 +11981,15 @@
                   "work": "\\(\\alpha\\approx107^{\\frac14}\\)"
                 },
                 {
-                  "explain": "Evaluate.",
+                  "explain": "Evaluate the fourth root of 107 on a calculator.",
                   "work": "\\(\\alpha\\approx3.22\\)"
                 },
                 {
-                  "explain": "Substitute into P.",
+                  "explain": "Substitute the approximation into the polynomial P(x).",
                   "work": "\\(P(3.22)=3.22^3-3(3.22)^2-3.22+1\\)"
                 },
                 {
-                  "explain": "Evaluate.",
+                  "explain": "Evaluate the polynomial to see that it is close to zero.",
                   "work": "\\(P(3.22)\\approx0.06\\)"
                 },
                 {
