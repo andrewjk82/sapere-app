@@ -7882,20 +7882,32 @@
           "hint": "Check for odd functions and signs.",
           "steps": [
             {
-              "explain": "An odd integrand over a symmetric interval gives zero.",
-              "work": "\\(\\text{A and D give }0\\)"
+              "explain": "An odd function integrated over an interval symmetric about 0 gives zero, which disposes of two options.",
+              "work": "\\(\\text{A and D equal }0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\"><line x1=\"20.0\" y1=\"180.0\" x2=\"316.0\" y2=\"180.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"326.0,180.0 316.0,184.2 316.0,175.8\" fill=\"#94a3b8\"/><line x1=\"170.0\" y1=\"301.0\" x2=\"170.0\" y2=\"41.5\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"170.0,31.5 174.2,41.5 165.8,41.5\" fill=\"#94a3b8\"/><polyline points=\"50.0,290.0 54.0,279.4 58.0,269.4 62.0,260.2 66.0,251.6 70.0,243.7 74.0,236.3 78.0,229.6 82.0,223.4 86.0,217.7 90.0,212.6 94.0,207.9 98.0,203.8 102.0,200.0 106.0,196.7 110.0,193.8 114.0,191.2 118.0,189.0 122.0,187.0 126.0,185.4 130.0,184.1 134.0,183.0 138.0,182.1 142.0,181.4 146.0,180.9 150.0,180.5 154.0,180.3 158.0,180.1 162.0,180.0 166.0,180.0 170.0,180.0 174.0,180.0 178.0,180.0 182.0,179.9 186.0,179.7 190.0,179.5 194.0,179.1 198.0,178.6 202.0,177.9 206.0,177.0 210.0,175.9 214.0,174.6 218.0,173.0 222.0,171.0 226.0,168.8 230.0,166.2 234.0,163.3 238.0,160.0 242.0,156.2 246.0,152.1 250.0,147.4 254.0,142.3 258.0,136.6 262.0,130.4 266.0,123.7 270.0,116.3 274.0,108.4 278.0,99.8 282.0,90.6 286.0,80.6 290.0,70.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><polygon points=\"50.0,180.0 50.0,290.0 56.0,274.3 62.0,260.2 68.0,247.6 74.0,236.3 80.0,226.4 86.0,217.7 92.0,210.2 98.0,203.8 104.0,198.3 110.0,193.8 116.0,190.0 122.0,187.0 128.0,184.7 134.0,183.0 140.0,181.7 146.0,180.9 152.0,180.4 158.0,180.1 164.0,180.0 170.0,180.0 170.0,180.0\" fill=\"#dc2626\" fill-opacity=\"0.3\"/><polygon points=\"170.0,180.0 170.0,180.0 176.0,180.0 182.0,179.9 188.0,179.6 194.0,179.1 200.0,178.3 206.0,177.0 212.0,175.3 218.0,173.0 224.0,170.0 230.0,166.2 236.0,161.7 242.0,156.2 248.0,149.8 254.0,142.3 260.0,133.6 266.0,123.7 272.0,112.4 278.0,99.8 284.0,85.7 290.0,70.0 290.0,180.0\" fill=\"#16a34a\" fill-opacity=\"0.3\"/><text x=\"250.0\" y=\"60.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">an odd function</text><text x=\"170.0\" y=\"24.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">odd: areas cancel</text><text x=\"170.0\" y=\"292.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">odd functions</text></svg>"
+              }
             },
             {
-              "explain": "In C the integrand is negative on the interval.",
-              "work": "\\(2^{-x}-1<0\\)"
+              "explain": "In option C the integrand is negative on the interval, so that integral is negative.",
+              "work": "\\(2^{-x}-1<0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\"><line x1=\"20.0\" y1=\"180.0\" x2=\"316.0\" y2=\"180.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"326.0,180.0 316.0,184.2 316.0,175.8\" fill=\"#94a3b8\"/><line x1=\"170.0\" y1=\"301.0\" x2=\"170.0\" y2=\"41.5\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"170.0,31.5 174.2,41.5 165.8,41.5\" fill=\"#94a3b8\"/><polyline points=\"170.0,180.0 172.0,181.3 174.0,182.5 176.0,183.7 178.0,185.0 180.0,186.2 182.0,187.4 184.0,188.5 186.0,189.7 188.0,190.9 190.0,192.0 192.0,193.1 194.0,194.2 196.0,195.3 198.0,196.4 200.0,197.5 202.0,198.6 204.0,199.6 206.0,200.7 208.0,201.7 210.0,202.7 212.0,203.7 214.0,204.7 216.0,205.7 218.0,206.6 220.0,207.6 222.0,208.5 224.0,209.5 226.0,210.4 228.0,211.3 230.0,212.2 232.0,213.1 234.0,214.0 236.0,214.9 238.0,215.7 240.0,216.6 242.0,217.4 244.0,218.3 246.0,219.1 248.0,219.9 250.0,220.7 252.0,221.5 254.0,222.3 256.0,223.1 258.0,223.8 260.0,224.6 262.0,225.3 264.0,226.1 266.0,226.8 268.0,227.5 270.0,228.3 272.0,229.0 274.0,229.7 276.0,230.4 278.0,231.1 280.0,231.7 282.0,232.4 284.0,233.1 286.0,233.7 288.0,234.4 290.0,235.0\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"3\"/><polygon points=\"170.0,180.0 170.0,180.0 176.0,183.7 182.0,187.4 188.0,190.9 194.0,194.2 200.0,197.5 206.0,200.7 212.0,203.7 218.0,206.6 224.0,209.5 230.0,212.2 236.0,214.9 242.0,217.4 248.0,219.9 254.0,222.3 260.0,224.6 266.0,226.8 272.0,229.0 278.0,231.1 284.0,233.1 290.0,235.0 290.0,180.0\" fill=\"#dc2626\" fill-opacity=\"0.35\"/><text x=\"280.0\" y=\"240.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#d97706\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">2^(−x) − 1</text><text x=\"170.0\" y=\"24.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">integrand negative</text><text x=\"170.0\" y=\"292.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">negative</text></svg>"
+              }
             },
             {
-              "explain": "In B the integrand is never negative.",
-              "work": "\\(\\ln(x^2+1)\\ge0\\)"
+              "explain": "In option B the logarithm has an argument of at least 1, so the integrand is never negative.",
+              "work": "\\(\\ln(x^{2}+1)\\ge\\ln1=0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\"><line x1=\"20.0\" y1=\"180.0\" x2=\"316.0\" y2=\"180.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"326.0,180.0 316.0,184.2 316.0,175.8\" fill=\"#94a3b8\"/><line x1=\"170.0\" y1=\"301.0\" x2=\"170.0\" y2=\"41.5\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"170.0,31.5 174.2,41.5 165.8,41.5\" fill=\"#94a3b8\"/><polyline points=\"50.0,103.8 54.0,107.4 58.0,111.1 62.0,114.7 66.0,118.4 70.0,122.0 74.0,125.6 78.0,129.1 82.0,132.7 86.0,136.1 90.0,139.6 94.0,142.9 98.0,146.2 102.0,149.4 106.0,152.5 110.0,155.5 114.0,158.3 118.0,161.1 122.0,163.7 126.0,166.1 130.0,168.4 134.0,170.5 138.0,172.4 142.0,174.2 146.0,175.7 150.0,177.0 154.0,178.1 158.0,178.9 162.0,179.5 166.0,179.9 170.0,180.0 174.0,179.9 178.0,179.5 182.0,178.9 186.0,178.1 190.0,177.0 194.0,175.7 198.0,174.2 202.0,172.4 206.0,170.5 210.0,168.4 214.0,166.1 218.0,163.7 222.0,161.1 226.0,158.3 230.0,155.5 234.0,152.5 238.0,149.4 242.0,146.2 246.0,142.9 250.0,139.6 254.0,136.1 258.0,132.7 262.0,129.1 266.0,125.6 270.0,122.0 274.0,118.4 278.0,114.7 282.0,111.1 286.0,107.4 290.0,103.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><polygon points=\"50.0,180.0 50.0,103.8 56.0,109.3 62.0,114.7 68.0,120.2 74.0,125.6 80.0,130.9 86.0,136.1 92.0,141.2 98.0,146.2 104.0,150.9 110.0,155.5 116.0,159.7 122.0,163.7 128.0,167.3 134.0,170.5 140.0,173.3 146.0,175.7 152.0,177.6 158.0,178.9 164.0,179.7 170.0,180.0 176.0,179.7 182.0,178.9 188.0,177.6 194.0,175.7 200.0,173.3 206.0,170.5 212.0,167.3 218.0,163.7 224.0,159.7 230.0,155.5 236.0,150.9 242.0,146.2 248.0,141.2 254.0,136.1 260.0,130.9 266.0,125.6 272.0,120.2 278.0,114.7 284.0,109.3 290.0,103.8 290.0,180.0\" fill=\"#16a34a\" fill-opacity=\"0.4\"/><text x=\"250.0\" y=\"70.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ln(x² + 1)</text><text x=\"170.0\" y=\"24.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">never negative</text><text x=\"170.0\" y=\"292.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">positive</text></svg>"
+              }
             },
             {
-              "explain": "So B is the largest.",
-              "work": "\\(\\int_{-1}^1\\ln(x^2+1)\\,dx>0\\)"
+              "explain": "B is positive while the others are zero or negative, so it is the largest.",
+              "work": "\\(\\int_{-1}^{1}\\ln(x^{2}+1)\\,dx>0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\"><line x1=\"20.0\" y1=\"180.0\" x2=\"316.0\" y2=\"180.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"326.0,180.0 316.0,184.2 316.0,175.8\" fill=\"#94a3b8\"/><line x1=\"170.0\" y1=\"301.0\" x2=\"170.0\" y2=\"41.5\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"170.0,31.5 174.2,41.5 165.8,41.5\" fill=\"#94a3b8\"/><polyline points=\"50.0,103.8 54.0,107.4 58.0,111.1 62.0,114.7 66.0,118.4 70.0,122.0 74.0,125.6 78.0,129.1 82.0,132.7 86.0,136.1 90.0,139.6 94.0,142.9 98.0,146.2 102.0,149.4 106.0,152.5 110.0,155.5 114.0,158.3 118.0,161.1 122.0,163.7 126.0,166.1 130.0,168.4 134.0,170.5 138.0,172.4 142.0,174.2 146.0,175.7 150.0,177.0 154.0,178.1 158.0,178.9 162.0,179.5 166.0,179.9 170.0,180.0 174.0,179.9 178.0,179.5 182.0,178.9 186.0,178.1 190.0,177.0 194.0,175.7 198.0,174.2 202.0,172.4 206.0,170.5 210.0,168.4 214.0,166.1 218.0,163.7 222.0,161.1 226.0,158.3 230.0,155.5 234.0,152.5 238.0,149.4 242.0,146.2 246.0,142.9 250.0,139.6 254.0,136.1 258.0,132.7 262.0,129.1 266.0,125.6 270.0,122.0 274.0,118.4 278.0,114.7 282.0,111.1 286.0,107.4 290.0,103.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><polygon points=\"50.0,180.0 50.0,103.8 56.0,109.3 62.0,114.7 68.0,120.2 74.0,125.6 80.0,130.9 86.0,136.1 92.0,141.2 98.0,146.2 104.0,150.9 110.0,155.5 116.0,159.7 122.0,163.7 128.0,167.3 134.0,170.5 140.0,173.3 146.0,175.7 152.0,177.6 158.0,178.9 164.0,179.7 170.0,180.0 176.0,179.7 182.0,178.9 188.0,177.6 194.0,175.7 200.0,173.3 206.0,170.5 212.0,167.3 218.0,163.7 224.0,159.7 230.0,155.5 236.0,150.9 242.0,146.2 248.0,141.2 254.0,136.1 260.0,130.9 266.0,125.6 272.0,120.2 278.0,114.7 284.0,109.3 290.0,103.8 290.0,180.0\" fill=\"#16a34a\" fill-opacity=\"0.4\"/><text x=\"250.0\" y=\"70.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">ln(x² + 1)</text><text x=\"170.0\" y=\"24.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">largest: B</text><text x=\"170.0\" y=\"292.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">compare</text></svg>"
+              }
             },
             {
               "explain": "Why are the other options wrong?",
@@ -7933,20 +7945,20 @@
           "hint": "Let \\(u=x^4\\).",
           "steps": [
             {
-              "explain": "Let \\(u=x^4\\).",
-              "work": "\\(du=4x^3\\,dx\\)"
+              "explain": "Let \\(u=x^{4}\\), because its derivative \\(4x^{3}\\) appears on top.",
+              "work": "\\(du=4x^{3}\\,dx\\)"
             },
             {
-              "explain": "Rewrite.",
-              "work": "\\(\\dfrac14\\int\\dfrac{du}{u^2+3}\\)"
+              "explain": "Rewrite the integral in terms of \\(u\\), using \\(x^{8}=u^{2}\\).",
+              "work": "\\(\\dfrac{1}{4}\\int\\dfrac{du}{u^{2}+3}\\)"
             },
             {
-              "explain": "Standard form with \\(a=\\sqrt3\\).",
-              "work": "\\(\\dfrac14\\times\\dfrac{1}{\\sqrt3}\\tan^{-1}\\dfrac{u}{\\sqrt3}\\)"
+              "explain": "Use the inverse tangent standard form with \\(a=\\sqrt{3}\\).",
+              "work": "\\(\\dfrac{1}{4}\\times\\dfrac{1}{\\sqrt{3}}\\tan^{-1}\\dfrac{u}{\\sqrt{3}}\\)"
             },
             {
-              "explain": "So",
-              "work": "\\(\\dfrac{1}{4\\sqrt3}\\tan^{-1}\\left(\\dfrac{x^4}{\\sqrt3}\\right)+C\\)"
+              "explain": "Replace \\(u\\) with \\(x^{4}\\).",
+              "work": "\\(\\dfrac{1}{4\\sqrt{3}}\\tan^{-1}\\left(\\dfrac{x^{4}}{\\sqrt{3}}\\right)+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -7984,27 +7996,27 @@
           "hint": "Let \\(u=4x^2+9\\).",
           "steps": [
             {
-              "explain": "Let \\(u=4x^2+9\\).",
-              "work": "\\(du=8x\\,dx,\\quad x^2=\\dfrac{u-9}{4}\\)"
+              "explain": "Let \\(u=4x^{2}+9\\), so the power in the denominator becomes simple.",
+              "work": "\\(du=8x\\,dx,\\quad x^{2}=\\dfrac{u-9}{4}\\)"
             },
             {
-              "explain": "Change limits.",
-              "work": "\\(0\\to9,\\quad\\dfrac{3\\sqrt3}{2}\\to36\\)"
+              "explain": "Change the limits with \\(u=4x^{2}+9\\).",
+              "work": "\\(x=0\\to u=9,\\quad x=\\dfrac{3\\sqrt{3}}{2}\\to u=36\\)"
             },
             {
-              "explain": "Rewrite.",
-              "work": "\\(\\dfrac{1}{32}\\int_9^{36}\\left(u^{-\\frac12}-9u^{-\\frac32}\\right)du\\)"
+              "explain": "Write \\(x^{3}dx=x^{2}\\cdot x\\,dx\\) and split into two powers of \\(u\\).",
+              "work": "\\(\\dfrac{1}{32}\\int_9^{36}\\left(u^{-\\frac{1}{2}}-9u^{-\\frac{3}{2}}\\right)du\\)"
             },
             {
-              "explain": "Integrate.",
-              "work": "\\(\\dfrac{1}{32}\\left[2\\sqrt u+\\dfrac{18}{\\sqrt u}\\right]_9^{36}\\)"
+              "explain": "Integrate each power.",
+              "work": "\\(\\dfrac{1}{32}\\left[2\\sqrt{u}+\\dfrac{18}{\\sqrt{u}}\\right]_9^{36}\\)"
             },
             {
-              "explain": "At 36 and at 9.",
-              "work": "\\(15-12=3\\)"
+              "explain": "Evaluate the bracket at both limits and subtract.",
+              "work": "\\((12+3)-(6+6)=15-12=3\\)"
             },
             {
-              "explain": "So",
+              "explain": "Multiply by \\(\\dfrac{1}{32}\\).",
               "work": "\\(\\dfrac{3}{32}\\)"
             },
             {
@@ -14525,16 +14537,16 @@
               "hint": "Rewrite the numerator.",
               "steps": [
                 {
-                  "explain": "Rewrite the top using the bottom.",
-                  "work": "\\(2+x^2=6-(4-x^2)\\)"
+                  "explain": "Rewrite the top so that it contains the bottom \\(4-x^{2}\\).",
+                  "work": "\\(2+x^{2}=6-(4-x^{2})\\)"
                 },
                 {
-                  "explain": "Divide each part.",
-                  "work": "\\(f(x)=\\dfrac{6}{4-x^2}-1\\)"
+                  "explain": "Divide both terms by \\(4-x^{2}\\).",
+                  "work": "\\(f(x)=\\dfrac{6}{4-x^{2}}-\\dfrac{4-x^{2}}{4-x^{2}}=\\dfrac{6}{4-x^{2}}-1\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(f(x)=-1+\\dfrac{6}{4-x^2}\\ \\blacksquare\\)"
+                  "explain": "This is the required form.",
+                  "work": "\\(f(x)=-1+\\dfrac{6}{4-x^{2}}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -14563,24 +14575,39 @@
               "hint": "Use partial fractions.",
               "steps": [
                 {
-                  "explain": "\\(f\\) is positive on the interval and even.",
-                  "work": "\\(A=2\\int_0^1f(x)\\,dx\\)"
+                  "explain": "\\(f\\) is positive on \\([-1,1]\\) and even, so take twice the area from 0 to 1.",
+                  "work": "\\(A=2\\int_0^1 f(x)\\,dx\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 292\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"240.0\" x2=\"305.0\" y2=\"240.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"315.0,240.0 305.0,244.2 305.0,235.8\" fill=\"#94a3b8\"/><line x1=\"170.0\" y1=\"264.0\" x2=\"170.0\" y2=\"70.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"170.0,60.0 174.2,70.0 165.8,70.0\" fill=\"#94a3b8\"/><polyline points=\"40.0,48.3 44.3,62.6 48.7,75.2 53.0,86.4 57.3,96.3 61.7,105.3 66.0,113.3 70.3,120.5 74.7,127.1 79.0,133.0 83.3,138.4 87.7,143.3 92.0,147.7 96.3,151.7 100.7,155.4 105.0,158.7 109.3,161.8 113.7,164.5 118.0,166.9 122.3,169.2 126.7,171.1 131.0,172.9 135.3,174.4 139.7,175.8 144.0,176.9 148.3,177.9 152.7,178.6 157.0,179.2 161.3,179.7 165.7,179.9 170.0,180.0 174.3,179.9 178.7,179.7 183.0,179.2 187.3,178.6 191.7,177.9 196.0,176.9 200.3,175.8 204.7,174.4 209.0,172.9 213.3,171.1 217.7,169.2 222.0,166.9 226.3,164.5 230.7,161.8 235.0,158.7 239.3,155.4 243.7,151.7 248.0,147.7 252.3,143.3 256.7,138.4 261.0,133.0 265.3,127.1 269.7,120.5 274.0,113.3 278.3,105.3 282.7,96.3 287.0,86.4 291.3,75.2 295.7,62.6 300.0,48.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><polygon points=\"170.0,240.0 170.0,180.0 173.3,179.9 176.7,179.8 180.0,179.5 183.3,179.2 186.7,178.7 190.0,178.2 193.3,177.5 196.7,176.7 200.0,175.9 203.3,174.9 206.7,173.7 210.0,172.5 213.3,171.1 216.7,169.6 220.0,168.0 223.3,166.2 226.7,164.3 230.0,162.2 233.3,159.9 236.7,157.5 240.0,154.9 243.3,152.0 246.7,149.0 250.0,145.7 253.3,142.2 256.7,138.4 260.0,134.3 263.3,129.9 266.7,125.1 270.0,120.0 270.0,240.0\" fill=\"#16a34a\" fill-opacity=\"0.4\"/><polygon points=\"70.0,240.0 70.0,120.0 73.3,125.1 76.7,129.9 80.0,134.3 83.3,138.4 86.7,142.2 90.0,145.7 93.3,149.0 96.7,152.0 100.0,154.9 103.3,157.5 106.7,159.9 110.0,162.2 113.3,164.3 116.7,166.2 120.0,168.0 123.3,169.6 126.7,171.1 130.0,172.5 133.3,173.7 136.7,174.9 140.0,175.9 143.3,176.7 146.7,177.5 150.0,178.2 153.3,178.7 156.7,179.2 160.0,179.5 163.3,179.8 166.7,179.9 170.0,180.0 170.0,240.0\" fill=\"#94a3b8\" fill-opacity=\"0.2\"/><text x=\"70.0\" y=\"256.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><text x=\"270.0\" y=\"256.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"170.0\" y=\"24.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A = 2 × area from 0 to 1</text><text x=\"170.0\" y=\"284.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">symmetry</text></svg>"
+                  }
                 },
                 {
-                  "explain": "Partial fractions.",
-                  "work": "\\(\\dfrac{6}{4-x^2}=\\dfrac{3}{2(2-x)}+\\dfrac{3}{2(2+x)}\\)"
+                  "explain": "Using part (i), split the fraction into partial fractions.",
+                  "work": "\\(\\dfrac{6}{4-x^{2}}=\\dfrac{3}{2(2-x)}+\\dfrac{3}{2(2+x)}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 292\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"240.0\" x2=\"305.0\" y2=\"240.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"315.0,240.0 305.0,244.2 305.0,235.8\" fill=\"#94a3b8\"/><line x1=\"170.0\" y1=\"264.0\" x2=\"170.0\" y2=\"70.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"170.0,60.0 174.2,70.0 165.8,70.0\" fill=\"#94a3b8\"/><polyline points=\"40.0,48.3 44.3,62.6 48.7,75.2 53.0,86.4 57.3,96.3 61.7,105.3 66.0,113.3 70.3,120.5 74.7,127.1 79.0,133.0 83.3,138.4 87.7,143.3 92.0,147.7 96.3,151.7 100.7,155.4 105.0,158.7 109.3,161.8 113.7,164.5 118.0,166.9 122.3,169.2 126.7,171.1 131.0,172.9 135.3,174.4 139.7,175.8 144.0,176.9 148.3,177.9 152.7,178.6 157.0,179.2 161.3,179.7 165.7,179.9 170.0,180.0 174.3,179.9 178.7,179.7 183.0,179.2 187.3,178.6 191.7,177.9 196.0,176.9 200.3,175.8 204.7,174.4 209.0,172.9 213.3,171.1 217.7,169.2 222.0,166.9 226.3,164.5 230.7,161.8 235.0,158.7 239.3,155.4 243.7,151.7 248.0,147.7 252.3,143.3 256.7,138.4 261.0,133.0 265.3,127.1 269.7,120.5 274.0,113.3 278.3,105.3 282.7,96.3 287.0,86.4 291.3,75.2 295.7,62.6 300.0,48.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><polygon points=\"170.0,240.0 170.0,180.0 173.3,179.9 176.7,179.8 180.0,179.5 183.3,179.2 186.7,178.7 190.0,178.2 193.3,177.5 196.7,176.7 200.0,175.9 203.3,174.9 206.7,173.7 210.0,172.5 213.3,171.1 216.7,169.6 220.0,168.0 223.3,166.2 226.7,164.3 230.0,162.2 233.3,159.9 236.7,157.5 240.0,154.9 243.3,152.0 246.7,149.0 250.0,145.7 253.3,142.2 256.7,138.4 260.0,134.3 263.3,129.9 266.7,125.1 270.0,120.0 270.0,240.0\" fill=\"#16a34a\" fill-opacity=\"0.4\"/><polygon points=\"70.0,240.0 70.0,120.0 73.3,125.1 76.7,129.9 80.0,134.3 83.3,138.4 86.7,142.2 90.0,145.7 93.3,149.0 96.7,152.0 100.0,154.9 103.3,157.5 106.7,159.9 110.0,162.2 113.3,164.3 116.7,166.2 120.0,168.0 123.3,169.6 126.7,171.1 130.0,172.5 133.3,173.7 136.7,174.9 140.0,175.9 143.3,176.7 146.7,177.5 150.0,178.2 153.3,178.7 156.7,179.2 160.0,179.5 163.3,179.8 166.7,179.9 170.0,180.0 170.0,240.0\" fill=\"#16a34a\" fill-opacity=\"0.4\"/><text x=\"70.0\" y=\"256.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><text x=\"270.0\" y=\"256.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"170.0\" y=\"24.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">partial fractions</text><text x=\"170.0\" y=\"284.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">fractions</text></svg>"
+                  }
                 },
                 {
-                  "explain": "Integrate.",
-                  "work": "\\(2\\left[-x+\\dfrac32\\ln\\dfrac{2+x}{2-x}\\right]_0^1\\)"
+                  "explain": "Integrate term by term, combining the two logarithms.",
+                  "work": "\\(A=2\\left[-x+\\dfrac{3}{2}\\ln\\dfrac{2+x}{2-x}\\right]_0^1\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 292\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"240.0\" x2=\"305.0\" y2=\"240.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"315.0,240.0 305.0,244.2 305.0,235.8\" fill=\"#94a3b8\"/><line x1=\"170.0\" y1=\"264.0\" x2=\"170.0\" y2=\"70.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"170.0,60.0 174.2,70.0 165.8,70.0\" fill=\"#94a3b8\"/><polyline points=\"40.0,48.3 44.3,62.6 48.7,75.2 53.0,86.4 57.3,96.3 61.7,105.3 66.0,113.3 70.3,120.5 74.7,127.1 79.0,133.0 83.3,138.4 87.7,143.3 92.0,147.7 96.3,151.7 100.7,155.4 105.0,158.7 109.3,161.8 113.7,164.5 118.0,166.9 122.3,169.2 126.7,171.1 131.0,172.9 135.3,174.4 139.7,175.8 144.0,176.9 148.3,177.9 152.7,178.6 157.0,179.2 161.3,179.7 165.7,179.9 170.0,180.0 174.3,179.9 178.7,179.7 183.0,179.2 187.3,178.6 191.7,177.9 196.0,176.9 200.3,175.8 204.7,174.4 209.0,172.9 213.3,171.1 217.7,169.2 222.0,166.9 226.3,164.5 230.7,161.8 235.0,158.7 239.3,155.4 243.7,151.7 248.0,147.7 252.3,143.3 256.7,138.4 261.0,133.0 265.3,127.1 269.7,120.5 274.0,113.3 278.3,105.3 282.7,96.3 287.0,86.4 291.3,75.2 295.7,62.6 300.0,48.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><polygon points=\"170.0,240.0 170.0,180.0 173.3,179.9 176.7,179.8 180.0,179.5 183.3,179.2 186.7,178.7 190.0,178.2 193.3,177.5 196.7,176.7 200.0,175.9 203.3,174.9 206.7,173.7 210.0,172.5 213.3,171.1 216.7,169.6 220.0,168.0 223.3,166.2 226.7,164.3 230.0,162.2 233.3,159.9 236.7,157.5 240.0,154.9 243.3,152.0 246.7,149.0 250.0,145.7 253.3,142.2 256.7,138.4 260.0,134.3 263.3,129.9 266.7,125.1 270.0,120.0 270.0,240.0\" fill=\"#16a34a\" fill-opacity=\"0.4\"/><polygon points=\"70.0,240.0 70.0,120.0 73.3,125.1 76.7,129.9 80.0,134.3 83.3,138.4 86.7,142.2 90.0,145.7 93.3,149.0 96.7,152.0 100.0,154.9 103.3,157.5 106.7,159.9 110.0,162.2 113.3,164.3 116.7,166.2 120.0,168.0 123.3,169.6 126.7,171.1 130.0,172.5 133.3,173.7 136.7,174.9 140.0,175.9 143.3,176.7 146.7,177.5 150.0,178.2 153.3,178.7 156.7,179.2 160.0,179.5 163.3,179.8 166.7,179.9 170.0,180.0 170.0,240.0\" fill=\"#16a34a\" fill-opacity=\"0.4\"/><text x=\"70.0\" y=\"256.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><text x=\"270.0\" y=\"256.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"170.0\" y=\"24.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">integrate</text><text x=\"170.0\" y=\"284.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">integrate</text></svg>"
+                  }
                 },
                 {
-                  "explain": "Substitute.",
-                  "work": "\\(2\\left(-1+\\dfrac32\\ln3\\right)\\)"
+                  "explain": "Substitute the limits; the lower limit gives 0.",
+                  "work": "\\(A=2\\left(-1+\\dfrac{3}{2}\\ln3\\right)\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 292\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"240.0\" x2=\"305.0\" y2=\"240.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"315.0,240.0 305.0,244.2 305.0,235.8\" fill=\"#94a3b8\"/><line x1=\"170.0\" y1=\"264.0\" x2=\"170.0\" y2=\"70.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"170.0,60.0 174.2,70.0 165.8,70.0\" fill=\"#94a3b8\"/><polyline points=\"40.0,48.3 44.3,62.6 48.7,75.2 53.0,86.4 57.3,96.3 61.7,105.3 66.0,113.3 70.3,120.5 74.7,127.1 79.0,133.0 83.3,138.4 87.7,143.3 92.0,147.7 96.3,151.7 100.7,155.4 105.0,158.7 109.3,161.8 113.7,164.5 118.0,166.9 122.3,169.2 126.7,171.1 131.0,172.9 135.3,174.4 139.7,175.8 144.0,176.9 148.3,177.9 152.7,178.6 157.0,179.2 161.3,179.7 165.7,179.9 170.0,180.0 174.3,179.9 178.7,179.7 183.0,179.2 187.3,178.6 191.7,177.9 196.0,176.9 200.3,175.8 204.7,174.4 209.0,172.9 213.3,171.1 217.7,169.2 222.0,166.9 226.3,164.5 230.7,161.8 235.0,158.7 239.3,155.4 243.7,151.7 248.0,147.7 252.3,143.3 256.7,138.4 261.0,133.0 265.3,127.1 269.7,120.5 274.0,113.3 278.3,105.3 282.7,96.3 287.0,86.4 291.3,75.2 295.7,62.6 300.0,48.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><polygon points=\"170.0,240.0 170.0,180.0 173.3,179.9 176.7,179.8 180.0,179.5 183.3,179.2 186.7,178.7 190.0,178.2 193.3,177.5 196.7,176.7 200.0,175.9 203.3,174.9 206.7,173.7 210.0,172.5 213.3,171.1 216.7,169.6 220.0,168.0 223.3,166.2 226.7,164.3 230.0,162.2 233.3,159.9 236.7,157.5 240.0,154.9 243.3,152.0 246.7,149.0 250.0,145.7 253.3,142.2 256.7,138.4 260.0,134.3 263.3,129.9 266.7,125.1 270.0,120.0 270.0,240.0\" fill=\"#16a34a\" fill-opacity=\"0.4\"/><polygon points=\"70.0,240.0 70.0,120.0 73.3,125.1 76.7,129.9 80.0,134.3 83.3,138.4 86.7,142.2 90.0,145.7 93.3,149.0 96.7,152.0 100.0,154.9 103.3,157.5 106.7,159.9 110.0,162.2 113.3,164.3 116.7,166.2 120.0,168.0 123.3,169.6 126.7,171.1 130.0,172.5 133.3,173.7 136.7,174.9 140.0,175.9 143.3,176.7 146.7,177.5 150.0,178.2 153.3,178.7 156.7,179.2 160.0,179.5 163.3,179.8 166.7,179.9 170.0,180.0 170.0,240.0\" fill=\"#16a34a\" fill-opacity=\"0.4\"/><text x=\"70.0\" y=\"256.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><text x=\"270.0\" y=\"256.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"170.0\" y=\"24.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">substitute</text><text x=\"170.0\" y=\"284.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">limits</text></svg>"
+                  }
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(3\\ln3-2\\)"
+                  "explain": "Expand the bracket.",
+                  "work": "\\(A=3\\ln3-2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 292\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"240.0\" x2=\"305.0\" y2=\"240.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"315.0,240.0 305.0,244.2 305.0,235.8\" fill=\"#94a3b8\"/><line x1=\"170.0\" y1=\"264.0\" x2=\"170.0\" y2=\"70.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"170.0,60.0 174.2,70.0 165.8,70.0\" fill=\"#94a3b8\"/><polyline points=\"40.0,48.3 44.3,62.6 48.7,75.2 53.0,86.4 57.3,96.3 61.7,105.3 66.0,113.3 70.3,120.5 74.7,127.1 79.0,133.0 83.3,138.4 87.7,143.3 92.0,147.7 96.3,151.7 100.7,155.4 105.0,158.7 109.3,161.8 113.7,164.5 118.0,166.9 122.3,169.2 126.7,171.1 131.0,172.9 135.3,174.4 139.7,175.8 144.0,176.9 148.3,177.9 152.7,178.6 157.0,179.2 161.3,179.7 165.7,179.9 170.0,180.0 174.3,179.9 178.7,179.7 183.0,179.2 187.3,178.6 191.7,177.9 196.0,176.9 200.3,175.8 204.7,174.4 209.0,172.9 213.3,171.1 217.7,169.2 222.0,166.9 226.3,164.5 230.7,161.8 235.0,158.7 239.3,155.4 243.7,151.7 248.0,147.7 252.3,143.3 256.7,138.4 261.0,133.0 265.3,127.1 269.7,120.5 274.0,113.3 278.3,105.3 282.7,96.3 287.0,86.4 291.3,75.2 295.7,62.6 300.0,48.3\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><polygon points=\"170.0,240.0 170.0,180.0 173.3,179.9 176.7,179.8 180.0,179.5 183.3,179.2 186.7,178.7 190.0,178.2 193.3,177.5 196.7,176.7 200.0,175.9 203.3,174.9 206.7,173.7 210.0,172.5 213.3,171.1 216.7,169.6 220.0,168.0 223.3,166.2 226.7,164.3 230.0,162.2 233.3,159.9 236.7,157.5 240.0,154.9 243.3,152.0 246.7,149.0 250.0,145.7 253.3,142.2 256.7,138.4 260.0,134.3 263.3,129.9 266.7,125.1 270.0,120.0 270.0,240.0\" fill=\"#16a34a\" fill-opacity=\"0.4\"/><polygon points=\"70.0,240.0 70.0,120.0 73.3,125.1 76.7,129.9 80.0,134.3 83.3,138.4 86.7,142.2 90.0,145.7 93.3,149.0 96.7,152.0 100.0,154.9 103.3,157.5 106.7,159.9 110.0,162.2 113.3,164.3 116.7,166.2 120.0,168.0 123.3,169.6 126.7,171.1 130.0,172.5 133.3,173.7 136.7,174.9 140.0,175.9 143.3,176.7 146.7,177.5 150.0,178.2 153.3,178.7 156.7,179.2 160.0,179.5 163.3,179.8 166.7,179.9 170.0,180.0 170.0,240.0\" fill=\"#16a34a\" fill-opacity=\"0.4\"/><text x=\"70.0\" y=\"256.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−1</text><text x=\"270.0\" y=\"256.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1</text><text x=\"170.0\" y=\"24.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A = 3 ln 3 − 2</text><text x=\"170.0\" y=\"284.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">area</text></svg>"
+                  }
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -22796,20 +22823,20 @@
           "hint": "Integrate by parts with \\(dv=dx\\).",
           "steps": [
             {
-              "explain": "Use parts with this choice.",
-              "work": "\\(u=(\\ln x)^2,\\quad dv=dx\\)"
+              "explain": "Use integration by parts with the whole square as \\(u\\).",
+              "work": "\\(u=(\\ln x)^{2},\\quad dv=dx\\)"
             },
             {
-              "explain": "Then",
+              "explain": "Differentiate \\(u\\) with the chain rule and integrate \\(dv\\).",
               "work": "\\(du=\\dfrac{2\\ln x}{x}\\,dx,\\quad v=x\\)"
             },
             {
-              "explain": "Apply.",
-              "work": "\\(x(\\ln x)^2-\\int x\\cdot\\dfrac{2\\ln x}{x}\\,dx\\)"
+              "explain": "Apply \\(\\int u\\,dv=uv-\\int v\\,du\\).",
+              "work": "\\(x(\\ln x)^{2}-\\int x\\times\\dfrac{2\\ln x}{x}\\,dx\\)"
             },
             {
-              "explain": "Simplify.",
-              "work": "\\(x(\\ln x)^2-2\\int\\ln x\\,dx\\)"
+              "explain": "Cancel the factor \\(x\\).",
+              "work": "\\(x(\\ln x)^{2}-2\\int\\ln x\\,dx\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -22847,24 +22874,24 @@
           "hint": "Let \\(w=\\sqrt{x+1}\\), then use parts.",
           "steps": [
             {
-              "explain": "Let \\(w=\\sqrt{x+1}\\).",
-              "work": "\\(x=w^2-1,\\quad dx=2w\\,dw\\)"
+              "explain": "Substitute \\(w=\\sqrt{x+1}\\), which removes the root.",
+              "work": "\\(x=w^{2}-1,\\quad dx=2w\\,dw\\)"
             },
             {
-              "explain": "Rewrite.",
-              "work": "\\(\\int2we^{2w}\\,dw\\)"
+              "explain": "Rewrite the integral in \\(w\\).",
+              "work": "\\(\\int 2w\\,e^{2w}\\,dw\\)"
             },
             {
-              "explain": "Use parts.",
-              "work": "\\(we^{2w}-\\int e^{2w}\\,dw\\)"
+              "explain": "Use parts with \\(u=w\\) and \\(dv=2e^{2w}dw\\).",
+              "work": "\\(w\\,e^{2w}-\\int e^{2w}\\,dw\\)"
             },
             {
-              "explain": "Integrate.",
-              "work": "\\(we^{2w}-\\dfrac12e^{2w}+C\\)"
+              "explain": "Integrate the remaining exponential.",
+              "work": "\\(w\\,e^{2w}-\\dfrac{1}{2}e^{2w}+C\\)"
             },
             {
-              "explain": "Replace \\(w\\).",
-              "work": "\\(\\left(\\sqrt{x+1}-\\dfrac12\\right)e^{2\\sqrt{x+1}}+C\\)"
+              "explain": "Replace \\(w\\) by \\(\\sqrt{x+1}\\) and factorise.",
+              "work": "\\(\\left(\\sqrt{x+1}-\\dfrac{1}{2}\\right)e^{2\\sqrt{x+1}}+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -26039,20 +26066,20 @@
           "hint": "\\(\\cos^2x=1-\\sin^2x\\).",
           "steps": [
             {
-              "explain": "Keep one cosine.",
-              "work": "\\(\\cos^3x=(1-\\sin^2x)\\cos x\\)"
+              "explain": "Separate one cosine and change the other two using \\(\\cos^{2}x=1-\\sin^{2}x\\).",
+              "work": "\\(\\cos^{3}x=(1-\\sin^{2}x)\\cos x\\)"
             },
             {
-              "explain": "Let \\(u=\\sin x\\).",
+              "explain": "Let \\(u=\\sin x\\), so the leftover cosine is \\(du\\).",
               "work": "\\(du=\\cos x\\,dx\\)"
             },
             {
-              "explain": "Integrate.",
-              "work": "\\(u-\\dfrac{u^3}{3}+C\\)"
+              "explain": "Integrate the polynomial in \\(u\\).",
+              "work": "\\(\\int(1-u^{2})\\,du=u-\\dfrac{u^{3}}{3}+C\\)"
             },
             {
-              "explain": "Replace \\(u\\).",
-              "work": "\\(\\sin x-\\dfrac13\\sin^3x+C\\)"
+              "explain": "Replace \\(u\\) with \\(\\sin x\\).",
+              "work": "\\(\\sin x-\\dfrac{1}{3}\\sin^{3}x+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -34780,20 +34807,20 @@
               "hint": "Integrate by parts.",
               "steps": [
                 {
-                  "explain": "Use parts.",
-                  "work": "\\(u=\\tan^{-1}x,\\quad v=\\dfrac{x^{n+1}}{n+1}\\)"
+                  "explain": "Use parts with \\(u=\\tan^{-1}x\\) and \\(dv=x^{n}\\,dx\\).",
+                  "work": "\\(du=\\dfrac{dx}{1+x^{2}},\\quad v=\\dfrac{x^{n+1}}{n+1}\\)"
                 },
                 {
-                  "explain": "Apply.",
-                  "work": "\\(I_n=\\left[\\dfrac{x^{n+1}}{n+1}\\tan^{-1}x\\right]_0^1-\\dfrac{1}{n+1}\\int_0^1\\dfrac{x^{n+1}}{1+x^2}\\,dx\\)"
+                  "explain": "Apply the formula for integration by parts.",
+                  "work": "\\(I_n=\\left[\\dfrac{x^{n+1}}{n+1}\\tan^{-1}x\\right]_0^1-\\dfrac{1}{n+1}\\int_0^1\\dfrac{x^{n+1}}{1+x^{2}}\\,dx\\)"
                 },
                 {
-                  "explain": "The bracket.",
-                  "work": "\\(\\dfrac{\\pi}{4(n+1)}\\)"
+                  "explain": "At 1 the angle is \\(\\dfrac{\\pi}{4}\\) and at 0 the bracket vanishes.",
+                  "work": "\\(\\left[\\dfrac{x^{n+1}}{n+1}\\tan^{-1}x\\right]_0^1=\\dfrac{\\pi}{4(n+1)}\\)"
                 },
                 {
-                  "explain": "Multiply by \\(n+1\\).",
-                  "work": "\\((n+1)I_n=\\dfrac{\\pi}{4}-\\int_0^1\\dfrac{x^{n+1}}{1+x^2}\\,dx\\ \\blacksquare\\)"
+                  "explain": "Multiply every term by \\(n+1\\).",
+                  "work": "\\((n+1)I_n=\\dfrac{\\pi}{4}-\\int_0^1\\dfrac{x^{n+1}}{1+x^{2}}\\,dx\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -34822,16 +34849,16 @@
               "hint": "Put \\(n=0\\).",
               "steps": [
                 {
-                  "explain": "Put \\(n=0\\) in (i).",
-                  "work": "\\(I_0=\\dfrac{\\pi}{4}-\\int_0^1\\dfrac{x}{1+x^2}\\,dx\\)"
+                  "explain": "From part (i), put \\(n=0\\).",
+                  "work": "\\(I_0=\\dfrac{\\pi}{4}-\\int_0^1\\dfrac{x}{1+x^{2}}\\,dx\\)"
                 },
                 {
-                  "explain": "The integral is half a log.",
-                  "work": "\\(\\dfrac12\\ln2\\)"
+                  "explain": "The top is half the derivative of the bottom, so the integral is a logarithm.",
+                  "work": "\\(\\int_0^1\\dfrac{x}{1+x^{2}}\\,dx=\\left[\\dfrac{1}{2}\\ln(1+x^{2})\\right]_0^1=\\dfrac{1}{2}\\ln2\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(I_0=\\dfrac{\\pi}{4}-\\dfrac12\\ln2\\)"
+                  "explain": "Substitute it back.",
+                  "work": "\\(I_0=\\dfrac{\\pi}{4}-\\dfrac{1}{2}\\ln2\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
@@ -34869,20 +34896,20 @@
               "hint": "Use (i) twice.",
               "steps": [
                 {
-                  "explain": "Write (i) for \\(n+2\\).",
-                  "work": "\\((n+3)I_{n+2}=\\dfrac{\\pi}{4}-\\int_0^1\\dfrac{x^{n+3}}{1+x^2}\\,dx\\)"
+                  "explain": "From part (i), write the identity with \\(n+2\\) in place of \\(n\\).",
+                  "work": "\\((n+3)I_{n+2}=\\dfrac{\\pi}{4}-\\int_0^1\\dfrac{x^{n+3}}{1+x^{2}}\\,dx\\)"
                 },
                 {
-                  "explain": "Add (i) for \\(n\\).",
-                  "work": "\\(\\dfrac{\\pi}{2}-\\int_0^1\\dfrac{x^{n+1}(1+x^2)}{1+x^2}\\,dx\\)"
+                  "explain": "Add the identity for \\(n\\) itself.",
+                  "work": "\\((n+3)I_{n+2}+(n+1)I_n=\\dfrac{\\pi}{2}-\\int_0^1\\dfrac{x^{n+1}(1+x^{2})}{1+x^{2}}\\,dx\\)"
                 },
                 {
-                  "explain": "Cancel and integrate.",
+                  "explain": "The factor \\(1+x^{2}\\) cancels, leaving a power to integrate.",
                   "work": "\\(\\int_0^1x^{n+1}\\,dx=\\dfrac{1}{n+2}\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(\\dfrac{\\pi}{2}-\\dfrac{1}{n+2}\\ \\blacksquare\\)"
+                  "explain": "This gives the required result.",
+                  "work": "\\((n+3)I_{n+2}+(n+1)I_n=\\dfrac{\\pi}{2}-\\dfrac{1}{n+2}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -34911,23 +34938,23 @@
               "hint": "Use \\(n=0\\), then \\(n=2\\).",
               "steps": [
                 {
-                  "explain": "Use (iii) with \\(n=0\\).",
-                  "work": "\\(3I_2=\\dfrac{\\pi}{2}-\\dfrac12-I_0\\)"
+                  "explain": "Use part (iii) with \\(n=0\\) to relate \\(I_2\\) to \\(I_0\\).",
+                  "work": "\\(3I_2=\\dfrac{\\pi}{2}-\\dfrac{1}{2}-I_0\\)"
                 },
                 {
-                  "explain": "Use (iii) with \\(n=2\\).",
-                  "work": "\\(5I_4=\\dfrac{\\pi}{2}-\\dfrac14-3I_2\\)"
+                  "explain": "Use part (iii) with \\(n=2\\) to relate \\(I_4\\) to \\(I_2\\).",
+                  "work": "\\(5I_4=\\dfrac{\\pi}{2}-\\dfrac{1}{4}-3I_2\\)"
                 },
                 {
-                  "explain": "Substitute.",
-                  "work": "\\(5I_4=\\dfrac14+I_0\\)"
+                  "explain": "Substitute the first line into the second; the \\(\\dfrac{\\pi}{2}\\) terms cancel.",
+                  "work": "\\(5I_4=\\dfrac{\\pi}{2}-\\dfrac{1}{4}-\\dfrac{\\pi}{2}+\\dfrac{1}{2}+I_0=\\dfrac{1}{4}+I_0\\)"
                 },
                 {
-                  "explain": "Put in \\(I_0\\).",
-                  "work": "\\(5I_4=\\dfrac{\\pi+1-2\\ln2}{4}\\)"
+                  "explain": "From part (ii), put in the value of \\(I_0\\).",
+                  "work": "\\(5I_4=\\dfrac{1}{4}+\\dfrac{\\pi}{4}-\\dfrac{1}{2}\\ln2=\\dfrac{\\pi+1-2\\ln2}{4}\\)"
                 },
                 {
-                  "explain": "So",
+                  "explain": "Divide both sides by 5.",
                   "work": "\\(I_4=\\dfrac{\\pi+1-2\\ln2}{20}\\)"
                 },
                 {

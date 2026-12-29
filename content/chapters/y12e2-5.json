@@ -3110,28 +3110,28 @@
           "hint": "Replace \\(\\cos x\\) and \\(dx\\).",
           "steps": [
             {
-              "explain": "Use the \\(t\\) formulas.",
-              "work": "\\(\\cos x=\\dfrac{1-t^2}{1+t^2},\\quad dx=\\dfrac{2\\,dt}{1+t^2}\\)"
+              "explain": "With \\(t=\\tan\\dfrac{x}{2}\\), replace \\(\\cos x\\) and \\(dx\\).",
+              "work": "\\(\\cos x=\\dfrac{1-t^{2}}{1+t^{2}},\\quad dx=\\dfrac{2\\,dt}{1+t^{2}}\\)"
             },
             {
-              "explain": "The denominator becomes this.",
-              "work": "\\(4+5\\cos x=\\dfrac{9-t^2}{1+t^2}\\)"
+              "explain": "Put the denominator over one fraction.",
+              "work": "\\(4+5\\cos x=\\dfrac{4(1+t^{2})+5(1-t^{2})}{1+t^{2}}=\\dfrac{9-t^{2}}{1+t^{2}}\\)"
             },
             {
-              "explain": "So",
-              "work": "\\(\\int\\dfrac{2\\,dt}{9-t^2}\\)"
+              "explain": "Divide by it; the factor \\(1+t^{2}\\) cancels.",
+              "work": "\\(\\int\\dfrac{2\\,dt}{9-t^{2}}\\)"
             },
             {
-              "explain": "Partial fractions.",
-              "work": "\\(\\dfrac13\\int\\left(\\dfrac{1}{3+t}+\\dfrac{1}{3-t}\\right)dt\\)"
+              "explain": "Split with partial fractions, since \\(9-t^{2}=(3-t)(3+t)\\).",
+              "work": "\\(\\dfrac{1}{3}\\int\\left(\\dfrac{1}{3+t}+\\dfrac{1}{3-t}\\right)dt\\)"
             },
             {
-              "explain": "Integrate.",
-              "work": "\\(\\dfrac13\\ln\\left|\\dfrac{3+t}{3-t}\\right|+C\\)"
+              "explain": "Integrate, remembering the minus sign from \\(3-t\\), and combine the logs.",
+              "work": "\\(\\dfrac{1}{3}\\ln\\left|\\dfrac{3+t}{3-t}\\right|+C\\)"
             },
             {
-              "explain": "Replace \\(t\\).",
-              "work": "\\(\\dfrac13\\ln\\left|\\dfrac{3+\\tan\\dfrac x2}{3-\\tan\\dfrac x2}\\right|+C\\)"
+              "explain": "Replace \\(t\\) with \\(\\tan\\dfrac{x}{2}\\).",
+              "work": "\\(\\dfrac{1}{3}\\ln\\left|\\dfrac{3+\\tan\\dfrac{x}{2}}{3-\\tan\\dfrac{x}{2}}\\right|+C\\)"
             },
             {
               "explain": "Why are the other options wrong?",
