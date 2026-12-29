@@ -4262,15 +4262,15 @@
               "work": "\\(\\int\\tan^{3}x\\sec^{2}x\\,dx=\\int u^{3}du\\)"
             },
             {
-              "explain": "Integrate the power of u.",
+              "explain": "Use \\(\\int u^{3}\\,du=\\dfrac{u^{4}}{4}+c\\), raising the power by one.",
               "work": "\\(=\\dfrac{u^{4}}{4}+c\\)"
             },
             {
-              "explain": "Return to x.",
+              "explain": "Replace \\(u\\) by \\(\\tan x\\) so the answer is in the original variable.",
               "work": "\\(=\\dfrac{\\tan^{4}x}{4}+c\\)"
             },
             {
-              "explain": "Check by differentiating the answer.",
+              "explain": "Differentiate the answer with the chain rule to recover the integrand.",
               "work": "\\(\\dfrac{d}{dx}\\dfrac{\\tan^{4}x}{4}=\\tan^{3}x\\sec^{2}x\\ \\checkmark\\)"
             },
             {
@@ -4316,15 +4316,15 @@
               "work": "\\(x-2=2\\cos^{2}\\theta,\\qquad 4-x=2\\sin^{2}\\theta\\)"
             },
             {
-              "explain": "Simplify the integrand.",
+              "explain": "Divide the two expressions, cancel 2 and take the root of \\(\\dfrac{\\cos^{2}\\theta}{\\sin^{2}\\theta}\\).",
               "work": "\\(\\sqrt{\\dfrac{x-2}{4-x}}=\\dfrac{\\cos\\theta}{\\sin\\theta}\\)"
             },
             {
-              "explain": "Differentiate the substitution.",
+              "explain": "Differentiate \\(x=2+2\\cos^{2}\\theta\\) with the chain rule to replace \\(dx\\).",
               "work": "\\(dx=-4\\cos\\theta\\sin\\theta\\,d\\theta\\)"
             },
             {
-              "explain": "Change the limits.",
+              "explain": "Convert each limit in \\(x\\) to the matching angle \\(\\theta\\).",
               "work": "\\(x=2\\to\\theta=\\dfrac{\\pi}{2},\\quad x=3\\to\\theta=\\dfrac{\\pi}{4}\\)"
             },
             {
@@ -4336,11 +4336,11 @@
               "work": "\\(I=4\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{2}}\\cos^{2}\\theta\\,d\\theta=2\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{2}}(1+\\cos2\\theta)\\,d\\theta\\)"
             },
             {
-              "explain": "Integrate each of the two terms separately, giving logarithms.",
+              "explain": "Integrate \\(1+\\cos2\\theta\\) term by term, giving \\(\\theta+\\dfrac12\\sin2\\theta\\).",
               "work": "\\(I=2\\left[\\theta+\\dfrac12\\sin2\\theta\\right]_{\\frac{\\pi}{4}}^{\\frac{\\pi}{2}}\\)"
             },
             {
-              "explain": "Substitute the limits.",
+              "explain": "Subtract the value at the lower limit from the value at the upper limit.",
               "work": "\\(I=2\\left(\\dfrac{\\pi}{2}-\\dfrac{\\pi}{4}-\\dfrac12\\right)=\\dfrac{\\pi}{2}-1\\)"
             },
             {
@@ -11778,15 +11778,15 @@
           "hint": "Multiply both sides by \\(x(x^{2}+1)\\) and compare coefficients (or substitute \\(x=0\\) for \\(a\\)).",
           "steps": [
             {
-              "explain": "Multiply through by the denominator.",
+              "explain": "Multiply both sides by \\(x(x^{2}+1)\\) to remove every fraction.",
               "work": "\\(1=a(x^{2}+1)+x(bx+c)\\)"
             },
             {
-              "explain": "Put x equal to zero.",
+              "explain": "Put \\(x=0\\), which removes the second term and isolates \\(a\\).",
               "work": "\\(1=a\\)"
             },
             {
-              "explain": "Expand the right side.",
+              "explain": "Expand the right side and group the powers of \\(x\\).",
               "work": "\\(1=(a+b)x^{2}+cx+a\\)"
             },
             {
@@ -11794,11 +11794,11 @@
               "work": "\\(a+b=0,\\qquad b=-1\\)"
             },
             {
-              "explain": "Compare the coefficients of x.",
+              "explain": "There is no \\(x\\) term on the left, so the coefficient of \\(x\\) is zero.",
               "work": "\\(c=0\\)"
             },
             {
-              "explain": "Write the three values.",
+              "explain": "Collect the three values found from the comparisons above.",
               "work": "\\(a=1,\\ b=-1,\\ c=0\\)"
             },
             {
@@ -20872,23 +20872,23 @@
               "work": "\\(u=x,\\quad du=dx,\\quad dv=e^{2x}dx,\\quad v=\\dfrac12e^{2x}\\)"
             },
             {
-              "explain": "Apply integration by parts.",
+              "explain": "Apply \\(\\int u\\,dv=uv-\\int v\\,du\\) with the parts just chosen.",
               "work": "\\(\\int_{1}^{2}xe^{2x}dx=\\left[\\dfrac x2e^{2x}\\right]_{1}^{2}-\\dfrac12\\int_{1}^{2}e^{2x}dx\\)"
             },
             {
-              "explain": "Evaluate the bracket.",
+              "explain": "Put the limits 2 and 1 into the first part and subtract.",
               "work": "\\(\\left[\\dfrac x2e^{2x}\\right]_{1}^{2}=e^{4}-\\dfrac{e^{2}}{2}\\)"
             },
             {
-              "explain": "Integrate the remaining exponential.",
+              "explain": "Integrate \\(e^{2x}\\) to \\(\\dfrac12e^{2x}\\) and put in the limits.",
               "work": "\\(\\dfrac12\\int_{1}^{2}e^{2x}dx=\\dfrac14(e^{4}-e^{2})\\)"
             },
             {
-              "explain": "Subtract the two results.",
+              "explain": "Subtract the integral from the bracket, changing both signs inside.",
               "work": "\\(e^{4}-\\dfrac{e^{2}}{2}-\\dfrac{e^{4}}{4}+\\dfrac{e^{2}}{4}\\)"
             },
             {
-              "explain": "Collect like terms.",
+              "explain": "Combine the \\(e^{4}\\) terms and the \\(e^{2}\\) terms separately.",
               "work": "\\(=\\dfrac{3e^{4}}{4}-\\dfrac{e^{2}}{4}\\)"
             },
             {
@@ -37769,7 +37769,7 @@
               "work": "\\(\\int\\dfrac{d}{dx}(uv)\\,dx=uv+c\\)"
             },
             {
-              "explain": "Substitute the two functions.",
+              "explain": "Put \\(u=x^{2}\\) and \\(v=x^{3}-1\\) back into \\(uv+c\\).",
               "work": "\\(x^{2}(x^{3}-1)+c\\)"
             },
             {
