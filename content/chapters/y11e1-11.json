@@ -6574,15 +6574,15 @@
               "work": "\\(1-3+a+b-1=0\\)"
             },
             {
-              "explain": "Simplify.",
+              "explain": "Simplify the equation P(1) = 0 to relate a and b.",
               "work": "\\(a+b=3\\)"
             },
             {
-              "explain": "Differentiate.",
+              "explain": "Differentiate P(x) to get the second condition.",
               "work": "\\(P'(x)=4x^3-9x^2+2ax+b\\)"
             },
             {
-              "explain": "Substitute x = 1.",
+              "explain": "Substitute x = 1 into the derivative and set zero.",
               "work": "\\(4-9+2a+b=0\\Rightarrow2a+b=5\\)"
             },
             {
@@ -6590,7 +6590,7 @@
               "work": "\\(a=2\\)"
             },
             {
-              "explain": "Substitute back.",
+              "explain": "Substitute a back to find the value of b.",
               "work": "\\(b=1\\)"
             },
             {
@@ -11645,7 +11645,7 @@
               "hint": "Use the sum and product of roots.",
               "steps": [
                 {
-                  "explain": "Read the coefficients.",
+                  "explain": "Read the four coefficients of the cubic equation.",
                   "work": "\\(a=2,\\ b=-4,\\ c=1,\\ d=5\\)"
                 },
                 {
@@ -11661,11 +11661,11 @@
                   "work": "\\(3(\\alpha+\\beta+\\gamma)-4\\alpha\\beta\\gamma\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute the sum and product of the roots.",
                   "work": "\\(3(2)-4\\left(-\\dfrac52\\right)\\)"
                 },
                 {
-                  "explain": "Evaluate.",
+                  "explain": "Evaluate the two terms and add them.",
                   "work": "\\(6+10=16\\)"
                 },
                 {
@@ -11720,11 +11720,11 @@
                   "work": "\\(\\sum\\alpha=2\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute the sum and the pairs sum of the roots.",
                   "work": "\\(2^2-2\\times\\dfrac12\\)"
                 },
                 {
-                  "explain": "Evaluate.",
+                  "explain": "Evaluate the expression to get the sum of squares.",
                   "work": "\\(4-1=3\\)"
                 },
                 {

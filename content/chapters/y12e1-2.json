@@ -1634,7 +1634,7 @@
           "hint": "Add the next term and use a common denominator.",
           "steps": [
             {
-              "explain": "Check n = 1.",
+              "explain": "Check the statement for the first case, n = 1.",
               "work": "\\(\\text{LHS}=\\dfrac12,\\quad\\text{RHS}=2-\\dfrac32=\\dfrac12\\)"
             },
             {
@@ -1654,7 +1654,7 @@
               "work": "\\(=2-\\dfrac{2k+4}{2^{k+1}}+\\dfrac{k+1}{2^{k+1}}\\)"
             },
             {
-              "explain": "Combine them.",
+              "explain": "Combine the two fractions with the same denominator.",
               "work": "\\(=2-\\dfrac{k+3}{2^{k+1}}\\)"
             },
             {

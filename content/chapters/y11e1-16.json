@@ -2422,7 +2422,7 @@
           "hint": "Use one common denominator.",
           "steps": [
             {
-              "explain": "Write over a common denominator.",
+              "explain": "Write both fractions over a common denominator sin x cos x.",
               "work": "\\(\\dfrac{\\cos3x\\sin x-\\sin3x\\cos x}{\\sin x\\cos x}\\)"
             },
             {
@@ -2430,7 +2430,7 @@
               "work": "\\(\\sin x\\cos3x-\\cos x\\sin3x=\\sin(x-3x)\\)"
             },
             {
-              "explain": "Simplify the angle.",
+              "explain": "Simplify the angle inside the sine.",
               "work": "\\(\\sin(-2x)=-\\sin2x\\)"
             },
             {
@@ -2438,7 +2438,7 @@
               "work": "\\(\\sin x\\cos x=\\dfrac12\\sin2x\\)"
             },
             {
-              "explain": "Divide.",
+              "explain": "Divide the numerator by the denominator to get minus two.",
               "work": "\\(\\dfrac{-\\sin2x}{\\frac12\\sin2x}=-2\\)"
             },
             {
@@ -11017,11 +11017,11 @@
               "work": "\\(\\cos(2x+x)+\\cos(2x-x)\\)"
             },
             {
-              "explain": "Expanding, the sine terms cancel.",
+              "explain": "Expand both cosines, so the sine terms cancel out.",
               "work": "\\(\\cos3x+\\cos x=2\\cos2x\\cos x\\)"
             },
             {
-              "explain": "Substitute and factorise.",
+              "explain": "Substitute the sum and factorise the equation.",
               "work": "\\(\\cos2x(2\\cos x-1)=0\\)"
             },
             {
@@ -11029,7 +11029,7 @@
               "work": "\\(2x=\\dfrac{\\pi}{2},\\ \\dfrac{3\\pi}{2}\\Rightarrow x=\\dfrac{\\pi}{4},\\ \\dfrac{3\\pi}{4}\\)"
             },
             {
-              "explain": "Solve the second factor.",
+              "explain": "Solve the second factor, cos x equal to one half.",
               "work": "\\(\\cos x=\\dfrac12\\Rightarrow x=\\dfrac{\\pi}{3}\\)"
             },
             {
@@ -16004,7 +16004,7 @@
               "hint": "Expand and match the coefficients.",
               "steps": [
                 {
-                  "explain": "Expand the required form.",
+                  "explain": "Expand the required form using the compound angle formula.",
                   "work": "\\(R\\sin(\\theta-\\alpha)=R\\sin\\theta\\cos\\alpha-R\\cos\\theta\\sin\\alpha\\)"
                 },
                 {
@@ -16016,15 +16016,15 @@
                   "work": "\\(R^2=4^2+3^2=25\\)"
                 },
                 {
-                  "explain": "R is positive.",
+                  "explain": "R is defined to be positive, so take R = 5.",
                   "work": "\\(R=5\\)"
                 },
                 {
-                  "explain": "Divide the two equations.",
+                  "explain": "Divide the two equations to find tan alpha.",
                   "work": "\\(\\tan\\alpha=\\dfrac34\\)"
                 },
                 {
-                  "explain": "Take the inverse tangent.",
+                  "explain": "Take the inverse tangent to find alpha in degrees.",
                   "work": "\\(\\alpha\\approx36.87^\\circ\\)"
                 },
                 {
@@ -16079,7 +16079,7 @@
                   "work": "\\(\\theta-36.87^\\circ=90^\\circ\\)"
                 },
                 {
-                  "explain": "Solve.",
+                  "explain": "Solve the equation to find the value of theta.",
                   "work": "\\(\\theta\\approx126.87^\\circ\\)"
                 },
                 {

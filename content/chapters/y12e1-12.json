@@ -3996,23 +3996,23 @@
               "hint": "Replace x dx using du.",
               "steps": [
                 {
-                  "explain": "Differentiate the substitution.",
+                  "explain": "Differentiate the substitution u = 1 − x² with respect to x.",
                   "work": "\\(du=-2x\\,dx\\)"
                 },
                 {
-                  "explain": "Make x dx the subject.",
+                  "explain": "Rearrange to make x dx the subject of the equation.",
                   "work": "\\(x\\,dx=-\\dfrac12du\\)"
                 },
                 {
-                  "explain": "Rewrite the integral.",
+                  "explain": "Rewrite the whole integral in terms of u.",
                   "work": "\\(-\\dfrac12\\int u^{-\\frac12}\\,du\\)"
                 },
                 {
-                  "explain": "Integrate by raising the power.",
+                  "explain": "Integrate by raising the power and dividing.",
                   "work": "\\(-\\dfrac12\\times2u^{\\frac12}+C\\)"
                 },
                 {
-                  "explain": "Return to x.",
+                  "explain": "Replace u to return to the variable x.",
                   "work": "\\(-\\sqrt{1-x^2}+C\\)"
                 },
                 {
@@ -4051,23 +4051,23 @@
               "hint": "Use the product rule.",
               "steps": [
                 {
-                  "explain": "The function is a product.",
+                  "explain": "The function is a product of two functions of x.",
                   "work": "\\(u=x,\\quad v=\\cos^{-1}x\\)"
                 },
                 {
-                  "explain": "Differentiate u.",
+                  "explain": "Differentiate the first factor u, which is x.",
                   "work": "\\(u'=1\\)"
                 },
                 {
-                  "explain": "Differentiate v.",
+                  "explain": "Differentiate the inverse cosine using the standard result.",
                   "work": "\\(v'=-\\dfrac{1}{\\sqrt{1-x^2}}\\)"
                 },
                 {
-                  "explain": "Apply the product rule.",
+                  "explain": "Apply the product rule to both factors.",
                   "work": "\\((uv)'=u'v+uv'\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute the two derivatives into the product rule.",
                   "work": "\\(\\cos^{-1}x-\\dfrac{x}{\\sqrt{1-x^2}}\\)"
                 },
                 {
@@ -4118,7 +4118,7 @@
                   "work": "\\(\\int\\dfrac{x}{\\sqrt{1-x^2}}\\,dx=-\\sqrt{1-x^2}\\)"
                 },
                 {
-                  "explain": "Substitute.",
+                  "explain": "Substitute the integral found in part (i).",
                   "work": "\\(x\\cos^{-1}x-\\sqrt{1-x^2}+C\\)"
                 },
                 {
@@ -11049,7 +11049,7 @@
               "work": "\\(\\int\\dfrac{f'(x)}{f(x)}\\,dx=\\ln|f(x)|\\)"
             },
             {
-              "explain": "Apply it.",
+              "explain": "Apply the logarithm rule to this integral.",
               "work": "\\(-\\ln|\\cos x|+c\\)"
             },
             {
@@ -11092,7 +11092,7 @@
           "hint": "Change the limits as well as the variable.",
           "steps": [
             {
-              "explain": "Differentiate the substitution.",
+              "explain": "Differentiate the substitution u = cos 2θ.",
               "work": "\\(du=-2\\sin2\\theta\\,d\\theta\\)"
             },
             {
@@ -11100,23 +11100,23 @@
               "work": "\\(\\sin2\\theta\\,d\\theta=-\\dfrac12du\\)"
             },
             {
-              "explain": "Change the lower limit.",
+              "explain": "Change the lower limit into a value of u.",
               "work": "\\(\\theta=\\dfrac{\\pi}{2}\\Rightarrow u=\\cos\\pi=-1\\)"
             },
             {
-              "explain": "Change the upper limit.",
+              "explain": "Change the upper limit into a value of u.",
               "work": "\\(\\theta=\\dfrac{3\\pi}{4}\\Rightarrow u=\\cos\\dfrac{3\\pi}{2}=0\\)"
             },
             {
-              "explain": "Rewrite the integral.",
+              "explain": "Rewrite the integral with the new limits.",
               "work": "\\(-\\dfrac12\\int_{-1}^{0}u^2\\,du\\)"
             },
             {
-              "explain": "Integrate.",
+              "explain": "Integrate u squared using the power rule.",
               "work": "\\(-\\dfrac12\\left[\\dfrac{u^3}{3}\\right]_{-1}^{0}\\)"
             },
             {
-              "explain": "Substitute the limits.",
+              "explain": "Substitute both limits and evaluate the result.",
               "work": "\\(-\\dfrac12\\left(0+\\dfrac13\\right)=-\\dfrac16\\)"
             },
             {
@@ -17670,7 +17670,7 @@
               "work": "\\(\\dfrac12\\left(x-\\dfrac18\\sin8x\\right)+C\\)"
             },
             {
-              "explain": "Expand.",
+              "explain": "Expand the bracket to match one of the options.",
               "work": "\\(\\dfrac{x}{2}-\\dfrac1{16}\\sin8x+C\\)"
             },
             {
