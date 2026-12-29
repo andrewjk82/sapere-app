@@ -4808,7 +4808,7 @@
           "hint": "Use the assumption to replace one power.",
           "steps": [
             {
-              "explain": "Test n = 0.",
+              "explain": "Check the base case n = 0.",
               "work": "\\(5^1+2^1=7\\)"
             },
             {
@@ -4832,15 +4832,15 @@
               "work": "\\(=25\\times5^{2k+1}+4\\times2^{2k+1}\\)"
             },
             {
-              "explain": "Substitute the assumption.",
+              "explain": "Substitute the assumption into the expression.",
               "work": "\\(=25(7M-2^{2k+1})+4\\times2^{2k+1}\\)"
             },
             {
-              "explain": "Expand.",
+              "explain": "Expand the brackets.",
               "work": "\\(=175M-21\\times2^{2k+1}\\)"
             },
             {
-              "explain": "Factor out 7.",
+              "explain": "Take out a factor of seven.",
               "work": "\\(=7(25M-3\\times2^{2k+1})\\)"
             },
             {
