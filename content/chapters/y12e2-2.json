@@ -5119,20 +5119,20 @@
           "hint": "Negate each part and change “or” to “and”.",
           "steps": [
             {
-              "explain": "The negation of an 'or' is an 'and' of negations.",
+              "explain": "The statement is \"\\(x>3\\) OR \\(x<-3\\)\". By De Morgan's law, the negation of an 'or' statement is an 'and' of the two negations.",
               "work": "\\(\\neg(P\\vee Q)=\\neg P\\wedge\\neg Q\\)"
             },
             {
-              "explain": "Negate the first part.",
-              "work": "\\(x\\le3\\)"
+              "explain": "Negate the first part: \"\\(x\\) is greater than 3\" is false exactly when \\(x\\) is at most 3.",
+              "work": "\\(\\neg(x>3):\\quad x\\le3\\)"
             },
             {
-              "explain": "Negate the second.",
-              "work": "\\(x\\ge-3\\)"
+              "explain": "Negate the second part: \"\\(x\\) is less than \\(-3\\)\" is false exactly when \\(x\\) is at least \\(-3\\).",
+              "work": "\\(\\neg(x<-3):\\quad x\\ge-3\\)"
             },
             {
-              "explain": "So",
-              "work": "\\(-3\\le x\\le3\\)"
+              "explain": "Both must hold at the same time, so join them into one inequality.",
+              "work": "\\(x\\le3\\ \\text{and}\\ x\\ge-3\\quad\\Rightarrow\\quad-3\\le x\\le3\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -5170,20 +5170,20 @@
           "hint": "Can one value of \\(y\\) stand for all \\(y\\)?",
           "steps": [
             {
-              "explain": "Look at what option D claims.",
+              "explain": "Read option D carefully: it claims that there is one value of \\(x\\) for which every value of \\(y\\) satisfies the equation.",
               "work": "\\(\\exists x\\,\\forall y:\\ y=1-2x\\)"
             },
             {
-              "explain": "For a fixed \\(x\\) the right side is a single number.",
-              "work": "\\(1-2x\\)"
+              "explain": "Once \\(x\\) is chosen, the right side \\(1-2x\\) is one fixed number.",
+              "work": "\\(x=x_{0}\\quad\\Rightarrow\\quad 1-2x_{0}\\ \\text{is a single value}\\)"
             },
             {
-              "explain": "But \\(y\\) takes every non-negative integer.",
-              "work": "\\(y=0,1,2,\\ldots\\)"
+              "explain": "But \\(y\\) is allowed to be any non-negative integer, and these are all different numbers.",
+              "work": "\\(y=0,1,2,3,\\ldots\\)"
             },
             {
-              "explain": "So it is false.",
-              "work": "\\(\\text{FALSE}\\)"
+              "explain": "Different values of \\(y\\) cannot all equal one number, so statement D is false.",
+              "work": "\\(y=0\\ \\text{and}\\ y=1\\ \\text{cannot both equal}\\ 1-2x_{0}\\quad\\Rightarrow\\quad\\text{FALSE}\\)"
             },
             {
               "explain": "Why are the other options wrong?",
@@ -9171,24 +9171,24 @@
           "hint": "Which remainder can \\(n\\) have?",
           "steps": [
             {
-              "explain": "Neither is a multiple of 3, so \\(n\\) leaves remainder 1.",
-              "work": "\\(n=3k+1\\)"
+              "explain": "Neither \\(n\\) nor \\(n+1\\) is a multiple of 3, so \\(n\\) leaves remainder 1 when divided by 3 (remainder 2 would make \\(n+1\\) a multiple of 3).",
+              "work": "\\(n=3k+1,\\qquad k\\ge0\\)"
             },
             {
-              "explain": "Factorise the sum of cubes.",
-              "work": "\\(n^3+(n+1)^3=(2n+1)(n^2+n+1)\\)"
+              "explain": "Factorise the sum of two cubes with \\(a^{3}+b^{3}=(a+b)(a^{2}-ab+b^{2})\\), taking \\(a=n\\) and \\(b=n+1\\).",
+              "work": "\\(\\begin{aligned}&n^{3}+(n+1)^{3}=(2n+1)\\left(n^{2}-n(n+1)+(n+1)^{2}\\right)\\\\ &=(2n+1)(n^{2}+n+1)\\end{aligned}\\)"
             },
             {
-              "explain": "Substitute the first factor.",
-              "work": "\\(2n+1=3(2k+1)\\)"
+              "explain": "Substitute \\(n=3k+1\\) into the first factor and take out 3.",
+              "work": "\\(2n+1=2(3k+1)+1=6k+3=3(2k+1)\\)"
             },
             {
-              "explain": "Substitute the second.",
-              "work": "\\(n^2+n+1=3(3k^2+3k+1)\\)"
+              "explain": "Substitute into the second factor, expand and take out 3.",
+              "work": "\\(\\begin{aligned}&n^{2}+n+1=(3k+1)^{2}+3k+2\\\\ &=9k^{2}+9k+3=3(3k^{2}+3k+1)\\end{aligned}\\)"
             },
             {
-              "explain": "Multiply.",
-              "work": "\\(9(2k+1)(3k^2+3k+1)\\ \\blacksquare\\)"
+              "explain": "Multiply the two factors. A factor of \\(3\\times3\\) appears, and the rest is a whole number.",
+              "work": "\\(n^{3}+(n+1)^{3}=9(2k+1)(3k^{2}+3k+1)\\ \\blacksquare\\)"
             }
           ],
           "keyPoints": [
@@ -13304,20 +13304,20 @@
               "hint": "Start from \\(p=2m+1\\).",
               "steps": [
                 {
-                  "explain": "Prove the contrapositive: if \\(p\\) is odd then \\(p^3\\) is odd.",
+                  "explain": "Prove the contrapositive, which is logically the same statement: if \\(p\\) is odd then \\(p^{3}\\) is odd. Write an odd \\(p\\) in general form.",
                   "work": "\\(p=2m+1\\)"
                 },
                 {
-                  "explain": "Cube.",
-                  "work": "\\(p^3=8m^3+12m^2+6m+1\\)"
+                  "explain": "Cube it using \\((a+b)^{3}=a^{3}+3a^{2}b+3ab^{2}+b^{3}\\).",
+                  "work": "\\(p^{3}=8m^{3}+12m^{2}+6m+1\\)"
                 },
                 {
-                  "explain": "Write as twice an integer plus 1.",
-                  "work": "\\(2(4m^3+6m^2+3m)+1\\)"
+                  "explain": "Take 2 out of the first three terms to show the form \"twice an integer plus 1\".",
+                  "work": "\\(p^{3}=2(4m^{3}+6m^{2}+3m)+1\\)"
                 },
                 {
-                  "explain": "This is odd, so the statement holds.",
-                  "work": "\\(\\blacksquare\\)"
+                  "explain": "So \\(p^{3}\\) is odd. The contrapositive is true, therefore the original statement is true.",
+                  "work": "\\(p^{3}\\ \\text{even}\\ \\Rightarrow\\ p\\ \\text{even}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -13346,28 +13346,28 @@
               "hint": "Assume lowest terms.",
               "steps": [
                 {
-                  "explain": "Assume it is rational, in lowest terms.",
-                  "work": "\\(\\sqrt[3]2=\\dfrac pq\\)"
+                  "explain": "Use proof by contradiction: suppose \\(\\sqrt[3]{2}\\) is rational, written as a fraction in lowest terms.",
+                  "work": "\\(\\sqrt[3]{2}=\\dfrac pq,\\qquad p,q\\in\\mathbb{Z}^{+},\\ \\gcd(p,q)=1\\)"
                 },
                 {
-                  "explain": "Cube.",
-                  "work": "\\(p^3=2q^3\\)"
+                  "explain": "Cube both sides and multiply by \\(q^{3}\\) to remove the root and the fraction.",
+                  "work": "\\(2=\\dfrac{p^{3}}{q^{3}}\\quad\\Rightarrow\\quad p^{3}=2q^{3}\\)"
                 },
                 {
-                  "explain": "So \\(p^3\\) is even, and by (i) \\(p\\) is even.",
+                  "explain": "So \\(p^{3}\\) is even, and by part (i) \\(p\\) is even. Write it as twice an integer.",
                   "work": "\\(p=2k\\)"
                 },
                 {
-                  "explain": "Substitute.",
-                  "work": "\\(q^3=4k^3\\)"
+                  "explain": "Substitute \\(p=2k\\) and divide by 2 to find what this says about \\(q\\).",
+                  "work": "\\(8k^{3}=2q^{3}\\quad\\Rightarrow\\quad q^{3}=4k^{3}\\)"
                 },
                 {
-                  "explain": "So \\(q\\) is even too.",
-                  "work": "\\(2\\mid q\\)"
+                  "explain": "\\(q^{3}=2(2k^{3})\\) is even, so by part (i) again \\(q\\) is even.",
+                  "work": "\\(q^{3}=2\\times 2k^{3}\\quad\\Rightarrow\\quad 2\\mid q\\)"
                 },
                 {
-                  "explain": "This contradicts lowest terms.",
-                  "work": "\\(\\blacksquare\\)"
+                  "explain": "Both \\(p\\) and \\(q\\) are even, contradicting lowest terms. So the assumption is false.",
+                  "work": "\\(\\sqrt[3]{2}\\ \\text{is irrational}\\quad\\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -21687,20 +21687,20 @@
               "hint": "Write as one fraction.",
               "steps": [
                 {
-                  "explain": "Start from a square.",
-                  "work": "\\((a-b)^2\\ge0\\ \\Rightarrow\\ (a+b)^2\\ge4ab\\)"
+                  "explain": "Start from a square, which is never negative, and add \\(4ab\\) to both sides to link the product with the sum.",
+                  "work": "\\((a-b)^{2}\\ge0\\ \\Rightarrow\\ a^{2}-2ab+b^{2}\\ge0\\ \\Rightarrow\\ (a+b)^{2}\\ge4ab\\)"
                 },
                 {
-                  "explain": "With \\(a+b=6\\).",
-                  "work": "\\(ab\\le9\\)"
+                  "explain": "Put in the given sum \\(a+b=6\\) to get the largest possible product.",
+                  "work": "\\(36\\ge4ab\\quad\\Rightarrow\\quad ab\\le9\\)"
                 },
                 {
-                  "explain": "Add the fractions.",
-                  "work": "\\(\\dfrac1a+\\dfrac1b=\\dfrac{6}{ab}\\)"
+                  "explain": "Add the two fractions over the common denominator \\(ab\\).",
+                  "work": "\\(\\dfrac{1}{a}+\\dfrac{1}{b}=\\dfrac{b+a}{ab}=\\dfrac{6}{ab}\\)"
                 },
                 {
-                  "explain": "A smaller bottom gives a larger value.",
-                  "work": "\\(\\dfrac{6}{ab}\\ge\\dfrac23\\ \\blacksquare\\)"
+                  "explain": "Since \\(0<ab\\le9\\), dividing 6 by a smaller positive number gives a larger value.",
+                  "work": "\\(\\dfrac{6}{ab}\\ge\\dfrac{6}{9}=\\dfrac{2}{3}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -21729,20 +21729,20 @@
               "hint": "Two inequalities.",
               "steps": [
                 {
-                  "explain": "From a square.",
-                  "work": "\\(\\dfrac{1}{a^2}+\\dfrac{1}{b^2}\\ge\\dfrac{2}{ab}\\)"
+                  "explain": "For positive numbers, a square is never negative; use it with \\(\\dfrac{1}{a}\\) and \\(\\dfrac{1}{b}\\).",
+                  "work": "\\(\\left(\\dfrac{1}{a}-\\dfrac{1}{b}\\right)^{2}\\ge0\\quad\\Rightarrow\\quad\\dfrac{1}{a^{2}}+\\dfrac{1}{b^{2}}\\ge\\dfrac{2}{ab}\\)"
                 },
                 {
-                  "explain": "Also from \\(a+b=c\\).",
-                  "work": "\\(c^2\\ge4ab\\)"
+                  "explain": "As in part (i), \\((a+b)^{2}\\ge4ab\\), and now the sum is \\(c\\).",
+                  "work": "\\(c^{2}=(a+b)^{2}\\ge4ab\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(\\dfrac{1}{ab}\\ge\\dfrac{4}{c^2}\\)"
+                  "explain": "Divide both sides by \\(abc^{2}\\), which is positive, so the inequality sign stays.",
+                  "work": "\\(\\dfrac{1}{ab}\\ge\\dfrac{4}{c^{2}}\\)"
                 },
                 {
-                  "explain": "Combine.",
-                  "work": "\\(\\dfrac{1}{a^2}+\\dfrac{1}{b^2}\\ge\\dfrac{8}{c^2}\\ \\blacksquare\\)"
+                  "explain": "Chain the two results: twice the second inequality gives the required bound.",
+                  "work": "\\(\\dfrac{1}{a^{2}}+\\dfrac{1}{b^{2}}\\ge\\dfrac{2}{ab}\\ge\\dfrac{8}{c^{2}}\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -28270,24 +28270,24 @@
               "hint": "Use \\(-\\dfrac13\\alpha^k=\\alpha^{k+1}\\).",
               "steps": [
                 {
-                  "explain": "Check \\(n=1\\).",
-                  "work": "\\(2\\times\\dfrac{1-\\dfrac13}{1+\\dfrac13}=1\\)"
+                  "explain": "Base case \\(n=1\\): substitute \\(\\alpha=-\\dfrac{1}{3}\\) into the formula and check that it gives \\(x_{1}=1\\).",
+                  "work": "\\(2\\times\\dfrac{1-\\dfrac{1}{3}}{1+\\dfrac{1}{3}}=2\\times\\dfrac{\\dfrac{2}{3}}{\\dfrac{4}{3}}=1=x_{1}\\ \\checkmark\\)"
                 },
                 {
-                  "explain": "Assume it for \\(n=k\\) and substitute into the rule.",
-                  "work": "\\(x_{k+1}=\\dfrac{4+x_k}{1+x_k}\\)"
+                  "explain": "Assume the formula for \\(n=k\\), and substitute that \\(x_{k}\\) into the recurrence rule.",
+                  "work": "\\(x_{k}=2\\,\\dfrac{1+\\alpha^{k}}{1-\\alpha^{k}},\\qquad x_{k+1}=\\dfrac{4+x_{k}}{1+x_{k}}\\)"
                 },
                 {
-                  "explain": "Multiply top and bottom by \\(1-\\alpha^k\\).",
-                  "work": "\\(\\dfrac{4(1-\\alpha^k)+2(1+\\alpha^k)}{(1-\\alpha^k)+2(1+\\alpha^k)}\\)"
+                  "explain": "Multiply the top and the bottom by \\(1-\\alpha^{k}\\) to clear the inner fractions.",
+                  "work": "\\(x_{k+1}=\\dfrac{4(1-\\alpha^{k})+2(1+\\alpha^{k})}{(1-\\alpha^{k})+2(1+\\alpha^{k})}\\)"
                 },
                 {
-                  "explain": "Simplify.",
-                  "work": "\\(\\dfrac{6-2\\alpha^k}{3+\\alpha^k}\\)"
+                  "explain": "Expand and collect like terms in the top and in the bottom.",
+                  "work": "\\(x_{k+1}=\\dfrac{6-2\\alpha^{k}}{3+\\alpha^{k}}\\)"
                 },
                 {
-                  "explain": "Divide top and bottom by 3, using \\(\\alpha=-\\dfrac13\\).",
-                  "work": "\\(2\\left(\\dfrac{1+\\alpha^{k+1}}{1-\\alpha^{k+1}}\\right)\\ \\blacksquare\\)"
+                  "explain": "Divide top and bottom by 3 and use \\(\\alpha=-\\dfrac{1}{3}\\), so \\(\\alpha^{k+1}=-\\dfrac{1}{3}\\alpha^{k}\\). This is the formula with \\(n=k+1\\), completing the induction.",
+                  "work": "\\(x_{k+1}=\\dfrac{2-\\dfrac{2}{3}\\alpha^{k}}{1+\\dfrac{1}{3}\\alpha^{k}}=2\\left(\\dfrac{1+\\alpha^{k+1}}{1-\\alpha^{k+1}}\\right)\\ \\blacksquare\\)"
                 }
               ],
               "keyPoints": [
@@ -28316,16 +28316,16 @@
               "hint": "\\(\\alpha^n\\to0\\).",
               "steps": [
                 {
-                  "explain": "Since \\(|\\alpha|<1\\).",
-                  "work": "\\(\\alpha^n\\to0\\)"
+                  "explain": "From part (i) the formula for \\(x_{n}\\) contains \\(\\alpha^{n}\\), and \\(|\\alpha|=\\dfrac{1}{3}<1\\), so that power shrinks to zero.",
+                  "work": "\\(\\alpha^{n}=\\left(-\\dfrac{1}{3}\\right)^{n}\\to0\\)"
                 },
                 {
-                  "explain": "Put this into the formula.",
-                  "work": "\\(2\\times\\dfrac{1+0}{1-0}\\)"
+                  "explain": "Replace every \\(\\alpha^{n}\\) in the formula by 0.",
+                  "work": "\\(x_{n}\\to2\\times\\dfrac{1+0}{1-0}\\)"
                 },
                 {
-                  "explain": "So",
-                  "work": "\\(x_n\\to2\\)"
+                  "explain": "Simplify to state the limiting value of the sequence.",
+                  "work": "\\(\\lim_{n\\to\\infty}x_{n}=2\\)"
                 },
                 {
                   "explain": "Why are the other options wrong?",
