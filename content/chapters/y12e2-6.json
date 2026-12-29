@@ -4102,19 +4102,19 @@
               "work": "\\(\\dfrac{du}{dx}=e^{x}=u-1,\\qquad dx=\\dfrac{du}{u-1}\\)"
             },
             {
-              "explain": "Change the limits to values of u.",
+              "explain": "The variable changes to \\(u\\), so convert each limit using \\(u=1+e^{x}\\).",
               "work": "\\(x=0\\to u=2,\\quad x=\\ln2\\to u=3\\)"
             },
             {
-              "explain": "Substitute everything into the integral.",
+              "explain": "Replace the integrand, \\(dx\\) and both limits so only \\(u\\) remains.",
               "work": "\\(\\int_{2}^{3}\\dfrac{1}{u}\\times\\dfrac{du}{u-1}\\)"
             },
             {
-              "explain": "Split the product into partial fractions.",
+              "explain": "Split into partial fractions, because each simple term integrates to a logarithm.",
               "work": "\\(\\dfrac{1}{u(u-1)}=\\dfrac{1}{u-1}-\\dfrac{1}{u}\\)"
             },
             {
-              "explain": "Write the integral in the final form.",
+              "explain": "Put the two partial fractions back inside the integral with the new limits.",
               "work": "\\(\\int_{2}^{3}\\left(\\dfrac{1}{u-1}-\\dfrac{1}{u}\\right)du\\)"
             },
             {
@@ -4150,7 +4150,7 @@
               "work": "\\(\\sec\\theta=(\\cos\\theta)^{-1}\\)"
             },
             {
-              "explain": "Differentiate with the chain rule.",
+              "explain": "Apply the chain rule: bring down the power \\(-1\\) and multiply by \\(\\dfrac{d}{d\\theta}\\cos\\theta=-\\sin\\theta\\).",
               "work": "\\(\\dfrac{d}{d\\theta}(\\cos\\theta)^{-1}=-(\\cos\\theta)^{-2}(-\\sin\\theta)\\)"
             },
             {
@@ -4162,7 +4162,7 @@
               "work": "\\(=\\dfrac{1}{\\cos\\theta}\\times\\dfrac{\\sin\\theta}{\\cos\\theta}\\)"
             },
             {
-              "explain": "Rename each fraction to finish.",
+              "explain": "Use \\(\\sec\\theta=\\dfrac{1}{\\cos\\theta}\\) and \\(\\tan\\theta=\\dfrac{\\sin\\theta}{\\cos\\theta}\\) to rename the two factors.",
               "work": "\\(=\\sec\\theta\\tan\\theta\\quad\\blacksquare\\)"
             }
           ],
@@ -4200,19 +4200,19 @@
               "work": "\\(x+1=\\sec\\theta,\\quad\\sqrt{x^{2}+2x}=\\tan\\theta,\\quad dx=\\sec\\theta\\tan\\theta\\,d\\theta\\)"
             },
             {
-              "explain": "Change the limits to angles.",
+              "explain": "Convert each limit with \\(\\sec\\theta=x+1\\), since the variable is now \\(\\theta\\).",
               "work": "\\(x=\\sqrt2-1\\to\\theta=\\dfrac{\\pi}{4},\\quad x=1\\to\\theta=\\dfrac{\\pi}{3}\\)"
             },
             {
-              "explain": "Substitute into the integral.",
+              "explain": "Replace \\(x+1\\), the square root and \\(dx\\) by their expressions in \\(\\theta\\).",
               "work": "\\(\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}}\\dfrac{2\\sec\\theta\\tan\\theta}{\\sec\\theta\\tan\\theta}d\\theta\\)"
             },
             {
-              "explain": "Everything cancels apart from the constant two.",
+              "explain": "The factor \\(\\sec\\theta\\tan\\theta\\) cancels from top and bottom, leaving the constant 2.",
               "work": "\\(=\\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{3}}2\\,d\\theta\\)"
             },
             {
-              "explain": "Integrate and substitute the limits.",
+              "explain": "The integral of 2 is \\(2\\theta\\); subtract its value at the lower limit from the upper.",
               "work": "\\(2\\left(\\dfrac{\\pi}{3}-\\dfrac{\\pi}{4}\\right)=\\dfrac{\\pi}{6}\\)"
             },
             {
@@ -11720,11 +11720,11 @@
               "work": "\\(\\dfrac{-1}{x-2}+\\dfrac{2}{(x-2)^{2}}+\\dfrac{1}{x-1}\\)"
             },
             {
-              "explain": "Integrate each term separately.",
+              "explain": "Use \\(\\int\\dfrac{1}{x}\\,dx=\\ln|x|\\) and \\(\\int x^{-2}\\,dx=-x^{-1}\\) on each term.",
               "work": "\\(\\left[-\\ln|x-2|-\\dfrac{2}{x-2}+\\ln|x-1|\\right]_{3}^{4}\\)"
             },
             {
-              "explain": "Combine the two logarithms into one.",
+              "explain": "Use the law \\(\\ln p-\\ln q=\\ln\\dfrac{p}{q}\\) to combine the two logarithms.",
               "work": "\\(\\left[\\ln\\left|\\dfrac{x-1}{x-2}\\right|-\\dfrac{2}{x-2}\\right]_{3}^{4}\\)"
             },
             {
@@ -17075,7 +17075,7 @@
           "hint": "The quadratic has no real roots (\\(\\Delta<0\\)), so COMPLETE THE SQUARE and use \\(\\displaystyle\\int\\dfrac{dx}{u^{2}+a^{2}}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{u}{a}\\).",
           "steps": [
             {
-              "explain": "Complete the square in the denominator.",
+              "explain": "Complete the square so that the denominator becomes a square plus a positive number.",
               "work": "\\(x^{2}+2x+3=(x+1)^{2}+2\\)"
             },
             {
@@ -17087,7 +17087,7 @@
               "work": "\\(u=x+1,\\quad a=\\sqrt2\\)"
             },
             {
-              "explain": "Apply the standard integral.",
+              "explain": "Use \\(\\int\\dfrac{du}{u^{2}+a^{2}}=\\dfrac{1}{a}\\tan^{-1}\\dfrac{u}{a}+c\\) with \\(u=x+1\\) and \\(a=\\sqrt2\\).",
               "work": "\\(=\\dfrac{1}{\\sqrt2}\\tan^{-1}\\dfrac{x+1}{\\sqrt2}+c\\)"
             },
             {
@@ -29837,28 +29837,28 @@
           "hint": "Rearrange \\(I_n=\\dfrac{1}{n-1}-I_{n-2}\\) and apply it repeatedly: \\(I_7\\to I_5\\to I_3\\to I_1\\). Evaluate \\(I_1=\\displaystyle\\int_0^{\\frac{\\pi}{4}}\\tan x\\,dx\\) directly.",
           "steps": [
             {
-              "explain": "Apply the reduction repeatedly, starting at seven.",
+              "explain": "From part (i), \\(I_{n}=\\dfrac{1}{n-1}-I_{n-2}\\); apply this repeatedly, starting at seven.",
               "work": "\\(I_{7}=\\dfrac16-I_{5},\\quad I_{5}=\\dfrac14-I_{3},\\quad I_{3}=\\dfrac12-I_{1}\\)"
             },
             {
-              "explain": "Evaluate the first integral as a logarithm.",
-              "work": "\\(I_{1}=\\dfrac12\\ln2\\)"
+              "explain": "The first integral is \\(\\int_{0}^{\\frac{\\pi}{4}}\\tan x\\,dx\\), which is found from \\(-\\ln\\cos x\\).",
+              "work": "\\(I_{1}=\\left[-\\ln\\cos x\\right]_{0}^{\\frac{\\pi}{4}}=-\\ln\\dfrac{1}{\\sqrt2}=\\dfrac12\\ln2\\)"
             },
             {
-              "explain": "Substitute into the third integral.",
+              "explain": "Put the value of \\(I_{1}\\) into the relation \\(I_{3}=\\dfrac12-I_{1}\\).",
               "work": "\\(I_{3}=\\dfrac12-\\dfrac12\\ln2\\)"
             },
             {
-              "explain": "Substitute into the fifth integral.",
-              "work": "\\(I_{5}=-\\dfrac14+\\dfrac12\\ln2\\)"
+              "explain": "Put the value of \\(I_{3}\\) into \\(I_{5}=\\dfrac14-I_{3}\\) and collect the numbers.",
+              "work": "\\(I_{5}=\\dfrac14-\\left(\\dfrac12-\\dfrac12\\ln2\\right)=-\\dfrac14+\\dfrac12\\ln2\\)"
             },
             {
-              "explain": "Substitute into the seventh integral.",
-              "work": "\\(I_{7}=\\dfrac16+\\dfrac14-\\dfrac12\\ln2\\)"
+              "explain": "Put the value of \\(I_{5}\\) into \\(I_{7}=\\dfrac16-I_{5}\\), changing both signs.",
+              "work": "\\(I_{7}=\\dfrac16-\\left(-\\dfrac14+\\dfrac12\\ln2\\right)=\\dfrac16+\\dfrac14-\\dfrac12\\ln2\\)"
             },
             {
-              "explain": "Add the fractions to finish.",
-              "work": "\\(I_{7}=\\dfrac{5}{12}-\\dfrac12\\ln2\\approx0.0701\\)"
+              "explain": "Add the two fractions using the common denominator 12, then evaluate.",
+              "work": "\\(I_{7}=\\dfrac{2}{12}+\\dfrac{3}{12}-\\dfrac12\\ln2=\\dfrac{5}{12}-\\dfrac12\\ln2\\approx0.0701\\)"
             },
             {
               "explain": "So the correct choice is option <span style=\"color:#047857;font-weight:700\">A</span>.",
