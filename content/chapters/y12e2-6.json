@@ -5238,7 +5238,7 @@
               "work": "\\(u=\\tan x\\Rightarrow du=\\sec^2x\\,dx\\)"
             },
             {
-              "explain": "Change the limits to \\(u\\)-values.",
+              "explain": "Change the limits from values of x to values of u.",
               "work": "\\(x=0\\Rightarrow u=\\tan0=0\\)\n\\(x=\\dfrac{\\pi}{4}\\Rightarrow u=\\tan\\dfrac{\\pi}{4}=1\\)"
             },
             {
@@ -5246,7 +5246,7 @@
               "work": "\\(\\int_0^1u^3\\,du=\\left[\\dfrac{u^4}{4}\\right]_0^1\\)"
             },
             {
-              "explain": "Substitute the limits.",
+              "explain": "Substitute the new limits into the antiderivative.",
               "work": "\\(=\\dfrac{1^4}{4}-\\dfrac{0^4}{4}=\\dfrac{1}{4}\\)"
             },
             {
@@ -5288,7 +5288,7 @@
               "work": "\\(u=\\sqrt{x}\\Rightarrow x=u^2\\)\n\\(dx=2u\\,du\\)"
             },
             {
-              "explain": "Replace everything in the integral.",
+              "explain": "Replace every part of the integral with the new variable.",
               "work": "\\(\\int\\dfrac{x}{1+\\sqrt{x}}\\,dx=\\int\\dfrac{u^2}{1+u}\\cdot2u\\,du=2\\int\\dfrac{u^3}{1+u}\\,du\\)"
             },
             {
@@ -5296,7 +5296,7 @@
               "work": "\\(\\dfrac{u^3}{u+1}=u^2-u+1-\\dfrac{1}{u+1}\\)"
             },
             {
-              "explain": "Integrate each term.",
+              "explain": "Integrate the expression term by term using the power rule.",
               "work": "\\(2\\int\\left(u^2-u+1-\\dfrac{1}{u+1}\\right)du\\)\n\\(=2\\left(\\dfrac{u^3}{3}-\\dfrac{u^2}{2}+u-\\ln|u+1|\\right)+C\\)\n\\(=\\dfrac{2u^3}{3}-u^2+2u-2\\ln(u+1)+C\\)"
             },
             {
@@ -5342,7 +5342,7 @@
               "work": "\\(x=2\\tan\\theta\\)\n\\(dx=2\\sec^2\\theta\\,d\\theta\\)\n\\(x^2+4=4\\tan^2\\theta+4=4\\sec^2\\theta\\)"
             },
             {
-              "explain": "Change the limits.",
+              "explain": "Change the limits to match the new trigonometric variable.",
               "work": "\\(x=0:\\ \\tan\\theta=0\\Rightarrow\\theta=0\\)\n\\(x=2:\\ \\tan\\theta=1\\Rightarrow\\theta=\\dfrac{\\pi}{4}\\)"
             },
             {
@@ -21606,7 +21606,7 @@
               "work": "\\(2I=e^x(\\sin x-\\cos x)\\)\n\\(I=\\dfrac{1}{2}e^x(\\sin x-\\cos x)+C\\)"
             },
             {
-              "explain": "Check by differentiating.",
+              "explain": "Check the answer by differentiating it and recovering the integrand.",
               "work": "\\(\\dfrac{d}{dx}\\left[\\dfrac{1}{2}e^x(\\sin x-\\cos x)\\right]=\\dfrac{1}{2}e^x(\\sin x-\\cos x)+\\dfrac{1}{2}e^x(\\cos x+\\sin x)=e^x\\sin x\\) ✓"
             },
             {
@@ -31263,7 +31263,7 @@
               "work": "\\(u=\\cos^{n-1}x\\Rightarrow du=-(n-1)\\cos^{n-2}x\\sin x\\,dx\\)\n\\(dv=\\cos x\\,dx\\Rightarrow v=\\sin x\\)"
             },
             {
-              "explain": "Apply \\(\\int u\\,dv=uv-\\int v\\,du\\).",
+              "explain": "Apply the integration by parts formula ∫u dv = uv − ∫v du.",
               "work": "\\(I_n=\\Big[\\cos^{n-1}x\\sin x\\Big]_0^{\\frac{\\pi}{4}}+(n-1)\\int_0^{\\frac{\\pi}{4}}\\cos^{n-2}x\\sin^2x\\,dx\\)"
             },
             {
@@ -31279,7 +31279,7 @@
               "work": "\\(I_n=\\left(\\dfrac{1}{2}\\right)^{\\frac{n}{2}}+(n-1)I_{n-2}-(n-1)I_n\\)\n\\(I_n+(n-1)I_n=\\left(\\dfrac{1}{2}\\right)^{\\frac{n}{2}}+(n-1)I_{n-2}\\)\n\\(nI_n=\\left(\\dfrac{1}{2}\\right)^{\\frac{n}{2}}+(n-1)I_{n-2}\\)"
             },
             {
-              "explain": "Divide by \\(n\\) to finish.",
+              "explain": "Divide both sides by n to finish the reduction formula.",
               "work": "\\(I_n=\\dfrac{1}{n}\\left(\\dfrac{1}{2}\\right)^{\\frac{n}{2}}+\\dfrac{n-1}{n}I_{n-2}\\). \\(\\blacksquare\\)"
             }
           ],
@@ -31308,11 +31308,11 @@
           "hint": "The integral equals \\(\\dfrac{1}{64}I_5\\). Use the reduction formula twice, starting from \\(I_1\\) which you can integrate directly.",
           "steps": [
             {
-              "explain": "The integral is \\(\\dfrac{1}{64}I_5\\). The formula steps down by 2, so we need \\(I_1\\) then \\(I_3\\) then \\(I_5\\).",
+              "explain": "From part (ii), the integral is \\(\\dfrac{1}{64}I_5\\). The formula steps down by 2, so we need \\(I_1\\) then \\(I_3\\) then \\(I_5\\).",
               "work": "\\(I_5\\leftarrow I_3\\leftarrow I_1\\)"
             },
             {
-              "explain": "Find \\(I_1\\) directly.",
+              "explain": "Find the first integral I₁ directly by integrating cos x.",
               "work": "\\(I_1=\\int_0^{\\frac{\\pi}{4}}\\cos x\\,dx=\\Big[\\sin x\\Big]_0^{\\frac{\\pi}{4}}=\\dfrac{1}{\\sqrt{2}}\\)"
             },
             {
@@ -38798,23 +38798,38 @@
           "steps": [
             {
               "explain": "Test B with the substitution \\(u=2t\\) (so \\(du=2\\,dt\\)).",
-              "work": "\\(t=-\\dfrac{a}{2}\\Rightarrow u=-a,\\qquad t=\\dfrac{a}{2}\\Rightarrow u=a\\)\n\\(\\int_{-\\frac{a}{2}}^{\\frac{a}{2}}f(2t)\\,dt=\\dfrac{1}{2}\\int_{-a}^{a}f(u)\\,du=\\dfrac{1}{2}(0)=0\\) ✓ follows."
+              "work": "\\(t=-\\dfrac{a}{2}\\Rightarrow u=-a,\\qquad t=\\dfrac{a}{2}\\Rightarrow u=a\\)\n\\(\\int_{-\\frac{a}{2}}^{\\frac{a}{2}}f(2t)\\,dt=\\dfrac{1}{2}\\int_{-a}^{a}f(u)\\,du=\\dfrac{1}{2}(0)=0\\) ✓ follows.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"165.0\" x2=\"310.0\" y2=\"165.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"320.0,165.0 310.0,169.2 310.0,160.8\" fill=\"#94a3b8\"/><line x1=\"175.0\" y1=\"265.0\" x2=\"175.0\" y2=\"60.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"175.0,50.0 179.2,60.0 170.8,60.0\" fill=\"#94a3b8\"/><text x=\"45.0\" y=\"183.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−a</text><text x=\"305.0\" y=\"183.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><polygon points=\"45.0,165.0 45.0,165.0 50.0,173.4 55.0,181.8 60.0,189.8 65.0,197.5 70.0,204.8 75.0,211.4 80.0,217.4 85.0,222.6 90.0,227.0 95.0,230.5 100.0,233.0 105.0,234.5 110.0,235.0 115.0,234.5 120.0,233.0 125.0,230.5 130.0,227.0 135.0,222.6 140.0,217.4 145.0,211.4 150.0,204.8 155.0,197.5 160.0,189.8 165.0,181.8 170.0,173.4 175.0,165.0 180.0,156.6 185.0,148.2 190.0,140.2 195.0,132.5 200.0,125.2 205.0,118.6 210.0,112.6 215.0,107.4 220.0,103.0 225.0,99.5 230.0,97.0 235.0,95.5 240.0,95.0 245.0,95.5 250.0,97.0 255.0,99.5 260.0,103.0 265.0,107.4 270.0,112.6 275.0,118.6 280.0,125.2 285.0,132.5 290.0,140.2 295.0,148.2 300.0,156.6 305.0,165.0 305.0,165.0\" fill=\"#2563eb\" fill-opacity=\"0.22\"/><polyline points=\"45.0,165.0 50.0,173.4 55.0,181.8 60.0,189.8 65.0,197.5 70.0,204.8 75.0,211.4 80.0,217.4 85.0,222.6 90.0,227.0 95.0,230.5 100.0,233.0 105.0,234.5 110.0,235.0 115.0,234.5 120.0,233.0 125.0,230.5 130.0,227.0 135.0,222.6 140.0,217.4 145.0,211.4 150.0,204.8 155.0,197.5 160.0,189.8 165.0,181.8 170.0,173.4 175.0,165.0 180.0,156.6 185.0,148.2 190.0,140.2 195.0,132.5 200.0,125.2 205.0,118.6 210.0,112.6 215.0,107.4 220.0,103.0 225.0,99.5 230.0,97.0 235.0,95.5 240.0,95.0 245.0,95.5 250.0,97.0 255.0,99.5 260.0,103.0 265.0,107.4 270.0,112.6 275.0,118.6 280.0,125.2 285.0,132.5 290.0,140.2 295.0,148.2 300.0,156.6 305.0,165.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><text x=\"170.0\" y=\"37.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f(2t) over half the interval</text><text x=\"180.0\" y=\"282.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">substitute</text><text x=\"340.0\" y=\"298.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">sketch</text><text x=\"170.0\" y=\"22.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"170.0\" y=\"292.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text></svg>"
+              }
             },
             {
               "explain": "Test C with the substitution \\(u=x-c\\) (so \\(du=dx\\)).",
-              "work": "\\(x=c-a\\Rightarrow u=-a,\\qquad x=c+a\\Rightarrow u=a\\)\n\\(\\int_{c-a}^{c+a}f(x-c)\\,dx=\\int_{-a}^{a}f(u)\\,du=0\\) ✓ follows."
+              "work": "\\(x=c-a\\Rightarrow u=-a,\\qquad x=c+a\\Rightarrow u=a\\)\n\\(\\int_{c-a}^{c+a}f(x-c)\\,dx=\\int_{-a}^{a}f(u)\\,du=0\\) ✓ follows.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"165.0\" x2=\"310.0\" y2=\"165.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"320.0,165.0 310.0,169.2 310.0,160.8\" fill=\"#94a3b8\"/><line x1=\"175.0\" y1=\"265.0\" x2=\"175.0\" y2=\"60.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"175.0,50.0 179.2,60.0 170.8,60.0\" fill=\"#94a3b8\"/><text x=\"45.0\" y=\"183.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−a</text><text x=\"305.0\" y=\"183.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><polygon points=\"45.0,165.0 45.0,165.0 50.0,173.4 55.0,181.8 60.0,189.8 65.0,197.5 70.0,204.8 75.0,211.4 80.0,217.4 85.0,222.6 90.0,227.0 95.0,230.5 100.0,233.0 105.0,234.5 110.0,235.0 115.0,234.5 120.0,233.0 125.0,230.5 130.0,227.0 135.0,222.6 140.0,217.4 145.0,211.4 150.0,204.8 155.0,197.5 160.0,189.8 165.0,181.8 170.0,173.4 175.0,165.0 180.0,156.6 185.0,148.2 190.0,140.2 195.0,132.5 200.0,125.2 205.0,118.6 210.0,112.6 215.0,107.4 220.0,103.0 225.0,99.5 230.0,97.0 235.0,95.5 240.0,95.0 245.0,95.5 250.0,97.0 255.0,99.5 260.0,103.0 265.0,107.4 270.0,112.6 275.0,118.6 280.0,125.2 285.0,132.5 290.0,140.2 295.0,148.2 300.0,156.6 305.0,165.0 305.0,165.0\" fill=\"#2563eb\" fill-opacity=\"0.22\"/><polyline points=\"45.0,165.0 50.0,173.4 55.0,181.8 60.0,189.8 65.0,197.5 70.0,204.8 75.0,211.4 80.0,217.4 85.0,222.6 90.0,227.0 95.0,230.5 100.0,233.0 105.0,234.5 110.0,235.0 115.0,234.5 120.0,233.0 125.0,230.5 130.0,227.0 135.0,222.6 140.0,217.4 145.0,211.4 150.0,204.8 155.0,197.5 160.0,189.8 165.0,181.8 170.0,173.4 175.0,165.0 180.0,156.6 185.0,148.2 190.0,140.2 195.0,132.5 200.0,125.2 205.0,118.6 210.0,112.6 215.0,107.4 220.0,103.0 225.0,99.5 230.0,97.0 235.0,95.5 240.0,95.0 245.0,95.5 250.0,97.0 255.0,99.5 260.0,103.0 265.0,107.4 270.0,112.6 275.0,118.6 280.0,125.2 285.0,132.5 290.0,140.2 295.0,148.2 300.0,156.6 305.0,165.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><text x=\"170.0\" y=\"37.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">shifted by c</text><text x=\"180.0\" y=\"282.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">shift</text><text x=\"340.0\" y=\"298.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">sketch</text><text x=\"170.0\" y=\"22.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"170.0\" y=\"292.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text></svg>"
+              }
             },
             {
               "explain": "Test D. Read the integral as \\(\\int_{-a}^{a}\\big(f(x)+c\\big)\\,dx\\). Split it into two integrals.",
-              "work": "\\(\\int_{-a}^{a}f(x)\\,dx+\\int_{-a}^{a}c\\,dx=0+c(2a)=2ac\\)\n\\(2ac-2ac=0\\) ✓ follows."
+              "work": "\\(\\int_{-a}^{a}f(x)\\,dx+\\int_{-a}^{a}c\\,dx=0+c(2a)=2ac\\)\n\\(2ac-2ac=0\\) ✓ follows.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"165.0\" x2=\"310.0\" y2=\"165.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"320.0,165.0 310.0,169.2 310.0,160.8\" fill=\"#94a3b8\"/><line x1=\"175.0\" y1=\"265.0\" x2=\"175.0\" y2=\"60.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"175.0,50.0 179.2,60.0 170.8,60.0\" fill=\"#94a3b8\"/><text x=\"45.0\" y=\"183.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−a</text><text x=\"305.0\" y=\"183.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><polygon points=\"45.0,165.0 45.0,165.0 50.0,173.4 55.0,181.8 60.0,189.8 65.0,197.5 70.0,204.8 75.0,211.4 80.0,217.4 85.0,222.6 90.0,227.0 95.0,230.5 100.0,233.0 105.0,234.5 110.0,235.0 115.0,234.5 120.0,233.0 125.0,230.5 130.0,227.0 135.0,222.6 140.0,217.4 145.0,211.4 150.0,204.8 155.0,197.5 160.0,189.8 165.0,181.8 170.0,173.4 175.0,165.0 180.0,156.6 185.0,148.2 190.0,140.2 195.0,132.5 200.0,125.2 205.0,118.6 210.0,112.6 215.0,107.4 220.0,103.0 225.0,99.5 230.0,97.0 235.0,95.5 240.0,95.0 245.0,95.5 250.0,97.0 255.0,99.5 260.0,103.0 265.0,107.4 270.0,112.6 275.0,118.6 280.0,125.2 285.0,132.5 290.0,140.2 295.0,148.2 300.0,156.6 305.0,165.0 305.0,165.0\" fill=\"#2563eb\" fill-opacity=\"0.22\"/><polyline points=\"45.0,165.0 50.0,173.4 55.0,181.8 60.0,189.8 65.0,197.5 70.0,204.8 75.0,211.4 80.0,217.4 85.0,222.6 90.0,227.0 95.0,230.5 100.0,233.0 105.0,234.5 110.0,235.0 115.0,234.5 120.0,233.0 125.0,230.5 130.0,227.0 135.0,222.6 140.0,217.4 145.0,211.4 150.0,204.8 155.0,197.5 160.0,189.8 165.0,181.8 170.0,173.4 175.0,165.0 180.0,156.6 185.0,148.2 190.0,140.2 195.0,132.5 200.0,125.2 205.0,118.6 210.0,112.6 215.0,107.4 220.0,103.0 225.0,99.5 230.0,97.0 235.0,95.5 240.0,95.0 245.0,95.5 250.0,97.0 255.0,99.5 260.0,103.0 265.0,107.4 270.0,112.6 275.0,118.6 280.0,125.2 285.0,132.5 290.0,140.2 295.0,148.2 300.0,156.6 305.0,165.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><text x=\"170.0\" y=\"37.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">adding c adds 2ac</text><text x=\"180.0\" y=\"282.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">constant</text><text x=\"340.0\" y=\"298.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">sketch</text><text x=\"170.0\" y=\"22.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"170.0\" y=\"292.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text></svg>"
+              }
             },
             {
               "explain": "Test A. It involves \\(\\dfrac{1}{f(x)}\\), which has no connection with \\(\\int f\\). Since \\(f\\) is continuous and its integral is 0, \\(f\\) must take the value 0 somewhere (it changes sign).",
-              "work": "At that point \\(\\dfrac{1}{f(x)}\\) is undefined. For example \\(f(x)=x\\) has \\(\\int_{-a}^{a}x\\,dx=0\\) but \\(\\int_{-a}^{\\varepsilon}\\dfrac{dx}{x}\\) does not exist.\nSo the limits in A do not have to exist. A does <b>not</b> follow."
+              "work": "At that point \\(\\dfrac{1}{f(x)}\\) is undefined. For example \\(f(x)=x\\) has \\(\\int_{-a}^{a}x\\,dx=0\\) but \\(\\int_{-a}^{\\varepsilon}\\dfrac{dx}{x}\\) does not exist.\nSo the limits in A do not have to exist. A does <b>not</b> follow.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"165.0\" x2=\"310.0\" y2=\"165.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"320.0,165.0 310.0,169.2 310.0,160.8\" fill=\"#94a3b8\"/><line x1=\"175.0\" y1=\"265.0\" x2=\"175.0\" y2=\"60.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"175.0,50.0 179.2,60.0 170.8,60.0\" fill=\"#94a3b8\"/><text x=\"45.0\" y=\"183.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−a</text><text x=\"305.0\" y=\"183.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><polygon points=\"45.0,165.0 45.0,165.0 50.0,173.4 55.0,181.8 60.0,189.8 65.0,197.5 70.0,204.8 75.0,211.4 80.0,217.4 85.0,222.6 90.0,227.0 95.0,230.5 100.0,233.0 105.0,234.5 110.0,235.0 115.0,234.5 120.0,233.0 125.0,230.5 130.0,227.0 135.0,222.6 140.0,217.4 145.0,211.4 150.0,204.8 155.0,197.5 160.0,189.8 165.0,181.8 170.0,173.4 175.0,165.0 180.0,156.6 185.0,148.2 190.0,140.2 195.0,132.5 200.0,125.2 205.0,118.6 210.0,112.6 215.0,107.4 220.0,103.0 225.0,99.5 230.0,97.0 235.0,95.5 240.0,95.0 245.0,95.5 250.0,97.0 255.0,99.5 260.0,103.0 265.0,107.4 270.0,112.6 275.0,118.6 280.0,125.2 285.0,132.5 290.0,140.2 295.0,148.2 300.0,156.6 305.0,165.0 305.0,165.0\" fill=\"#2563eb\" fill-opacity=\"0.22\"/><polyline points=\"45.0,165.0 50.0,173.4 55.0,181.8 60.0,189.8 65.0,197.5 70.0,204.8 75.0,211.4 80.0,217.4 85.0,222.6 90.0,227.0 95.0,230.5 100.0,233.0 105.0,234.5 110.0,235.0 115.0,234.5 120.0,233.0 125.0,230.5 130.0,227.0 135.0,222.6 140.0,217.4 145.0,211.4 150.0,204.8 155.0,197.5 160.0,189.8 165.0,181.8 170.0,173.4 175.0,165.0 180.0,156.6 185.0,148.2 190.0,140.2 195.0,132.5 200.0,125.2 205.0,118.6 210.0,112.6 215.0,107.4 220.0,103.0 225.0,99.5 230.0,97.0 235.0,95.5 240.0,95.0 245.0,95.5 250.0,97.0 255.0,99.5 260.0,103.0 265.0,107.4 270.0,112.6 275.0,118.6 280.0,125.2 285.0,132.5 290.0,140.2 295.0,148.2 300.0,156.6 305.0,165.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"175.0\" cy=\"165.0\" r=\"7\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.5\" stroke-dasharray=\"none\"/><text x=\"186.0\" y=\"183.0\" text-anchor=\"start\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">f = 0: 1/f undefined</text><text x=\"170.0\" y=\"37.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">1/f(x) need not integrate</text><text x=\"180.0\" y=\"282.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">reciprocal</text><text x=\"340.0\" y=\"298.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">sketch</text><text x=\"170.0\" y=\"22.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"170.0\" y=\"292.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text></svg>"
+              }
             },
             {
-              "explain": "Conclusion.",
-              "work": "B, C and D all follow. The answer is <b>A</b>."
+              "explain": "Conclude which statement does not have to be true.",
+              "work": "B, C and D all follow. The answer is <b>A</b>.",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"100%\" height=\"auto\" style=\"max-width:340px\" font-family=\"system-ui,sans-serif\"><line x1=\"30.0\" y1=\"165.0\" x2=\"310.0\" y2=\"165.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"320.0,165.0 310.0,169.2 310.0,160.8\" fill=\"#94a3b8\"/><line x1=\"175.0\" y1=\"265.0\" x2=\"175.0\" y2=\"60.0\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><polygon points=\"175.0,50.0 179.2,60.0 170.8,60.0\" fill=\"#94a3b8\"/><text x=\"45.0\" y=\"183.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">−a</text><text x=\"305.0\" y=\"183.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">a</text><polygon points=\"45.0,165.0 45.0,165.0 50.0,173.4 55.0,181.8 60.0,189.8 65.0,197.5 70.0,204.8 75.0,211.4 80.0,217.4 85.0,222.6 90.0,227.0 95.0,230.5 100.0,233.0 105.0,234.5 110.0,235.0 115.0,234.5 120.0,233.0 125.0,230.5 130.0,227.0 135.0,222.6 140.0,217.4 145.0,211.4 150.0,204.8 155.0,197.5 160.0,189.8 165.0,181.8 170.0,173.4 175.0,165.0 180.0,156.6 185.0,148.2 190.0,140.2 195.0,132.5 200.0,125.2 205.0,118.6 210.0,112.6 215.0,107.4 220.0,103.0 225.0,99.5 230.0,97.0 235.0,95.5 240.0,95.0 245.0,95.5 250.0,97.0 255.0,99.5 260.0,103.0 265.0,107.4 270.0,112.6 275.0,118.6 280.0,125.2 285.0,132.5 290.0,140.2 295.0,148.2 300.0,156.6 305.0,165.0 305.0,165.0\" fill=\"#2563eb\" fill-opacity=\"0.22\"/><polyline points=\"45.0,165.0 50.0,173.4 55.0,181.8 60.0,189.8 65.0,197.5 70.0,204.8 75.0,211.4 80.0,217.4 85.0,222.6 90.0,227.0 95.0,230.5 100.0,233.0 105.0,234.5 110.0,235.0 115.0,234.5 120.0,233.0 125.0,230.5 130.0,227.0 135.0,222.6 140.0,217.4 145.0,211.4 150.0,204.8 155.0,197.5 160.0,189.8 165.0,181.8 170.0,173.4 175.0,165.0 180.0,156.6 185.0,148.2 190.0,140.2 195.0,132.5 200.0,125.2 205.0,118.6 210.0,112.6 215.0,107.4 220.0,103.0 225.0,99.5 230.0,97.0 235.0,95.5 240.0,95.0 245.0,95.5 250.0,97.0 255.0,99.5 260.0,103.0 265.0,107.4 270.0,112.6 275.0,118.6 280.0,125.2 285.0,132.5 290.0,140.2 295.0,148.2 300.0,156.6 305.0,165.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><text x=\"170.0\" y=\"37.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">answer A</text><text x=\"180.0\" y=\"282.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"340.0\" y=\"298.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"600\" fill=\"#94a3b8\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">sketch</text><text x=\"170.0\" y=\"22.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#dc2626\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">answer</text><text x=\"170.0\" y=\"292.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"600\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"></text></svg>"
+              }
             }
           ],
           "xp": 1,

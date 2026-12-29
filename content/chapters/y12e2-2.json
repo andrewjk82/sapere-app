@@ -6667,7 +6667,7 @@
               "work": "\\(|a+b|\\le|a|+|b|\\ \\text{for every }a,b\\in\\mathbb{C}\\)"
             },
             {
-              "explain": "Conclusion.",
+              "explain": "Conclude which of the four statements is the true one.",
               "work": "Only C is true. The answer is <b>C</b>."
             }
           ],
@@ -8184,7 +8184,7 @@
               "work": "\\(2a+3b=2(6n)+3(4k)\\)\n\\(=12n+12k\\)"
             },
             {
-              "explain": "Factor out 12.",
+              "explain": "Factor out 12, which shows the sum is a multiple of 12.",
               "work": "\\(12n+12k=12(n+k)\\)"
             },
             {
@@ -11456,7 +11456,7 @@
               "work": "So \\(x\\) is a ratio of two integers: <b>rational</b>."
             },
             {
-              "explain": "State the contradiction and conclude.",
+              "explain": "State the contradiction and conclude that ax + b is irrational.",
               "work": "But \\(x\\) is given to be irrational. This is a contradiction, so the assumption was false.\nTherefore \\(ax+b\\) is irrational. \\(\\blacksquare\\)"
             }
           ],
@@ -11546,7 +11546,7 @@
               "work": "\\(k(k+2)>(k+1)^2\\)"
             },
             {
-              "explain": "Expand both sides.",
+              "explain": "Expand both sides so that the two inequalities can be compared.",
               "work": "\\(k^2+2k>k^2+2k+1\\)\n\\(0>1\\)"
             },
             {
@@ -18729,11 +18729,11 @@
               "work": "\\(\\sqrt{x}-1<0\\quad\\text{and}\\quad x^2-1<0\\)\nA negative times a negative is positive: \\((\\sqrt{x}-1)(x^2-1)>0\\)."
             },
             {
-              "explain": "For \\(x=1\\) and \\(x>1\\).",
+              "explain": "Consider the cases x = 1 and x > 1 separately.",
               "work": "\\(x=1:\\ (\\sqrt{1}-1)(1-1)=0\\)\n\\(x>1:\\ \\sqrt{x}-1>0\\ \\text{and}\\ x^2-1>0\\Rightarrow\\text{product}>0\\)"
             },
             {
-              "explain": "Conclude.",
+              "explain": "Conclude that the inequality holds for every x ≥ 0.",
               "work": "In every case \\((\\sqrt{x}-1)(x^2-1)\\ge0\\), so \\(x^{\\frac{5}{2}}+1\\ge x^2+x^{\\frac{1}{2}}\\) for all \\(x\\ge0\\). \\(\\blacksquare\\)"
             }
           ],
