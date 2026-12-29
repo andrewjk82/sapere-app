@@ -65,7 +65,7 @@
           "hint": "Write \\((1+x+x^2)^5=\\left((1+x)+x^2\\right)^5\\) and expand as a binomial; only two terms can contain \\(x^3\\).",
           "steps": [
             {
-              "explain": "Expand using the binomial theorem.",
+              "explain": "Expand using the binomial theorem, grouping (1 + x) as one term.",
               "work": "\\(\\sum\\binom{5}{r}(1+x)^{5-r}(x^2)^r\\)"
             },
             {
@@ -77,7 +77,7 @@
               "work": ""
             },
             {
-              "explain": "Add.",
+              "explain": "Add the two contributions to get the coefficient of x³.",
               "work": "\\(10+20=30\\) → <span style=\"color:#047857;font-weight:700\">C</span>"
             }
           ],
@@ -111,15 +111,15 @@
           "hint": "General term: \\(\\binom{7}{r}(3)^{7-r}(-4x)^r\\). For \\(x^3\\) take \\(r=3\\).",
           "steps": [
             {
-              "explain": "Term with \\(r=3\\).",
+              "explain": "Take the term of the binomial expansion where r = 3.",
               "work": "\\(\\binom{7}{3}(3)^{4}(-4x)^3\\)"
             },
             {
-              "explain": "Evaluate each part.",
+              "explain": "Evaluate the binomial coefficient and both powers separately.",
               "work": "\\(\\binom{7}{3}=35,\\quad3^4=81,\\quad(-4)^3=-64\\)"
             },
             {
-              "explain": "Multiply.",
+              "explain": "Multiply the three values together to get the coefficient.",
               "work": "\\(35\\times81\\times(-64)=-181\\,440\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
             },
             {
@@ -157,15 +157,15 @@
           "hint": "Compare the first two terms: \\(\\binom{n}{1}kx=-12x\\) and \\(\\binom{n}{2}(kx)^2=60x^2\\). Solve the two equations together.",
           "steps": [
             {
-              "explain": "From the \\(x\\) term.",
+              "explain": "Compare the coefficient of x in both expansions.",
               "work": "\\(nk=-12\\quad(1)\\)"
             },
             {
-              "explain": "From the \\(x^2\\) term.",
+              "explain": "Compare the coefficient of x² in both expansions.",
               "work": "\\(\\dfrac{n(n-1)}{2}k^2=60\\ \\Rightarrow\\ k^2n(n-1)=120\\quad(2)\\)"
             },
             {
-              "explain": "Substitute \\(k=-\\dfrac{12}{n}\\) into (2).",
+              "explain": "Substitute k from equation one into equation two and solve.",
               "work": "\\(\\dfrac{144}{n^2}n(n-1)=120\\ \\Rightarrow\\ 144(n-1)=120n\\ \\Rightarrow\\ 24n=144\\ \\Rightarrow\\ n=6\\)"
             },
             {
@@ -3403,7 +3403,7 @@
               "work": "\\({}^6P_3=6\\times5\\times4=120\\)"
             },
             {
-              "explain": "Multiply.",
+              "explain": "Multiply the adults' arrangements by the children's placements.",
               "work": "\\(120\\times120=14\\,400\\) → <span style=\"color:#047857;font-weight:700\">C</span>"
             }
           ],
@@ -3437,7 +3437,7 @@
           "hint": "The two positions are different, so order matters: choose the president, then the vice president.",
           "steps": [
             {
-              "explain": "President: 12 choices.",
+              "explain": "Any of the twelve students can be chosen as president.",
               "work": "\\(12\\)"
             },
             {
@@ -3445,7 +3445,7 @@
               "work": "\\(11\\)"
             },
             {
-              "explain": "Multiply.",
+              "explain": "Multiply the president choices by the vice president choices.",
               "work": "\\(12\\times11=132\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
             },
             {
@@ -7788,7 +7788,7 @@
               "work": "\\(\\dfrac{10!}{3!\\,2!}\\)"
             },
             {
-              "explain": "Evaluate.",
+              "explain": "Evaluate the fraction to count the distinct arrangements.",
               "work": "\\(\\dfrac{3\\,628\\,800}{12}=302\\,400\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
             },
             {
@@ -7838,7 +7838,7 @@
               "work": "\\(\\dfrac{5!}{3!}=20\\)"
             },
             {
-              "explain": "Multiply.",
+              "explain": "Multiply the three counts to get all valid arrangements.",
               "work": "\\(60\\times6\\times20=7200\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
             }
           ],
@@ -9492,7 +9492,7 @@
               "work": "\\(\\binom{12}{7}\\times\\binom{5}{5}=\\binom{12}{7}\\)"
             },
             {
-              "explain": "Evaluate.",
+              "explain": "Evaluate the combination to count the ways of forming groups.",
               "work": "\\(\\dfrac{12!}{7!\\,5!}=792\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
             }
           ],
@@ -9534,7 +9534,7 @@
               "work": "\\(\\dfrac{34\\,650}{3!}\\)"
             },
             {
-              "explain": "Divide.",
+              "explain": "Divide by the ways of ordering the three equal groups.",
               "work": "\\(\\dfrac{34\\,650}{6}=5775\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
             },
             {
@@ -13074,7 +13074,7 @@
               "work": ""
             },
             {
-              "explain": "Probability.",
+              "explain": "By symmetry, D is left of T in exactly half of arrangements.",
               "work": "\\(\\dfrac{1}{2}\\) → <span style=\"color:#047857;font-weight:700\">A</span>"
             }
           ],
