@@ -4144,7 +4144,7 @@
           "hint": "Use the factor theorem: \\((x-a)\\) is a factor when \\(P(a)=0\\). Then use the product (or sum) of roots to see which factor is repeated. Remember: if \\((x+3)^{2}\\) is a factor then so is \\((x+3)\\), so only ONE of the four options can be false.",
           "steps": [
             {
-              "explain": "Test \\(x=2\\) (factor theorem).",
+              "explain": "Test x = 2 using the factor theorem.",
               "work": "\\(P(2)=8-4-16+12=0\\ \\Rightarrow\\ (x-2)\\ \\text{is a factor}\\)"
             },
             {
@@ -8748,11 +8748,11 @@
               "work": "\\(P(x)=x^{3}+0\\cdot x^{2}-2px+q\\)"
             },
             {
-              "explain": "Sum of the roots \\(=-\\dfrac{b}{a}=-\\dfrac{0}{1}=0\\).",
+              "explain": "The sum of the three roots equals zero, from minus b over a.",
               "work": "\\(\\alpha+\\beta+(\\alpha+\\beta)=0\\)"
             },
             {
-              "explain": "Simplify and divide by 2.",
+              "explain": "Simplify the equation and divide both sides by two.",
               "work": "\\(2\\alpha+2\\beta=0\\ \\Rightarrow\\ \\alpha=-\\beta\\ \\ \\checkmark\\)"
             }
           ],
@@ -8802,7 +8802,7 @@
               "work": "\\(\\alpha=\\sqrt{2p}\\ \\ \\text{or}\\ \\ -\\sqrt{2p}\\)"
             },
             {
-              "explain": "The roots of \\(P(x)=0\\) are",
+              "explain": "So the three roots of P(x) = 0 are these values.",
               "work": "\\(x=0,\\ \\sqrt{2p},\\ -\\sqrt{2p}\\)"
             },
             {
