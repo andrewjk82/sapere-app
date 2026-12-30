@@ -3220,7 +3220,7 @@
             },
             {
               "explain": "Check the first value by substituting it into the equation; it should give zero.",
-              "work": "\\(54^2-22\\times4+8=0\\)"
+              "work": "\\(5(4)^2-22\\times4+8=0\\)"
             },
             {
               "explain": "Check the second value by substituting it into the equation; it should give zero.",
@@ -3364,7 +3364,7 @@
             },
             {
               "explain": "Check the second value by substituting it into the equation; it should give zero.",
-              "work": "\\(40^2-1\\times0=0\\)"
+              "work": "\\(4(0)^2-1\\times0=0\\)"
             },
             {
               "explain": "State the final answer.",
@@ -4715,7 +4715,7 @@
             },
             {
               "explain": "Check the first value by substituting it into the equation; it should give zero.",
-              "work": "\\(53^2-13\\times3-6=0\\)"
+              "work": "\\(5(3)^2-13\\times3-6=0\\)"
             },
             {
               "explain": "Check the second value by substituting it into the equation; it should give zero.",
@@ -5090,7 +5090,7 @@
             },
             {
               "explain": "Check the second value by substituting it into the equation; it should give zero.",
-              "work": "\\(20^2-5\\times0=0\\)"
+              "work": "\\(2(0)^2-5\\times0=0\\)"
             },
             {
               "explain": "State the final answer.",
@@ -6367,7 +6367,7 @@
             },
             {
               "explain": "Check the first value by substituting it into the equation; it should give zero.",
-              "work": "\\(32^2-4\\times2-4=0\\)"
+              "work": "\\(3(2)^2-4\\times2-4=0\\)"
             },
             {
               "explain": "Check the second value by substituting it into the equation; it should give zero.",
@@ -6821,7 +6821,7 @@
             },
             {
               "explain": "Check the first value by substituting it into the equation; it should give zero.",
-              "work": "\\(61^2+1\\times1-7=0\\)"
+              "work": "\\(6(1)^2+1\\times1-7=0\\)"
             },
             {
               "explain": "Check the second value by substituting it into the equation; it should give zero.",
@@ -10272,7 +10272,7 @@
             },
             {
               "explain": "Check the first value by substituting it into the equation; it should give zero.",
-              "work": "\\(324^2-40\\times24-768=0\\)",
+              "work": "\\(3(24)^2-40\\times24-768=0\\)",
               "figure": {
                 "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"100%\" height=\"auto\" style=\"max-width:340px\"><line x1=\"80\" y1=\"40\" x2=\"260\" y2=\"40\" stroke=\"#475569\" stroke-width=\"2\"/><line x1=\"80\" y1=\"150\" x2=\"260\" y2=\"150\" stroke=\"#475569\" stroke-width=\"2\"/><line x1=\"80\" y1=\"40\" x2=\"80\" y2=\"150\" stroke=\"#dc2626\" stroke-width=\"4\"/><line x1=\"260\" y1=\"40\" x2=\"260\" y2=\"150\" stroke=\"#475569\" stroke-width=\"2\"/><text x=\"170\" y=\"28\" text-anchor=\"middle\" font-size=\"13\" fill=\"#1e293b\">3x</text><text x=\"70\" y=\"99\" text-anchor=\"end\" font-size=\"13\" fill=\"#1e293b\">x</text><text x=\"170\" y=\"178\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">width</text></svg>"
               }
@@ -10771,19 +10771,51 @@
             "\\\\(x = 5 \\text{ only}\\\\)"
           ],
           "answer": 1,
-          "hint": "Use the Null Factor Law or quadratic formula to solve for the unknown variable.",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "steps": [
             {
-              "explain": "Isolate \\(x^2\\) on one side of the equation.",
-              "work": "\\(x^2 = 25\\)"
+              "explain": "Start with the equation given in the question.",
+              "work": "\\(x^2=25\\)"
             },
             {
-              "explain": "Take the square root of both sides, remembering the positive and negative roots.",
-              "work": "\\(x = \\pm\\sqrt{25}\\)"
+              "explain": "The equation must have zero on one side, so it is in the form ax² + bx + c = 0 and we can use factorising.",
+              "work": "\\(x^2-25=0\\)"
             },
             {
-              "explain": "Simplify the square root to find the solutions.",
-              "work": "\\(x = 5, -5\\)"
+              "explain": "Both terms are perfect squares with a minus sign between them, which is a difference of two squares.",
+              "work": "\\((x)^2-5^2=0\\)"
+            },
+            {
+              "explain": "A difference of two squares factorises into one bracket with plus and one with minus.",
+              "work": "\\((x-5)(x+5)=0\\)"
+            },
+            {
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+              "work": "\\(x-5=0\\quad\\text{or}\\quad x+5=0\\)"
+            },
+            {
+              "explain": "Solve the first factor by doing the opposite operation on both sides.",
+              "work": "\\(x=5\\)"
+            },
+            {
+              "explain": "Solve the second factor by doing the opposite operation on both sides.",
+              "work": "\\(x=-5\\)"
+            },
+            {
+              "explain": "Check the first value by substituting it into the equation; it should give zero.",
+              "work": "\\(5^2-25=0\\)"
+            },
+            {
+              "explain": "Check the second value by substituting it into the equation; it should give zero.",
+              "work": "\\((-5)^2-25=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(x=5\\ \\text{or}\\ x=-5\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(x=5,\\ -5\\text{ is the only complete answer}\\)"
             }
           ],
           "meta": {
@@ -10803,19 +10835,55 @@
             "\\\\(x = 3 \\text{ or } x = -3\\\\)"
           ],
           "answer": 3,
-          "hint": "Use the Null Factor Law or quadratic formula to solve for the unknown variable.",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "steps": [
             {
-              "explain": "Divide both sides by 5 to isolate \\(x^2\\).",
-              "work": "\\(x^2 = \\frac{45}{5} \\\\ x^2 = 9\\)"
+              "explain": "Start with the equation given in the question.",
+              "work": "\\(5x^2=45\\)"
             },
             {
-              "explain": "Take the square root of both sides, remembering the positive and negative roots.",
-              "work": "\\(x = \\pm\\sqrt{9}\\)"
+              "explain": "The equation must have zero on one side, so it is in the form ax² + bx + c = 0 and we can use factorising.",
+              "work": "\\(5x^2-45=0\\)"
             },
             {
-              "explain": "Simplify the square root to find the solutions.",
-              "work": "\\(x = 3, -3\\)"
+              "explain": "Every term has a common factor, so divide both sides by it to make the numbers smaller.",
+              "work": "\\(\\text{divide by }5:\\quad x^2-9=0\\)"
+            },
+            {
+              "explain": "Both terms are perfect squares with a minus sign between them, which is a difference of two squares.",
+              "work": "\\((x)^2-3^2=0\\)"
+            },
+            {
+              "explain": "A difference of two squares factorises into one bracket with plus and one with minus.",
+              "work": "\\((x-3)(x+3)=0\\)"
+            },
+            {
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+              "work": "\\(x-3=0\\quad\\text{or}\\quad x+3=0\\)"
+            },
+            {
+              "explain": "Solve the first factor by doing the opposite operation on both sides.",
+              "work": "\\(x=3\\)"
+            },
+            {
+              "explain": "Solve the second factor by doing the opposite operation on both sides.",
+              "work": "\\(x=-3\\)"
+            },
+            {
+              "explain": "Check the first value by substituting it into the equation; it should give zero.",
+              "work": "\\(3^2-9=0\\)"
+            },
+            {
+              "explain": "Check the second value by substituting it into the equation; it should give zero.",
+              "work": "\\((-3)^2-9=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(x=3\\ \\text{or}\\ x=-3\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(x=3,\\ -3\\text{ is the only complete answer}\\)"
             }
           ],
           "meta": {
@@ -10835,23 +10903,55 @@
             "\\\\(x = 16 \\text{ or } x = -16\\\\)"
           ],
           "answer": 2,
-          "hint": "Use the Null Factor Law or quadratic formula to solve for the unknown variable.",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "steps": [
             {
-              "explain": "Add 48 to both sides to isolate the \\(x^2\\) term.",
-              "work": "\\(3x^2 = 48\\)"
+              "explain": "Start with the equation given in the question.",
+              "work": "\\(3x^2-48=0\\)"
             },
             {
-              "explain": "Divide both sides by 3 to isolate \\(x^2\\).",
-              "work": "\\(x^2 = \\frac{48}{3} \\\\ x^2 = 16\\)"
+              "explain": "The equation must have zero on one side, so it is in the form ax² + bx + c = 0 and we can use factorising.",
+              "work": "\\(3x^2-48=0\\)"
             },
             {
-              "explain": "Take the square root of both sides, remembering the positive and negative roots.",
-              "work": "\\(x = \\pm\\sqrt{16}\\)"
+              "explain": "Every term has a common factor, so divide both sides by it to make the numbers smaller.",
+              "work": "\\(\\text{divide by }3:\\quad x^2-16=0\\)"
             },
             {
-              "explain": "Simplify the square root to find the solutions.",
-              "work": "\\(x = 4, -4\\)"
+              "explain": "Both terms are perfect squares with a minus sign between them, which is a difference of two squares.",
+              "work": "\\((x)^2-4^2=0\\)"
+            },
+            {
+              "explain": "A difference of two squares factorises into one bracket with plus and one with minus.",
+              "work": "\\((x-4)(x+4)=0\\)"
+            },
+            {
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+              "work": "\\(x-4=0\\quad\\text{or}\\quad x+4=0\\)"
+            },
+            {
+              "explain": "Solve the first factor by doing the opposite operation on both sides.",
+              "work": "\\(x=4\\)"
+            },
+            {
+              "explain": "Solve the second factor by doing the opposite operation on both sides.",
+              "work": "\\(x=-4\\)"
+            },
+            {
+              "explain": "Check the first value by substituting it into the equation; it should give zero.",
+              "work": "\\(4^2-16=0\\)"
+            },
+            {
+              "explain": "Check the second value by substituting it into the equation; it should give zero.",
+              "work": "\\((-4)^2-16=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(x=4\\ \\text{or}\\ x=-4\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(x=4,\\ -4\\text{ is the only complete answer}\\)"
             }
           ],
           "meta": {
@@ -10871,23 +10971,51 @@
             "\\\\(x = \\dfrac{4}{3} \\text{ or } x = -\\dfrac{4}{3}\\\\)"
           ],
           "answer": 3,
-          "hint": "Use the Null Factor Law or quadratic formula to solve for the unknown variable.",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "steps": [
             {
-              "explain": "Add 16 to both sides to isolate the \\(x^2\\) term.",
-              "work": "\\(9x^2 = 16\\)"
+              "explain": "Start with the equation given in the question.",
+              "work": "\\(9x^2-16=0\\)"
             },
             {
-              "explain": "Divide both sides by 9 to isolate \\(x^2\\).",
-              "work": "\\(x^2 = \\frac{16}{9}\\)"
+              "explain": "The equation must have zero on one side, so it is in the form ax² + bx + c = 0 and we can use factorising.",
+              "work": "\\(9x^2-16=0\\)"
             },
             {
-              "explain": "Take the square root of both sides, remembering the positive and negative roots.",
-              "work": "\\(x = \\pm\\sqrt{\\frac{16}{9}}\\)"
+              "explain": "Both terms are perfect squares with a minus sign between them, which is a difference of two squares.",
+              "work": "\\((3x)^2-4^2=0\\)"
             },
             {
-              "explain": "Simplify the square root of the fraction to find the solutions.",
-              "work": "\\(x = \\frac{4}{3}, -\\frac{4}{3}\\)"
+              "explain": "A difference of two squares factorises into one bracket with plus and one with minus.",
+              "work": "\\((3x-4)(3x+4)=0\\)"
+            },
+            {
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+              "work": "\\(3x-4=0\\quad\\text{or}\\quad 3x+4=0\\)"
+            },
+            {
+              "explain": "Solve the first factor: move the number across, then divide by the number in front of the variable.",
+              "work": "\\(3x=4,\\quad x=\\dfrac{4}{3}\\)"
+            },
+            {
+              "explain": "Solve the second factor: move the number across, then divide by the number in front of the variable.",
+              "work": "\\(3x=-4,\\quad x=-\\dfrac{4}{3}\\)"
+            },
+            {
+              "explain": "Check the first value by substituting it into the equation; it should give zero.",
+              "work": "\\(9(\\dfrac{4}{3})^2-16=0\\)"
+            },
+            {
+              "explain": "Check the second value by substituting it into the equation; it should give zero.",
+              "work": "\\(9(-\\dfrac{4}{3})^2-16=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(x=\\dfrac{4}{3}\\ \\text{or}\\ x=-\\dfrac{4}{3}\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(x=\\dfrac{4}{3},\\ -\\dfrac{4}{3}\\text{ is the only complete answer}\\)"
             }
           ],
           "meta": {
@@ -10907,23 +11035,51 @@
             "\\\\(x = \\dfrac{1}{3} \\text{ only}\\\\)"
           ],
           "answer": 1,
-          "hint": "Use the Null Factor Law or quadratic formula to solve for the unknown variable.",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "steps": [
             {
-              "explain": "Add 1 to both sides to isolate the \\(x^2\\) term.",
-              "work": "\\(9x^2 = 1\\)"
+              "explain": "Start with the equation given in the question.",
+              "work": "\\(9x^2-1=0\\)"
             },
             {
-              "explain": "Divide both sides by 9 to isolate \\(x^2\\).",
-              "work": "\\(x^2 = \\frac{1}{9}\\)"
+              "explain": "The equation must have zero on one side, so it is in the form ax² + bx + c = 0 and we can use factorising.",
+              "work": "\\(9x^2-1=0\\)"
             },
             {
-              "explain": "Take the square root of both sides, remembering the positive and negative roots.",
-              "work": "\\(x = \\pm\\sqrt{\\frac{1}{9}}\\)"
+              "explain": "Both terms are perfect squares with a minus sign between them, which is a difference of two squares.",
+              "work": "\\((3x)^2-1^2=0\\)"
             },
             {
-              "explain": "Simplify the square root of the fraction to find the solutions.",
-              "work": "\\(x = \\frac{1}{3}, -\\frac{1}{3}\\)"
+              "explain": "A difference of two squares factorises into one bracket with plus and one with minus.",
+              "work": "\\((3x-1)(3x+1)=0\\)"
+            },
+            {
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+              "work": "\\(3x-1=0\\quad\\text{or}\\quad 3x+1=0\\)"
+            },
+            {
+              "explain": "Solve the first factor: move the number across, then divide by the number in front of the variable.",
+              "work": "\\(3x=1,\\quad x=\\dfrac{1}{3}\\)"
+            },
+            {
+              "explain": "Solve the second factor: move the number across, then divide by the number in front of the variable.",
+              "work": "\\(3x=-1,\\quad x=-\\dfrac{1}{3}\\)"
+            },
+            {
+              "explain": "Check the first value by substituting it into the equation; it should give zero.",
+              "work": "\\(9(\\dfrac{1}{3})^2-1=0\\)"
+            },
+            {
+              "explain": "Check the second value by substituting it into the equation; it should give zero.",
+              "work": "\\(9(-\\dfrac{1}{3})^2-1=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(x=\\dfrac{1}{3}\\ \\text{or}\\ x=-\\dfrac{1}{3}\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(x=\\dfrac{1}{3},\\ -\\dfrac{1}{3}\\text{ is the only complete answer}\\)"
             }
           ],
           "meta": {
@@ -11352,23 +11508,55 @@
             "\\\\(m = 5 \\text{ or } m = 4\\\\)"
           ],
           "answer": 2,
-          "hint": "Use the Null Factor Law or quadratic formula to solve for the unknown variable.",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "steps": [
             {
-              "explain": "We need to factor the quadratic trinomial. Find two numbers that multiply to give \\(-20\\) (the constant term) and add to give \\(-1\\) (the coefficient of \\(m\\)).",
-              "work": "\\(m^2 - m - 20 = 0\\)"
+              "explain": "Start with the equation given in the question.",
+              "work": "\\(m^2-m-20=0\\)"
             },
             {
-              "explain": "The two numbers are \\(-5\\) and \\(4\\). Rewrite the equation in factored form.",
-              "work": "\\((m - 5)(m + 4) = 0\\)"
+              "explain": "The equation must have zero on one side, so it is in the form ax² + bx + c = 0 and we can use factorising.",
+              "work": "\\(m^2-m-20=0\\)"
             },
             {
-              "explain": "Apply the Null Factor Law.",
-              "work": "\\(m - 5 = 0 \\quad \\text{or} \\quad m + 4 = 0\\)"
+              "explain": "Find two numbers that multiply to a times c and add to b. These let us split the middle term.",
+              "work": "\\(ac=-20,\\quad b=-1\\)"
             },
             {
-              "explain": "Solve to find the roots.",
-              "work": "\\(m = 5, -4\\)"
+              "explain": "The pair that works is found by listing factors of the product and checking their sum.",
+              "work": "\\(4\\times(-5)=-20,\\quad 4+(-5)=-1\\)"
+            },
+            {
+              "explain": "Write the equation as a product of two brackets.",
+              "work": "\\((m-5)(m+4)=0\\)"
+            },
+            {
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+              "work": "\\(m-5=0\\quad\\text{or}\\quad m+4=0\\)"
+            },
+            {
+              "explain": "Solve the first factor by doing the opposite operation on both sides.",
+              "work": "\\(m=5\\)"
+            },
+            {
+              "explain": "Solve the second factor by doing the opposite operation on both sides.",
+              "work": "\\(m=-4\\)"
+            },
+            {
+              "explain": "Check the first value by substituting it into the equation; it should give zero.",
+              "work": "\\(5^2-1\\times5-20=0\\)"
+            },
+            {
+              "explain": "Check the second value by substituting it into the equation; it should give zero.",
+              "work": "\\((-4)^2-1\\times(-4)-20=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(m=5\\ \\text{or}\\ m=-4\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(m=5,\\ -4\\text{ is the only complete answer}\\)"
             }
           ],
           "meta": {
@@ -11388,23 +11576,55 @@
             "\\\\(p = 2 \\text{ or } p = -5\\\\)"
           ],
           "answer": 1,
-          "hint": "Use the Null Factor Law or quadratic formula to solve for the unknown variable.",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "steps": [
             {
-              "explain": "Find two numbers that multiply to give \\(10\\) and add to give \\(7\\).",
-              "work": "\\(p^2 + 7p + 10 = 0\\)"
+              "explain": "Start with the equation given in the question.",
+              "work": "\\(p^2+7p+10=0\\)"
             },
             {
-              "explain": "The two numbers are \\(2\\) and \\(5\\). Rewrite the equation in factored form.",
-              "work": "\\((p + 2)(p + 5) = 0\\)"
+              "explain": "The equation must have zero on one side, so it is in the form ax² + bx + c = 0 and we can use factorising.",
+              "work": "\\(p^2+7p+10=0\\)"
             },
             {
-              "explain": "Apply the Null Factor Law.",
-              "work": "\\(p + 2 = 0 \\quad \\text{or} \\quad p + 5 = 0\\)"
+              "explain": "Find two numbers that multiply to a times c and add to b. These let us split the middle term.",
+              "work": "\\(ac=10,\\quad b=7\\)"
             },
             {
-              "explain": "Solve to find the roots.",
-              "work": "\\(p = -2, -5\\)"
+              "explain": "The pair that works is found by listing factors of the product and checking their sum.",
+              "work": "\\(5\\times2=10,\\quad 5+2=7\\)"
+            },
+            {
+              "explain": "Write the equation as a product of two brackets.",
+              "work": "\\((p+2)(p+5)=0\\)"
+            },
+            {
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+              "work": "\\(p+2=0\\quad\\text{or}\\quad p+5=0\\)"
+            },
+            {
+              "explain": "Solve the first factor by doing the opposite operation on both sides.",
+              "work": "\\(p=-2\\)"
+            },
+            {
+              "explain": "Solve the second factor by doing the opposite operation on both sides.",
+              "work": "\\(p=-5\\)"
+            },
+            {
+              "explain": "Check the first value by substituting it into the equation; it should give zero.",
+              "work": "\\((-2)^2+7\\times(-2)+10=0\\)"
+            },
+            {
+              "explain": "Check the second value by substituting it into the equation; it should give zero.",
+              "work": "\\((-5)^2+7\\times(-5)+10=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(p=-2\\ \\text{or}\\ p=-5\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(p=-2,\\ -5\\text{ is the only complete answer}\\)"
             }
           ],
           "meta": {
@@ -11424,23 +11644,55 @@
             "\\\\(k = -3 \\text{ or } k = -6\\\\)"
           ],
           "answer": 0,
-          "hint": "Use the Null Factor Law or quadratic formula to solve for the unknown variable.",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "steps": [
             {
-              "explain": "Find two numbers that multiply to give \\(-18\\) and add to give \\(3\\).",
-              "work": "\\(k^2 + 3k - 18 = 0\\)"
+              "explain": "Start with the equation given in the question.",
+              "work": "\\(k^2+3k-18=0\\)"
             },
             {
-              "explain": "The two numbers are \\(6\\) and \\(-3\\). Rewrite the equation in factored form.",
-              "work": "\\((k + 6)(k - 3) = 0\\)"
+              "explain": "The equation must have zero on one side, so it is in the form ax² + bx + c = 0 and we can use factorising.",
+              "work": "\\(k^2+3k-18=0\\)"
             },
             {
-              "explain": "Apply the Null Factor Law.",
-              "work": "\\(k + 6 = 0 \\quad \\text{or} \\quad k - 3 = 0\\)"
+              "explain": "Find two numbers that multiply to a times c and add to b. These let us split the middle term.",
+              "work": "\\(ac=-18,\\quad b=3\\)"
             },
             {
-              "explain": "Solve to find the roots.",
-              "work": "\\(k = -6, 3\\)"
+              "explain": "The pair that works is found by listing factors of the product and checking their sum.",
+              "work": "\\(6\\times(-3)=-18,\\quad 6+(-3)=3\\)"
+            },
+            {
+              "explain": "Write the equation as a product of two brackets.",
+              "work": "\\((k-3)(k+6)=0\\)"
+            },
+            {
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+              "work": "\\(k-3=0\\quad\\text{or}\\quad k+6=0\\)"
+            },
+            {
+              "explain": "Solve the first factor by doing the opposite operation on both sides.",
+              "work": "\\(k=3\\)"
+            },
+            {
+              "explain": "Solve the second factor by doing the opposite operation on both sides.",
+              "work": "\\(k=-6\\)"
+            },
+            {
+              "explain": "Check the first value by substituting it into the equation; it should give zero.",
+              "work": "\\(3^2+3\\times3-18=0\\)"
+            },
+            {
+              "explain": "Check the second value by substituting it into the equation; it should give zero.",
+              "work": "\\((-6)^2+3\\times(-6)-18=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(k=3\\ \\text{or}\\ k=-6\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(k=3,\\ -6\\text{ is the only complete answer}\\)"
             }
           ],
           "meta": {
@@ -11460,23 +11712,55 @@
             "\\\\(y = 4 \\text{ or } y = 2\\\\)"
           ],
           "answer": 0,
-          "hint": "Use the Null Factor Law or quadratic formula to solve for the unknown variable.",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "steps": [
             {
-              "explain": "Find two numbers that multiply to give \\(-8\\) and add to give \\(-2\\).",
-              "work": "\\(y^2 - 2y - 8 = 0\\)"
+              "explain": "Start with the equation given in the question.",
+              "work": "\\(y^2-2y-8=0\\)"
             },
             {
-              "explain": "The two numbers are \\(-4\\) and \\(2\\). Rewrite the equation in factored form.",
-              "work": "\\((y - 4)(y + 2) = 0\\)"
+              "explain": "The equation must have zero on one side, so it is in the form ax² + bx + c = 0 and we can use factorising.",
+              "work": "\\(y^2-2y-8=0\\)"
             },
             {
-              "explain": "Apply the Null Factor Law.",
-              "work": "\\(y - 4 = 0 \\quad \\text{or} \\quad y + 2 = 0\\)"
+              "explain": "Find two numbers that multiply to a times c and add to b. These let us split the middle term.",
+              "work": "\\(ac=-8,\\quad b=-2\\)"
             },
             {
-              "explain": "Solve to find the roots.",
-              "work": "\\(y = 4, -2\\)"
+              "explain": "The pair that works is found by listing factors of the product and checking their sum.",
+              "work": "\\(2\\times(-4)=-8,\\quad 2+(-4)=-2\\)"
+            },
+            {
+              "explain": "Write the equation as a product of two brackets.",
+              "work": "\\((y-4)(y+2)=0\\)"
+            },
+            {
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+              "work": "\\(y-4=0\\quad\\text{or}\\quad y+2=0\\)"
+            },
+            {
+              "explain": "Solve the first factor by doing the opposite operation on both sides.",
+              "work": "\\(y=4\\)"
+            },
+            {
+              "explain": "Solve the second factor by doing the opposite operation on both sides.",
+              "work": "\\(y=-2\\)"
+            },
+            {
+              "explain": "Check the first value by substituting it into the equation; it should give zero.",
+              "work": "\\(4^2-2\\times4-8=0\\)"
+            },
+            {
+              "explain": "Check the second value by substituting it into the equation; it should give zero.",
+              "work": "\\((-2)^2-2\\times(-2)-8=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(y=4\\ \\text{or}\\ y=-2\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(y=4,\\ -2\\text{ is the only complete answer}\\)"
             }
           ],
           "meta": {
@@ -11496,23 +11780,47 @@
             "\\\\(x = 5 \\text{ or } x = -5\\\\)"
           ],
           "answer": 1,
-          "hint": "Use the Null Factor Law or quadratic formula to solve for the unknown variable.",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "steps": [
             {
-              "explain": "Find two numbers that multiply to give \\(25\\) and add to give \\(-10\\).",
-              "work": "\\(x^2 - 10x + 25 = 0\\)"
+              "explain": "Start with the equation given in the question.",
+              "work": "\\(x^2-10x+25=0\\)"
             },
             {
-              "explain": "The two numbers are both \\(-5\\). This is a perfect square. Rewrite the equation in factored form.",
-              "work": "\\((x - 5)(x - 5) = 0 \\\\ (x - 5)^2 = 0\\)"
+              "explain": "The equation must have zero on one side, so it is in the form ax² + bx + c = 0 and we can use factorising.",
+              "work": "\\(x^2-10x+25=0\\)"
             },
             {
-              "explain": "Apply the Null Factor Law. Since the factors are identical, there is only one repeated root.",
-              "work": "\\(x - 5 = 0\\)"
+              "explain": "Find two numbers that multiply to a times c and add to b. These let us split the middle term.",
+              "work": "\\(ac=25,\\quad b=-10\\)"
             },
             {
-              "explain": "Solve to find the root.",
-              "work": "\\(x = 5\\)"
+              "explain": "The pair that works is found by listing factors of the product and checking their sum.",
+              "work": "\\(-5\\times(-5)=25,\\quad -5+(-5)=-10\\)"
+            },
+            {
+              "explain": "Write the equation as a product of two brackets.",
+              "work": "\\((x-5)(x-5)=0\\)"
+            },
+            {
+              "explain": "Both brackets are the same, so there is only one factor to set to zero.",
+              "work": "\\(x-5=0\\)"
+            },
+            {
+              "explain": "Solve the first factor by doing the opposite operation on both sides.",
+              "work": "\\(x=5\\)"
+            },
+            {
+              "explain": "Check the value by substituting it into the equation; it should give zero.",
+              "work": "\\(5^2-10\\times5+25=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(x=5\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(x=5\\text{ is the only complete answer}\\)"
             }
           ],
           "meta": {
@@ -11911,23 +12219,47 @@
             "\\\\(a = -4 \\text{ only}\\\\)"
           ],
           "answer": 0,
-          "hint": "Use the Null Factor Law or quadratic formula to solve for the unknown variable.",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "steps": [
             {
-              "explain": "Find two numbers that multiply to give \\(16\\) and add to give \\(-8\\).",
-              "work": "\\(a^2 - 8a + 16 = 0\\)"
+              "explain": "Start with the equation given in the question.",
+              "work": "\\(a^2-8a+16=0\\)"
             },
             {
-              "explain": "The two numbers are both \\(-4\\). This is a perfect square. Rewrite the equation in factored form.",
-              "work": "\\((a - 4)(a - 4) = 0 \\\\ (a - 4)^2 = 0\\)"
+              "explain": "The equation must have zero on one side, so it is in the form ax² + bx + c = 0 and we can use factorising.",
+              "work": "\\(a^2-8a+16=0\\)"
             },
             {
-              "explain": "Apply the Null Factor Law. Since the factors are identical, there is only one repeated root.",
-              "work": "\\(a - 4 = 0\\)"
+              "explain": "Find two numbers that multiply to a times c and add to b. These let us split the middle term.",
+              "work": "\\(ac=16,\\quad b=-8\\)"
             },
             {
-              "explain": "Solve to find the root.",
-              "work": "\\(a = 4\\)"
+              "explain": "The pair that works is found by listing factors of the product and checking their sum.",
+              "work": "\\(-4\\times(-4)=16,\\quad -4+(-4)=-8\\)"
+            },
+            {
+              "explain": "Write the equation as a product of two brackets.",
+              "work": "\\((a-4)(a-4)=0\\)"
+            },
+            {
+              "explain": "Both brackets are the same, so there is only one factor to set to zero.",
+              "work": "\\(a-4=0\\)"
+            },
+            {
+              "explain": "Solve the first factor by doing the opposite operation on both sides.",
+              "work": "\\(a=4\\)"
+            },
+            {
+              "explain": "Check the value by substituting it into the equation; it should give zero.",
+              "work": "\\(4^2-8\\times4+16=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(a=4\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(a=4\\text{ is the only complete answer}\\)"
             }
           ],
           "meta": {
@@ -11947,23 +12279,47 @@
             "\\\\(x = 6 \\text{ only}\\\\)"
           ],
           "answer": 2,
-          "hint": "Use the Null Factor Law or quadratic formula to solve for the unknown variable.",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "steps": [
             {
-              "explain": "Recognize the left side as a perfect square trinomial.",
-              "work": "\\(x^2 + 12x + 36 = 0\\)"
+              "explain": "Start with the equation given in the question.",
+              "work": "\\(x^2+12x+36=0\\)"
             },
             {
-              "explain": "Rewrite the equation in factored form.",
-              "work": "\\((x + 6)^2 = 0\\)"
+              "explain": "The equation must have zero on one side, so it is in the form ax² + bx + c = 0 and we can use factorising.",
+              "work": "\\(x^2+12x+36=0\\)"
             },
             {
-              "explain": "Apply the Null Factor Law. Since the factors are identical, there is only one repeated root.",
-              "work": "\\(x + 6 = 0\\)"
+              "explain": "Find two numbers that multiply to a times c and add to b. These let us split the middle term.",
+              "work": "\\(ac=36,\\quad b=12\\)"
             },
             {
-              "explain": "Solve to find the root.",
-              "work": "\\(x = -6\\)"
+              "explain": "The pair that works is found by listing factors of the product and checking their sum.",
+              "work": "\\(6\\times6=36,\\quad 6+6=12\\)"
+            },
+            {
+              "explain": "Write the equation as a product of two brackets.",
+              "work": "\\((x+6)(x+6)=0\\)"
+            },
+            {
+              "explain": "Both brackets are the same, so there is only one factor to set to zero.",
+              "work": "\\(x+6=0\\)"
+            },
+            {
+              "explain": "Solve the first factor by doing the opposite operation on both sides.",
+              "work": "\\(x=-6\\)"
+            },
+            {
+              "explain": "Check the value by substituting it into the equation; it should give zero.",
+              "work": "\\((-6)^2+12\\times(-6)+36=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(x=-6\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(x=-6\\text{ is the only complete answer}\\)"
             }
           ],
           "meta": {
@@ -11983,23 +12339,51 @@
             "\\\\(x = 1 \\text{ only}\\\\)"
           ],
           "answer": 1,
-          "hint": "Use the Null Factor Law or quadratic formula to solve for the unknown variable.",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "steps": [
             {
-              "explain": "Factor out the common factor of \\(3\\).",
-              "work": "\\(3x^2 + 6x + 3 = 0 \\\\ 3(x^2 + 2x + 1) = 0\\)"
+              "explain": "Start with the equation given in the question.",
+              "work": "\\(3x^2+6x+3=0\\)"
             },
             {
-              "explain": "Recognize the trinomial inside the parentheses as a perfect square.",
-              "work": "\\(3(x + 1)^2 = 0\\)"
+              "explain": "The equation must have zero on one side, so it is in the form ax² + bx + c = 0 and we can use factorising.",
+              "work": "\\(3x^2+6x+3=0\\)"
             },
             {
-              "explain": "Apply the Null Factor Law. Since the factors are identical, there is only one repeated root.",
-              "work": "\\(x + 1 = 0\\)"
+              "explain": "Every term has a common factor, so divide both sides by it to make the numbers smaller.",
+              "work": "\\(\\text{divide by }3:\\quad x^2+2x+1=0\\)"
             },
             {
-              "explain": "Solve to find the root.",
-              "work": "\\(x = -1\\)"
+              "explain": "Find two numbers that multiply to a times c and add to b. These let us split the middle term.",
+              "work": "\\(ac=1,\\quad b=2\\)"
+            },
+            {
+              "explain": "The pair that works is found by listing factors of the product and checking their sum.",
+              "work": "\\(1\\times1=1,\\quad 1+1=2\\)"
+            },
+            {
+              "explain": "Write the equation as a product of two brackets.",
+              "work": "\\((x+1)(x+1)=0\\)"
+            },
+            {
+              "explain": "Both brackets are the same, so there is only one factor to set to zero.",
+              "work": "\\(x+1=0\\)"
+            },
+            {
+              "explain": "Solve the first factor by doing the opposite operation on both sides.",
+              "work": "\\(x=-1\\)"
+            },
+            {
+              "explain": "Check the value by substituting it into the equation; it should give zero.",
+              "work": "\\((-1)^2+2\\times(-1)+1=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(x=-1\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(x=-1\\text{ is the only complete answer}\\)"
             }
           ],
           "meta": {
@@ -12019,23 +12403,51 @@
             "\\\\(y = 0 \\text{ or } y = 10\\\\)"
           ],
           "answer": 1,
-          "hint": "Use the Null Factor Law or quadratic formula to solve for the unknown variable.",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "steps": [
             {
-              "explain": "Factor out the common factor of \\(2\\).",
-              "work": "\\(2y^2 - 20y + 50 = 0 \\\\ 2(y^2 - 10y + 25) = 0\\)"
+              "explain": "Start with the equation given in the question.",
+              "work": "\\(2y^2-20y+50=0\\)"
             },
             {
-              "explain": "Recognize the trinomial inside the parentheses as a perfect square.",
-              "work": "\\(2(y - 5)^2 = 0\\)"
+              "explain": "The equation must have zero on one side, so it is in the form ax² + bx + c = 0 and we can use factorising.",
+              "work": "\\(2y^2-20y+50=0\\)"
             },
             {
-              "explain": "Apply the Null Factor Law. Since the factors are identical, there is only one repeated root.",
-              "work": "\\(y - 5 = 0\\)"
+              "explain": "Every term has a common factor, so divide both sides by it to make the numbers smaller.",
+              "work": "\\(\\text{divide by }2:\\quad y^2-10y+25=0\\)"
             },
             {
-              "explain": "Solve to find the root.",
-              "work": "\\(y = 5\\)"
+              "explain": "Find two numbers that multiply to a times c and add to b. These let us split the middle term.",
+              "work": "\\(ac=25,\\quad b=-10\\)"
+            },
+            {
+              "explain": "The pair that works is found by listing factors of the product and checking their sum.",
+              "work": "\\(-5\\times(-5)=25,\\quad -5+(-5)=-10\\)"
+            },
+            {
+              "explain": "Write the equation as a product of two brackets.",
+              "work": "\\((y-5)(y-5)=0\\)"
+            },
+            {
+              "explain": "Both brackets are the same, so there is only one factor to set to zero.",
+              "work": "\\(y-5=0\\)"
+            },
+            {
+              "explain": "Solve the first factor by doing the opposite operation on both sides.",
+              "work": "\\(y=5\\)"
+            },
+            {
+              "explain": "Check the value by substituting it into the equation; it should give zero.",
+              "work": "\\(5^2-10\\times5+25=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(y=5\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(y=5\\text{ is the only complete answer}\\)"
             }
           ],
           "meta": {
@@ -12055,23 +12467,55 @@
             "\\\\(x = -\\dfrac{3}{2} \\text{ only}\\\\)"
           ],
           "answer": 2,
-          "hint": "Use the Null Factor Law or quadratic formula to solve for the unknown variable.",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "steps": [
             {
-              "explain": "Recognize the left side as a perfect square trinomial.",
-              "work": "\\(9x^2 + 12x + 4 = 0\\)"
+              "explain": "Start with the equation given in the question.",
+              "work": "\\(9x^2+12x+4=0\\)"
             },
             {
-              "explain": "Rewrite the equation in factored form.",
-              "work": "\\((3x + 2)^2 = 0\\)"
+              "explain": "The equation must have zero on one side, so it is in the form ax² + bx + c = 0 and we can use factorising.",
+              "work": "\\(9x^2+12x+4=0\\)"
             },
             {
-              "explain": "Apply the Null Factor Law. Since the factors are identical, there is only one repeated root.",
-              "work": "\\(3x + 2 = 0\\)"
+              "explain": "Find two numbers that multiply to a times c and add to b. These let us split the middle term.",
+              "work": "\\(ac=36,\\quad b=12\\)"
             },
             {
-              "explain": "Solve to find the root.",
-              "work": "\\(3x = -2 \\\\ x = -\\frac{2}{3}\\)"
+              "explain": "The pair that works is found by listing factors of the product and checking their sum.",
+              "work": "\\(6\\times6=36,\\quad 6+6=12\\)"
+            },
+            {
+              "explain": "Rewrite the middle term using those two numbers so the four terms can be grouped.",
+              "work": "\\(9x^2+6x+6x+4=0\\)"
+            },
+            {
+              "explain": "Take the common factor out of the first pair and out of the second pair. Both brackets come out the same.",
+              "work": "\\(3x(3x+2)+2(3x+2)=0\\)"
+            },
+            {
+              "explain": "Write the equation as a product of two brackets.",
+              "work": "\\((3x+2)(3x+2)=0\\)"
+            },
+            {
+              "explain": "Both brackets are the same, so there is only one factor to set to zero.",
+              "work": "\\(3x+2=0\\)"
+            },
+            {
+              "explain": "Solve the first factor: move the number across, then divide by the number in front of the variable.",
+              "work": "\\(3x=-2,\\quad x=-\\dfrac{2}{3}\\)"
+            },
+            {
+              "explain": "Check the value by substituting it into the equation; it should give zero.",
+              "work": "\\(9(-\\dfrac{2}{3})^2+12\\times(-\\dfrac{2}{3})+4=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(x=-\\dfrac{2}{3}\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(x=-\\dfrac{2}{3}\\text{ is the only complete answer}\\)"
             }
           ],
           "meta": {
@@ -12091,23 +12535,51 @@
             "\\\\(z = -3 \\text{ only}\\\\)"
           ],
           "answer": 2,
-          "hint": "Use the Null Factor Law or quadratic formula to solve for the unknown variable.",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "steps": [
             {
-              "explain": "Factor out the common factor of \\(5\\).",
-              "work": "\\(5z^2 - 30z + 45 = 0 \\\\ 5(z^2 - 6z + 9) = 0\\)"
+              "explain": "Start with the equation given in the question.",
+              "work": "\\(5z^2-30z+45=0\\)"
             },
             {
-              "explain": "Recognize the trinomial inside the parentheses as a perfect square.",
-              "work": "\\(5(z - 3)^2 = 0\\)"
+              "explain": "The equation must have zero on one side, so it is in the form ax² + bx + c = 0 and we can use factorising.",
+              "work": "\\(5z^2-30z+45=0\\)"
             },
             {
-              "explain": "Apply the Null Factor Law. Since the factors are identical, there is only one repeated root.",
-              "work": "\\(z - 3 = 0\\)"
+              "explain": "Every term has a common factor, so divide both sides by it to make the numbers smaller.",
+              "work": "\\(\\text{divide by }5:\\quad z^2-6z+9=0\\)"
             },
             {
-              "explain": "Solve to find the root.",
-              "work": "\\(z = 3\\)"
+              "explain": "Find two numbers that multiply to a times c and add to b. These let us split the middle term.",
+              "work": "\\(ac=9,\\quad b=-6\\)"
+            },
+            {
+              "explain": "The pair that works is found by listing factors of the product and checking their sum.",
+              "work": "\\(-3\\times(-3)=9,\\quad -3+(-3)=-6\\)"
+            },
+            {
+              "explain": "Write the equation as a product of two brackets.",
+              "work": "\\((z-3)(z-3)=0\\)"
+            },
+            {
+              "explain": "Both brackets are the same, so there is only one factor to set to zero.",
+              "work": "\\(z-3=0\\)"
+            },
+            {
+              "explain": "Solve the first factor by doing the opposite operation on both sides.",
+              "work": "\\(z=3\\)"
+            },
+            {
+              "explain": "Check the value by substituting it into the equation; it should give zero.",
+              "work": "\\(3^2-6\\times3+9=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(z=3\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(z=3\\text{ is the only complete answer}\\)"
             }
           ],
           "meta": {
@@ -12127,19 +12599,35 @@
             "\\\\(\\text{Cannot be factorised}\\\\)"
           ],
           "answer": 1,
-          "hint": "Rewrite the constant as the square of a square root and apply the difference of squares: \\(a^2 - b^2 = (a-b)(a+b)\\).",
+          "hint": "Write 7 as the square of a surd.",
           "steps": [
             {
-              "explain": "To factorise using surds, treat the expression as a difference of two squares.",
-              "work": "\\(x^2 - 7\\)"
+              "explain": "A difference of two squares has the form below, and it factorises into a minus bracket and a plus bracket.",
+              "work": "\\(a^2-b^2=(a-b)(a+b)\\)"
             },
             {
-              "explain": "Express \\(7\\) as the square of its square root, \\(\\sqrt{7}\\).",
-              "work": "\\(x^2 - (\\sqrt{7})^2\\)"
+              "explain": "Here the first term is already a square, but 7 is not a square of a whole number.",
+              "work": "\\(x^2-7\\)"
             },
             {
-              "explain": "Apply the Difference of Two Squares formula: \\(a^2 - b^2 = (a - b)(a + b)\\).",
-              "work": "\\((x - \\sqrt{7})(x + \\sqrt{7})\\)"
+              "explain": "A surd lets us write any positive number as a square, because squaring a square root gives the number back.",
+              "work": "\\(7=(\\sqrt{7})^2\\)"
+            },
+            {
+              "explain": "Rewrite the expression so that both terms are visibly squares.",
+              "work": "\\(x^2-(\\sqrt{7})^2\\)"
+            },
+            {
+              "explain": "Apply the pattern with a equal to x and b equal to the square root of 7.",
+              "work": "\\((x-\\sqrt{7})(x+\\sqrt{7})\\)"
+            },
+            {
+              "explain": "Check by expanding: the two middle terms cancel each other.",
+              "work": "\\(x^2+\\sqrt{7}x-\\sqrt{7}x-7=x^2-7\\)"
+            },
+            {
+              "explain": "Why not the others: each of the other choices changes a sign, a number or a condition, so it does not match the working above.",
+              "work": "\\(\\text{correct result: }(x-\\sqrt{7})(x+\\sqrt{7})\\)"
             }
           ],
           "meta": {
@@ -12159,23 +12647,39 @@
             "\\\\((x + 3 - 2\\sqrt{3})(x + 3 + 2\\sqrt{3})\\\\)"
           ],
           "answer": 3,
-          "hint": "Rewrite the constant as the square of a square root and apply the difference of squares: \\(a^2 - b^2 = (a-b)(a+b)\\).",
+          "hint": "Treat x + 3 as one quantity.",
           "steps": [
             {
-              "explain": "Treat the expression as a difference of two squares.",
-              "work": "\\((x+3)^2 - 12\\)"
+              "explain": "A difference of two squares factorises into a minus bracket and a plus bracket. The first square may be a whole bracket.",
+              "work": "\\(a^2-b^2=(a-b)(a+b)\\)"
             },
             {
-              "explain": "Express \\(12\\) as the square of its square root, \\(\\sqrt{12}\\).",
-              "work": "\\((x+3)^2 - (\\sqrt{12})^2\\)"
+              "explain": "The first term is the square of x + 3, and 12 is being subtracted.",
+              "work": "\\((x+3)^2-12\\)"
             },
             {
-              "explain": "Simplify the surd: \\(\\sqrt{12} = \\sqrt{4 \\times 3} = 2\\sqrt{3}\\).",
-              "work": "\\((x+3)^2 - (2\\sqrt{3})^2\\)"
+              "explain": "Write 12 as the square of a surd.",
+              "work": "\\(12=(\\sqrt{12})^2\\)"
             },
             {
-              "explain": "Apply the Difference of Two Squares formula: \\(a^2 - b^2 = (a - b)(a + b)\\).",
-              "work": "\\((x+3 - 2\\sqrt{3})(x+3 + 2\\sqrt{3})\\)"
+              "explain": "Simplify the surd by taking the square factor 4 outside the root.",
+              "work": "\\(\\sqrt{12}=\\sqrt{4\\times3}=2\\sqrt{3}\\)"
+            },
+            {
+              "explain": "Rewrite the expression as one square minus another square.",
+              "work": "\\((x+3)^2-(2\\sqrt{3})^2\\)"
+            },
+            {
+              "explain": "Apply the pattern with a equal to x + 3 and b equal to 2 root 3.",
+              "work": "\\((x+3-2\\sqrt{3})(x+3+2\\sqrt{3})\\)"
+            },
+            {
+              "explain": "Check: multiplying the brackets back gives the square of x + 3 minus the square of 2 root 3, which is 12.",
+              "work": "\\((x+3)^2-(2\\sqrt{3})^2=(x+3)^2-12\\)"
+            },
+            {
+              "explain": "Why not the others: each of the other choices changes a sign, a number or a condition, so it does not match the working above.",
+              "work": "\\(\\text{correct result: }(x+3-2\\sqrt{3})(x+3+2\\sqrt{3})\\)"
             }
           ],
           "meta": {
@@ -12195,19 +12699,39 @@
             "\\\\(3(x - 1 - \\sqrt{5})(x - 1 + \\sqrt{5})\\\\)"
           ],
           "answer": 3,
-          "hint": "Rewrite the constant as the square of a square root and apply the difference of squares: \\(a^2 - b^2 = (a-b)(a+b)\\).",
+          "hint": "Take out the common factor before using surds.",
           "steps": [
             {
-              "explain": "Factor out the common factor of \\(3\\) first.",
-              "work": "\\(3(x-1)^2 - 15 = 3[(x-1)^2 - 5]\\)"
+              "explain": "Look for a common factor first. Both terms can be divided by 3.",
+              "work": "\\(3(x-1)^2-15\\)"
             },
             {
-              "explain": "Inside the bracket, treat the expression as a difference of two squares. Express \\(5\\) as \\((\\sqrt{5})^2\\).",
-              "work": "\\(3[(x-1)^2 - (\\sqrt{5})^2]\\)"
+              "explain": "Take the 3 out, dividing each term by 3.",
+              "work": "\\(3\\left[(x-1)^2-5\\right]\\)"
             },
             {
-              "explain": "Apply the Difference of Two Squares formula: \\(a^2 - b^2 = (a - b)(a + b)\\).",
-              "work": "\\(3(x-1 - \\sqrt{5})(x-1 + \\sqrt{5})\\)"
+              "explain": "Inside the bracket there is a square minus 5. Write 5 as the square of a surd.",
+              "work": "\\(5=(\\sqrt{5})^2\\)"
+            },
+            {
+              "explain": "A difference of two squares factorises into a minus bracket and a plus bracket.",
+              "work": "\\(a^2-b^2=(a-b)(a+b)\\)"
+            },
+            {
+              "explain": "Apply the pattern with a equal to x − 1 and b equal to root 5.",
+              "work": "\\((x-1)^2-(\\sqrt{5})^2=(x-1-\\sqrt{5})(x-1+\\sqrt{5})\\)"
+            },
+            {
+              "explain": "Put the common factor 3 back in front.",
+              "work": "\\(3(x-1-\\sqrt{5})(x-1+\\sqrt{5})\\)"
+            },
+            {
+              "explain": "Check by multiplying back: the brackets give the square minus 5, and 3 times 5 is 15.",
+              "work": "\\(3\\left[(x-1)^2-5\\right]=3(x-1)^2-15\\)"
+            },
+            {
+              "explain": "Why not the others: each of the other choices changes a sign, a number or a condition, so it does not match the working above.",
+              "work": "\\(\\text{correct result: }3(x-1-\\sqrt{5})(x-1+\\sqrt{5})\\)"
             }
           ],
           "meta": {
@@ -12571,19 +13095,31 @@
             "\\\\(m = \\pm\\sqrt{3}\\\\)"
           ],
           "answer": 3,
-          "hint": "Use the Null Factor Law or quadratic formula to solve for the unknown variable.",
+          "hint": "Get m squared by itself, then take both square roots.",
           "steps": [
             {
-              "explain": "Move the constant term to the right side to isolate the \\(m^2\\) term.",
-              "work": "\\(4m^2 - 12 = 0 \\\\ 4m^2 = 12\\)"
+              "explain": "Start with the equation given.",
+              "work": "\\(4m^2-12=0\\)"
+            },
+            {
+              "explain": "There is no term in m on its own, so we can get m squared by itself. First add 12 to both sides.",
+              "work": "\\(4m^2=12\\)"
             },
             {
               "explain": "Divide both sides by 4.",
-              "work": "\\(m^2 = 3\\)"
+              "work": "\\(m^2=\\dfrac{12}{4}=3\\)"
             },
             {
-              "explain": "Take the square root of both sides, remembering the positive and negative roots.",
-              "work": "\\(m = \\pm \\sqrt{3}\\)"
+              "explain": "Take the square root of both sides. A positive number has two square roots, one positive and one negative.",
+              "work": "\\(m=\\pm\\sqrt{3}\\)"
+            },
+            {
+              "explain": "Check by substituting: squaring either root gives 3.",
+              "work": "\\(4(\\pm\\sqrt{3})^2-12=4\\times3-12=0\\)"
+            },
+            {
+              "explain": "Why not the others: each of the other choices changes a sign, a number or a condition, so it does not match the working above.",
+              "work": "\\(\\text{correct result: }m=\\pm\\sqrt{3}\\)"
             }
           ],
           "meta": {
@@ -12799,7 +13335,7 @@
           "id": "y10-5g-q9",
           "type": "multipart",
           "difficulty": "medium",
-          "stem": "In a right-angled triangle, the hypotenuse is \\(8\\) cm longer than the shortest side, and the middle side is \\(7\\) cm longer than the shortest side. Find the length of the shortest side.",
+          "stem": "In a right-angled triangle, the hypotenuse is \\(9\\) cm longer than the shortest side, and the third side of the triangle is \\(7\\) cm longer than the short side. Let \\(x\\) cm be the shortest side length.",
           "parts": [
             {
               "id": "y10-5g-q9a",
@@ -12808,15 +13344,50 @@
               "answer": "x+7, x+9",
               "steps": [
                 {
-                  "explain": "The hypotenuse is 9 cm longer than the shortest side \\(x\\).",
-                  "work": "\\text{Hypotenuse} = x + 9"
+                  "explain": "Let x centimetres stand for the shortest side, as the question says.",
+                  "work": "\\(\\text{shortest side}=x\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><line x1=\"70\" y1=\"150\" x2=\"70\" y2=\"60\" stroke=\"#dc2626\" stroke-width=\"4\"/><line x1=\"70\" y1=\"150\" x2=\"240\" y2=\"150\" stroke=\"#475569\" stroke-width=\"2\"/><line x1=\"70\" y1=\"60\" x2=\"240\" y2=\"150\" stroke=\"#475569\" stroke-width=\"2\"/><polyline points=\"70,138 82,138 82,150\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\"/><g font-size=\"13\" fill=\"#1e293b\"><text x=\"58\" y=\"110\" text-anchor=\"end\">x</text><text x=\"155\" y=\"170\" text-anchor=\"middle\">x + 7</text><text x=\"168\" y=\"92\">x + 9</text></g><text x=\"150\" y=\"192\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">the shortest side</text></svg>"
+                  }
                 },
                 {
-                  "explain": "The third side is 7 cm longer than the shortest side \\(x\\).",
-                  "work": "\\text{Third side} = x + 7"
+                  "explain": "The third side is 7 cm longer than the shortest side, so add 7.",
+                  "work": "\\(\\text{third side}=x+7\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><line x1=\"70\" y1=\"150\" x2=\"70\" y2=\"60\" stroke=\"#475569\" stroke-width=\"2\"/><line x1=\"70\" y1=\"150\" x2=\"240\" y2=\"150\" stroke=\"#dc2626\" stroke-width=\"4\"/><line x1=\"70\" y1=\"60\" x2=\"240\" y2=\"150\" stroke=\"#475569\" stroke-width=\"2\"/><polyline points=\"70,138 82,138 82,150\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\"/><g font-size=\"13\" fill=\"#1e293b\"><text x=\"58\" y=\"110\" text-anchor=\"end\">x</text><text x=\"155\" y=\"170\" text-anchor=\"middle\">x + 7</text><text x=\"168\" y=\"92\">x + 9</text></g><text x=\"150\" y=\"192\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">the third side</text></svg>"
+                  }
+                },
+                {
+                  "explain": "The hypotenuse is 9 cm longer than the shortest side, so add 9.",
+                  "work": "\\(\\text{hypotenuse}=x+9\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><line x1=\"70\" y1=\"150\" x2=\"70\" y2=\"60\" stroke=\"#475569\" stroke-width=\"2\"/><line x1=\"70\" y1=\"150\" x2=\"240\" y2=\"150\" stroke=\"#475569\" stroke-width=\"2\"/><line x1=\"70\" y1=\"60\" x2=\"240\" y2=\"150\" stroke=\"#dc2626\" stroke-width=\"4\"/><polyline points=\"70,138 82,138 82,150\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\"/><g font-size=\"13\" fill=\"#1e293b\"><text x=\"58\" y=\"110\" text-anchor=\"end\">x</text><text x=\"155\" y=\"170\" text-anchor=\"middle\">x + 7</text><text x=\"168\" y=\"92\">x + 9</text></g><text x=\"150\" y=\"192\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">the hypotenuse</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Mark these on a right-angled triangle. The right angle is between the two shorter sides.",
+                  "work": "\\(x,\\quad x+7,\\quad x+9\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><line x1=\"70\" y1=\"150\" x2=\"70\" y2=\"60\" stroke=\"#dc2626\" stroke-width=\"4\"/><line x1=\"70\" y1=\"150\" x2=\"240\" y2=\"150\" stroke=\"#dc2626\" stroke-width=\"4\"/><line x1=\"70\" y1=\"60\" x2=\"240\" y2=\"150\" stroke=\"#475569\" stroke-width=\"2\"/><polyline points=\"70,138 82,138 82,150\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\"/><g font-size=\"13\" fill=\"#1e293b\"><text x=\"58\" y=\"110\" text-anchor=\"end\">x</text><text x=\"155\" y=\"170\" text-anchor=\"middle\">x + 7</text><text x=\"168\" y=\"92\">x + 9</text></g><text x=\"150\" y=\"192\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">the two shorter sides</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Check the order: the hypotenuse must be the longest side, and adding 9 gives more than adding 7.",
+                  "work": "\\(x+9>x+7>x\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><line x1=\"70\" y1=\"150\" x2=\"70\" y2=\"60\" stroke=\"#475569\" stroke-width=\"2\"/><line x1=\"70\" y1=\"150\" x2=\"240\" y2=\"150\" stroke=\"#475569\" stroke-width=\"2\"/><line x1=\"70\" y1=\"60\" x2=\"240\" y2=\"150\" stroke=\"#dc2626\" stroke-width=\"4\"/><polyline points=\"70,138 82,138 82,150\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\"/><g font-size=\"13\" fill=\"#1e293b\"><text x=\"58\" y=\"110\" text-anchor=\"end\">x</text><text x=\"155\" y=\"170\" text-anchor=\"middle\">x + 7</text><text x=\"168\" y=\"92\">x + 9</text></g><text x=\"150\" y=\"192\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">x + 9 is the longest</text></svg>"
+                  }
+                },
+                {
+                  "explain": "So the other two side lengths are as follows.",
+                  "work": "\\(x+7,\\quad x+9\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><line x1=\"70\" y1=\"150\" x2=\"70\" y2=\"60\" stroke=\"#dc2626\" stroke-width=\"4\"/><line x1=\"70\" y1=\"150\" x2=\"240\" y2=\"150\" stroke=\"#dc2626\" stroke-width=\"4\"/><line x1=\"70\" y1=\"60\" x2=\"240\" y2=\"150\" stroke=\"#dc2626\" stroke-width=\"4\"/><polyline points=\"70,138 82,138 82,150\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\"/><g font-size=\"13\" fill=\"#1e293b\"><text x=\"58\" y=\"110\" text-anchor=\"end\">x</text><text x=\"155\" y=\"170\" text-anchor=\"middle\">x + 7</text><text x=\"168\" y=\"92\">x + 9</text></g><text x=\"150\" y=\"192\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">all three sides</text></svg>"
+                  }
                 }
               ],
-              "xp": 2
+              "xp": 2,
+              "hint": "Longer than means add."
             },
             {
               "id": "y10-5g-q9b",
@@ -12852,15 +13423,7 @@
               "xp": 3
             }
           ],
-          "options": [
-            "\\\\(5\\text{ cm}\\\\)",
-            "\\\\(12\\text{ cm}\\\\)",
-            "\\\\(7\\text{ cm}\\\\)",
-            "\\\\(3\\text{ cm}\\\\)"
-          ],
-          "mc": true,
-          "answer": 0,
-          "hint": "Let the shortest side be \\(x\\) and set up the equation using Pythagoras' Theorem: \\(a^2 + b^2 = c^2\\).",
+          "hint": "Write each side in terms of x, then use Pythagoras.",
           "meta": {
             "course": "Mathematics"
           }
@@ -12869,7 +13432,7 @@
           "id": "y10-5g-q10",
           "type": "multipart",
           "difficulty": "medium",
-          "stem": "The height, \\( h \\) metres above sea level, to which a rocket rises \\( t \\) seconds after launch is given by \\( h = 80t - 5t^2 \\). Find the times at which the rocket is at a height of \\( 240 \\) m.",
+          "stem": "The height, \\( h \\) metres above sea level, to which a rocket has risen \\( t \\) seconds after launching from sea level is given by \\( h = ut - 5t^2 \\), where \\( u \\) metres per second is the launch velocity.",
           "parts": [
             {
               "id": "y10-5g-q10a",
@@ -12884,15 +13447,36 @@
               "answer": 0,
               "steps": [
                 {
-                  "explain": "Substitute the given values \\(t=5\\) and \\(u=120\\) into the height formula \\(h = ut - 5t^2\\).",
-                  "work": "\\(h = 120(5) - 5(5)^2\\)"
+                  "explain": "Write the general rule for the height, where u is the launch velocity.",
+                  "work": "\\(h=ut-5t^2\\)"
                 },
                 {
-                  "explain": "Calculate the height.",
-                  "work": "\\(h = 600 - 5(25) \\\\ h = 600 - 125 = 475\\text{ m}\\)"
+                  "explain": "This part gives the launch velocity and the time.",
+                  "work": "\\(u=120,\\quad t=5\\)"
+                },
+                {
+                  "explain": "Substitute both values into the rule.",
+                  "work": "\\(h=120(5)-5(5)^2\\)"
+                },
+                {
+                  "explain": "Work out the power first, following the order of operations.",
+                  "work": "\\(h=120(5)-5(25)\\)"
+                },
+                {
+                  "explain": "Carry out the two multiplications.",
+                  "work": "\\(h=600-125\\)"
+                },
+                {
+                  "explain": "Subtract to find the height in metres.",
+                  "work": "\\(h=475\\)"
+                },
+                {
+                  "explain": "Why not the others: each of the other choices changes a sign, a number or a condition, so it does not match the working above.",
+                  "work": "\\(\\text{correct result: }475\\)"
                 }
               ],
-              "xp": 2
+              "xp": 2,
+              "hint": "Replace u by the launch velocity."
             },
             {
               "id": "y10-5g-q10b",
@@ -12907,34 +13491,43 @@
               "answer": 0,
               "steps": [
                 {
-                  "explain": "At the end of the flight, the height above sea level is 0. Set \\(h=0\\) and \\(u=400\\).",
-                  "work": "\\(0 = 400t - 5t^2\\)"
+                  "explain": "Write the general rule for the height, with u as the launch velocity.",
+                  "work": "\\(h=ut-5t^2\\)"
                 },
                 {
-                  "explain": "Factorise the equation by taking out the common factor of \\(5t\\).",
-                  "work": "\\(5t(80 - t) = 0\\)"
+                  "explain": "The flight is longest with the largest launch velocity, so use 400.",
+                  "work": "\\(h=400t-5t^2\\)"
                 },
                 {
-                  "explain": "Solve for \\(t\\). The time \\(t=0\\) is the start of the launch, so the end of the flight is at the non-zero root.",
-                  "work": "\\(t = 0 \\quad \\text{or} \\quad t = 80\\)"
+                  "explain": "The flight ends when the rocket is back at sea level, where the height is zero.",
+                  "work": "\\(400t-5t^2=0\\)"
                 },
                 {
-                  "explain": "The longest possible flight time is 80 seconds.",
-                  "work": "\\text{Time} = 80\\text{ s}\\)"
+                  "explain": "Both terms share the factor 5t, so take it out.",
+                  "work": "\\(5t(80-t)=0\\)"
+                },
+                {
+                  "explain": "By the null factor law, one of the factors is zero.",
+                  "work": "\\(t=0\\quad\\text{or}\\quad t=80\\)"
+                },
+                {
+                  "explain": "The value 0 is the moment of launch, so the landing time is the other one.",
+                  "work": "\\(t=80\\)"
+                },
+                {
+                  "explain": "Check: at 80 seconds the height is zero.",
+                  "work": "\\(400(80)-5(80)^2=32000-32000=0\\)"
+                },
+                {
+                  "explain": "Why not the others: each of the other choices changes a sign, a number or a condition, so it does not match the working above.",
+                  "work": "\\(\\text{correct result: }80\\)"
                 }
               ],
-              "xp": 2
+              "xp": 2,
+              "hint": "The rocket lands when h = 0."
             }
           ],
-          "options": [
-            "\\\\(t = 5 \\text{ s or } t = 10 \\text{ s}\\\\)",
-            "\\\\(t = 4 \\text{ s or } t = 12 \\text{ s}\\\\)",
-            "\\\\(t = 4 \\text{ s only}\\\\)",
-            "\\\\(t = 6 \\text{ s or } t = 8 \\text{ s}\\\\)"
-          ],
-          "mc": true,
-          "answer": 1,
-          "hint": "Use the Null Factor Law or quadratic formula to solve for the unknown variable.",
+          "hint": "Substitute the launch velocity for u.",
           "meta": {
             "course": "Mathematics"
           }
@@ -12943,7 +13536,7 @@
           "id": "y10-5g-q11",
           "type": "multipart",
           "difficulty": "medium",
-          "stem": "A sheet of cardboard \\( 20 \\) cm long and \\( 15 \\) cm wide has squares of side length \\( x \\) cm cut from each corner. The remaining sides are folded up to form an open box with a base area of \\( 150 \\text{ cm}^2 \\). Find \\( x \\).",
+          "stem": "A sheet of cardboard \\(20\\) cm long and \\(15\\) cm wide has squares of side length \\( x \\) cm cut from each corner so that it can be folded to form an open box with base area of \\(104 \\text{ cm}^2\\).",
           "parts": [
             {
               "id": "y10-5g-q11a",
@@ -12958,15 +13551,54 @@
               "answer": 0,
               "steps": [
                 {
-                  "explain": "When a square of side \\(x\\) is cut from each corner, the new length is reduced by \\(2x\\).",
-                  "work": "\\text{Length} = 20 - 2x"
+                  "explain": "A square of side x is cut from every corner of the sheet.",
+                  "work": "\\(\\text{sheet: }20\\times15\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"60\" y=\"30\" width=\"200\" height=\"150\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"95\" y=\"65\" width=\"130\" height=\"80\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><rect x=\"60\" y=\"30\" width=\"35\" height=\"35\" fill=\"#fca5a5\" stroke=\"#475569\"/><rect x=\"225\" y=\"30\" width=\"35\" height=\"35\" fill=\"#fca5a5\" stroke=\"#475569\"/><rect x=\"60\" y=\"145\" width=\"35\" height=\"35\" fill=\"#fca5a5\" stroke=\"#475569\"/><rect x=\"225\" y=\"145\" width=\"35\" height=\"35\" fill=\"#fca5a5\" stroke=\"#475569\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"160\" y=\"22\">20</text><text x=\"46\" y=\"109\">15</text><text x=\"77\" y=\"52\">x</text><text x=\"243\" y=\"52\">x</text></g><text x=\"160\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">the four corner squares</text></svg>"
+                  }
                 },
                 {
-                  "explain": "Similarly, the new width is reduced by \\(2x\\).",
-                  "work": "\\text{Width} = 15 - 2x"
+                  "explain": "Along the length there is a square at each end, so x is removed twice.",
+                  "work": "\\(\\text{length}=20-x-x\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"60\" y=\"30\" width=\"200\" height=\"150\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"95\" y=\"65\" width=\"130\" height=\"80\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><rect x=\"60\" y=\"30\" width=\"35\" height=\"35\" fill=\"#fca5a5\" stroke=\"#475569\"/><rect x=\"225\" y=\"30\" width=\"35\" height=\"35\" fill=\"#fca5a5\" stroke=\"#475569\"/><rect x=\"60\" y=\"145\" width=\"35\" height=\"35\" fill=\"#fca5a5\" stroke=\"#475569\"/><rect x=\"225\" y=\"145\" width=\"35\" height=\"35\" fill=\"#fca5a5\" stroke=\"#475569\"/><line x1=\"95\" y1=\"65\" x2=\"225\" y2=\"65\" stroke=\"#2563eb\" stroke-width=\"5\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"160\" y=\"22\">20</text><text x=\"46\" y=\"109\">15</text><text x=\"77\" y=\"52\">x</text><text x=\"243\" y=\"52\">x</text></g><text x=\"160\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">x off each end of the length</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Collect the like terms.",
+                  "work": "\\(\\text{length}=20-2x\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"60\" y=\"30\" width=\"200\" height=\"150\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"95\" y=\"65\" width=\"130\" height=\"80\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><rect x=\"60\" y=\"30\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"225\" y=\"30\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"60\" y=\"145\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"225\" y=\"145\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><line x1=\"95\" y1=\"65\" x2=\"225\" y2=\"65\" stroke=\"#2563eb\" stroke-width=\"5\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"160\" y=\"22\">20</text><text x=\"46\" y=\"109\">15</text><text x=\"77\" y=\"52\">x</text><text x=\"243\" y=\"52\">x</text></g><text x=\"160\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">length of the base</text></svg>"
+                  }
+                },
+                {
+                  "explain": "The width also has a square at each end.",
+                  "work": "\\(\\text{width}=15-x-x\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"60\" y=\"30\" width=\"200\" height=\"150\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"95\" y=\"65\" width=\"130\" height=\"80\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><rect x=\"60\" y=\"30\" width=\"35\" height=\"35\" fill=\"#fca5a5\" stroke=\"#475569\"/><rect x=\"225\" y=\"30\" width=\"35\" height=\"35\" fill=\"#fca5a5\" stroke=\"#475569\"/><rect x=\"60\" y=\"145\" width=\"35\" height=\"35\" fill=\"#fca5a5\" stroke=\"#475569\"/><rect x=\"225\" y=\"145\" width=\"35\" height=\"35\" fill=\"#fca5a5\" stroke=\"#475569\"/><line x1=\"225\" y1=\"65\" x2=\"225\" y2=\"145\" stroke=\"#16a34a\" stroke-width=\"5\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"160\" y=\"22\">20</text><text x=\"46\" y=\"109\">15</text><text x=\"77\" y=\"52\">x</text><text x=\"243\" y=\"52\">x</text></g><text x=\"160\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">x off each end of the width</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Collect the like terms.",
+                  "work": "\\(\\text{width}=15-2x\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"60\" y=\"30\" width=\"200\" height=\"150\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"95\" y=\"65\" width=\"130\" height=\"80\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><rect x=\"60\" y=\"30\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"225\" y=\"30\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"60\" y=\"145\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"225\" y=\"145\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><line x1=\"225\" y1=\"65\" x2=\"225\" y2=\"145\" stroke=\"#16a34a\" stroke-width=\"5\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"160\" y=\"22\">20</text><text x=\"46\" y=\"109\">15</text><text x=\"77\" y=\"52\">x</text><text x=\"243\" y=\"52\">x</text></g><text x=\"160\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">width of the base</text></svg>"
+                  }
+                },
+                {
+                  "explain": "So the base of the box has these two sides.",
+                  "work": "\\(20-2x,\\quad 15-2x\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"60\" y=\"30\" width=\"200\" height=\"150\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"95\" y=\"65\" width=\"130\" height=\"80\" fill=\"#fde68a\" stroke=\"#dc2626\" stroke-width=\"3\"/><rect x=\"60\" y=\"30\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"225\" y=\"30\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"60\" y=\"145\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"225\" y=\"145\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><line x1=\"95\" y1=\"65\" x2=\"225\" y2=\"65\" stroke=\"#2563eb\" stroke-width=\"5\"/><line x1=\"225\" y1=\"65\" x2=\"225\" y2=\"145\" stroke=\"#16a34a\" stroke-width=\"5\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"160\" y=\"22\">20</text><text x=\"46\" y=\"109\">15</text><text x=\"77\" y=\"52\">x</text><text x=\"243\" y=\"52\">x</text></g><text x=\"160\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">the base</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the others: each of the other choices changes a sign, a number or a condition, so it does not match the working above.",
+                  "work": "\\(\\text{correct result: }20-2x, 15-2x\\)"
                 }
               ],
-              "xp": 2
+              "xp": 2,
+              "hint": "x is removed from both ends."
             },
             {
               "id": "y10-5g-q11b",
@@ -12981,35 +13613,120 @@
               "answer": 0,
               "steps": [
                 {
-                  "explain": "The area of the rectangular base is length multiplied by width. Set this equal to 104.",
-                  "work": "\\((20-2x)(15-2x) = 104\\)"
+                  "explain": "The base is a rectangle, so its area is length times width, and the area is given as 104.",
+                  "work": "\\((20-2x)(15-2x)=104\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"60\" y=\"30\" width=\"200\" height=\"150\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"95\" y=\"65\" width=\"130\" height=\"80\" fill=\"#fde68a\" stroke=\"#dc2626\" stroke-width=\"3\"/><rect x=\"60\" y=\"30\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"225\" y=\"30\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"60\" y=\"145\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"225\" y=\"145\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"160\" y=\"22\">20</text><text x=\"46\" y=\"109\">15</text><text x=\"77\" y=\"52\">x</text><text x=\"243\" y=\"52\">x</text></g><text x=\"160\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">base area 104</text></svg>"
+                  }
                 },
                 {
-                  "explain": "Expand the brackets.",
-                  "work": "\\(300 - 40x - 30x + 4x^2 = 104\\)"
+                  "explain": "Expand the brackets by multiplying every term by every term.",
+                  "work": "\\(300-40x-30x+4x^2=104\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"60\" y=\"30\" width=\"200\" height=\"150\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"95\" y=\"65\" width=\"130\" height=\"80\" fill=\"#fde68a\" stroke=\"#dc2626\" stroke-width=\"3\"/><rect x=\"60\" y=\"30\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"225\" y=\"30\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"60\" y=\"145\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"225\" y=\"145\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><line x1=\"95\" y1=\"65\" x2=\"225\" y2=\"65\" stroke=\"#2563eb\" stroke-width=\"5\"/><line x1=\"225\" y1=\"65\" x2=\"225\" y2=\"145\" stroke=\"#16a34a\" stroke-width=\"5\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"160\" y=\"22\">20</text><text x=\"46\" y=\"109\">15</text><text x=\"77\" y=\"52\">x</text><text x=\"243\" y=\"52\">x</text></g><text x=\"160\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">length times width</text></svg>"
+                  }
                 },
                 {
-                  "explain": "Move all terms to one side to form a quadratic equation.",
-                  "work": "\\(4x^2 - 70x + 196 = 0\\)"
+                  "explain": "Collect like terms and subtract 104 so that one side is zero.",
+                  "work": "\\(4x^2-70x+196=0\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"60\" y=\"30\" width=\"200\" height=\"150\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"95\" y=\"65\" width=\"130\" height=\"80\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><rect x=\"60\" y=\"30\" width=\"35\" height=\"35\" fill=\"#fca5a5\" stroke=\"#475569\"/><rect x=\"225\" y=\"30\" width=\"35\" height=\"35\" fill=\"#fca5a5\" stroke=\"#475569\"/><rect x=\"60\" y=\"145\" width=\"35\" height=\"35\" fill=\"#fca5a5\" stroke=\"#475569\"/><rect x=\"225\" y=\"145\" width=\"35\" height=\"35\" fill=\"#fca5a5\" stroke=\"#475569\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"160\" y=\"22\">20</text><text x=\"46\" y=\"109\">15</text><text x=\"77\" y=\"52\">x</text><text x=\"243\" y=\"52\">x</text></g><text x=\"160\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">after expanding</text></svg>"
+                  }
                 },
                 {
-                  "explain": "Divide the entire equation by 2 to simplify.",
-                  "work": "\\(2x^2 - 35x + 98 = 0\\)"
+                  "explain": "The equation must have zero on one side, so it is in the form ax² + bx + c = 0 and we can use factorising.",
+                  "work": "\\(2x^2-35x+98=0\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"60\" y=\"30\" width=\"200\" height=\"150\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"95\" y=\"65\" width=\"130\" height=\"80\" fill=\"#fde68a\" stroke=\"#dc2626\" stroke-width=\"3\"/><rect x=\"60\" y=\"30\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"225\" y=\"30\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"60\" y=\"145\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"225\" y=\"145\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"160\" y=\"22\">20</text><text x=\"46\" y=\"109\">15</text><text x=\"77\" y=\"52\">x</text><text x=\"243\" y=\"52\">x</text></g><text x=\"160\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">base</text></svg>"
+                  }
                 },
                 {
-                  "explain": "Factorise the quadratic. Find numbers that multiply to \\(2 \\times 98 = 196\\) and add to \\(-35\\). These are \\(-7\\) and \\(-28\\).",
-                  "work": "\\(2x^2 - 28x - 7x + 98 = 0 \\\\ 2x(x - 14) - 7(x - 14) = 0 \\\\ (2x - 7)(x - 14) = 0\\)"
+                  "explain": "Find two numbers that multiply to a times c and add to b. These let us split the middle term.",
+                  "work": "\\(ac=196,\\quad b=-35\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"60\" y=\"30\" width=\"200\" height=\"150\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"95\" y=\"65\" width=\"130\" height=\"80\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><rect x=\"60\" y=\"30\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"225\" y=\"30\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"60\" y=\"145\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"225\" y=\"145\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><line x1=\"95\" y1=\"65\" x2=\"225\" y2=\"65\" stroke=\"#2563eb\" stroke-width=\"5\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"160\" y=\"22\">20</text><text x=\"46\" y=\"109\">15</text><text x=\"77\" y=\"52\">x</text><text x=\"243\" y=\"52\">x</text></g><text x=\"160\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">length side</text></svg>"
+                  }
                 },
                 {
-                  "explain": "Solve for \\(x\\).",
-                  "work": "\\(x = \\frac{7}{2} = 3.5 \\quad \\text{or} \\quad x = 14\\)"
+                  "explain": "The pair that works is found by listing factors of the product and checking their sum.",
+                  "work": "\\(-7\\times(-28)=196,\\quad -7+(-28)=-35\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"60\" y=\"30\" width=\"200\" height=\"150\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"95\" y=\"65\" width=\"130\" height=\"80\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><rect x=\"60\" y=\"30\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"225\" y=\"30\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"60\" y=\"145\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"225\" y=\"145\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><line x1=\"225\" y1=\"65\" x2=\"225\" y2=\"145\" stroke=\"#16a34a\" stroke-width=\"5\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"160\" y=\"22\">20</text><text x=\"46\" y=\"109\">15</text><text x=\"77\" y=\"52\">x</text><text x=\"243\" y=\"52\">x</text></g><text x=\"160\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">width side</text></svg>"
+                  }
                 },
                 {
-                  "explain": "Reject \\(x = 14\\) because the original width is only 15 cm (so \\(2x\\) cannot be 28).",
-                  "work": "\\(x = 3.5\\)"
+                  "explain": "Rewrite the middle term using those two numbers so the four terms can be grouped.",
+                  "work": "\\(2x^2-7x-28x+98=0\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"60\" y=\"30\" width=\"200\" height=\"150\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"95\" y=\"65\" width=\"130\" height=\"80\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><rect x=\"60\" y=\"30\" width=\"35\" height=\"35\" fill=\"#fca5a5\" stroke=\"#475569\"/><rect x=\"225\" y=\"30\" width=\"35\" height=\"35\" fill=\"#fca5a5\" stroke=\"#475569\"/><rect x=\"60\" y=\"145\" width=\"35\" height=\"35\" fill=\"#fca5a5\" stroke=\"#475569\"/><rect x=\"225\" y=\"145\" width=\"35\" height=\"35\" fill=\"#fca5a5\" stroke=\"#475569\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"160\" y=\"22\">20</text><text x=\"46\" y=\"109\">15</text><text x=\"77\" y=\"52\">x</text><text x=\"243\" y=\"52\">x</text></g><text x=\"160\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">corner squares x</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Take the common factor out of the first pair and out of the second pair. Both brackets come out the same.",
+                  "work": "\\(x(2x-7)-14(2x-7)=0\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"60\" y=\"30\" width=\"200\" height=\"150\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"95\" y=\"65\" width=\"130\" height=\"80\" fill=\"#fde68a\" stroke=\"#dc2626\" stroke-width=\"3\"/><rect x=\"60\" y=\"30\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"225\" y=\"30\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"60\" y=\"145\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"225\" y=\"145\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"160\" y=\"22\">20</text><text x=\"46\" y=\"109\">15</text><text x=\"77\" y=\"52\">x</text><text x=\"243\" y=\"52\">x</text></g><text x=\"160\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">base</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Write the equation as a product of two brackets.",
+                  "work": "\\((x-14)(2x-7)=0\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"60\" y=\"30\" width=\"200\" height=\"150\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"95\" y=\"65\" width=\"130\" height=\"80\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><rect x=\"60\" y=\"30\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"225\" y=\"30\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"60\" y=\"145\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"225\" y=\"145\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><line x1=\"95\" y1=\"65\" x2=\"225\" y2=\"65\" stroke=\"#2563eb\" stroke-width=\"5\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"160\" y=\"22\">20</text><text x=\"46\" y=\"109\">15</text><text x=\"77\" y=\"52\">x</text><text x=\"243\" y=\"52\">x</text></g><text x=\"160\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">length side</text></svg>"
+                  }
+                },
+                {
+                  "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+                  "work": "\\(x-14=0\\quad\\text{or}\\quad 2x-7=0\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"60\" y=\"30\" width=\"200\" height=\"150\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"95\" y=\"65\" width=\"130\" height=\"80\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><rect x=\"60\" y=\"30\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"225\" y=\"30\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"60\" y=\"145\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"225\" y=\"145\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><line x1=\"225\" y1=\"65\" x2=\"225\" y2=\"145\" stroke=\"#16a34a\" stroke-width=\"5\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"160\" y=\"22\">20</text><text x=\"46\" y=\"109\">15</text><text x=\"77\" y=\"52\">x</text><text x=\"243\" y=\"52\">x</text></g><text x=\"160\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">width side</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Solve the first factor by doing the opposite operation on both sides.",
+                  "work": "\\(x=14\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"60\" y=\"30\" width=\"200\" height=\"150\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"95\" y=\"65\" width=\"130\" height=\"80\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><rect x=\"60\" y=\"30\" width=\"35\" height=\"35\" fill=\"#fca5a5\" stroke=\"#475569\"/><rect x=\"225\" y=\"30\" width=\"35\" height=\"35\" fill=\"#fca5a5\" stroke=\"#475569\"/><rect x=\"60\" y=\"145\" width=\"35\" height=\"35\" fill=\"#fca5a5\" stroke=\"#475569\"/><rect x=\"225\" y=\"145\" width=\"35\" height=\"35\" fill=\"#fca5a5\" stroke=\"#475569\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"160\" y=\"22\">20</text><text x=\"46\" y=\"109\">15</text><text x=\"77\" y=\"52\">x</text><text x=\"243\" y=\"52\">x</text></g><text x=\"160\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">corner squares x</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Solve the second factor: move the number across, then divide by the number in front of the variable.",
+                  "work": "\\(2x=7,\\quad x=\\dfrac{7}{2}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"60\" y=\"30\" width=\"200\" height=\"150\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"95\" y=\"65\" width=\"130\" height=\"80\" fill=\"#fde68a\" stroke=\"#dc2626\" stroke-width=\"3\"/><rect x=\"60\" y=\"30\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"225\" y=\"30\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"60\" y=\"145\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"225\" y=\"145\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"160\" y=\"22\">20</text><text x=\"46\" y=\"109\">15</text><text x=\"77\" y=\"52\">x</text><text x=\"243\" y=\"52\">x</text></g><text x=\"160\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">base</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Check the first value by substituting it into the equation; it should give zero.",
+                  "work": "\\(2(14)^2-35\\times14+98=0\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"60\" y=\"30\" width=\"200\" height=\"150\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"95\" y=\"65\" width=\"130\" height=\"80\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><rect x=\"60\" y=\"30\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"225\" y=\"30\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"60\" y=\"145\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"225\" y=\"145\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><line x1=\"95\" y1=\"65\" x2=\"225\" y2=\"65\" stroke=\"#2563eb\" stroke-width=\"5\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"160\" y=\"22\">20</text><text x=\"46\" y=\"109\">15</text><text x=\"77\" y=\"52\">x</text><text x=\"243\" y=\"52\">x</text></g><text x=\"160\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">length side</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Check the second value by substituting it into the equation; it should give zero.",
+                  "work": "\\(2(\\dfrac{7}{2})^2-35\\times(\\dfrac{7}{2})+98=0\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"60\" y=\"30\" width=\"200\" height=\"150\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"95\" y=\"65\" width=\"130\" height=\"80\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><rect x=\"60\" y=\"30\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"225\" y=\"30\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"60\" y=\"145\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"225\" y=\"145\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><line x1=\"225\" y1=\"65\" x2=\"225\" y2=\"145\" stroke=\"#16a34a\" stroke-width=\"5\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"160\" y=\"22\">20</text><text x=\"46\" y=\"109\">15</text><text x=\"77\" y=\"52\">x</text><text x=\"243\" y=\"52\">x</text></g><text x=\"160\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">width side</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Cutting 14 cm from both ends would use 28 cm of the 15 cm width, which is impossible. So only the smaller value works.",
+                  "work": "\\(x=3.5\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"60\" y=\"30\" width=\"200\" height=\"150\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"95\" y=\"65\" width=\"130\" height=\"80\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><rect x=\"60\" y=\"30\" width=\"35\" height=\"35\" fill=\"#fca5a5\" stroke=\"#475569\"/><rect x=\"225\" y=\"30\" width=\"35\" height=\"35\" fill=\"#fca5a5\" stroke=\"#475569\"/><rect x=\"60\" y=\"145\" width=\"35\" height=\"35\" fill=\"#fca5a5\" stroke=\"#475569\"/><rect x=\"225\" y=\"145\" width=\"35\" height=\"35\" fill=\"#fca5a5\" stroke=\"#475569\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"160\" y=\"22\">20</text><text x=\"46\" y=\"109\">15</text><text x=\"77\" y=\"52\">x</text><text x=\"243\" y=\"52\">x</text></g><text x=\"160\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">corner squares x</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the others: 14 cm is too large to cut from a 15 cm side, and the other choices do not give a base area of 104.",
+                  "work": "\\(\\text{correct result: }x=3.5\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"60\" y=\"30\" width=\"200\" height=\"150\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"95\" y=\"65\" width=\"130\" height=\"80\" fill=\"#fde68a\" stroke=\"#dc2626\" stroke-width=\"3\"/><rect x=\"60\" y=\"30\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"225\" y=\"30\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"60\" y=\"145\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"225\" y=\"145\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"160\" y=\"22\">20</text><text x=\"46\" y=\"109\">15</text><text x=\"77\" y=\"52\">x</text><text x=\"243\" y=\"52\">x</text></g><text x=\"160\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">base</text></svg>"
+                  }
                 }
               ],
-              "xp": 2
+              "xp": 2,
+              "hint": "Make one side zero, factorise, then set each factor to zero."
             },
             {
               "id": "y10-5g-q11c",
@@ -13024,22 +13741,57 @@
               "answer": 0,
               "steps": [
                 {
-                  "explain": "Substitute \\(x = 3.5\\) back into the expressions for length, width, and height.",
-                  "work": "\\text{Length} = 20 - 2(3.5) = 13 \\\\ \\text{Width} = 15 - 2(3.5) = 8 \\\\ \\text{Height} = x = 3.5\\)"
+                  "explain": "Use the side of the cut square found in part b.",
+                  "work": "\\(x=3.5\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"60\" y=\"30\" width=\"200\" height=\"150\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"95\" y=\"65\" width=\"130\" height=\"80\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><rect x=\"60\" y=\"30\" width=\"35\" height=\"35\" fill=\"#fca5a5\" stroke=\"#475569\"/><rect x=\"225\" y=\"30\" width=\"35\" height=\"35\" fill=\"#fca5a5\" stroke=\"#475569\"/><rect x=\"60\" y=\"145\" width=\"35\" height=\"35\" fill=\"#fca5a5\" stroke=\"#475569\"/><rect x=\"225\" y=\"145\" width=\"35\" height=\"35\" fill=\"#fca5a5\" stroke=\"#475569\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"160\" y=\"22\">20</text><text x=\"46\" y=\"109\">15</text><text x=\"77\" y=\"52\">x</text><text x=\"243\" y=\"52\">x</text></g><text x=\"160\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">x = 3.5</text></svg>"
+                  }
+                },
+                {
+                  "explain": "The length of the base is the sheet length less two squares.",
+                  "work": "\\(\\text{length}=20-2(3.5)=13\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"60\" y=\"30\" width=\"200\" height=\"150\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"95\" y=\"65\" width=\"130\" height=\"80\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><rect x=\"60\" y=\"30\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"225\" y=\"30\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"60\" y=\"145\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"225\" y=\"145\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><line x1=\"95\" y1=\"65\" x2=\"225\" y2=\"65\" stroke=\"#2563eb\" stroke-width=\"5\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"160\" y=\"22\">20</text><text x=\"46\" y=\"109\">15</text><text x=\"77\" y=\"52\">x</text><text x=\"243\" y=\"52\">x</text></g><text x=\"160\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">length</text></svg>"
+                  }
+                },
+                {
+                  "explain": "The width of the base is the sheet width less two squares.",
+                  "work": "\\(\\text{width}=15-2(3.5)=8\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"60\" y=\"30\" width=\"200\" height=\"150\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"95\" y=\"65\" width=\"130\" height=\"80\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><rect x=\"60\" y=\"30\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"225\" y=\"30\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"60\" y=\"145\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"225\" y=\"145\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><line x1=\"225\" y1=\"65\" x2=\"225\" y2=\"145\" stroke=\"#16a34a\" stroke-width=\"5\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"160\" y=\"22\">20</text><text x=\"46\" y=\"109\">15</text><text x=\"77\" y=\"52\">x</text><text x=\"243\" y=\"52\">x</text></g><text x=\"160\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">width</text></svg>"
+                  }
+                },
+                {
+                  "explain": "When the sides are folded up, the side of the cut square becomes the height.",
+                  "work": "\\(\\text{height}=x=3.5\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"60\" y=\"30\" width=\"200\" height=\"150\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"95\" y=\"65\" width=\"130\" height=\"80\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><rect x=\"60\" y=\"30\" width=\"35\" height=\"35\" fill=\"#fca5a5\" stroke=\"#475569\"/><rect x=\"225\" y=\"30\" width=\"35\" height=\"35\" fill=\"#fca5a5\" stroke=\"#475569\"/><rect x=\"60\" y=\"145\" width=\"35\" height=\"35\" fill=\"#fca5a5\" stroke=\"#475569\"/><rect x=\"225\" y=\"145\" width=\"35\" height=\"35\" fill=\"#fca5a5\" stroke=\"#475569\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"160\" y=\"22\">20</text><text x=\"46\" y=\"109\">15</text><text x=\"77\" y=\"52\">x</text><text x=\"243\" y=\"52\">x</text></g><text x=\"160\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">height</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Check the base area against the value in the question.",
+                  "work": "\\(13\\times8=104\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"60\" y=\"30\" width=\"200\" height=\"150\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"95\" y=\"65\" width=\"130\" height=\"80\" fill=\"#fde68a\" stroke=\"#dc2626\" stroke-width=\"3\"/><rect x=\"60\" y=\"30\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"225\" y=\"30\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"60\" y=\"145\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"225\" y=\"145\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"160\" y=\"22\">20</text><text x=\"46\" y=\"109\">15</text><text x=\"77\" y=\"52\">x</text><text x=\"243\" y=\"52\">x</text></g><text x=\"160\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">base area</text></svg>"
+                  }
+                },
+                {
+                  "explain": "So the box has these dimensions in centimetres.",
+                  "work": "\\(13,\\ 8,\\ 3.5\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"60\" y=\"30\" width=\"200\" height=\"150\" fill=\"none\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"95\" y=\"65\" width=\"130\" height=\"80\" fill=\"#fde68a\" stroke=\"#dc2626\" stroke-width=\"3\"/><rect x=\"60\" y=\"30\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"225\" y=\"30\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"60\" y=\"145\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><rect x=\"225\" y=\"145\" width=\"35\" height=\"35\" fill=\"#e2e8f0\" stroke=\"#475569\"/><line x1=\"95\" y1=\"65\" x2=\"225\" y2=\"65\" stroke=\"#2563eb\" stroke-width=\"5\"/><line x1=\"225\" y1=\"65\" x2=\"225\" y2=\"145\" stroke=\"#16a34a\" stroke-width=\"5\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"160\" y=\"22\">20</text><text x=\"46\" y=\"109\">15</text><text x=\"77\" y=\"52\">x</text><text x=\"243\" y=\"52\">x</text></g><text x=\"160\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">the box</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the others: each of the other choices changes a sign, a number or a condition, so it does not match the working above.",
+                  "work": "\\(\\text{correct result: }13, 8, 3.5\\)"
                 }
               ],
-              "xp": 2
+              "xp": 2,
+              "hint": "Use x = 3.5 from part b."
             }
           ],
-          "options": [
-            "\\\\(x = 5 \\text{ cm}\\\\)",
-            "\\\\(x = 2.5 \\text{ cm}\\\\)",
-            "\\\\(x = 3 \\text{ cm}\\\\)",
-            "\\\\(x = 1.5 \\text{ cm}\\\\)"
-          ],
-          "mc": true,
-          "answer": 1,
-          "hint": "Define variable \\(x\\) for the unknown dimension, set up a quadratic equation based on area/volume, and solve.",
+          "hint": "A strip of width x is removed from both ends of each side.",
           "meta": {
             "course": "Mathematics"
           }
@@ -13048,7 +13800,7 @@
           "id": "y10-5g-q12",
           "type": "multipart",
           "difficulty": "medium",
-          "stem": "A square lawn is surrounded by a concrete path \\( 3 \\) m wide. If the area of the path is \\( 120 \\text{ m}^2 \\), find the length of a side of the lawn.",
+          "stem": "A square lawn is surrounded by a concrete path \\(3\\) m wide. If the lawn has sides of length \\( x \\) metres, find, in terms of \\( x \\):",
           "figure": {
             "geometry": {
               "width": 250,
@@ -13180,11 +13932,47 @@
               "answer": 0,
               "steps": [
                 {
-                  "explain": "The area of a square is its side length squared.",
-                  "work": "\\text{Area of lawn} = x^2"
+                  "explain": "The lawn is a square, and its side length is x metres.",
+                  "work": "\\(\\text{side}=x\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 244\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"70\" y=\"20\" width=\"180\" height=\"180\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"106\" y=\"56\" width=\"108\" height=\"108\" fill=\"#86efac\" stroke=\"#16a34a\" stroke-width=\"3\"/><line x1=\"70\" y1=\"110\" x2=\"106\" y2=\"110\" stroke=\"#2563eb\" stroke-width=\"4\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"88\" y=\"103\">3</text><text x=\"232\" y=\"103\">3</text><text x=\"160\" y=\"114\">lawn</text><text x=\"160\" y=\"152\">x</text><text x=\"160\" y=\"42\">path</text><text x=\"160\" y=\"214\">x + 6</text></g><text x=\"160\" y=\"236\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">the lawn</text></svg>"
+                  }
+                },
+                {
+                  "explain": "The area of a square is the side length multiplied by itself.",
+                  "work": "\\(A=s^2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 244\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"70\" y=\"20\" width=\"180\" height=\"180\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"106\" y=\"56\" width=\"108\" height=\"108\" fill=\"#86efac\" stroke=\"#16a34a\" stroke-width=\"3\"/><line x1=\"70\" y1=\"110\" x2=\"106\" y2=\"110\" stroke=\"#2563eb\" stroke-width=\"4\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"88\" y=\"103\">3</text><text x=\"232\" y=\"103\">3</text><text x=\"160\" y=\"114\">lawn</text><text x=\"160\" y=\"152\">x</text><text x=\"160\" y=\"42\">path</text><text x=\"160\" y=\"214\">x + 6</text></g><text x=\"160\" y=\"236\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">a square</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Substitute the side length of the lawn.",
+                  "work": "\\(A=x\\times x\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 244\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"70\" y=\"20\" width=\"180\" height=\"180\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"106\" y=\"56\" width=\"108\" height=\"108\" fill=\"#86efac\" stroke=\"#16a34a\" stroke-width=\"3\"/><line x1=\"70\" y1=\"110\" x2=\"106\" y2=\"110\" stroke=\"#2563eb\" stroke-width=\"4\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"88\" y=\"103\">3</text><text x=\"232\" y=\"103\">3</text><text x=\"160\" y=\"114\">lawn</text><text x=\"160\" y=\"152\">x</text><text x=\"160\" y=\"42\">path</text><text x=\"160\" y=\"214\">x + 6</text></g><text x=\"160\" y=\"236\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">side times side</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Write the product as a power.",
+                  "work": "\\(A=x^2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 244\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"70\" y=\"20\" width=\"180\" height=\"180\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"106\" y=\"56\" width=\"108\" height=\"108\" fill=\"#86efac\" stroke=\"#16a34a\" stroke-width=\"3\"/><line x1=\"70\" y1=\"110\" x2=\"106\" y2=\"110\" stroke=\"#2563eb\" stroke-width=\"4\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"88\" y=\"103\">3</text><text x=\"232\" y=\"103\">3</text><text x=\"160\" y=\"114\">lawn</text><text x=\"160\" y=\"152\">x</text><text x=\"160\" y=\"42\">path</text><text x=\"160\" y=\"214\">x + 6</text></g><text x=\"160\" y=\"236\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">x squared</text></svg>"
+                  }
+                },
+                {
+                  "explain": "The path lies outside the lawn, so it is not part of this area.",
+                  "work": "\\(\\text{area of lawn}=x^2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 244\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"70\" y=\"20\" width=\"180\" height=\"180\" fill=\"#f1f5f9\" stroke=\"#dc2626\" stroke-width=\"3\"/><rect x=\"106\" y=\"56\" width=\"108\" height=\"108\" fill=\"#86efac\" stroke=\"#16a34a\" stroke-width=\"3\"/><line x1=\"70\" y1=\"110\" x2=\"106\" y2=\"110\" stroke=\"#2563eb\" stroke-width=\"4\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"88\" y=\"103\">3</text><text x=\"232\" y=\"103\">3</text><text x=\"160\" y=\"114\">lawn</text><text x=\"160\" y=\"152\">x</text><text x=\"160\" y=\"42\">path</text><text x=\"160\" y=\"214\">x + 6</text></g><text x=\"160\" y=\"236\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">path not included</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the others: each of the other choices changes a sign, a number or a condition, so it does not match the working above.",
+                  "work": "\\(\\text{correct result: }x^2\\)"
                 }
               ],
-              "xp": 2
+              "xp": 2,
+              "hint": "Area of a square is side squared."
             },
             {
               "id": "y10-5g-q12b",
@@ -13199,19 +13987,54 @@
               "answer": 0,
               "steps": [
                 {
-                  "explain": "The total side length including the path is \\(x + 3 + 3 = x + 6\\). The total area is therefore \\((x+6)^2\\).",
-                  "work": "\\text{Total Area} = (x+6)^2"
+                  "explain": "The path is 3 m wide on both sides of the lawn, so the outer square is 6 m longer than the lawn.",
+                  "work": "\\(\\text{outer side}=x+3+3=x+6\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 244\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"70\" y=\"20\" width=\"180\" height=\"180\" fill=\"#f1f5f9\" stroke=\"#dc2626\" stroke-width=\"3\"/><rect x=\"106\" y=\"56\" width=\"108\" height=\"108\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"2\"/><line x1=\"70\" y1=\"110\" x2=\"106\" y2=\"110\" stroke=\"#2563eb\" stroke-width=\"4\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"88\" y=\"103\">3</text><text x=\"232\" y=\"103\">3</text><text x=\"160\" y=\"114\">lawn</text><text x=\"160\" y=\"152\">x</text><text x=\"160\" y=\"42\">path</text><text x=\"160\" y=\"214\">x + 6</text></g><text x=\"160\" y=\"236\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">add 3 on each side</text></svg>"
+                  }
                 },
                 {
-                  "explain": "The area of the concrete path is the total area minus the area of the lawn.",
-                  "work": "\\text{Path Area} = (x+6)^2 - x^2"
+                  "explain": "The area of the outer square is its side squared.",
+                  "work": "\\(\\text{total area}=(x+6)^2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 244\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"70\" y=\"20\" width=\"180\" height=\"180\" fill=\"#f1f5f9\" stroke=\"#dc2626\" stroke-width=\"3\"/><rect x=\"106\" y=\"56\" width=\"108\" height=\"108\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"2\"/><line x1=\"70\" y1=\"110\" x2=\"106\" y2=\"110\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"88\" y=\"103\">3</text><text x=\"232\" y=\"103\">3</text><text x=\"160\" y=\"114\">lawn</text><text x=\"160\" y=\"152\">x</text><text x=\"160\" y=\"42\">path</text><text x=\"160\" y=\"214\">x + 6</text></g><text x=\"160\" y=\"236\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">outer square</text></svg>"
+                  }
                 },
                 {
-                  "explain": "Expand and simplify the expression.",
-                  "work": "\\text{Path Area} = (x^2 + 12x + 36) - x^2 = 12x + 36"
+                  "explain": "The path is what is left after removing the lawn from the outer square.",
+                  "work": "\\(\\text{path}=(x+6)^2-x^2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 244\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"70\" y=\"20\" width=\"180\" height=\"180\" fill=\"#fca5a5\" stroke=\"#dc2626\" stroke-width=\"2\"/><rect x=\"106\" y=\"56\" width=\"108\" height=\"108\" fill=\"#86efac\" stroke=\"#16a34a\" stroke-width=\"3\"/><line x1=\"70\" y1=\"110\" x2=\"106\" y2=\"110\" stroke=\"#2563eb\" stroke-width=\"4\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"88\" y=\"103\">3</text><text x=\"232\" y=\"103\">3</text><text x=\"160\" y=\"114\">lawn</text><text x=\"160\" y=\"152\">x</text><text x=\"160\" y=\"42\">path</text><text x=\"160\" y=\"214\">x + 6</text></g><text x=\"160\" y=\"236\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">outer minus lawn</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Expand the square of the binomial.",
+                  "work": "\\((x+6)^2=x^2+12x+36\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 244\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"70\" y=\"20\" width=\"180\" height=\"180\" fill=\"#f1f5f9\" stroke=\"#dc2626\" stroke-width=\"3\"/><rect x=\"106\" y=\"56\" width=\"108\" height=\"108\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"2\"/><line x1=\"70\" y1=\"110\" x2=\"106\" y2=\"110\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"88\" y=\"103\">3</text><text x=\"232\" y=\"103\">3</text><text x=\"160\" y=\"114\">lawn</text><text x=\"160\" y=\"152\">x</text><text x=\"160\" y=\"42\">path</text><text x=\"160\" y=\"214\">x + 6</text></g><text x=\"160\" y=\"236\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">expand</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Subtract the area of the lawn.",
+                  "work": "\\(x^2+12x+36-x^2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 244\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"70\" y=\"20\" width=\"180\" height=\"180\" fill=\"#fca5a5\" stroke=\"#dc2626\" stroke-width=\"2\"/><rect x=\"106\" y=\"56\" width=\"108\" height=\"108\" fill=\"#86efac\" stroke=\"#16a34a\" stroke-width=\"3\"/><line x1=\"70\" y1=\"110\" x2=\"106\" y2=\"110\" stroke=\"#2563eb\" stroke-width=\"4\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"88\" y=\"103\">3</text><text x=\"232\" y=\"103\">3</text><text x=\"160\" y=\"114\">lawn</text><text x=\"160\" y=\"152\">x</text><text x=\"160\" y=\"42\">path</text><text x=\"160\" y=\"214\">x + 6</text></g><text x=\"160\" y=\"236\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">remove the lawn</text></svg>"
+                  }
+                },
+                {
+                  "explain": "The two squared terms cancel.",
+                  "work": "\\(\\text{path}=12x+36\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 244\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"70\" y=\"20\" width=\"180\" height=\"180\" fill=\"#fca5a5\" stroke=\"#dc2626\" stroke-width=\"2\"/><rect x=\"106\" y=\"56\" width=\"108\" height=\"108\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"2\"/><line x1=\"70\" y1=\"110\" x2=\"106\" y2=\"110\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"88\" y=\"103\">3</text><text x=\"232\" y=\"103\">3</text><text x=\"160\" y=\"114\">lawn</text><text x=\"160\" y=\"152\">x</text><text x=\"160\" y=\"42\">path</text><text x=\"160\" y=\"214\">x + 6</text></g><text x=\"160\" y=\"236\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">the path</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the others: each of the other choices changes a sign, a number or a condition, so it does not match the working above.",
+                  "work": "\\(\\text{correct result: }12x+36\\)"
                 }
               ],
-              "xp": 2
+              "xp": 2,
+              "hint": "Outer square minus lawn."
             },
             {
               "id": "y10-5g-q12c",
@@ -13226,11 +14049,47 @@
               "answer": 0,
               "steps": [
                 {
-                  "explain": "Set the area of the path to be \\(1\\frac{1}{4}\\) (which is \\(\\frac{5}{4}\\)) times the area of the lawn.",
-                  "work": "\\(12x + 36 = \\frac{5}{4}x^2\\)"
+                  "explain": "The question says the path area is one and a quarter times the lawn area.",
+                  "work": "\\(\\text{path}=1\\dfrac{1}{4}\\times\\text{lawn}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 244\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"70\" y=\"20\" width=\"180\" height=\"180\" fill=\"#fca5a5\" stroke=\"#dc2626\" stroke-width=\"2\"/><rect x=\"106\" y=\"56\" width=\"108\" height=\"108\" fill=\"#86efac\" stroke=\"#16a34a\" stroke-width=\"3\"/><line x1=\"70\" y1=\"110\" x2=\"106\" y2=\"110\" stroke=\"#2563eb\" stroke-width=\"4\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"88\" y=\"103\">3</text><text x=\"232\" y=\"103\">3</text><text x=\"160\" y=\"114\">lawn</text><text x=\"160\" y=\"152\">x</text><text x=\"160\" y=\"42\">path</text><text x=\"160\" y=\"214\">x + 6</text></g><text x=\"160\" y=\"236\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">compare the two areas</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Change the mixed number to an improper fraction.",
+                  "work": "\\(1\\dfrac{1}{4}=\\dfrac{5}{4}\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 244\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"70\" y=\"20\" width=\"180\" height=\"180\" fill=\"#fca5a5\" stroke=\"#dc2626\" stroke-width=\"2\"/><rect x=\"106\" y=\"56\" width=\"108\" height=\"108\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"2\"/><line x1=\"70\" y1=\"110\" x2=\"106\" y2=\"110\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"88\" y=\"103\">3</text><text x=\"232\" y=\"103\">3</text><text x=\"160\" y=\"114\">lawn</text><text x=\"160\" y=\"152\">x</text><text x=\"160\" y=\"42\">path</text><text x=\"160\" y=\"214\">x + 6</text></g><text x=\"160\" y=\"236\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">five quarters</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Use the path area found in part b.",
+                  "work": "\\(\\text{path}=12x+36\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 244\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"70\" y=\"20\" width=\"180\" height=\"180\" fill=\"#fca5a5\" stroke=\"#dc2626\" stroke-width=\"2\"/><rect x=\"106\" y=\"56\" width=\"108\" height=\"108\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"2\"/><line x1=\"70\" y1=\"110\" x2=\"106\" y2=\"110\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"88\" y=\"103\">3</text><text x=\"232\" y=\"103\">3</text><text x=\"160\" y=\"114\">lawn</text><text x=\"160\" y=\"152\">x</text><text x=\"160\" y=\"42\">path</text><text x=\"160\" y=\"214\">x + 6</text></g><text x=\"160\" y=\"236\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">path = 12x + 36</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Use the lawn area found in part a.",
+                  "work": "\\(\\text{lawn}=x^2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 244\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"70\" y=\"20\" width=\"180\" height=\"180\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"106\" y=\"56\" width=\"108\" height=\"108\" fill=\"#86efac\" stroke=\"#16a34a\" stroke-width=\"3\"/><line x1=\"70\" y1=\"110\" x2=\"106\" y2=\"110\" stroke=\"#2563eb\" stroke-width=\"4\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"88\" y=\"103\">3</text><text x=\"232\" y=\"103\">3</text><text x=\"160\" y=\"114\">lawn</text><text x=\"160\" y=\"152\">x</text><text x=\"160\" y=\"42\">path</text><text x=\"160\" y=\"214\">x + 6</text></g><text x=\"160\" y=\"236\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">lawn = x squared</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Put the two areas into the relationship.",
+                  "work": "\\(12x+36=\\dfrac{5}{4}x^2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 244\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"70\" y=\"20\" width=\"180\" height=\"180\" fill=\"#fca5a5\" stroke=\"#dc2626\" stroke-width=\"2\"/><rect x=\"106\" y=\"56\" width=\"108\" height=\"108\" fill=\"#86efac\" stroke=\"#16a34a\" stroke-width=\"3\"/><line x1=\"70\" y1=\"110\" x2=\"106\" y2=\"110\" stroke=\"#2563eb\" stroke-width=\"4\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"88\" y=\"103\">3</text><text x=\"232\" y=\"103\">3</text><text x=\"160\" y=\"114\">lawn</text><text x=\"160\" y=\"152\">x</text><text x=\"160\" y=\"42\">path</text><text x=\"160\" y=\"214\">x + 6</text></g><text x=\"160\" y=\"236\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">the equation</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the others: each of the other choices changes a sign, a number or a condition, so it does not match the working above.",
+                  "work": "\\(\\text{correct result: }12x+36=\\dfrac{5}{4}x^2\\)"
                 }
               ],
-              "xp": 2
+              "xp": 2,
+              "hint": "Path = five quarters of the lawn."
             },
             {
               "id": "y10-5g-q12d",
@@ -13245,34 +14104,78 @@
               "answer": 0,
               "steps": [
                 {
-                  "explain": "Multiply both sides by 4 to remove the fraction.",
-                  "work": "\\(48x + 144 = 5x^2\\)"
+                  "explain": "Start with the equation from part c.",
+                  "work": "\\(12x+36=\\dfrac{5}{4}x^2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 244\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"70\" y=\"20\" width=\"180\" height=\"180\" fill=\"#fca5a5\" stroke=\"#dc2626\" stroke-width=\"2\"/><rect x=\"106\" y=\"56\" width=\"108\" height=\"108\" fill=\"#86efac\" stroke=\"#16a34a\" stroke-width=\"3\"/><line x1=\"70\" y1=\"110\" x2=\"106\" y2=\"110\" stroke=\"#2563eb\" stroke-width=\"4\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"88\" y=\"103\">3</text><text x=\"232\" y=\"103\">3</text><text x=\"160\" y=\"114\">lawn</text><text x=\"160\" y=\"152\">x</text><text x=\"160\" y=\"42\">path</text><text x=\"160\" y=\"214\">x + 6</text></g><text x=\"160\" y=\"236\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">the equation</text></svg>"
+                  }
                 },
                 {
-                  "explain": "Move all terms to one side to form a quadratic equation.",
-                  "work": "\\(5x^2 - 48x - 144 = 0\\)"
+                  "explain": "Multiply every term by 4 to remove the fraction.",
+                  "work": "\\(48x+144=5x^2\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 244\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"70\" y=\"20\" width=\"180\" height=\"180\" fill=\"#fca5a5\" stroke=\"#dc2626\" stroke-width=\"2\"/><rect x=\"106\" y=\"56\" width=\"108\" height=\"108\" fill=\"#86efac\" stroke=\"#16a34a\" stroke-width=\"3\"/><line x1=\"70\" y1=\"110\" x2=\"106\" y2=\"110\" stroke=\"#2563eb\" stroke-width=\"4\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"88\" y=\"103\">3</text><text x=\"232\" y=\"103\">3</text><text x=\"160\" y=\"114\">lawn</text><text x=\"160\" y=\"152\">x</text><text x=\"160\" y=\"42\">path</text><text x=\"160\" y=\"214\">x + 6</text></g><text x=\"160\" y=\"236\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">times 4</text></svg>"
+                  }
                 },
                 {
-                  "explain": "Factorise the quadratic by finding numbers that multiply to \\(5 \\times -144 = -720\\) and add to \\(-48\\). These are \\(-60\\) and \\(12\\).",
-                  "work": "\\(5x^2 - 60x + 12x - 144 = 0 \\\\ 5x(x - 12) + 12(x - 12) = 0 \\\\ (5x + 12)(x - 12) = 0\\)"
+                  "explain": "Move every term to one side so that the other side is zero.",
+                  "work": "\\(5x^2-48x-144=0\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 244\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"70\" y=\"20\" width=\"180\" height=\"180\" fill=\"#fca5a5\" stroke=\"#dc2626\" stroke-width=\"2\"/><rect x=\"106\" y=\"56\" width=\"108\" height=\"108\" fill=\"#86efac\" stroke=\"#16a34a\" stroke-width=\"3\"/><line x1=\"70\" y1=\"110\" x2=\"106\" y2=\"110\" stroke=\"#2563eb\" stroke-width=\"4\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"88\" y=\"103\">3</text><text x=\"232\" y=\"103\">3</text><text x=\"160\" y=\"114\">lawn</text><text x=\"160\" y=\"152\">x</text><text x=\"160\" y=\"42\">path</text><text x=\"160\" y=\"214\">x + 6</text></g><text x=\"160\" y=\"236\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">one side zero</text></svg>"
+                  }
                 },
                 {
-                  "explain": "Solve for \\(x\\). Since length must be positive, reject the negative solution.",
-                  "work": "\\(x = 12 \\quad (\\text{reject } x = -\\frac{12}{5})\\)"
+                  "explain": "Find two numbers that multiply to 5 times −144, which is −720, and add to −48.",
+                  "work": "\\((-60)\\times12=-720,\\quad -60+12=-48\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 244\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"70\" y=\"20\" width=\"180\" height=\"180\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"106\" y=\"56\" width=\"108\" height=\"108\" fill=\"#86efac\" stroke=\"#16a34a\" stroke-width=\"3\"/><line x1=\"70\" y1=\"110\" x2=\"106\" y2=\"110\" stroke=\"#2563eb\" stroke-width=\"4\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"88\" y=\"103\">3</text><text x=\"232\" y=\"103\">3</text><text x=\"160\" y=\"114\">lawn</text><text x=\"160\" y=\"152\">x</text><text x=\"160\" y=\"42\">path</text><text x=\"160\" y=\"214\">x + 6</text></g><text x=\"160\" y=\"236\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">find two numbers</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Split the middle term with these numbers and group in pairs.",
+                  "work": "\\(5x(x-12)+12(x-12)=0\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 244\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"70\" y=\"20\" width=\"180\" height=\"180\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"106\" y=\"56\" width=\"108\" height=\"108\" fill=\"#86efac\" stroke=\"#16a34a\" stroke-width=\"3\"/><line x1=\"70\" y1=\"110\" x2=\"106\" y2=\"110\" stroke=\"#2563eb\" stroke-width=\"4\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"88\" y=\"103\">3</text><text x=\"232\" y=\"103\">3</text><text x=\"160\" y=\"114\">lawn</text><text x=\"160\" y=\"152\">x</text><text x=\"160\" y=\"42\">path</text><text x=\"160\" y=\"214\">x + 6</text></g><text x=\"160\" y=\"236\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">group</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Take out the common bracket.",
+                  "work": "\\((5x+12)(x-12)=0\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 244\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"70\" y=\"20\" width=\"180\" height=\"180\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"106\" y=\"56\" width=\"108\" height=\"108\" fill=\"#86efac\" stroke=\"#16a34a\" stroke-width=\"3\"/><line x1=\"70\" y1=\"110\" x2=\"106\" y2=\"110\" stroke=\"#2563eb\" stroke-width=\"4\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"88\" y=\"103\">3</text><text x=\"232\" y=\"103\">3</text><text x=\"160\" y=\"114\">lawn</text><text x=\"160\" y=\"152\">x</text><text x=\"160\" y=\"42\">path</text><text x=\"160\" y=\"214\">x + 6</text></g><text x=\"160\" y=\"236\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">factorise</text></svg>"
+                  }
+                },
+                {
+                  "explain": "By the null factor law, set each factor to zero.",
+                  "work": "\\(x=-\\dfrac{12}{5}\\quad\\text{or}\\quad x=12\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 244\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"70\" y=\"20\" width=\"180\" height=\"180\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"106\" y=\"56\" width=\"108\" height=\"108\" fill=\"#86efac\" stroke=\"#16a34a\" stroke-width=\"3\"/><line x1=\"70\" y1=\"110\" x2=\"106\" y2=\"110\" stroke=\"#2563eb\" stroke-width=\"4\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"88\" y=\"103\">3</text><text x=\"232\" y=\"103\">3</text><text x=\"160\" y=\"114\">lawn</text><text x=\"160\" y=\"152\">x</text><text x=\"160\" y=\"42\">path</text><text x=\"160\" y=\"214\">x + 6</text></g><text x=\"160\" y=\"236\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">two values</text></svg>"
+                  }
+                },
+                {
+                  "explain": "A length cannot be negative, so reject the negative value.",
+                  "work": "\\(x=12\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 244\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"70\" y=\"20\" width=\"180\" height=\"180\" fill=\"#f1f5f9\" stroke=\"#475569\" stroke-width=\"2\"/><rect x=\"106\" y=\"56\" width=\"108\" height=\"108\" fill=\"#86efac\" stroke=\"#16a34a\" stroke-width=\"3\"/><line x1=\"70\" y1=\"110\" x2=\"106\" y2=\"110\" stroke=\"#2563eb\" stroke-width=\"4\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"88\" y=\"103\">3</text><text x=\"232\" y=\"103\">3</text><text x=\"160\" y=\"114\">lawn</text><text x=\"160\" y=\"152\">x</text><text x=\"160\" y=\"42\">path</text><text x=\"160\" y=\"214\">x + 6</text></g><text x=\"160\" y=\"236\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">x = 12</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Check: the path area is five quarters of the lawn area.",
+                  "work": "\\(12(12)+36=180,\\quad \\dfrac{5}{4}(12)^2=180\\)",
+                  "figure": {
+                    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 244\" width=\"100%\" height=\"auto\" style=\"max-width:320px\"><rect x=\"70\" y=\"20\" width=\"180\" height=\"180\" fill=\"#fca5a5\" stroke=\"#dc2626\" stroke-width=\"2\"/><rect x=\"106\" y=\"56\" width=\"108\" height=\"108\" fill=\"#86efac\" stroke=\"#16a34a\" stroke-width=\"3\"/><line x1=\"70\" y1=\"110\" x2=\"106\" y2=\"110\" stroke=\"#2563eb\" stroke-width=\"4\"/><g font-size=\"13\" fill=\"#1e293b\" text-anchor=\"middle\"><text x=\"88\" y=\"103\">3</text><text x=\"232\" y=\"103\">3</text><text x=\"160\" y=\"114\">lawn</text><text x=\"160\" y=\"152\">x</text><text x=\"160\" y=\"42\">path</text><text x=\"160\" y=\"214\">x + 6</text></g><text x=\"160\" y=\"236\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b91c1c\">180 = 180</text></svg>"
+                  }
+                },
+                {
+                  "explain": "Why not the others: each of the other choices changes a sign, a number or a condition, so it does not match the working above.",
+                  "work": "\\(\\text{correct result: }12\\)"
                 }
               ],
-              "xp": 2
+              "xp": 2,
+              "hint": "Clear the fraction, then factorise."
             }
           ],
-          "options": [
-            "\\\\(7 \\text{ m}\\\\)",
-            "\\\\(10 \\text{ m}\\\\)",
-            "\\\\(5 \\text{ m}\\\\)",
-            "\\\\(8 \\text{ m}\\\\)"
-          ],
-          "mc": true,
-          "answer": 0,
-          "hint": "Define variable \\(x\\) for the unknown dimension, set up a quadratic equation based on area/volume, and solve.",
+          "hint": "The path adds 3 m on every side of the lawn.",
           "meta": {
             "course": "Mathematics"
           }
@@ -13296,15 +14199,40 @@
               "answer": 0,
               "steps": [
                 {
-                  "explain": "For a quadratic equation to have exactly one solution, its discriminant \\(\\Delta = b^2 - 4ac\\) must equal zero.",
-                  "work": "\\(b^2 - 4(1)(9) = 0\\)"
+                  "explain": "For a quadratic in standard form, the number of solutions depends on the discriminant.",
+                  "work": "\\(\\Delta=b^2-4ac\\)"
                 },
                 {
-                  "explain": "Solve for \\(b\\).",
-                  "work": "\\(b^2 - 36 = 0 \\\\ b^2 = 36 \\\\ b = \\pm 6\\)"
+                  "explain": "Compare this equation with the standard form. The coefficient of x is b itself.",
+                  "work": "\\(a=1,\\quad c=9\\)"
+                },
+                {
+                  "explain": "There is exactly one repeated root when the discriminant is zero.",
+                  "work": "\\(b^2-4(1)(9)=0\\)"
+                },
+                {
+                  "explain": "Work out the product.",
+                  "work": "\\(b^2-36=0\\)"
+                },
+                {
+                  "explain": "Add 36 to both sides.",
+                  "work": "\\(b^2=36\\)"
+                },
+                {
+                  "explain": "Take both square roots.",
+                  "work": "\\(b=\\pm6\\)"
+                },
+                {
+                  "explain": "Check: with b equal to 6 the equation is a perfect square, and similarly for −6.",
+                  "work": "\\(x^2\\pm6x+9=(x\\pm3)^2\\)"
+                },
+                {
+                  "explain": "Why not the others: each of the other choices changes a sign, a number or a condition, so it does not match the working above.",
+                  "work": "\\(\\text{correct result: }6, -6\\)"
                 }
               ],
-              "xp": 2
+              "xp": 2,
+              "hint": "Set the discriminant to zero."
             },
             {
               "id": "y10-5g-q13b",
@@ -13319,15 +14247,36 @@
               "answer": 0,
               "steps": [
                 {
-                  "explain": "For a quadratic equation to have two distinct solutions, its discriminant must be strictly greater than zero.",
-                  "work": "\\(b^2 - 4(1)(9) > 0 \\\\ b^2 - 36 > 0\\)"
+                  "explain": "The number of solutions is decided by the discriminant.",
+                  "work": "\\(\\Delta=b^2-4ac\\)"
                 },
                 {
-                  "explain": "Solve the inequality. This represents the regions outside the roots \\(b = \\pm 6\\).",
-                  "work": "\\(b < -6 \\quad \\text{or} \\quad b > 6\\)"
+                  "explain": "For this equation a is 1 and c is 9.",
+                  "work": "\\(\\Delta=b^2-36\\)"
+                },
+                {
+                  "explain": "Two different solutions need a positive discriminant, so that there are two square roots.",
+                  "work": "\\(b^2-36>0\\)"
+                },
+                {
+                  "explain": "Add 36 to both sides.",
+                  "work": "\\(b^2>36\\)"
+                },
+                {
+                  "explain": "A square is bigger than 36 when the number is further than 6 from zero, on either side.",
+                  "work": "\\(b<-6\\quad\\text{or}\\quad b>6\\)"
+                },
+                {
+                  "explain": "Check with one value from each side and one in the middle.",
+                  "work": "\\((-7)^2=49>36,\\quad 7^2=49>36,\\quad 0^2=0<36\\)"
+                },
+                {
+                  "explain": "Why not the others: each of the other choices changes a sign, a number or a condition, so it does not match the working above.",
+                  "work": "\\(\\text{correct result: }b<-6\\text{ or }b>6\\)"
                 }
               ],
-              "xp": 2
+              "xp": 2,
+              "hint": "Two solutions means a positive discriminant."
             },
             {
               "id": "y10-5g-q13c",
@@ -13342,15 +14291,36 @@
               "answer": 0,
               "steps": [
                 {
-                  "explain": "For a quadratic equation to have no real solutions, its discriminant must be strictly less than zero.",
-                  "work": "\\(b^2 - 4(1)(9) < 0 \\\\ b^2 - 36 < 0\\)"
+                  "explain": "The number of solutions is decided by the discriminant.",
+                  "work": "\\(\\Delta=b^2-4ac\\)"
                 },
                 {
-                  "explain": "Solve the inequality. This represents the region strictly between the roots \\(b = \\pm 6\\).",
-                  "work": "\\(-6 < b < 6\\)"
+                  "explain": "For this equation a is 1 and c is 9.",
+                  "work": "\\(\\Delta=b^2-36\\)"
+                },
+                {
+                  "explain": "There is no real solution when the discriminant is negative, because a negative number has no real square root.",
+                  "work": "\\(b^2-36<0\\)"
+                },
+                {
+                  "explain": "Add 36 to both sides.",
+                  "work": "\\(b^2<36\\)"
+                },
+                {
+                  "explain": "A square is smaller than 36 when the number is less than 6 away from zero.",
+                  "work": "\\(-6<b<6\\)"
+                },
+                {
+                  "explain": "Check with a value inside the range and one outside it.",
+                  "work": "\\(0^2-36=-36<0,\\quad 7^2-36=13>0\\)"
+                },
+                {
+                  "explain": "Why not the others: each of the other choices changes a sign, a number or a condition, so it does not match the working above.",
+                  "work": "\\(\\text{correct result: }-6<b<6\\)"
                 }
               ],
-              "xp": 2
+              "xp": 2,
+              "hint": "No solutions means a negative discriminant."
             }
           ],
           "options": [
@@ -13385,15 +14355,40 @@
               "answer": 0,
               "steps": [
                 {
-                  "explain": "For a quadratic equation to have exactly one solution, its discriminant \\(\\Delta = b^2 - 4ac\\) must equal zero.",
-                  "work": "\\((-6)^2 - 4(a)(5) = 0\\)"
+                  "explain": "One repeated root happens when the discriminant is zero.",
+                  "work": "\\(\\Delta=b^2-4ac=0\\)"
                 },
                 {
-                  "explain": "Solve for \\(a\\).",
-                  "work": "\\(36 - 20a = 0 \\\\ 20a = 36 \\\\ a = \\frac{36}{20} = \\frac{9}{5}\\)"
+                  "explain": "Here the coefficient of x is −6 and the constant is 5, while the leading coefficient is the unknown a.",
+                  "work": "\\(b=-6,\\quad c=5\\)"
+                },
+                {
+                  "explain": "Substitute, keeping the brackets around the negative number.",
+                  "work": "\\((-6)^2-4(a)(5)=0\\)"
+                },
+                {
+                  "explain": "Simplify each term.",
+                  "work": "\\(36-20a=0\\)"
+                },
+                {
+                  "explain": "Add 20a to both sides.",
+                  "work": "\\(20a=36\\)"
+                },
+                {
+                  "explain": "Divide by 20 and cancel the common factor 4.",
+                  "work": "\\(a=\\dfrac{36}{20}=\\dfrac{9}{5}\\)"
+                },
+                {
+                  "explain": "Check by putting the value back into the discriminant.",
+                  "work": "\\(36-20\\times\\dfrac{9}{5}=36-36=0\\)"
+                },
+                {
+                  "explain": "Why not the others: each of the other choices changes a sign, a number or a condition, so it does not match the working above.",
+                  "work": "\\(\\text{correct result: }\\dfrac{9}{5}\\)"
                 }
               ],
-              "xp": 2
+              "xp": 2,
+              "hint": "Set the discriminant to zero."
             },
             {
               "id": "y10-5g-q14b",
@@ -13408,19 +14403,40 @@
               "answer": 0,
               "steps": [
                 {
-                  "explain": "For a quadratic equation to have two distinct solutions, its discriminant must be strictly greater than zero.",
-                  "work": "\\((-6)^2 - 4(a)(5) > 0 \\\\ 36 - 20a > 0\\)"
+                  "explain": "Two different solutions need a positive discriminant.",
+                  "work": "\\(\\Delta=b^2-4ac>0\\)"
                 },
                 {
-                  "explain": "Solve the inequality for \\(a\\). Remember to flip the inequality sign if dividing by a negative number.",
-                  "work": "\\(-20a > -36 \\\\ a < \\frac{36}{20} \\\\ a < \\frac{9}{5}\\)"
+                  "explain": "Substitute the coefficients.",
+                  "work": "\\((-6)^2-4(a)(5)>0\\)"
                 },
                 {
-                  "explain": "Note: Since this is a quadratic equation, \\(a\\) cannot be 0. Strictly speaking, \\(a < \\frac{9}{5}\\) and \\(a \\neq 0\\).",
-                  "work": "\\(a < \\frac{9}{5}\\)"
+                  "explain": "Simplify each term.",
+                  "work": "\\(36-20a>0\\)"
+                },
+                {
+                  "explain": "Subtract 36 from both sides.",
+                  "work": "\\(-20a>-36\\)"
+                },
+                {
+                  "explain": "Divide by −20. Dividing an inequality by a negative number reverses the inequality sign.",
+                  "work": "\\(a<\\dfrac{36}{20}\\)"
+                },
+                {
+                  "explain": "Cancel the common factor 4. The equation also needs a to be non-zero to stay quadratic.",
+                  "work": "\\(a<\\dfrac{9}{5}\\)"
+                },
+                {
+                  "explain": "Check with a equal to 1, which is in the range.",
+                  "work": "\\(36-20(1)=16>0\\)"
+                },
+                {
+                  "explain": "Why not the others: each of the other choices changes a sign, a number or a condition, so it does not match the working above.",
+                  "work": "\\(\\text{correct result: }a<\\dfrac{9}{5}\\)"
                 }
               ],
-              "xp": 2
+              "xp": 2,
+              "hint": "Reverse the sign when dividing by a negative."
             },
             {
               "id": "y10-5g-q14c",
@@ -13435,15 +14451,40 @@
               "answer": 0,
               "steps": [
                 {
-                  "explain": "For a quadratic equation to have no real solutions, its discriminant must be strictly less than zero.",
-                  "work": "\\((-6)^2 - 4(a)(5) < 0 \\\\ 36 - 20a < 0\\)"
+                  "explain": "No real solutions happens when the discriminant is negative.",
+                  "work": "\\(\\Delta=b^2-4ac<0\\)"
                 },
                 {
-                  "explain": "Solve the inequality for \\(a\\).",
-                  "work": "\\(-20a < -36 \\\\ a > \\frac{36}{20} \\\\ a > \\frac{9}{5}\\)"
+                  "explain": "Substitute the coefficients.",
+                  "work": "\\((-6)^2-4(a)(5)<0\\)"
+                },
+                {
+                  "explain": "Simplify each term.",
+                  "work": "\\(36-20a<0\\)"
+                },
+                {
+                  "explain": "Subtract 36 from both sides.",
+                  "work": "\\(-20a<-36\\)"
+                },
+                {
+                  "explain": "Divide by −20, which reverses the inequality sign.",
+                  "work": "\\(a>\\dfrac{36}{20}\\)"
+                },
+                {
+                  "explain": "Cancel the common factor 4.",
+                  "work": "\\(a>\\dfrac{9}{5}\\)"
+                },
+                {
+                  "explain": "Check with a equal to 2, which is in the range.",
+                  "work": "\\(36-20(2)=-4<0\\)"
+                },
+                {
+                  "explain": "Why not the others: each of the other choices changes a sign, a number or a condition, so it does not match the working above.",
+                  "work": "\\(\\text{correct result: }a>\\dfrac{9}{5}\\)"
                 }
               ],
-              "xp": 2
+              "xp": 2,
+              "hint": "Reverse the sign when dividing by a negative."
             }
           ],
           "options": [
