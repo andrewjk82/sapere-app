@@ -20,23 +20,43 @@
             "\\\\(y = 0 \\text{ or } y = -4\\\\)"
           ],
           "answer": 3,
-          "hint": "Use the Null Factor Law: if \\(A \\times B = 0\\), then either \\(A = 0\\) or \\(B = 0\\).",
+          "hint": "Set each factor equal to zero.",
           "steps": [
             {
-              "explain": "Identify the given quadratic equation in factorised form. The goal is to determine the values of variable y that satisfy this relation. We will plan to apply the Null Factor Law which states that if the product of factors is zero, then at least one factor must equal zero.",
-              "work": "\\\\(y(y + 4) = 0\\\\)"
+              "explain": "The equation is already a product of factors that equals zero, so there is no need to expand it.",
+              "work": "\\(y(y+4)=0\\)"
             },
             {
-              "explain": "Apply the Null Factor Law. Set each independent linear factor equal to zero to form separate solvable equations. This step transforms a product into distinct possibilities.",
-              "work": "\\\\(y = 0 \\quad \\text{or} \\quad y + 4 = 0\\\\)"
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law.",
+              "work": "\\(AB=0\\Rightarrow A=0\\text{ or }B=0\\)"
             },
             {
-              "explain": "Solve the second linear equation for y by transposing 4 to the right-hand side. A common mistake here is failing to invert the sign when moving the constant, resulting in positive 4 instead of negative 4.",
-              "work": "\\\\(y = -4\\\\)"
+              "explain": "Set each factor equal to zero.",
+              "work": "\\(y=0\\quad\\text{or}\\quad y+4=0\\)"
             },
             {
-              "explain": "Consolidate the final set of solutions. We check by substituting y = 0 and y = -4 back into the original expression: both yield zero, confirming the results are mathematically sound in this context.",
-              "work": "\\\\(y = 0 \\quad \\text{or} \\quad y = -4\\\\)"
+              "explain": "Solve the first equation by undoing the operations on the variable.",
+              "work": "\\(y=0\\)"
+            },
+            {
+              "explain": "Solve the second equation by undoing the operations on the variable.",
+              "work": "\\(y=-4\\)"
+            },
+            {
+              "explain": "Check the first value: one factor becomes zero, so the whole product is zero.",
+              "work": "\\((0)\\times(0+4)=0\\)"
+            },
+            {
+              "explain": "Check the second value: one factor becomes zero, so the whole product is zero.",
+              "work": "\\(((-4))\\times((-4)+4)=0\\)"
+            },
+            {
+              "explain": "State both solutions.",
+              "work": "\\(y=0\\ \\text{or}\\ y=-4\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(y=0,\\ -4\\text{ is the only complete answer}\\)"
             }
           ],
           "meta": {
@@ -56,23 +76,43 @@
             "\\\\(m = 1 \\text{ or } m = 5\\\\)"
           ],
           "answer": 0,
-          "hint": "Use the Null Factor Law: if \\(A \\times B = 0\\), then either \\(A = 0\\) or \\(B = 0\\).",
+          "hint": "Set each factor equal to zero.",
           "steps": [
             {
-              "explain": "Write down the given factorised expression. We want to find the real values of variable m that balance this equation. We will apply the Null Factor Law.",
-              "work": "\\\\(m(m - 5) = 0\\\\)"
+              "explain": "The equation is already a product of factors that equals zero, so there is no need to expand it.",
+              "work": "\\(m(m-5)=0\\)"
             },
             {
-              "explain": "Invoke the Null Factor Law by equating both factors to zero independently. This converts the system into simple linear relations.",
-              "work": "\\\\(m = 0 \\quad \\text{or} \\quad m - 5 = 0\\\\)"
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law.",
+              "work": "\\(AB=0\\Rightarrow A=0\\text{ or }B=0\\)"
             },
             {
-              "explain": "Isolate m in the second factor by adding 5 to both sides. A typical mistake is writing negative 5 as the final solution because the factor contained minus 5.",
-              "work": "\\\\(m = 5\\\\)"
+              "explain": "Set each factor equal to zero.",
+              "work": "\\(m=0\\quad\\text{or}\\quad m-5=0\\)"
             },
             {
-              "explain": "State the final solution set. Verifying by substitution confirms that either value satisfies the original quadratic equation.",
-              "work": "\\\\(m = 0 \\quad \\text{or} \\quad m = 5\\\\)"
+              "explain": "Solve the first equation by undoing the operations on the variable.",
+              "work": "\\(m=0\\)"
+            },
+            {
+              "explain": "Solve the second equation by undoing the operations on the variable.",
+              "work": "\\(m=5\\)"
+            },
+            {
+              "explain": "Check the first value: one factor becomes zero, so the whole product is zero.",
+              "work": "\\((0)\\times(0-5)=0\\)"
+            },
+            {
+              "explain": "Check the second value: one factor becomes zero, so the whole product is zero.",
+              "work": "\\((5)\\times(5-5)=0\\)"
+            },
+            {
+              "explain": "State both solutions.",
+              "work": "\\(m=0\\ \\text{or}\\ m=5\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(m=0,\\ 5\\text{ is the only complete answer}\\)"
             }
           ],
           "meta": {
@@ -132,23 +172,43 @@
             "\\\\(y = -2 \\text{ or } y = -7\\\\)"
           ],
           "answer": 0,
-          "hint": "Use the Null Factor Law: if \\(A \\times B = 0\\), then either \\(A = 0\\) or \\(B = 0\\).",
+          "hint": "Set each factor equal to zero.",
           "steps": [
             {
-              "explain": "Examine the quadratic equation expressed as a product of two linear binomials. We need to solve for variable y. We plan to utilize the Null Factor Law.",
-              "work": "\\\\((y - 2)(y + 7) = 0\\\\)"
+              "explain": "The equation is already a product of factors that equals zero, so there is no need to expand it.",
+              "work": "\\((y-2)(y+7)=0\\)"
             },
             {
-              "explain": "Equate each binomial factor to zero. This yields two basic equations that can be solved independently.",
-              "work": "\\\\(y - 2 = 0 \\quad \\text{or} \\quad y + 7 = 0\\\\)"
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law.",
+              "work": "\\(AB=0\\Rightarrow A=0\\text{ or }B=0\\)"
             },
             {
-              "explain": "Transpose the constant terms in both equations to solve for y. Ensure signs are inverted correctly (minus 2 becomes positive 2, and plus 7 becomes negative 7). Failing to switch signs is the most common student error here.",
-              "work": "\\\\(y = 2 \\quad \\text{or} \\quad y = -7\\\\)"
+              "explain": "Set each factor equal to zero.",
+              "work": "\\(y-2=0\\quad\\text{or}\\quad y+7=0\\)"
             },
             {
-              "explain": "Present the final answers. Substitution of both values back into the factorized binomials confirms the validity of the roots.",
-              "work": "\\\\(y = 2 \\quad \\text{or} \\quad y = -7\\\\)"
+              "explain": "Solve the first equation by undoing the operations on the variable.",
+              "work": "\\(y=2\\)"
+            },
+            {
+              "explain": "Solve the second equation by undoing the operations on the variable.",
+              "work": "\\(y=-7\\)"
+            },
+            {
+              "explain": "Check the first value: one factor becomes zero, so the whole product is zero.",
+              "work": "\\((2-2)\\times(2+7)=0\\)"
+            },
+            {
+              "explain": "Check the second value: one factor becomes zero, so the whole product is zero.",
+              "work": "\\(((-7)-2)\\times((-7)+7)=0\\)"
+            },
+            {
+              "explain": "State both solutions.",
+              "work": "\\(y=2\\ \\text{or}\\ y=-7\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(y=2,\\ -7\\text{ is the only complete answer}\\)"
             }
           ],
           "meta": {
@@ -168,23 +228,43 @@
             "\\\\(k = 5 \\text{ or } k = -8\\\\)"
           ],
           "answer": 0,
-          "hint": "Use the Null Factor Law: if \\(A \\times B = 0\\), then either \\(A = 0\\) or \\(B = 0\\).",
+          "hint": "Set each factor equal to zero.",
           "steps": [
             {
-              "explain": "Analyze the given quadratic equation. We must find the values of variable k. The Null Factor Law will be applied directly.",
-              "work": "\\\\((k + 5)(k + 8) = 0\\\\)"
+              "explain": "The equation is already a product of factors that equals zero, so there is no need to expand it.",
+              "work": "\\((k+5)(k+8)=0\\)"
             },
             {
-              "explain": "Set both linear binomial factors to zero. This sets up two linear relations.",
-              "work": "\\\\(k + 5 = 0 \\quad \\text{or} \\quad k + 8 = 0\\\\)"
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law.",
+              "work": "\\(AB=0\\Rightarrow A=0\\text{ or }B=0\\)"
             },
             {
-              "explain": "Solve both simple equations by transposing the positive values, inverting their signs to negative numbers.",
-              "work": "\\\\(k = -5 \\quad \\text{or} \\quad k = -8\\\\)"
+              "explain": "Set each factor equal to zero.",
+              "work": "\\(k+5=0\\quad\\text{or}\\quad k+8=0\\)"
             },
             {
-              "explain": "Conclude with the calculated roots. Verification shows both -5 and -8 evaluate the quadratic expression to zero.",
-              "work": "\\\\(k = -5 \\quad \\text{or} \\quad k = -8\\\\)"
+              "explain": "Solve the first equation by undoing the operations on the variable.",
+              "work": "\\(k=-5\\)"
+            },
+            {
+              "explain": "Solve the second equation by undoing the operations on the variable.",
+              "work": "\\(k=-8\\)"
+            },
+            {
+              "explain": "Check the first value: one factor becomes zero, so the whole product is zero.",
+              "work": "\\(((-5)+5)\\times((-5)+8)=0\\)"
+            },
+            {
+              "explain": "Check the second value: one factor becomes zero, so the whole product is zero.",
+              "work": "\\(((-8)+5)\\times((-8)+8)=0\\)"
+            },
+            {
+              "explain": "State both solutions.",
+              "work": "\\(k=-5\\ \\text{or}\\ k=-8\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(k=-5,\\ -8\\text{ is the only complete answer}\\)"
             }
           ],
           "meta": {
@@ -204,23 +284,43 @@
             "\\\\(n = -8 \\text{ or } n = -3\\\\)"
           ],
           "answer": 0,
-          "hint": "Use the Null Factor Law: if \\(A \\times B = 0\\), then either \\(A = 0\\) or \\(B = 0\\).",
+          "hint": "Set each factor equal to zero.",
           "steps": [
             {
-              "explain": "Examine the factorised quadratic equation. We need to solve for variable n. The Null Factor Law will be used.",
-              "work": "\\\\((n - 8)(n - 3) = 0\\\\)"
+              "explain": "The equation is already a product of factors that equals zero, so there is no need to expand it.",
+              "work": "\\((n-8)(n-3)=0\\)"
             },
             {
-              "explain": "Set both factors equal to zero.",
-              "work": "\\\\(n - 8 = 0 \\quad \\text{or} \\quad n - 3 = 0\\\\)"
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law.",
+              "work": "\\(AB=0\\Rightarrow A=0\\text{ or }B=0\\)"
             },
             {
-              "explain": "Solve for n in each relation by transposing the negative constants, making them positive values on the right side.",
-              "work": "\\\\(n = 8 \\quad \\text{or} \\quad n = 3\\\\)"
+              "explain": "Set each factor equal to zero.",
+              "work": "\\(n-8=0\\quad\\text{or}\\quad n-3=0\\)"
             },
             {
-              "explain": "Confirm the final solutions. Checking by substituting the values into the original expression validates the correctness of the results.",
-              "work": "\\\\(n = 8 \\quad \\text{or} \\quad n = 3\\\\)"
+              "explain": "Solve the first equation by undoing the operations on the variable.",
+              "work": "\\(n=8\\)"
+            },
+            {
+              "explain": "Solve the second equation by undoing the operations on the variable.",
+              "work": "\\(n=3\\)"
+            },
+            {
+              "explain": "Check the first value: one factor becomes zero, so the whole product is zero.",
+              "work": "\\((8-8)\\times(8-3)=0\\)"
+            },
+            {
+              "explain": "Check the second value: one factor becomes zero, so the whole product is zero.",
+              "work": "\\((3-8)\\times(3-3)=0\\)"
+            },
+            {
+              "explain": "State both solutions.",
+              "work": "\\(n=8\\ \\text{or}\\ n=3\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(n=8,\\ 3\\text{ is the only complete answer}\\)"
             }
           ],
           "meta": {
@@ -1496,19 +1596,51 @@
             "\\\\(p = -8 \\text{ only}\\\\)"
           ],
           "answer": 2,
-          "hint": "Rearrange the equation to make one side zero, factorise out the common term, and solve.",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "steps": [
             {
-              "explain": "Observe the quadratic relation containing a squared variable and a positive constant. We plan to take the square root of both sides, remembering to include both positive and negative roots.",
-              "work": "\\\\(p^2 = 64\\\\)"
+              "explain": "Start from the given equation and subtract 64 from both sides to get zero on one side.",
+              "work": "\\(p^2=64\\)"
             },
             {
-              "explain": "Take the square root of both sides. This yields two possible values: a positive root and a negative root.",
-              "work": "\\\\(p = \\pm\\sqrt{64}\\\\)"
+              "explain": "The equation must have zero on one side, so we can then use factorising on the standard form.",
+              "work": "\\(p^2-64=0\\)"
             },
             {
-              "explain": "Evaluate the square root of 64.",
-              "work": "\\\\(p = 8 \\quad \\text{or} \\quad p = -8\\\\)"
+              "explain": "Both terms are perfect squares with a minus sign between them, which is a difference of two squares.",
+              "work": "\\((p)^2-8^2=0\\)"
+            },
+            {
+              "explain": "A difference of two squares factorises into one bracket with plus and one with minus.",
+              "work": "\\((p-8)(p+8)=0\\)"
+            },
+            {
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+              "work": "\\(p-8=0\\quad\\text{or}\\quad p+8=0\\)"
+            },
+            {
+              "explain": "Solve the first factor by doing the opposite operation on both sides.",
+              "work": "\\(p=8\\)"
+            },
+            {
+              "explain": "Solve the second factor by doing the opposite operation on both sides.",
+              "work": "\\(p=-8\\)"
+            },
+            {
+              "explain": "Check the first value by substituting it into the equation; it should give zero.",
+              "work": "\\(8^2-64=0\\)"
+            },
+            {
+              "explain": "Check the second value by substituting it into the equation; it should give zero.",
+              "work": "\\((-8)^2-64=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(p=8\\ \\text{or}\\ p=-8\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(p=8,\\ -8\\text{ is the only complete answer}\\)"
             }
           ],
           "meta": {
@@ -1568,23 +1700,35 @@
             "\\\\(x = 4 \\text{ or } x = -4\\\\)"
           ],
           "answer": 1,
-          "hint": "Rearrange the equation to make one side zero, factorise out the common term, and solve.",
+          "hint": "A square is never negative.",
           "steps": [
             {
-              "explain": "Examine the quadratic equation. We plan to isolate the squared variable term to analyze the existence of real roots.",
-              "work": "\\\\(x^2 + 16 = 0\\\\)"
+              "explain": "Rearrange so that the squared term is on its own.",
+              "work": "\\(x^2+16=0\\)"
             },
             {
-              "explain": "Subtract 16 from both sides of the equation.",
-              "work": "\\\\(x^2 = -16\\\\)"
+              "explain": "Subtract 16 from both sides.",
+              "work": "\\(x^2=-16\\)"
             },
             {
-              "explain": "Take the square root of both sides. A common error is evaluating the square root of a negative number as a negative real number (e.g., -4). Since the square of any real number is always non-negative, a real number cannot square to -16.",
-              "work": "\\\\(x = \\pm\\sqrt{-16}\\\\)"
+              "explain": "A real number multiplied by itself is never negative.",
+              "work": "\\(x^2\\ge0\\)"
             },
             {
-              "explain": "Conclude that no real number satisfies this relation.",
-              "work": "\\\\(\\text{No real solutions}\\\\)"
+              "explain": "So no real number can have a square equal to negative 16.",
+              "work": "\\(x^2=-16\\text{ is impossible}\\)"
+            },
+            {
+              "explain": "Check with a positive and a negative value: both give a positive square.",
+              "work": "\\(4^2+16=32,\\quad(-4)^2+16=32\\)"
+            },
+            {
+              "explain": "State the conclusion.",
+              "work": "\\(\\text{No real solutions}\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(x=\\text{ is the only complete answer}\\)"
             }
           ],
           "meta": {
@@ -1644,23 +1788,47 @@
             "\\\\(m = 2 \\text{ or } m = -2\\\\)"
           ],
           "answer": 3,
-          "hint": "Find factors of the constant term that add up to the coefficient of the middle linear term.",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "steps": [
             {
-              "explain": "Examine the quadratic equation representing a difference of two squares. We need to solve for variable m using the difference of squares identity.",
-              "work": "\\\\(m^2 - 4 = 0\\\\)"
+              "explain": "The equation must have zero on one side, so we can then use factorising on the standard form.",
+              "work": "\\(m^2-4=0\\)"
             },
             {
-              "explain": "Apply the difference of squares identity: a^2 - b^2 = (a - b)(a + b). Here, 4 is equal to 2^2.",
-              "work": "\\\\((m - 2)(m + 2) = 0\\\\)"
+              "explain": "Both terms are perfect squares with a minus sign between them, which is a difference of two squares.",
+              "work": "\\((m)^2-2^2=0\\)"
             },
             {
-              "explain": "Apply the Null Factor Law.",
-              "work": "\\\\(m - 2 = 0 \\quad \\text{or} \\quad m + 2 = 0\\\\)"
+              "explain": "A difference of two squares factorises into one bracket with plus and one with minus.",
+              "work": "\\((m-2)(m+2)=0\\)"
             },
             {
-              "explain": "Solve both linear binomial relations.",
-              "work": "\\\\(m = 2 \\quad \\text{or} \\quad m = -2\\\\)"
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+              "work": "\\(m-2=0\\quad\\text{or}\\quad m+2=0\\)"
+            },
+            {
+              "explain": "Solve the first factor by doing the opposite operation on both sides.",
+              "work": "\\(m=2\\)"
+            },
+            {
+              "explain": "Solve the second factor by doing the opposite operation on both sides.",
+              "work": "\\(m=-2\\)"
+            },
+            {
+              "explain": "Check the first value by substituting it into the equation; it should give zero.",
+              "work": "\\(2^2-4=0\\)"
+            },
+            {
+              "explain": "Check the second value by substituting it into the equation; it should give zero.",
+              "work": "\\((-2)^2-4=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(m=2\\ \\text{or}\\ m=-2\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(m=2,\\ -2\\text{ is the only complete answer}\\)"
             }
           ],
           "meta": {
@@ -1680,23 +1848,47 @@
             "\\\\(y = -4 \\text{ only}\\\\)"
           ],
           "answer": 1,
-          "hint": "Find factors of the constant term that add up to the coefficient of the middle linear term.",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "steps": [
             {
-              "explain": "Identify the quadratic equation with a common variable and scalar factor. We plan to extract the highest common factor.",
-              "work": "\\\\(3y^2 + 12y = 0\\\\)"
+              "explain": "The equation must have zero on one side, so we can then use factorising on the standard form.",
+              "work": "\\(3y^2+12y=0\\)"
             },
             {
-              "explain": "Factor out the highest common factor, which is 3y, from the expression.",
-              "work": "\\\\(3y(y + 4) = 0\\\\)"
+              "explain": "Every term has a common factor, so divide both sides by it to make the numbers smaller.",
+              "work": "\\(\\text{divide by }3:\\quad y^2+4y=0\\)"
             },
             {
-              "explain": "Apply the Null Factor Law to separate the factors.",
-              "work": "\\\\(3y = 0 \\quad \\text{or} \\quad y + 4 = 0\\\\)"
+              "explain": "There is no constant term, so the variable is a common factor of both terms. Take it out in front of a bracket.",
+              "work": "\\(y(y+4)=0\\)"
             },
             {
-              "explain": "Solve both linear equations for y.",
-              "work": "\\\\(y = 0 \\quad \\text{or} \\quad y = -4\\\\)"
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+              "work": "\\(y=0\\quad\\text{or}\\quad y+4=0\\)"
+            },
+            {
+              "explain": "This factor is the variable itself, so it gives a solution straight away.",
+              "work": "\\(y=0\\)"
+            },
+            {
+              "explain": "Solve the second factor by doing the opposite operation on both sides.",
+              "work": "\\(y=-4\\)"
+            },
+            {
+              "explain": "Check the first value by substituting it into the equation; it should give zero.",
+              "work": "\\(0^2+4\\times0=0\\)"
+            },
+            {
+              "explain": "Check the second value by substituting it into the equation; it should give zero.",
+              "work": "\\((-4)^2+4\\times(-4)=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(y=0\\ \\text{or}\\ y=-4\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(y=0,\\ -4\\text{ is the only complete answer}\\)"
             }
           ],
           "meta": {
@@ -1716,23 +1908,47 @@
             "\\\\(m = 7 \\text{ only}\\\\)"
           ],
           "answer": 1,
-          "hint": "Find factors of the constant term that add up to the coefficient of the middle linear term.",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "steps": [
             {
-              "explain": "Observe the quadratic equation. We plan to factorise the binomial by extracting the highest common factor.",
-              "work": "\\\\(2m^2 - 14m = 0\\\\)"
+              "explain": "The equation must have zero on one side, so we can then use factorising on the standard form.",
+              "work": "\\(2m^2-14m=0\\)"
             },
             {
-              "explain": "Factor out the highest common factor 2m from the binomial expression.",
-              "work": "\\\\(2m(m - 7) = 0\\\\)"
+              "explain": "Every term has a common factor, so divide both sides by it to make the numbers smaller.",
+              "work": "\\(\\text{divide by }2:\\quad m^2-7m=0\\)"
             },
             {
-              "explain": "Apply the Null Factor Law.",
-              "work": "\\\\(2m = 0 \\quad \\text{or} \\quad m - 7 = 0\\\\)"
+              "explain": "There is no constant term, so the variable is a common factor of both terms. Take it out in front of a bracket.",
+              "work": "\\(m(m-7)=0\\)"
             },
             {
-              "explain": "Solve both equations for m.",
-              "work": "\\\\(m = 0 \\quad \\text{or} \\quad m = 7\\\\)"
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+              "work": "\\(m-7=0\\quad\\text{or}\\quad m=0\\)"
+            },
+            {
+              "explain": "Solve the first factor by doing the opposite operation on both sides.",
+              "work": "\\(m=7\\)"
+            },
+            {
+              "explain": "This factor is the variable itself, so it gives a solution straight away.",
+              "work": "\\(m=0\\)"
+            },
+            {
+              "explain": "Check the first value by substituting it into the equation; it should give zero.",
+              "work": "\\(7^2-7\\times7=0\\)"
+            },
+            {
+              "explain": "Check the second value by substituting it into the equation; it should give zero.",
+              "work": "\\(0^2-7\\times0=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(m=7\\ \\text{or}\\ m=0\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(m=7,\\ 0\\text{ is the only complete answer}\\)"
             }
           ],
           "meta": {
@@ -1752,23 +1968,47 @@
             "\\\\(p = -3 \\text{ only}\\\\)"
           ],
           "answer": 2,
-          "hint": "Find factors of the constant term that add up to the coefficient of the middle linear term.",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "steps": [
             {
-              "explain": "Observe the quadratic trinomial relation without constant term. We plan to extract the highest common factor.",
-              "work": "\\\\(5p^2 + 15p = 0\\\\)"
+              "explain": "The equation must have zero on one side, so we can then use factorising on the standard form.",
+              "work": "\\(5p^2+15p=0\\)"
             },
             {
-              "explain": "Factorise the common expression 5p from both terms.",
-              "work": "\\\\(5p(p + 3) = 0\\\\)"
+              "explain": "Every term has a common factor, so divide both sides by it to make the numbers smaller.",
+              "work": "\\(\\text{divide by }5:\\quad p^2+3p=0\\)"
             },
             {
-              "explain": "Apply the Null Factor Law.",
-              "work": "\\\\(5p = 0 \\quad \\text{or} \\quad p + 3 = 0\\\\)"
+              "explain": "There is no constant term, so the variable is a common factor of both terms. Take it out in front of a bracket.",
+              "work": "\\(p(p+3)=0\\)"
             },
             {
-              "explain": "Solve for variable p.",
-              "work": "\\\\(p = 0 \\quad \\text{or} \\quad p = -3\\\\)"
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+              "work": "\\(p=0\\quad\\text{or}\\quad p+3=0\\)"
+            },
+            {
+              "explain": "This factor is the variable itself, so it gives a solution straight away.",
+              "work": "\\(p=0\\)"
+            },
+            {
+              "explain": "Solve the second factor by doing the opposite operation on both sides.",
+              "work": "\\(p=-3\\)"
+            },
+            {
+              "explain": "Check the first value by substituting it into the equation; it should give zero.",
+              "work": "\\(0^2+3\\times0=0\\)"
+            },
+            {
+              "explain": "Check the second value by substituting it into the equation; it should give zero.",
+              "work": "\\((-3)^2+3\\times(-3)=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(p=0\\ \\text{or}\\ p=-3\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(p=0,\\ -3\\text{ is the only complete answer}\\)"
             }
           ],
           "meta": {
@@ -2468,23 +2708,59 @@
             "\\\\(y = -2 \\text{ or } y = -5\\\\)"
           ],
           "answer": 1,
-          "hint": "Rearrange the equation to make one side zero, factorise out the common term, and solve.",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "steps": [
             {
-              "explain": "Multiply the entire equation by -1 to make the leading coefficient positive, and rearrange in descending powers.",
-              "work": "\\\\(y^2 - 3y - 10 = 0\\\\)"
+              "explain": "The squared term is negative. Write the terms in order, highest power first.",
+              "work": "\\(10+3y-y^2=0\\)"
             },
             {
-              "explain": "Find factors of -10 that sum to -3. The integers are -5 and 2.",
-              "work": "\\\\((y - 5)(y + 2) = 0\\\\)"
+              "explain": "The equation must have zero on one side, so we can then use factorising on the standard form.",
+              "work": "\\(-y^2+3y+10=0\\)"
             },
             {
-              "explain": "Apply the Null Factor Law.",
-              "work": "\\\\(y - 5 = 0 \\quad \\text{or} \\quad y + 2 = 0\\\\)"
+              "explain": "Every term has a common factor, so divide both sides by it to make the numbers smaller.",
+              "work": "\\(\\text{divide by }-1:\\quad y^2-3y-10=0\\)"
             },
             {
-              "explain": "Solve both simple equations for y.",
-              "work": "\\\\(y = 5 \\quad \\text{or} \\quad y = -2\\\\)"
+              "explain": "Find two numbers that multiply to a times c and add to b. These let us split the middle term.",
+              "work": "\\(ac=-10,\\quad b=-3\\)"
+            },
+            {
+              "explain": "The pair that works is found by listing factors of the product and checking their sum.",
+              "work": "\\(2\\times(-5)=-10,\\quad 2+(-5)=-3\\)"
+            },
+            {
+              "explain": "Write the equation as a product of two brackets.",
+              "work": "\\((y-5)(y+2)=0\\)"
+            },
+            {
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+              "work": "\\(y-5=0\\quad\\text{or}\\quad y+2=0\\)"
+            },
+            {
+              "explain": "Solve the first factor by doing the opposite operation on both sides.",
+              "work": "\\(y=5\\)"
+            },
+            {
+              "explain": "Solve the second factor by doing the opposite operation on both sides.",
+              "work": "\\(y=-2\\)"
+            },
+            {
+              "explain": "Check the first value by substituting it into the equation; it should give zero.",
+              "work": "\\(5^2-3\\times5-10=0\\)"
+            },
+            {
+              "explain": "Check the second value by substituting it into the equation; it should give zero.",
+              "work": "\\((-2)^2-3\\times(-2)-10=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(y=5\\ \\text{or}\\ y=-2\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(y=5,\\ -2\\text{ is the only complete answer}\\)"
             }
           ],
           "meta": {
@@ -2744,23 +3020,63 @@
             "\\\\(k = -\\dfrac{2}{3} \\text{ or } k = \\dfrac{5}{2}\\\\)"
           ],
           "answer": 3,
-          "hint": "Find factors of the constant term that add up to the coefficient of the middle linear term.",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "steps": [
             {
-              "explain": "Divide all terms of the equation by the common factor 10 to simplify.",
-              "work": "\\\\(6k^2 - 13k - 10 = 0\\\\)"
+              "explain": "The equation must have zero on one side, so we can then use factorising on the standard form.",
+              "work": "\\(60k^2-110k-100=0\\)"
             },
             {
-              "explain": "Take out the common factor 10 to get \\(6k^2 - 11k - 10 = 0\\), then split the middle term using factors of \\(6 \\times (-10) = -60\\) that sum to \\(-11\\): these are \\(-15\\) and \\(4\\).",
-              "work": "\\\\(6k^2 - 11k - 10 = 0\\\\)"
+              "explain": "Every term has a common factor, so divide both sides by it to make the numbers smaller.",
+              "work": "\\(\\text{divide by }10:\\quad 6k^2-11k-10=0\\)"
             },
             {
-              "explain": "Factorise the simplified expression.",
-              "work": "\\\\((3k + 2)(2k - 5) = 0\\\\)"
+              "explain": "Find two numbers that multiply to a times c and add to b. These let us split the middle term.",
+              "work": "\\(ac=-60,\\quad b=-11\\)"
             },
             {
-              "explain": "Apply the Null Factor Law and solve for k.",
-              "work": "\\\\(k = -\\dfrac{2}{3} \\quad \\text{or} \\quad k = \\dfrac{5}{2}\\\\)"
+              "explain": "The pair that works is found by listing factors of the product and checking their sum.",
+              "work": "\\(4\\times(-15)=-60,\\quad 4+(-15)=-11\\)"
+            },
+            {
+              "explain": "Rewrite the middle term using those two numbers so the four terms can be grouped.",
+              "work": "\\(6k^2+4k-15k-10=0\\)"
+            },
+            {
+              "explain": "Take the common factor out of the first pair and out of the second pair. Both brackets come out the same.",
+              "work": "\\(2k(3k+2)-5(3k+2)=0\\)"
+            },
+            {
+              "explain": "Write the equation as a product of two brackets.",
+              "work": "\\((2k-5)(3k+2)=0\\)"
+            },
+            {
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+              "work": "\\(2k-5=0\\quad\\text{or}\\quad 3k+2=0\\)"
+            },
+            {
+              "explain": "Solve the first factor: move the number across, then divide by the number in front of the variable.",
+              "work": "\\(2k=5,\\quad k=\\dfrac{5}{2}\\)"
+            },
+            {
+              "explain": "Solve the second factor: move the number across, then divide by the number in front of the variable.",
+              "work": "\\(3k=-2,\\quad k=-\\dfrac{2}{3}\\)"
+            },
+            {
+              "explain": "Check the first value by substituting it into the equation; it should give zero.",
+              "work": "\\(6(\\dfrac{5}{2})^2-11\\times(\\dfrac{5}{2})-10=0\\)"
+            },
+            {
+              "explain": "Check the second value by substituting it into the equation; it should give zero.",
+              "work": "\\(6(-\\dfrac{2}{3})^2-11\\times(-\\dfrac{2}{3})-10=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(k=\\dfrac{5}{2}\\ \\text{or}\\ k=-\\dfrac{2}{3}\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(k=\\dfrac{5}{2},\\ -\\dfrac{2}{3}\\text{ is the only complete answer}\\)"
             }
           ],
           "meta": {
@@ -2860,23 +3176,63 @@
             "\\\\(m = -4 \\text{ or } m = \\dfrac{2}{5}\\\\)"
           ],
           "answer": 0,
-          "hint": "Find factors of the constant term that add up to the coefficient of the middle linear term.",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "steps": [
             {
-              "explain": "Divide all terms of the equation by the common factor 3 to simplify.",
-              "work": "\\\\(5m^2 - 18m + 8 = 0\\\\)"
+              "explain": "The equation must have zero on one side, so we can then use factorising on the standard form.",
+              "work": "\\(15m^2-66m+24=0\\)"
             },
             {
-              "explain": "Take out the common factor 3 to get \\(5m^2 - 22m + 8 = 0\\), then split the middle term using factors of \\(5 \\times 8 = 40\\) that sum to \\(-22\\): these are \\(-20\\) and \\(-2\\).",
-              "work": "\\\\(5m^2 - 22m + 8 = 0\\\\)"
+              "explain": "Every term has a common factor, so divide both sides by it to make the numbers smaller.",
+              "work": "\\(\\text{divide by }3:\\quad 5m^2-22m+8=0\\)"
             },
             {
-              "explain": "Factorise the trinomial.",
-              "work": "\\\\((5m - 2)(m - 4) = 0\\\\)"
+              "explain": "Find two numbers that multiply to a times c and add to b. These let us split the middle term.",
+              "work": "\\(ac=40,\\quad b=-22\\)"
             },
             {
-              "explain": "Apply the Null Factor Law.",
-              "work": "\\\\(m = \\dfrac{2}{5} \\quad \\text{or} \\quad m = 4\\\\)"
+              "explain": "The pair that works is found by listing factors of the product and checking their sum.",
+              "work": "\\(-2\\times(-20)=40,\\quad -2+(-20)=-22\\)"
+            },
+            {
+              "explain": "Rewrite the middle term using those two numbers so the four terms can be grouped.",
+              "work": "\\(5m^2-2m-20m+8=0\\)"
+            },
+            {
+              "explain": "Take the common factor out of the first pair and out of the second pair. Both brackets come out the same.",
+              "work": "\\(m(5m-2)-4(5m-2)=0\\)"
+            },
+            {
+              "explain": "Write the equation as a product of two brackets.",
+              "work": "\\((m-4)(5m-2)=0\\)"
+            },
+            {
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+              "work": "\\(m-4=0\\quad\\text{or}\\quad 5m-2=0\\)"
+            },
+            {
+              "explain": "Solve the first factor by doing the opposite operation on both sides.",
+              "work": "\\(m=4\\)"
+            },
+            {
+              "explain": "Solve the second factor: move the number across, then divide by the number in front of the variable.",
+              "work": "\\(5m=2,\\quad m=\\dfrac{2}{5}\\)"
+            },
+            {
+              "explain": "Check the first value by substituting it into the equation; it should give zero.",
+              "work": "\\(54^2-22\\times4+8=0\\)"
+            },
+            {
+              "explain": "Check the second value by substituting it into the equation; it should give zero.",
+              "work": "\\(5(\\dfrac{2}{5})^2-22\\times(\\dfrac{2}{5})+8=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(m=4\\ \\text{or}\\ m=\\dfrac{2}{5}\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(m=4,\\ \\dfrac{2}{5}\\text{ is the only complete answer}\\)"
             }
           ],
           "meta": {
@@ -2976,19 +3332,47 @@
             "\\(m=\\dfrac12, -\\dfrac12\\)"
           ],
           "answer": 0,
-          "hint": "Rearrange to have zero on one side, then factorise — do NOT divide both sides by \\(m\\) (that loses the \\(m=0\\) solution).",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "steps": [
             {
-              "explain": "Rearrange so one side is zero.",
+              "explain": "Subtract m from both sides. Do not divide by m, because that would lose the solution m = 0.",
+              "work": "\\(4m^2=m\\)"
+            },
+            {
+              "explain": "The equation must have zero on one side, so we can then use factorising on the standard form.",
               "work": "\\(4m^2-m=0\\)"
             },
             {
-              "explain": "Factorise out the common factor \\(m\\) (never divide both sides by \\(m\\), as that discards the solution \\(m=0\\)).",
+              "explain": "There is no constant term, so the variable is a common factor of both terms. Take it out in front of a bracket.",
               "work": "\\(m(4m-1)=0\\)"
             },
             {
-              "explain": "Solve each factor.",
-              "work": "\\(m=0\\) or \\(4m-1=0 \\Rightarrow m=\\dfrac14\\)"
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+              "work": "\\(4m-1=0\\quad\\text{or}\\quad m=0\\)"
+            },
+            {
+              "explain": "Solve the first factor: move the number across, then divide by the number in front of the variable.",
+              "work": "\\(4m=1,\\quad m=\\dfrac{1}{4}\\)"
+            },
+            {
+              "explain": "This factor is the variable itself, so it gives a solution straight away.",
+              "work": "\\(m=0\\)"
+            },
+            {
+              "explain": "Check the first value by substituting it into the equation; it should give zero.",
+              "work": "\\(4(\\dfrac{1}{4})^2-1\\times(\\dfrac{1}{4})=0\\)"
+            },
+            {
+              "explain": "Check the second value by substituting it into the equation; it should give zero.",
+              "work": "\\(40^2-1\\times0=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(m=\\dfrac{1}{4}\\ \\text{or}\\ m=0\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(m=\\dfrac{1}{4},\\ 0\\text{ is the only complete answer}\\)"
             }
           ],
           "meta": {
@@ -3011,7 +3395,7 @@
             "\\(x=4\\) or \\(x=-4\\)"
           ],
           "answer": 1,
-          "hint": "If a square equals 16, its expression can be either 4 or −4.",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "keyPoints": [
             {
               "text": "Solve \\( (x+2)^2=16 \\)",
@@ -3020,20 +3404,56 @@
           ],
           "steps": [
             {
-              "explain": "Take both square roots of 16.",
-              "work": "\\(x+2=4\\quad\\text{or}\\quad x+2=-4\\)"
+              "explain": "Expand the square on the left side.",
+              "work": "\\((x+2)^2=x^2+4x+4\\)"
             },
             {
-              "explain": "Solve each linear equation.",
-              "work": "\\(x=4-2=2\\quad\\text{or}\\quad x=-4-2=-6\\)"
+              "explain": "Subtract 16 from both sides to make the right side zero.",
+              "work": "\\(x^2+4x+4-16=0\\)"
             },
             {
-              "explain": "Check both values in the original squared equation.",
-              "work": "\\((2+2)^2=16,\\quad(-6+2)^2=16\\)"
+              "explain": "The equation must have zero on one side, so we can then use factorising on the standard form.",
+              "work": "\\(x^2+4x-12=0\\)"
             },
             {
-              "explain": "Both values satisfy the equation.",
-              "work": "\\(\\boxed{x=2\\text{ or }x=-6}\\)"
+              "explain": "Find two numbers that multiply to a times c and add to b. These let us split the middle term.",
+              "work": "\\(ac=-12,\\quad b=4\\)"
+            },
+            {
+              "explain": "The pair that works is found by listing factors of the product and checking their sum.",
+              "work": "\\(6\\times(-2)=-12,\\quad 6+(-2)=4\\)"
+            },
+            {
+              "explain": "Write the equation as a product of two brackets.",
+              "work": "\\((x-2)(x+6)=0\\)"
+            },
+            {
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+              "work": "\\(x-2=0\\quad\\text{or}\\quad x+6=0\\)"
+            },
+            {
+              "explain": "Solve the first factor by doing the opposite operation on both sides.",
+              "work": "\\(x=2\\)"
+            },
+            {
+              "explain": "Solve the second factor by doing the opposite operation on both sides.",
+              "work": "\\(x=-6\\)"
+            },
+            {
+              "explain": "Check the first value by substituting it into the equation; it should give zero.",
+              "work": "\\(2^2+4\\times2-12=0\\)"
+            },
+            {
+              "explain": "Check the second value by substituting it into the equation; it should give zero.",
+              "work": "\\((-6)^2+4\\times(-6)-12=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(x=2\\ \\text{or}\\ x=-6\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(x=2,\\ -6\\text{ is the only complete answer}\\)"
             }
           ],
           "timeLimit": 60,
@@ -3055,7 +3475,7 @@
             "\\(9\\text{ s}\\)"
           ],
           "answer": 1,
-          "hint": "Set the height to zero and factor out t. Discard the launch time t = 0.",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "keyPoints": [
             {
               "text": "\\(h=-t^2+6t\\)",
@@ -3064,20 +3484,52 @@
           ],
           "steps": [
             {
-              "explain": "At ground level, set h = 0.",
+              "explain": "The ball is on the ground when its height is zero.",
+              "work": "\\(h=0\\)"
+            },
+            {
+              "explain": "Set the height formula equal to zero.",
               "work": "\\(-t^2+6t=0\\)"
             },
             {
-              "explain": "Factor the quadratic.",
-              "work": "\\(-t(t-6)=0\\)"
+              "explain": "The equation must have zero on one side, so we can then use factorising on the standard form.",
+              "work": "\\(-t^2+6t=0\\)"
             },
             {
-              "explain": "The roots are t = 0 and t = 6; t = 0 is the launch.",
-              "work": "\\(t=0\\text{ or }t=6\\)"
+              "explain": "Every term has a common factor, so divide both sides by it to make the numbers smaller.",
+              "work": "\\(\\text{divide by }-1:\\quad t^2-6t=0\\)"
             },
             {
-              "explain": "Use the later time for the return.",
-              "work": "\\(\\boxed{6\\text{ s}}\\)"
+              "explain": "There is no constant term, so the variable is a common factor of both terms. Take it out in front of a bracket.",
+              "work": "\\(t(t-6)=0\\)"
+            },
+            {
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+              "work": "\\(t-6=0\\quad\\text{or}\\quad t=0\\)"
+            },
+            {
+              "explain": "Solve the first factor by doing the opposite operation on both sides.",
+              "work": "\\(t=6\\)"
+            },
+            {
+              "explain": "This factor is the variable itself, so it gives a solution straight away.",
+              "work": "\\(t=0\\)"
+            },
+            {
+              "explain": "Check the first value by substituting it into the equation; it should give zero.",
+              "work": "\\(6^2-6\\times6=0\\)"
+            },
+            {
+              "explain": "Check the second value by substituting it into the equation; it should give zero.",
+              "work": "\\(0^2-6\\times0=0\\)"
+            },
+            {
+              "explain": "t = 0 is the launch time, so the return to the ground is the other solution.",
+              "work": "\\(t=6\\text{ s}\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(t=6\\text{ is the only complete answer}\\)"
             }
           ],
           "timeLimit": 60,
@@ -3108,7 +3560,7 @@
             "\\(x=-3\\) only"
           ],
           "answer": 0,
-          "hint": "The product is zero when at least one factor is zero. Set each factor equal to zero.",
+          "hint": "Set each factor equal to zero.",
           "keyPoints": [
             {
               "text": "\\(2x(x+3)=0\\)",
@@ -3117,16 +3569,40 @@
           ],
           "steps": [
             {
-              "explain": "The equation is already written as a product equal to zero. Use the zero-product rule: if \\(AB=0\\), then \\(A=0\\) or \\(B=0\\).",
-              "work": "\\(2x(x+3)=0\\Rightarrow 2x=0\\quad\\text{or}\\quad x+3=0\\)"
+              "explain": "The equation is already a product of factors that equals zero, so there is no need to expand it.",
+              "work": "\\(2x(x+3)=0\\)"
             },
             {
-              "explain": "Solve each simple equation separately.",
-              "work": "\\(2x=0\\Rightarrow x=0\\qquad x+3=0\\Rightarrow x=-3\\)"
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law.",
+              "work": "\\(AB=0\\Rightarrow A=0\\text{ or }B=0\\)"
             },
             {
-              "explain": "Both values make the original product zero, so both are solutions.",
-              "work": "\\(\\boxed{x=0\\text{ or }x=-3}\\)"
+              "explain": "Set each factor equal to zero.",
+              "work": "\\(x=0\\quad\\text{or}\\quad x+3=0\\)"
+            },
+            {
+              "explain": "Solve the first equation by undoing the operations on the variable.",
+              "work": "\\(x=0\\)"
+            },
+            {
+              "explain": "Solve the second equation by undoing the operations on the variable.",
+              "work": "\\(x=-3\\)"
+            },
+            {
+              "explain": "Check the first value: one factor becomes zero, so the whole product is zero.",
+              "work": "\\((0)\\times(0+3)=0\\)"
+            },
+            {
+              "explain": "Check the second value: one factor becomes zero, so the whole product is zero.",
+              "work": "\\(((-3))\\times((-3)+3)=0\\)"
+            },
+            {
+              "explain": "State both solutions.",
+              "work": "\\(x=0\\ \\text{or}\\ x=-3\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(x=0,\\ -3\\text{ is the only complete answer}\\)"
             }
           ]
         },
@@ -3134,19 +3610,71 @@
           "id": "sbh2019-y10-a05a",
           "difficulty": "medium",
           "stem": "Solve for the value of \\(x\\), leave answers in surd form if necessary: \\((3x+1)^2-25=0\\).",
-          "hint": "Recognise a difference of squares: (u^2-5^2=(u-5)(u+5)). Remember that both factors can equal zero.",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "steps": [
             {
-              "explain": "Use the difference of squares with (u=3x+1).",
-              "work": "\\((3x+1)^2-5^2=0\\Rightarrow(3x+1-5)(3x+1+5)=0\\)"
+              "explain": "Expand the square.",
+              "work": "\\((3x+1)^2=9x^2+6x+1\\)"
             },
             {
-              "explain": "Set each factor equal to zero and solve both linear equations.",
-              "work": "\\(3x-4=0\\Rightarrow x=\\frac43;\\quad3x+6=0\\Rightarrow x=-2\\)"
+              "explain": "Subtract 25 to match the given equation.",
+              "work": "\\(9x^2+6x+1-25=0\\)"
             },
             {
-              "explain": "List both solutions; the quadratic equation has two roots.",
-              "work": "\\(x=\\boxed{-2,\\frac43}\\)"
+              "explain": "The equation must have zero on one side, so we can then use factorising on the standard form.",
+              "work": "\\(9x^2+6x-24=0\\)"
+            },
+            {
+              "explain": "Every term has a common factor, so divide both sides by it to make the numbers smaller.",
+              "work": "\\(\\text{divide by }3:\\quad 3x^2+2x-8=0\\)"
+            },
+            {
+              "explain": "Find two numbers that multiply to a times c and add to b. These let us split the middle term.",
+              "work": "\\(ac=-24,\\quad b=2\\)"
+            },
+            {
+              "explain": "The pair that works is found by listing factors of the product and checking their sum.",
+              "work": "\\(6\\times(-4)=-24,\\quad 6+(-4)=2\\)"
+            },
+            {
+              "explain": "Rewrite the middle term using those two numbers so the four terms can be grouped.",
+              "work": "\\(3x^2+6x-4x-8=0\\)"
+            },
+            {
+              "explain": "Take the common factor out of the first pair and out of the second pair. Both brackets come out the same.",
+              "work": "\\(3x(x+2)-4(x+2)=0\\)"
+            },
+            {
+              "explain": "Write the equation as a product of two brackets.",
+              "work": "\\((3x-4)(x+2)=0\\)"
+            },
+            {
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+              "work": "\\(3x-4=0\\quad\\text{or}\\quad x+2=0\\)"
+            },
+            {
+              "explain": "Solve the first factor: move the number across, then divide by the number in front of the variable.",
+              "work": "\\(3x=4,\\quad x=\\dfrac{4}{3}\\)"
+            },
+            {
+              "explain": "Solve the second factor by doing the opposite operation on both sides.",
+              "work": "\\(x=-2\\)"
+            },
+            {
+              "explain": "Check the first value by substituting it into the equation; it should give zero.",
+              "work": "\\(3(\\dfrac{4}{3})^2+2\\times(\\dfrac{4}{3})-8=0\\)"
+            },
+            {
+              "explain": "Check the second value by substituting it into the equation; it should give zero.",
+              "work": "\\(3(-2)^2+2\\times(-2)-8=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(x=\\dfrac{4}{3}\\ \\text{or}\\ x=-2\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(x=\\dfrac{4}{3},\\ -2\\text{ is the only complete answer}\\)"
             }
           ],
           "timeLimit": 60,
@@ -3187,23 +3715,51 @@
             "\\(x = 20,\\ 1\\)"
           ],
           "answer": 0,
-          "hint": "Look for two numbers with product 20 and sum −12, then use the Null Factor Law.",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "steps": [
             {
-              "explain": "Product \\(+20\\), sum \\(-12\\): the numbers are \\(-10\\) and \\(-2\\).",
-              "work": "\\((-10)(-2) = 20,\\ (-10) + (-2) = -12\\)"
+              "explain": "The equation must have zero on one side, so we can then use factorising on the standard form.",
+              "work": "\\(x^2-12x+20=0\\)"
             },
             {
-              "explain": "Factorise.",
-              "work": "\\((x - 10)(x - 2) = 0\\)"
+              "explain": "Find two numbers that multiply to a times c and add to b. These let us split the middle term.",
+              "work": "\\(ac=20,\\quad b=-12\\)"
             },
             {
-              "explain": "Null Factor Law: if a product is 0, one of the factors is 0.",
-              "work": "\\(x - 10 = 0 \\ \\text{or}\\ x - 2 = 0\\)"
+              "explain": "The pair that works is found by listing factors of the product and checking their sum.",
+              "work": "\\(-2\\times(-10)=20,\\quad -2+(-10)=-12\\)"
             },
             {
-              "explain": "Solve each.",
-              "work": "\\(x = 10 \\ \\text{or}\\ x = 2\\)  ✓"
+              "explain": "Write the equation as a product of two brackets.",
+              "work": "\\((x-10)(x-2)=0\\)"
+            },
+            {
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+              "work": "\\(x-10=0\\quad\\text{or}\\quad x-2=0\\)"
+            },
+            {
+              "explain": "Solve the first factor by doing the opposite operation on both sides.",
+              "work": "\\(x=10\\)"
+            },
+            {
+              "explain": "Solve the second factor by doing the opposite operation on both sides.",
+              "work": "\\(x=2\\)"
+            },
+            {
+              "explain": "Check the first value by substituting it into the equation; it should give zero.",
+              "work": "\\(10^2-12\\times10+20=0\\)"
+            },
+            {
+              "explain": "Check the second value by substituting it into the equation; it should give zero.",
+              "work": "\\(2^2-12\\times2+20=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(x=10\\ \\text{or}\\ x=2\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(x=10,\\ 2\\text{ is the only complete answer}\\)"
             }
           ],
           "keyPoints": [
@@ -3500,7 +4056,7 @@
             "\\(x = -5\\) or \\(x = -2\\)"
           ],
           "answer": 2,
-          "hint": "Apply the Null Factor Law: set each factor equal to 0 and solve separately.",
+          "hint": "Set each factor equal to zero.",
           "keyPoints": [
             {
               "text": "\\((x - 5)(x + 2) = 0\\)",
@@ -3509,20 +4065,40 @@
           ],
           "steps": [
             {
-              "explain": "Apply the Null Factor Law since the product of the two factors is zero.",
-              "work": "x - 5 = 0 \\quad \\text{or} \\quad x + 2 = 0"
+              "explain": "The equation is already a product of factors that equals zero, so there is no need to expand it.",
+              "work": "\\((x-5)(x+2)=0\\)"
             },
             {
-              "explain": "Solve the first linear equation by adding 5 to both sides.",
-              "work": "x = 5"
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law.",
+              "work": "\\(AB=0\\Rightarrow A=0\\text{ or }B=0\\)"
             },
             {
-              "explain": "Solve the second linear equation by subtracting 2 from both sides.",
-              "work": "x = -2"
+              "explain": "Set each factor equal to zero.",
+              "work": "\\(x-5=0\\quad\\text{or}\\quad x+2=0\\)"
             },
             {
-              "explain": "State both solutions together.",
-              "work": "x = 5 \\text{ or } x = -2"
+              "explain": "Solve the first equation by undoing the operations on the variable.",
+              "work": "\\(x=5\\)"
+            },
+            {
+              "explain": "Solve the second equation by undoing the operations on the variable.",
+              "work": "\\(x=-2\\)"
+            },
+            {
+              "explain": "Check the first value: one factor becomes zero, so the whole product is zero.",
+              "work": "\\((5-5)\\times(5+2)=0\\)"
+            },
+            {
+              "explain": "Check the second value: one factor becomes zero, so the whole product is zero.",
+              "work": "\\(((-2)-5)\\times((-2)+2)=0\\)"
+            },
+            {
+              "explain": "State both solutions.",
+              "work": "\\(x=5\\ \\text{or}\\ x=-2\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(x=5,\\ -2\\text{ is the only complete answer}\\)"
             }
           ]
         },
@@ -3540,7 +4116,7 @@
             "\\(x = 3\\) or \\(x = 4\\)"
           ],
           "answer": 3,
-          "hint": "Find two numbers that multiply to +12 and add to -7 (namely -3 and -4), then factorise.",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "keyPoints": [
             {
               "text": "\\(x^2 - 7x + 12 = 0\\)",
@@ -3549,20 +4125,48 @@
           ],
           "steps": [
             {
-              "explain": "Find two numbers whose product is +12 and whose sum is -7: -3 and -4.",
-              "work": "(-3)(-4) = 12, \\quad -3 + (-4) = -7"
+              "explain": "The equation must have zero on one side, so we can then use factorising on the standard form.",
+              "work": "\\(x^2-7x+12=0\\)"
             },
             {
-              "explain": "Write the quadratic in factorised form.",
-              "work": "(x - 3)(x - 4) = 0"
+              "explain": "Find two numbers that multiply to a times c and add to b. These let us split the middle term.",
+              "work": "\\(ac=12,\\quad b=-7\\)"
             },
             {
-              "explain": "Apply the Null Factor Law to each factor.",
-              "work": "x - 3 = 0 \\text{ or } x - 4 = 0"
+              "explain": "The pair that works is found by listing factors of the product and checking their sum.",
+              "work": "\\(-3\\times(-4)=12,\\quad -3+(-4)=-7\\)"
             },
             {
-              "explain": "State both solutions.",
-              "work": "x = 3 \\text{ or } x = 4"
+              "explain": "Write the equation as a product of two brackets.",
+              "work": "\\((x-4)(x-3)=0\\)"
+            },
+            {
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+              "work": "\\(x-4=0\\quad\\text{or}\\quad x-3=0\\)"
+            },
+            {
+              "explain": "Solve the first factor by doing the opposite operation on both sides.",
+              "work": "\\(x=4\\)"
+            },
+            {
+              "explain": "Solve the second factor by doing the opposite operation on both sides.",
+              "work": "\\(x=3\\)"
+            },
+            {
+              "explain": "Check the first value by substituting it into the equation; it should give zero.",
+              "work": "\\(4^2-7\\times4+12=0\\)"
+            },
+            {
+              "explain": "Check the second value by substituting it into the equation; it should give zero.",
+              "work": "\\(3^2-7\\times3+12=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(x=4\\ \\text{or}\\ x=3\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(x=4,\\ 3\\text{ is the only complete answer}\\)"
             }
           ]
         },
@@ -3580,7 +4184,7 @@
             "\\(x = 0\\) or \\(x = -4\\)"
           ],
           "answer": 0,
-          "hint": "Never divide both sides by \\(x\\) (that loses the solution \\(x = 0\\)). Move \\(4x\\) to the left-hand side and factorise.",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "keyPoints": [
             {
               "text": "\\(x^2 = 4x\\)",
@@ -3589,20 +4193,44 @@
           ],
           "steps": [
             {
-              "explain": "Subtract \\(4x\\) from both sides so the right-hand side equals zero.",
-              "work": "\\(x^2 - 4x = 0\\)"
+              "explain": "Subtract 4x from both sides. Do not divide by x, because x could be zero.",
+              "work": "\\(x^2=4x\\)"
             },
             {
-              "explain": "Factor out the common factor \\(x\\).",
-              "work": "\\(x(x - 4) = 0\\)"
+              "explain": "The equation must have zero on one side, so we can then use factorising on the standard form.",
+              "work": "\\(x^2-4x=0\\)"
             },
             {
-              "explain": "Apply the Null Factor Law to each factor.",
-              "work": "\\(x = 0 \\quad \\text{or} \\quad x - 4 = 0\\)"
+              "explain": "There is no constant term, so the variable is a common factor of both terms. Take it out in front of a bracket.",
+              "work": "\\(x(x-4)=0\\)"
             },
             {
-              "explain": "State both solutions.",
-              "work": "\\(x = 0 \\text{ or } x = 4\\)"
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+              "work": "\\(x-4=0\\quad\\text{or}\\quad x=0\\)"
+            },
+            {
+              "explain": "Solve the first factor by doing the opposite operation on both sides.",
+              "work": "\\(x=4\\)"
+            },
+            {
+              "explain": "This factor is the variable itself, so it gives a solution straight away.",
+              "work": "\\(x=0\\)"
+            },
+            {
+              "explain": "Check the first value by substituting it into the equation; it should give zero.",
+              "work": "\\(4^2-4\\times4=0\\)"
+            },
+            {
+              "explain": "Check the second value by substituting it into the equation; it should give zero.",
+              "work": "\\(0^2-4\\times0=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(x=4\\ \\text{or}\\ x=0\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(x=4,\\ 0\\text{ is the only complete answer}\\)"
             }
           ]
         },
@@ -3612,7 +4240,7 @@
           "difficulty": "hard",
           "timeLimit": 60,
           "xp": 1,
-          "stem": "Quadrilateral \\(ABCD\\) has a perimeter of \\(64\\text{ cm}\\) with right angles at \\(B\\) and \\(C\\), \\(AB = 6\\text{ cm}\\), and \\(BC = 8\\text{ cm}\\). Find the lengths of \\(AD\\) and \\(CD\\).",
+          "stem": "Quadrilateral \\(ABCD\\) has a perimeter of \\(64\\text{ cm}\\) with right angles at \\(B\\) and \\(\\angle ACD\\), \\(AB = 6\\text{ cm}\\), and \\(BC = 8\\text{ cm}\\). Find the lengths of \\(AD\\) and \\(CD\\).",
           "options": [
             "\\(AD = 26\\text{ cm}\\) and \\(CD = 24\\text{ cm}\\)",
             "\\(AD = 25\\text{ cm}\\) and \\(CD = 25\\text{ cm}\\)",
@@ -3620,7 +4248,7 @@
             "\\(AD = 30\\text{ cm}\\) and \\(CD = 20\\text{ cm}\\)"
           ],
           "answer": 0,
-          "hint": "Find \\(AC = 10\\text{ cm}\\) using Pythagoras in \\(\\triangle ABC\\), express \\(AD = 50 - CD\\) from the perimeter, then apply Pythagoras in \\(\\triangle ACD\\).",
+          "hint": "Find the diagonal AC first.",
           "keyPoints": [
             {
               "text": "perimeter of \\(64\\text{ cm}\\)",
@@ -3629,27 +4257,68 @@
           ],
           "steps": [
             {
-              "explain": "Use Pythagoras' Theorem in right-angled \\(\\triangle ABC\\) to find diagonal \\(AC\\) (blue).",
-              "work": "\\(AC = \\sqrt{6^2 + 8^2} = \\sqrt{100} = 10\\text{ cm}\\)",
+              "explain": "The perimeter is the total length of the four outside sides.",
+              "work": "\\(AB+BC+CD+DA=64\\)",
               "figure": {
-                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 205\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"55,68 88,28 148,74 134,185\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"55\" y1=\"68\" x2=\"148\" y2=\"74\" stroke=\"#2563eb\" stroke-width=\"2.8\" stroke-dasharray=\"4,3\"/>\n    <polyline points=\"81,36 89,43 96,34\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polyline points=\"136,74 135,86 147,87\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"38\" y=\"72\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"84\" y=\"20\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"156\" y=\"78\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"130\" y=\"200\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >D</text>\n    <text x=\"56\" y=\"44\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">6</text>\n    <text x=\"122\" y=\"46\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">8</text>\n    <text x=\"95\" y=\"65\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" fill=\"#2563eb\" font-size=\"12\">10</text>\n  </svg>"
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 205\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"55,68 88,28 148,74 134,185\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"55\" y1=\"68\" x2=\"148\" y2=\"74\" stroke=\"#64748b\" stroke-width=\"1.6\" stroke-dasharray=\"4,3\"/>\n    <polyline points=\"81,36 89,43 96,34\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polyline points=\"136,74 135,86 147,87\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"38\" y=\"72\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"84\" y=\"20\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"156\" y=\"78\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"130\" y=\"200\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >D</text>\n    <text x=\"56\" y=\"44\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">6</text>\n    <text x=\"122\" y=\"46\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">8</text>\n    \n  <line x1=\"55\" y1=\"68\" x2=\"88\" y2=\"28\" stroke=\"#dc2626\" stroke-width=\"4\"/><line x1=\"88\" y1=\"28\" x2=\"148\" y2=\"74\" stroke=\"#dc2626\" stroke-width=\"4\"/><line x1=\"148\" y1=\"74\" x2=\"134\" y2=\"185\" stroke=\"#dc2626\" stroke-width=\"4\"/><line x1=\"134\" y1=\"185\" x2=\"55\" y2=\"68\" stroke=\"#dc2626\" stroke-width=\"4\"/></svg>"
               }
             },
             {
-              "explain": "Use the perimeter \\(64\\text{ cm}\\) to express \\(AD\\) in terms of \\(CD\\) (let \\(CD = y\\)).",
-              "work": "\\(AD = 64 - 6 - 8 - y = 50 - y\\)"
+              "explain": "Triangle ABC has a right angle at B, so Pythagoras gives the diagonal AC.",
+              "work": "\\(AC=\\sqrt{6^2+8^2}=\\sqrt{100}=10\\text{ cm}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 205\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"55,68 88,28 148,74 134,185\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"55\" y1=\"68\" x2=\"148\" y2=\"74\" stroke=\"#64748b\" stroke-width=\"1.6\" stroke-dasharray=\"4,3\"/>\n    <polyline points=\"81,36 89,43 96,34\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polyline points=\"136,74 135,86 147,87\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"38\" y=\"72\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"84\" y=\"20\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"156\" y=\"78\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"130\" y=\"200\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >D</text>\n    <text x=\"56\" y=\"44\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">6</text>\n    <text x=\"122\" y=\"46\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">8</text>\n    \n  <line x1=\"55\" y1=\"68\" x2=\"88\" y2=\"28\" stroke=\"#dc2626\" stroke-width=\"4\"/><line x1=\"88\" y1=\"28\" x2=\"148\" y2=\"74\" stroke=\"#dc2626\" stroke-width=\"4\"/></svg>"
+              }
             },
             {
-              "explain": "Apply Pythagoras' Theorem in right-angled \\(\\triangle ACD\\) (right angle at \\(C\\)).",
-              "work": "\\((50 - y)^2 = y^2 + 10^2 \\Rightarrow 2500 - 100y + y^2 = y^2 + 100\\)"
+              "explain": "Triangle ACD has a right angle at C, so AD is its hypotenuse.",
+              "work": "\\(AD^2=AC^2+CD^2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 205\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"55,68 88,28 148,74 134,185\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"55\" y1=\"68\" x2=\"148\" y2=\"74\" stroke=\"#64748b\" stroke-width=\"1.6\" stroke-dasharray=\"4,3\"/>\n    <polyline points=\"81,36 89,43 96,34\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polyline points=\"136,74 135,86 147,87\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"38\" y=\"72\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"84\" y=\"20\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"156\" y=\"78\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"130\" y=\"200\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >D</text>\n    <text x=\"56\" y=\"44\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">6</text>\n    <text x=\"122\" y=\"46\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">8</text>\n    \n  <line x1=\"55\" y1=\"68\" x2=\"148\" y2=\"74\" stroke=\"#dc2626\" stroke-width=\"4\"/></svg>"
+              }
             },
             {
-              "explain": "Solve for \\(y = CD\\) and then find \\(AD = 50 - 24\\).",
-              "work": "\\(100y = 2400 \\Rightarrow CD = 24\\text{ cm}, \\quad AD = 26\\text{ cm}\\)"
+              "explain": "Let CD be y. The perimeter then gives AD in terms of y.",
+              "work": "\\(AD=64-6-8-y=50-y\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 205\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"55,68 88,28 148,74 134,185\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"55\" y1=\"68\" x2=\"148\" y2=\"74\" stroke=\"#64748b\" stroke-width=\"1.6\" stroke-dasharray=\"4,3\"/>\n    <polyline points=\"81,36 89,43 96,34\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polyline points=\"136,74 135,86 147,87\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"38\" y=\"72\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"84\" y=\"20\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"156\" y=\"78\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"130\" y=\"200\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >D</text>\n    <text x=\"56\" y=\"44\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">6</text>\n    <text x=\"122\" y=\"46\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">8</text>\n    \n  <line x1=\"148\" y1=\"74\" x2=\"134\" y2=\"185\" stroke=\"#dc2626\" stroke-width=\"4\"/><line x1=\"134\" y1=\"185\" x2=\"55\" y2=\"68\" stroke=\"#dc2626\" stroke-width=\"4\"/></svg>"
+              }
+            },
+            {
+              "explain": "Substitute into Pythagoras for triangle ACD.",
+              "work": "\\((50-y)^2=10^2+y^2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 205\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"55,68 88,28 148,74 134,185\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"55\" y1=\"68\" x2=\"148\" y2=\"74\" stroke=\"#64748b\" stroke-width=\"1.6\" stroke-dasharray=\"4,3\"/>\n    <polyline points=\"81,36 89,43 96,34\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polyline points=\"136,74 135,86 147,87\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"38\" y=\"72\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"84\" y=\"20\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"156\" y=\"78\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"130\" y=\"200\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >D</text>\n    <text x=\"56\" y=\"44\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">6</text>\n    <text x=\"122\" y=\"46\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">8</text>\n    \n  <line x1=\"55\" y1=\"68\" x2=\"148\" y2=\"74\" stroke=\"#dc2626\" stroke-width=\"4\"/><line x1=\"148\" y1=\"74\" x2=\"134\" y2=\"185\" stroke=\"#dc2626\" stroke-width=\"4\"/><line x1=\"134\" y1=\"185\" x2=\"55\" y2=\"68\" stroke=\"#dc2626\" stroke-width=\"4\"/></svg>"
+              }
+            },
+            {
+              "explain": "Expand, cancel the squared terms and solve.",
+              "work": "\\(2500-100y=100,\\quad 100y=2400,\\quad y=24\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 205\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"55,68 88,28 148,74 134,185\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"55\" y1=\"68\" x2=\"148\" y2=\"74\" stroke=\"#64748b\" stroke-width=\"1.6\" stroke-dasharray=\"4,3\"/>\n    <polyline points=\"81,36 89,43 96,34\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polyline points=\"136,74 135,86 147,87\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"38\" y=\"72\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"84\" y=\"20\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"156\" y=\"78\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"130\" y=\"200\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >D</text>\n    <text x=\"56\" y=\"44\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">6</text>\n    <text x=\"122\" y=\"46\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">8</text>\n    \n  <line x1=\"148\" y1=\"74\" x2=\"134\" y2=\"185\" stroke=\"#dc2626\" stroke-width=\"4\"/></svg>"
+              }
+            },
+            {
+              "explain": "Find AD from the perimeter result.",
+              "work": "\\(AD=50-24=26\\text{ cm}\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 205\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"55,68 88,28 148,74 134,185\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"55\" y1=\"68\" x2=\"148\" y2=\"74\" stroke=\"#64748b\" stroke-width=\"1.6\" stroke-dasharray=\"4,3\"/>\n    <polyline points=\"81,36 89,43 96,34\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polyline points=\"136,74 135,86 147,87\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"38\" y=\"72\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"84\" y=\"20\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"156\" y=\"78\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"130\" y=\"200\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >D</text>\n    <text x=\"56\" y=\"44\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">6</text>\n    <text x=\"122\" y=\"46\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">8</text>\n    \n  <line x1=\"134\" y1=\"185\" x2=\"55\" y2=\"68\" stroke=\"#dc2626\" stroke-width=\"4\"/></svg>"
+              }
+            },
+            {
+              "explain": "Check the perimeter and the right triangle.",
+              "work": "\\(6+8+24+26=64,\\quad 10^2+24^2=676=26^2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 205\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"55,68 88,28 148,74 134,185\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"55\" y1=\"68\" x2=\"148\" y2=\"74\" stroke=\"#64748b\" stroke-width=\"1.6\" stroke-dasharray=\"4,3\"/>\n    <polyline points=\"81,36 89,43 96,34\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polyline points=\"136,74 135,86 147,87\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"38\" y=\"72\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"84\" y=\"20\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"156\" y=\"78\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"130\" y=\"200\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >D</text>\n    <text x=\"56\" y=\"44\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">6</text>\n    <text x=\"122\" y=\"46\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">8</text>\n    \n  <line x1=\"55\" y1=\"68\" x2=\"88\" y2=\"28\" stroke=\"#dc2626\" stroke-width=\"4\"/><line x1=\"88\" y1=\"28\" x2=\"148\" y2=\"74\" stroke=\"#dc2626\" stroke-width=\"4\"/><line x1=\"148\" y1=\"74\" x2=\"134\" y2=\"185\" stroke=\"#dc2626\" stroke-width=\"4\"/><line x1=\"134\" y1=\"185\" x2=\"55\" y2=\"68\" stroke=\"#dc2626\" stroke-width=\"4\"/></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: their lengths do not satisfy Pythagoras in triangle ACD.",
+              "work": "\\(25^2\\ne10^2+25^2,\\quad 28^2\\ne10^2+22^2,\\quad 30^2\\ne10^2+20^2\\)"
             }
           ],
           "figure": {
-            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 205\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"55,68 88,28 148,74 134,185\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"55\" y1=\"68\" x2=\"148\" y2=\"74\" stroke=\"#64748b\" stroke-width=\"1.6\" stroke-dasharray=\"4,3\"/>\n    <polyline points=\"81,36 89,43 96,34\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polyline points=\"136,74 135,86 147,87\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"38\" y=\"72\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"84\" y=\"20\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"156\" y=\"78\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"130\" y=\"200\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >D</text>\n    <text x=\"56\" y=\"44\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">6</text>\n    <text x=\"122\" y=\"46\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" font-size=\"12\">8</text>\n    \n  </svg>"
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 205\" width=\"100%\" style=\"max-width:320px;height:auto;display:block;margin:0 auto;\">\n    <polygon points=\"55,68 88,28 148,74 134,185\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.2\"/>\n    <line x1=\"55\" y1=\"68\" x2=\"148\" y2=\"74\" stroke=\"#64748b\" stroke-width=\"1.6\" stroke-dasharray=\"4,3\"/>\n    <polyline points=\"81,36 89,43 96,34\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <polyline points=\"136,74 135,86 147,87\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <text x=\"38\" y=\"72\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >A</text> <text x=\"84\" y=\"20\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >B</text> <text x=\"156\" y=\"78\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >C</text> <text x=\"130\" y=\"200\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" >D</text>\n    <text x=\"56\" y=\"44\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">6</text>\n    <text x=\"122\" y=\"46\" font-family=\"system-ui,-apple-system,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#1e293b\">8</text>\n    \n  </svg>"
           }
         },
         {
@@ -3666,7 +4335,7 @@
             "\\(x = 8, \\; x = -3\\)"
           ],
           "answer": 0,
-          "hint": "Apply the Null Factor Law: set each factor equal to \\(0\\) and solve both linear equations.",
+          "hint": "Set each factor equal to zero.",
           "keyPoints": [
             {
               "text": "\\((2x - 8)(x + 3) = 0\\)",
@@ -3675,16 +4344,40 @@
           ],
           "steps": [
             {
-              "explain": "Apply the Null Factor Law so that at least one factor equals zero.",
-              "work": "\\(2x - 8 = 0 \\quad \\text{or} \\quad x + 3 = 0\\)"
+              "explain": "The equation is already a product of factors that equals zero, so there is no need to expand it.",
+              "work": "\\((2x-8)(x+3)=0\\)"
             },
             {
-              "explain": "Solve the first linear equation for \\(x\\).",
-              "work": "\\(2x = 8 \\implies x = 4\\)"
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law.",
+              "work": "\\(AB=0\\Rightarrow A=0\\text{ or }B=0\\)"
             },
             {
-              "explain": "Solve the second linear equation for \\(x\\).",
-              "work": "\\(x = -3\\)"
+              "explain": "Set each factor equal to zero.",
+              "work": "\\(2x-8=0\\quad\\text{or}\\quad x+3=0\\)"
+            },
+            {
+              "explain": "Solve the first equation by undoing the operations on the variable.",
+              "work": "\\(2x=8,\\quad x=4\\)"
+            },
+            {
+              "explain": "Solve the second equation by undoing the operations on the variable.",
+              "work": "\\(x=-3\\)"
+            },
+            {
+              "explain": "Check the first value: one factor becomes zero, so the whole product is zero.",
+              "work": "\\((2\\times4-8)\\times(4+3)=0\\)"
+            },
+            {
+              "explain": "Check the second value: one factor becomes zero, so the whole product is zero.",
+              "work": "\\((2\\times(-3)-8)\\times((-3)+3)=0\\)"
+            },
+            {
+              "explain": "State both solutions.",
+              "work": "\\(x=4\\ \\text{or}\\ x=-3\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(x=4,\\ -3\\text{ is the only complete answer}\\)"
             }
           ]
         },
@@ -3702,7 +4395,7 @@
             "\\(x = 0\\) or \\(x = -9\\)"
           ],
           "answer": 0,
-          "hint": "Move \\(9x\\) to the left-hand side and factor out \\(x\\) — never divide both sides by \\(x\\) or you will lose the solution \\(x = 0\\)!",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "keyPoints": [
             {
               "text": "\\(x^2 = 9x\\)",
@@ -3711,16 +4404,44 @@
           ],
           "steps": [
             {
-              "explain": "Subtract \\(9x\\) from both sides so the right-hand side is zero.",
-              "work": "\\(x^2 - 9x = 0\\)"
+              "explain": "Subtract 9x from both sides. Do not divide by x, because x could be zero.",
+              "work": "\\(x^2=9x\\)"
             },
             {
-              "explain": "Factor out the common factor \\(x\\).",
-              "work": "\\(x(x - 9) = 0\\)"
+              "explain": "The equation must have zero on one side, so we can then use factorising on the standard form.",
+              "work": "\\(x^2-9x=0\\)"
             },
             {
-              "explain": "Apply the Null Factor Law to obtain both solutions.",
-              "work": "\\(x = 0 \\quad \\text{or} \\quad x = 9\\)"
+              "explain": "There is no constant term, so the variable is a common factor of both terms. Take it out in front of a bracket.",
+              "work": "\\(x(x-9)=0\\)"
+            },
+            {
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+              "work": "\\(x-9=0\\quad\\text{or}\\quad x=0\\)"
+            },
+            {
+              "explain": "Solve the first factor by doing the opposite operation on both sides.",
+              "work": "\\(x=9\\)"
+            },
+            {
+              "explain": "This factor is the variable itself, so it gives a solution straight away.",
+              "work": "\\(x=0\\)"
+            },
+            {
+              "explain": "Check the first value by substituting it into the equation; it should give zero.",
+              "work": "\\(9^2-9\\times9=0\\)"
+            },
+            {
+              "explain": "Check the second value by substituting it into the equation; it should give zero.",
+              "work": "\\(0^2-9\\times0=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(x=9\\ \\text{or}\\ x=0\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(x=9,\\ 0\\text{ is the only complete answer}\\)"
             }
           ]
         },
@@ -3738,7 +4459,7 @@
             "\\(x = \\dfrac{5}{4}\\)"
           ],
           "answer": 0,
-          "hint": "Recognise \\(4x^2 - 20x + 25\\) as a perfect square \\((2x - 5)^2\\).",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "keyPoints": [
             {
               "text": "\\(4x^2 - 20x + 25 = 0\\)",
@@ -3747,16 +4468,48 @@
           ],
           "steps": [
             {
-              "explain": "Recognise the left-hand side as a perfect square trinomial: \\((2x)^2 - 2(2x)(5) + 5^2\\).",
-              "work": "\\((2x - 5)^2 = 0\\)"
+              "explain": "The equation must have zero on one side, so we can then use factorising on the standard form.",
+              "work": "\\(4x^2-20x+25=0\\)"
             },
             {
-              "explain": "Set the repeated factor equal to zero.",
-              "work": "\\(2x - 5 = 0\\)"
+              "explain": "Find two numbers that multiply to a times c and add to b. These let us split the middle term.",
+              "work": "\\(ac=100,\\quad b=-20\\)"
             },
             {
-              "explain": "Solve for \\(x\\) in simplest exact form.",
-              "work": "\\(2x = 5 \\implies x = \\dfrac{5}{2}\\)"
+              "explain": "The pair that works is found by listing factors of the product and checking their sum.",
+              "work": "\\(-10\\times(-10)=100,\\quad -10+(-10)=-20\\)"
+            },
+            {
+              "explain": "Rewrite the middle term using those two numbers so the four terms can be grouped.",
+              "work": "\\(4x^2-10x-10x+25=0\\)"
+            },
+            {
+              "explain": "Take the common factor out of the first pair and out of the second pair. Both brackets come out the same.",
+              "work": "\\(2x(2x-5)-5(2x-5)=0\\)"
+            },
+            {
+              "explain": "Write the equation as a product of two brackets.",
+              "work": "\\((2x-5)(2x-5)=0\\)"
+            },
+            {
+              "explain": "Both brackets are the same, so there is only one factor to set to zero.",
+              "work": "\\(2x-5=0\\)"
+            },
+            {
+              "explain": "Solve the first factor: move the number across, then divide by the number in front of the variable.",
+              "work": "\\(2x=5,\\quad x=\\dfrac{5}{2}\\)"
+            },
+            {
+              "explain": "Check the value by substituting it into the equation; it should give zero.",
+              "work": "\\(4(\\dfrac{5}{2})^2-20\\times(\\dfrac{5}{2})+25=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(x=\\dfrac{5}{2}\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(x=\\dfrac{5}{2}\\text{ is the only complete answer}\\)"
             }
           ]
         },
@@ -3774,7 +4527,7 @@
             "\\(x = 4\\) or \\(x = 9\\)"
           ],
           "answer": 3,
-          "hint": "Divide both sides by \\(2\\) first to get a monic quadratic \\(x^2 - 13x + 36 = 0\\), then factorise.",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "keyPoints": [
             {
               "text": "\\(2x^2 - 26x + 72 = 0\\)",
@@ -3783,16 +4536,52 @@
           ],
           "steps": [
             {
-              "explain": "Divide every term by \\(2\\) to simplify the quadratic equation.",
-              "work": "\\(x^2 - 13x + 36 = 0\\)"
+              "explain": "The equation must have zero on one side, so we can then use factorising on the standard form.",
+              "work": "\\(2x^2-26x+72=0\\)"
             },
             {
-              "explain": "Factorise using two numbers that multiply to \\(36\\) and add to \\(-13\\): \\(-4\\) and \\(-9\\).",
-              "work": "\\((x - 4)(x - 9) = 0\\)"
+              "explain": "Every term has a common factor, so divide both sides by it to make the numbers smaller.",
+              "work": "\\(\\text{divide by }2:\\quad x^2-13x+36=0\\)"
             },
             {
-              "explain": "Apply the Null Factor Law.",
-              "work": "\\(x = 4 \\quad \\text{or} \\quad x = 9\\)"
+              "explain": "Find two numbers that multiply to a times c and add to b. These let us split the middle term.",
+              "work": "\\(ac=36,\\quad b=-13\\)"
+            },
+            {
+              "explain": "The pair that works is found by listing factors of the product and checking their sum.",
+              "work": "\\(-4\\times(-9)=36,\\quad -4+(-9)=-13\\)"
+            },
+            {
+              "explain": "Write the equation as a product of two brackets.",
+              "work": "\\((x-9)(x-4)=0\\)"
+            },
+            {
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+              "work": "\\(x-9=0\\quad\\text{or}\\quad x-4=0\\)"
+            },
+            {
+              "explain": "Solve the first factor by doing the opposite operation on both sides.",
+              "work": "\\(x=9\\)"
+            },
+            {
+              "explain": "Solve the second factor by doing the opposite operation on both sides.",
+              "work": "\\(x=4\\)"
+            },
+            {
+              "explain": "Check the first value by substituting it into the equation; it should give zero.",
+              "work": "\\(9^2-13\\times9+36=0\\)"
+            },
+            {
+              "explain": "Check the second value by substituting it into the equation; it should give zero.",
+              "work": "\\(4^2-13\\times4+36=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(x=9\\ \\text{or}\\ x=4\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(x=9,\\ 4\\text{ is the only complete answer}\\)"
             }
           ]
         },
@@ -3810,7 +4599,7 @@
             "\\(1\\text{ pm}\\)"
           ],
           "answer": 3,
-          "hint": "Solve \\(t^2 - 12t + 32 = 0\\) by factorising, take the smaller value of \\(t\\), and add \\(t\\) hours to \\(9\\text{ am}\\).",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "keyPoints": [
             {
               "text": "first reach \\(0\\) metres",
@@ -3819,16 +4608,60 @@
           ],
           "steps": [
             {
-              "explain": "Set \\(h(t) = 0\\) and factorise the quadratic.",
-              "work": "\\(t^2 - 12t + 32 = 0 \\implies (t - 4)(t - 8) = 0\\)"
+              "explain": "The water level is 0 metres when h(t) equals zero.",
+              "work": "\\(h(t)=0\\)"
             },
             {
-              "explain": "Solve for \\(t\\) and select the earlier time.",
-              "work": "\\(t = 4 \\text{ or } t = 8 \\implies \\text{first at } t = 4\\text{ hours}\\)"
+              "explain": "Substitute the formula for h(t).",
+              "work": "\\(t^2-12t+32=0\\)"
             },
             {
-              "explain": "Add \\(4\\) hours to \\(9\\text{ am}\\).",
-              "work": "\\(9\\text{ am} + 4\\text{ hours} = 1\\text{ pm}\\)"
+              "explain": "The equation must have zero on one side, so we can then use factorising on the standard form.",
+              "work": "\\(t^2-12t+32=0\\)"
+            },
+            {
+              "explain": "Find two numbers that multiply to a times c and add to b. These let us split the middle term.",
+              "work": "\\(ac=32,\\quad b=-12\\)"
+            },
+            {
+              "explain": "The pair that works is found by listing factors of the product and checking their sum.",
+              "work": "\\(-4\\times(-8)=32,\\quad -4+(-8)=-12\\)"
+            },
+            {
+              "explain": "Write the equation as a product of two brackets.",
+              "work": "\\((t-8)(t-4)=0\\)"
+            },
+            {
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+              "work": "\\(t-8=0\\quad\\text{or}\\quad t-4=0\\)"
+            },
+            {
+              "explain": "Solve the first factor by doing the opposite operation on both sides.",
+              "work": "\\(t=8\\)"
+            },
+            {
+              "explain": "Solve the second factor by doing the opposite operation on both sides.",
+              "work": "\\(t=4\\)"
+            },
+            {
+              "explain": "Check the first value by substituting it into the equation; it should give zero.",
+              "work": "\\(8^2-12\\times8+32=0\\)"
+            },
+            {
+              "explain": "Check the second value by substituting it into the equation; it should give zero.",
+              "work": "\\(4^2-12\\times4+32=0\\)"
+            },
+            {
+              "explain": "The question asks for the first time, so take the smaller value.",
+              "work": "\\(t=4\\text{ hours after }9\\text{ am}\\)"
+            },
+            {
+              "explain": "Count 4 hours forward from 9 am.",
+              "work": "\\(9\\text{ am}+4\\text{ h}=1\\text{ pm}\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(t=4\\text{ is the only complete answer}\\)"
             }
           ]
         },
@@ -3845,19 +4678,59 @@
           "answer": 3,
           "steps": [
             {
-              "explain": "For the non-monic quadratic \\(5t^2 - 13t - 6 = 0\\), multiply \\(a \\times c = 5 \\times (-6) = -30\\). Find two numbers that multiply to \\(-30\\) and add to \\(b = -13\\): these are \\(-15\\) and \\(2\\).",
-              "work": "\\(a \\times c = 5 \\times (-6) = -30\\)\n\n\\((-15) \\times 2 = -30 \\quad \\text{and} \\quad -15 + 2 = -13\\)"
+              "explain": "The equation must have zero on one side, so we can then use factorising on the standard form.",
+              "work": "\\(5t^2-13t-6=0\\)"
             },
             {
-              "explain": "Split the middle term \\(-13t\\) into \\(-15t + 2t\\) and factorise by grouping in pairs.",
-              "work": "\\(5t^2 - 15t + 2t - 6 = 0\\)\n\n\\(5t(t - 3) + 2(t - 3) = 0\\)\n\n\\((5t + 2)(t - 3) = 0\\)"
+              "explain": "Find two numbers that multiply to a times c and add to b. These let us split the middle term.",
+              "work": "\\(ac=-30,\\quad b=-13\\)"
             },
             {
-              "explain": "Apply the null factor law by setting each factor equal to zero and solving for \\(t\\).",
-              "work": "\\(5t + 2 = 0 \\implies t = -\\dfrac{2}{5}\\)\n\n\\(t - 3 = 0 \\implies t = 3\\)"
+              "explain": "The pair that works is found by listing factors of the product and checking their sum.",
+              "work": "\\(2\\times(-15)=-30,\\quad 2+(-15)=-13\\)"
+            },
+            {
+              "explain": "Rewrite the middle term using those two numbers so the four terms can be grouped.",
+              "work": "\\(5t^2+2t-15t-6=0\\)"
+            },
+            {
+              "explain": "Take the common factor out of the first pair and out of the second pair. Both brackets come out the same.",
+              "work": "\\(t(5t+2)-3(5t+2)=0\\)"
+            },
+            {
+              "explain": "Write the equation as a product of two brackets.",
+              "work": "\\((t-3)(5t+2)=0\\)"
+            },
+            {
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+              "work": "\\(t-3=0\\quad\\text{or}\\quad 5t+2=0\\)"
+            },
+            {
+              "explain": "Solve the first factor by doing the opposite operation on both sides.",
+              "work": "\\(t=3\\)"
+            },
+            {
+              "explain": "Solve the second factor: move the number across, then divide by the number in front of the variable.",
+              "work": "\\(5t=-2,\\quad t=-\\dfrac{2}{5}\\)"
+            },
+            {
+              "explain": "Check the first value by substituting it into the equation; it should give zero.",
+              "work": "\\(53^2-13\\times3-6=0\\)"
+            },
+            {
+              "explain": "Check the second value by substituting it into the equation; it should give zero.",
+              "work": "\\(5(-\\dfrac{2}{5})^2-13\\times(-\\dfrac{2}{5})-6=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(t=3\\ \\text{or}\\ t=-\\dfrac{2}{5}\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(t=3,\\ -\\dfrac{2}{5}\\text{ is the only complete answer}\\)"
             }
           ],
-          "hint": "Use the PSF (product-sum-factor) method for non-monic quadratics: find two numbers multiplying to \\(5 \\times (-6) = -30\\) and adding to \\(-13\\).",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "keyPoints": [
             {
               "text": "\\(5t^2 - 13t - 6 = 0\\)",
@@ -3885,23 +4758,63 @@
           "answer": 0,
           "steps": [
             {
-              "explain": "Let the positive integer be \\(n\\). Increasing \\(n\\) by \\(30\\) gives \\(n + 30\\), and \\(12\\) less than its square is \\(n^2 - 12\\). Equate the two expressions.",
-              "work": "\\(n + 30 = n^2 - 12\\)"
+              "explain": "Let the positive integer be n.",
+              "work": "\\(n>0\\)"
             },
             {
-              "explain": "Rearrange into standard quadratic form \\(an^2 + bn + c = 0\\) by moving all terms to the right-hand side.",
-              "work": "\\(0 = n^2 - n - 12 - 30\\)\n\n\\(n^2 - n - 42 = 0\\)"
+              "explain": "Increasing it by 30 gives the same value as 12 less than its square.",
+              "work": "\\(n+30=n^2-12\\)"
             },
             {
-              "explain": "Factorise \\(n^2 - n - 42 = 0\\) using two numbers that multiply to \\(-42\\) and add to \\(-1\\) (namely \\(-7\\) and \\(6\\)).",
-              "work": "\\((n - 7)(n + 6) = 0\\)\n\n\\(n = 7 \\quad \\text{or} \\quad n = -6\\)"
+              "explain": "Move every term to the right side so that one side is zero.",
+              "work": "\\(0=n^2-n-42\\)"
             },
             {
-              "explain": "Since the question asks for a positive integer, reject \\(n = -6\\). Check \\(n = 7\\): \\(7 + 30 = 37\\) and \\(7^2 - 12 = 49 - 12 = 37\\).",
-              "work": "\\(n = 7\\)"
+              "explain": "The equation must have zero on one side, so we can then use factorising on the standard form.",
+              "work": "\\(n^2-n-42=0\\)"
+            },
+            {
+              "explain": "Find two numbers that multiply to a times c and add to b. These let us split the middle term.",
+              "work": "\\(ac=-42,\\quad b=-1\\)"
+            },
+            {
+              "explain": "The pair that works is found by listing factors of the product and checking their sum.",
+              "work": "\\(6\\times(-7)=-42,\\quad 6+(-7)=-1\\)"
+            },
+            {
+              "explain": "Write the equation as a product of two brackets.",
+              "work": "\\((n-7)(n+6)=0\\)"
+            },
+            {
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+              "work": "\\(n-7=0\\quad\\text{or}\\quad n+6=0\\)"
+            },
+            {
+              "explain": "Solve the first factor by doing the opposite operation on both sides.",
+              "work": "\\(n=7\\)"
+            },
+            {
+              "explain": "Solve the second factor by doing the opposite operation on both sides.",
+              "work": "\\(n=-6\\)"
+            },
+            {
+              "explain": "Check the first value by substituting it into the equation; it should give zero.",
+              "work": "\\(7^2-1\\times7-42=0\\)"
+            },
+            {
+              "explain": "Check the second value by substituting it into the equation; it should give zero.",
+              "work": "\\((-6)^2-1\\times(-6)-42=0\\)"
+            },
+            {
+              "explain": "The integer must be positive, so reject the negative value.",
+              "work": "\\(n=7\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(n=7\\text{ is the only complete answer}\\)"
             }
           ],
-          "hint": "Let the integer be \\(n\\), translate the sentence into \\(n + 30 = n^2 - 12\\), rearrange to zero, factorise, and pick the positive root.",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "keyPoints": [
             {
               "text": "positive integer",
@@ -3933,19 +4846,109 @@
           "answer": 0,
           "steps": [
             {
-              "explain": "Set the deck area equal to \\(100\\) and rearrange into standard quadratic form.",
-              "work": "\\(5x^2 + 25x + 30 = 100\\)\n\n\\(5x^2 + 25x - 70 = 0\\)"
+              "explain": "The area of the deck is given by the formula from the first part.",
+              "work": "\\(A=5x^2+25x+30\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 195\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\">\n    <!-- Combined Pool + Deck rectangle -->\n    <rect x=\"75\" y=\"34\" width=\"195\" height=\"135\" fill=\"none\" fill-opacity=\"0.45\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Pool inner rectangle at top-left -->\n    <rect x=\"75\" y=\"34\" width=\"130\" height=\"90\" fill=\"none\" fill-opacity=\"0.65\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- Dimension lines for Pool -->\n    <line x1=\"75\" y1=\"22\" x2=\"205\" y2=\"22\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"75\" y1=\"17\" x2=\"75\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"205\" y1=\"17\" x2=\"205\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"140\" y=\"15\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">(2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan> + 6) m</text>\n    <line x1=\"63\" y1=\"34\" x2=\"63\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"58\" y1=\"34\" x2=\"68\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"58\" y1=\"124\" x2=\"68\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"54\" y=\"83\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"end\">(2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan> + 4) m</text>\n    <text x=\"140\" y=\"83\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Pool</text>\n    <text x=\"235\" y=\"152\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Deck</text>\n    <rect x=\"285\" y=\"92\" width=\"84\" height=\"22\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1\"/>\n    <text x=\"327\" y=\"107\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">NOT TO SCALE</text>\n    \n  <rect x=\"205\" y=\"34\" width=\"65\" height=\"135\" fill=\"#f59e0b\" fill-opacity=\"0.3\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><rect x=\"75\" y=\"124\" width=\"130\" height=\"45\" fill=\"#f59e0b\" fill-opacity=\"0.3\" stroke=\"#dc2626\" stroke-width=\"2.5\"/></svg>"
+              }
             },
             {
-              "explain": "Divide every term by \\(5\\) to make the quadratic monic, then factorise.",
-              "work": "\\(x^2 + 5x - 14 = 0\\)\n\n\\((x + 7)(x - 2) = 0 \\implies x = 2 \\text{ or } x = -7\\)"
+              "explain": "Set the area equal to 100 square metres.",
+              "work": "\\(5x^2+25x+30=100\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 195\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\">\n    <!-- Combined Pool + Deck rectangle -->\n    <rect x=\"75\" y=\"34\" width=\"195\" height=\"135\" fill=\"none\" fill-opacity=\"0.45\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Pool inner rectangle at top-left -->\n    <rect x=\"75\" y=\"34\" width=\"130\" height=\"90\" fill=\"none\" fill-opacity=\"0.65\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- Dimension lines for Pool -->\n    <line x1=\"75\" y1=\"22\" x2=\"205\" y2=\"22\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"75\" y1=\"17\" x2=\"75\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"205\" y1=\"17\" x2=\"205\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"140\" y=\"15\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">(2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan> + 6) m</text>\n    <line x1=\"63\" y1=\"34\" x2=\"63\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"58\" y1=\"34\" x2=\"68\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"58\" y1=\"124\" x2=\"68\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"54\" y=\"83\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"end\">(2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan> + 4) m</text>\n    <text x=\"140\" y=\"83\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Pool</text>\n    <text x=\"235\" y=\"152\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Deck</text>\n    <rect x=\"285\" y=\"92\" width=\"84\" height=\"22\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1\"/>\n    <text x=\"327\" y=\"107\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">NOT TO SCALE</text>\n    \n  <rect x=\"75\" y=\"34\" width=\"195\" height=\"135\" fill=\"#60a5fa\" fill-opacity=\"0.3\" stroke=\"#dc2626\" stroke-width=\"2.5\"/></svg>"
+              }
             },
             {
-              "explain": "Check physical dimensions: the pool breadth \\(2x + 4\\) must be positive (\\(x > -2\\)). Substituting \\(x = -7\\) gives \\(2(-7) + 4 = -10 < 0\\) (impossible), so reject \\(x = -7\\).",
-              "work": "\\(\\text{Since } 2x + 4 > 0 \\implies x > -2,\\ \\therefore x = 2\\)"
+              "explain": "Subtract 100 from both sides.",
+              "work": "\\(5x^2+25x-70=0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 195\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\">\n    <!-- Combined Pool + Deck rectangle -->\n    <rect x=\"75\" y=\"34\" width=\"195\" height=\"135\" fill=\"none\" fill-opacity=\"0.45\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Pool inner rectangle at top-left -->\n    <rect x=\"75\" y=\"34\" width=\"130\" height=\"90\" fill=\"none\" fill-opacity=\"0.65\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- Dimension lines for Pool -->\n    <line x1=\"75\" y1=\"22\" x2=\"205\" y2=\"22\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"75\" y1=\"17\" x2=\"75\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"205\" y1=\"17\" x2=\"205\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"140\" y=\"15\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">(2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan> + 6) m</text>\n    <line x1=\"63\" y1=\"34\" x2=\"63\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"58\" y1=\"34\" x2=\"68\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"58\" y1=\"124\" x2=\"68\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"54\" y=\"83\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"end\">(2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan> + 4) m</text>\n    <text x=\"140\" y=\"83\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Pool</text>\n    <text x=\"235\" y=\"152\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Deck</text>\n    <rect x=\"285\" y=\"92\" width=\"84\" height=\"22\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1\"/>\n    <text x=\"327\" y=\"107\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">NOT TO SCALE</text>\n    \n  <rect x=\"75\" y=\"34\" width=\"130\" height=\"90\" fill=\"#86efac\" fill-opacity=\"0.3\" stroke=\"#dc2626\" stroke-width=\"2.5\"/></svg>"
+              }
+            },
+            {
+              "explain": "The equation must have zero on one side, so we can then use factorising on the standard form.",
+              "work": "\\(5x^2+25x-70=0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 195\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\">\n    <!-- Combined Pool + Deck rectangle -->\n    <rect x=\"75\" y=\"34\" width=\"195\" height=\"135\" fill=\"none\" fill-opacity=\"0.45\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Pool inner rectangle at top-left -->\n    <rect x=\"75\" y=\"34\" width=\"130\" height=\"90\" fill=\"none\" fill-opacity=\"0.65\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- Dimension lines for Pool -->\n    <line x1=\"75\" y1=\"22\" x2=\"205\" y2=\"22\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"75\" y1=\"17\" x2=\"75\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"205\" y1=\"17\" x2=\"205\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"140\" y=\"15\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">(2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan> + 6) m</text>\n    <line x1=\"63\" y1=\"34\" x2=\"63\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"58\" y1=\"34\" x2=\"68\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"58\" y1=\"124\" x2=\"68\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"54\" y=\"83\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"end\">(2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan> + 4) m</text>\n    <text x=\"140\" y=\"83\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Pool</text>\n    <text x=\"235\" y=\"152\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Deck</text>\n    <rect x=\"285\" y=\"92\" width=\"84\" height=\"22\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1\"/>\n    <text x=\"327\" y=\"107\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">NOT TO SCALE</text>\n    \n  <rect x=\"205\" y=\"34\" width=\"65\" height=\"135\" fill=\"#f59e0b\" fill-opacity=\"0.3\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><rect x=\"75\" y=\"124\" width=\"130\" height=\"45\" fill=\"#f59e0b\" fill-opacity=\"0.3\" stroke=\"#dc2626\" stroke-width=\"2.5\"/></svg>"
+              }
+            },
+            {
+              "explain": "Every term has a common factor, so divide both sides by it to make the numbers smaller.",
+              "work": "\\(\\text{divide by }5:\\quad x^2+5x-14=0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 195\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\">\n    <!-- Combined Pool + Deck rectangle -->\n    <rect x=\"75\" y=\"34\" width=\"195\" height=\"135\" fill=\"none\" fill-opacity=\"0.45\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Pool inner rectangle at top-left -->\n    <rect x=\"75\" y=\"34\" width=\"130\" height=\"90\" fill=\"none\" fill-opacity=\"0.65\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- Dimension lines for Pool -->\n    <line x1=\"75\" y1=\"22\" x2=\"205\" y2=\"22\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"75\" y1=\"17\" x2=\"75\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"205\" y1=\"17\" x2=\"205\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"140\" y=\"15\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">(2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan> + 6) m</text>\n    <line x1=\"63\" y1=\"34\" x2=\"63\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"58\" y1=\"34\" x2=\"68\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"58\" y1=\"124\" x2=\"68\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"54\" y=\"83\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"end\">(2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan> + 4) m</text>\n    <text x=\"140\" y=\"83\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Pool</text>\n    <text x=\"235\" y=\"152\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Deck</text>\n    <rect x=\"285\" y=\"92\" width=\"84\" height=\"22\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1\"/>\n    <text x=\"327\" y=\"107\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">NOT TO SCALE</text>\n    \n  <rect x=\"75\" y=\"34\" width=\"130\" height=\"90\" fill=\"#86efac\" fill-opacity=\"0.3\" stroke=\"#dc2626\" stroke-width=\"2.5\"/></svg>"
+              }
+            },
+            {
+              "explain": "Find two numbers that multiply to a times c and add to b. These let us split the middle term.",
+              "work": "\\(ac=-14,\\quad b=5\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 195\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\">\n    <!-- Combined Pool + Deck rectangle -->\n    <rect x=\"75\" y=\"34\" width=\"195\" height=\"135\" fill=\"none\" fill-opacity=\"0.45\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Pool inner rectangle at top-left -->\n    <rect x=\"75\" y=\"34\" width=\"130\" height=\"90\" fill=\"none\" fill-opacity=\"0.65\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- Dimension lines for Pool -->\n    <line x1=\"75\" y1=\"22\" x2=\"205\" y2=\"22\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"75\" y1=\"17\" x2=\"75\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"205\" y1=\"17\" x2=\"205\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"140\" y=\"15\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">(2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan> + 6) m</text>\n    <line x1=\"63\" y1=\"34\" x2=\"63\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"58\" y1=\"34\" x2=\"68\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"58\" y1=\"124\" x2=\"68\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"54\" y=\"83\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"end\">(2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan> + 4) m</text>\n    <text x=\"140\" y=\"83\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Pool</text>\n    <text x=\"235\" y=\"152\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Deck</text>\n    <rect x=\"285\" y=\"92\" width=\"84\" height=\"22\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1\"/>\n    <text x=\"327\" y=\"107\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">NOT TO SCALE</text>\n    \n  <rect x=\"205\" y=\"34\" width=\"65\" height=\"135\" fill=\"#f59e0b\" fill-opacity=\"0.3\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><rect x=\"75\" y=\"124\" width=\"130\" height=\"45\" fill=\"#f59e0b\" fill-opacity=\"0.3\" stroke=\"#dc2626\" stroke-width=\"2.5\"/></svg>"
+              }
+            },
+            {
+              "explain": "The pair that works is found by listing factors of the product and checking their sum.",
+              "work": "\\(7\\times(-2)=-14,\\quad 7+(-2)=5\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 195\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\">\n    <!-- Combined Pool + Deck rectangle -->\n    <rect x=\"75\" y=\"34\" width=\"195\" height=\"135\" fill=\"none\" fill-opacity=\"0.45\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Pool inner rectangle at top-left -->\n    <rect x=\"75\" y=\"34\" width=\"130\" height=\"90\" fill=\"none\" fill-opacity=\"0.65\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- Dimension lines for Pool -->\n    <line x1=\"75\" y1=\"22\" x2=\"205\" y2=\"22\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"75\" y1=\"17\" x2=\"75\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"205\" y1=\"17\" x2=\"205\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"140\" y=\"15\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">(2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan> + 6) m</text>\n    <line x1=\"63\" y1=\"34\" x2=\"63\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"58\" y1=\"34\" x2=\"68\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"58\" y1=\"124\" x2=\"68\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"54\" y=\"83\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"end\">(2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan> + 4) m</text>\n    <text x=\"140\" y=\"83\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Pool</text>\n    <text x=\"235\" y=\"152\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Deck</text>\n    <rect x=\"285\" y=\"92\" width=\"84\" height=\"22\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1\"/>\n    <text x=\"327\" y=\"107\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">NOT TO SCALE</text>\n    \n  <rect x=\"75\" y=\"34\" width=\"130\" height=\"90\" fill=\"#86efac\" fill-opacity=\"0.3\" stroke=\"#dc2626\" stroke-width=\"2.5\"/></svg>"
+              }
+            },
+            {
+              "explain": "Write the equation as a product of two brackets.",
+              "work": "\\((x-2)(x+7)=0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 195\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\">\n    <!-- Combined Pool + Deck rectangle -->\n    <rect x=\"75\" y=\"34\" width=\"195\" height=\"135\" fill=\"none\" fill-opacity=\"0.45\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Pool inner rectangle at top-left -->\n    <rect x=\"75\" y=\"34\" width=\"130\" height=\"90\" fill=\"none\" fill-opacity=\"0.65\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- Dimension lines for Pool -->\n    <line x1=\"75\" y1=\"22\" x2=\"205\" y2=\"22\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"75\" y1=\"17\" x2=\"75\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"205\" y1=\"17\" x2=\"205\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"140\" y=\"15\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">(2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan> + 6) m</text>\n    <line x1=\"63\" y1=\"34\" x2=\"63\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"58\" y1=\"34\" x2=\"68\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"58\" y1=\"124\" x2=\"68\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"54\" y=\"83\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"end\">(2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan> + 4) m</text>\n    <text x=\"140\" y=\"83\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Pool</text>\n    <text x=\"235\" y=\"152\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Deck</text>\n    <rect x=\"285\" y=\"92\" width=\"84\" height=\"22\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1\"/>\n    <text x=\"327\" y=\"107\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">NOT TO SCALE</text>\n    \n  <rect x=\"205\" y=\"34\" width=\"65\" height=\"135\" fill=\"#f59e0b\" fill-opacity=\"0.3\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><rect x=\"75\" y=\"124\" width=\"130\" height=\"45\" fill=\"#f59e0b\" fill-opacity=\"0.3\" stroke=\"#dc2626\" stroke-width=\"2.5\"/></svg>"
+              }
+            },
+            {
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+              "work": "\\(x-2=0\\quad\\text{or}\\quad x+7=0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 195\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\">\n    <!-- Combined Pool + Deck rectangle -->\n    <rect x=\"75\" y=\"34\" width=\"195\" height=\"135\" fill=\"none\" fill-opacity=\"0.45\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Pool inner rectangle at top-left -->\n    <rect x=\"75\" y=\"34\" width=\"130\" height=\"90\" fill=\"none\" fill-opacity=\"0.65\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- Dimension lines for Pool -->\n    <line x1=\"75\" y1=\"22\" x2=\"205\" y2=\"22\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"75\" y1=\"17\" x2=\"75\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"205\" y1=\"17\" x2=\"205\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"140\" y=\"15\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">(2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan> + 6) m</text>\n    <line x1=\"63\" y1=\"34\" x2=\"63\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"58\" y1=\"34\" x2=\"68\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"58\" y1=\"124\" x2=\"68\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"54\" y=\"83\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"end\">(2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan> + 4) m</text>\n    <text x=\"140\" y=\"83\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Pool</text>\n    <text x=\"235\" y=\"152\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Deck</text>\n    <rect x=\"285\" y=\"92\" width=\"84\" height=\"22\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1\"/>\n    <text x=\"327\" y=\"107\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">NOT TO SCALE</text>\n    \n  <rect x=\"75\" y=\"34\" width=\"130\" height=\"90\" fill=\"#86efac\" fill-opacity=\"0.3\" stroke=\"#dc2626\" stroke-width=\"2.5\"/></svg>"
+              }
+            },
+            {
+              "explain": "Solve the first factor by doing the opposite operation on both sides.",
+              "work": "\\(x=2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 195\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\">\n    <!-- Combined Pool + Deck rectangle -->\n    <rect x=\"75\" y=\"34\" width=\"195\" height=\"135\" fill=\"none\" fill-opacity=\"0.45\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Pool inner rectangle at top-left -->\n    <rect x=\"75\" y=\"34\" width=\"130\" height=\"90\" fill=\"none\" fill-opacity=\"0.65\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- Dimension lines for Pool -->\n    <line x1=\"75\" y1=\"22\" x2=\"205\" y2=\"22\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"75\" y1=\"17\" x2=\"75\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"205\" y1=\"17\" x2=\"205\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"140\" y=\"15\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">(2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan> + 6) m</text>\n    <line x1=\"63\" y1=\"34\" x2=\"63\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"58\" y1=\"34\" x2=\"68\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"58\" y1=\"124\" x2=\"68\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"54\" y=\"83\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"end\">(2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan> + 4) m</text>\n    <text x=\"140\" y=\"83\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Pool</text>\n    <text x=\"235\" y=\"152\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Deck</text>\n    <rect x=\"285\" y=\"92\" width=\"84\" height=\"22\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1\"/>\n    <text x=\"327\" y=\"107\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">NOT TO SCALE</text>\n    \n  <rect x=\"205\" y=\"34\" width=\"65\" height=\"135\" fill=\"#f59e0b\" fill-opacity=\"0.3\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><rect x=\"75\" y=\"124\" width=\"130\" height=\"45\" fill=\"#f59e0b\" fill-opacity=\"0.3\" stroke=\"#dc2626\" stroke-width=\"2.5\"/></svg>"
+              }
+            },
+            {
+              "explain": "Solve the second factor by doing the opposite operation on both sides.",
+              "work": "\\(x=-7\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 195\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\">\n    <!-- Combined Pool + Deck rectangle -->\n    <rect x=\"75\" y=\"34\" width=\"195\" height=\"135\" fill=\"none\" fill-opacity=\"0.45\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Pool inner rectangle at top-left -->\n    <rect x=\"75\" y=\"34\" width=\"130\" height=\"90\" fill=\"none\" fill-opacity=\"0.65\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- Dimension lines for Pool -->\n    <line x1=\"75\" y1=\"22\" x2=\"205\" y2=\"22\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"75\" y1=\"17\" x2=\"75\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"205\" y1=\"17\" x2=\"205\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"140\" y=\"15\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">(2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan> + 6) m</text>\n    <line x1=\"63\" y1=\"34\" x2=\"63\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"58\" y1=\"34\" x2=\"68\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"58\" y1=\"124\" x2=\"68\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"54\" y=\"83\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"end\">(2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan> + 4) m</text>\n    <text x=\"140\" y=\"83\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Pool</text>\n    <text x=\"235\" y=\"152\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Deck</text>\n    <rect x=\"285\" y=\"92\" width=\"84\" height=\"22\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1\"/>\n    <text x=\"327\" y=\"107\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">NOT TO SCALE</text>\n    \n  <rect x=\"75\" y=\"34\" width=\"130\" height=\"90\" fill=\"#86efac\" fill-opacity=\"0.3\" stroke=\"#dc2626\" stroke-width=\"2.5\"/></svg>"
+              }
+            },
+            {
+              "explain": "Check the first value by substituting it into the equation; it should give zero.",
+              "work": "\\(2^2+5\\times2-14=0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 195\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\">\n    <!-- Combined Pool + Deck rectangle -->\n    <rect x=\"75\" y=\"34\" width=\"195\" height=\"135\" fill=\"none\" fill-opacity=\"0.45\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Pool inner rectangle at top-left -->\n    <rect x=\"75\" y=\"34\" width=\"130\" height=\"90\" fill=\"none\" fill-opacity=\"0.65\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- Dimension lines for Pool -->\n    <line x1=\"75\" y1=\"22\" x2=\"205\" y2=\"22\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"75\" y1=\"17\" x2=\"75\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"205\" y1=\"17\" x2=\"205\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"140\" y=\"15\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">(2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan> + 6) m</text>\n    <line x1=\"63\" y1=\"34\" x2=\"63\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"58\" y1=\"34\" x2=\"68\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"58\" y1=\"124\" x2=\"68\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"54\" y=\"83\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"end\">(2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan> + 4) m</text>\n    <text x=\"140\" y=\"83\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Pool</text>\n    <text x=\"235\" y=\"152\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Deck</text>\n    <rect x=\"285\" y=\"92\" width=\"84\" height=\"22\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1\"/>\n    <text x=\"327\" y=\"107\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">NOT TO SCALE</text>\n    \n  <rect x=\"205\" y=\"34\" width=\"65\" height=\"135\" fill=\"#f59e0b\" fill-opacity=\"0.3\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><rect x=\"75\" y=\"124\" width=\"130\" height=\"45\" fill=\"#f59e0b\" fill-opacity=\"0.3\" stroke=\"#dc2626\" stroke-width=\"2.5\"/></svg>"
+              }
+            },
+            {
+              "explain": "Check the second value by substituting it into the equation; it should give zero.",
+              "work": "\\((-7)^2+5\\times(-7)-14=0\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 195\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\">\n    <!-- Combined Pool + Deck rectangle -->\n    <rect x=\"75\" y=\"34\" width=\"195\" height=\"135\" fill=\"none\" fill-opacity=\"0.45\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Pool inner rectangle at top-left -->\n    <rect x=\"75\" y=\"34\" width=\"130\" height=\"90\" fill=\"none\" fill-opacity=\"0.65\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- Dimension lines for Pool -->\n    <line x1=\"75\" y1=\"22\" x2=\"205\" y2=\"22\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"75\" y1=\"17\" x2=\"75\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"205\" y1=\"17\" x2=\"205\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"140\" y=\"15\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">(2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan> + 6) m</text>\n    <line x1=\"63\" y1=\"34\" x2=\"63\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"58\" y1=\"34\" x2=\"68\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"58\" y1=\"124\" x2=\"68\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"54\" y=\"83\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"end\">(2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan> + 4) m</text>\n    <text x=\"140\" y=\"83\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Pool</text>\n    <text x=\"235\" y=\"152\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Deck</text>\n    <rect x=\"285\" y=\"92\" width=\"84\" height=\"22\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1\"/>\n    <text x=\"327\" y=\"107\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">NOT TO SCALE</text>\n    \n  <rect x=\"75\" y=\"34\" width=\"130\" height=\"90\" fill=\"#86efac\" fill-opacity=\"0.3\" stroke=\"#dc2626\" stroke-width=\"2.5\"/></svg>"
+              }
+            },
+            {
+              "explain": "The pool sides must be positive lengths, so the negative value is rejected.",
+              "work": "\\(2x+4>0\\Rightarrow x=2\\)",
+              "figure": {
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 195\" width=\"100%\" height=\"auto\" style=\"max-width:400px;display:block;margin:0 auto\">\n    <!-- Combined Pool + Deck rectangle -->\n    <rect x=\"75\" y=\"34\" width=\"195\" height=\"135\" fill=\"none\" fill-opacity=\"0.45\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Pool inner rectangle at top-left -->\n    <rect x=\"75\" y=\"34\" width=\"130\" height=\"90\" fill=\"none\" fill-opacity=\"0.65\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <!-- Dimension lines for Pool -->\n    <line x1=\"75\" y1=\"22\" x2=\"205\" y2=\"22\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"75\" y1=\"17\" x2=\"75\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"205\" y1=\"17\" x2=\"205\" y2=\"27\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"140\" y=\"15\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12.5\" fill=\"#1e293b\" text-anchor=\"middle\">(2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan> + 6) m</text>\n    <line x1=\"63\" y1=\"34\" x2=\"63\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"58\" y1=\"34\" x2=\"68\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <line x1=\"58\" y1=\"124\" x2=\"68\" y2=\"124\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n    <text x=\"54\" y=\"83\" font-family=\"KaTeX_Main, 'Times New Roman', serif\" font-size=\"12\" fill=\"#1e293b\" text-anchor=\"end\">(2<tspan font-family=\"KaTeX_Math, 'Times New Roman', serif\" font-style=\"italic\">x</tspan> + 4) m</text>\n    <text x=\"140\" y=\"83\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Pool</text>\n    <text x=\"235\" y=\"152\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"13\" font-weight=\"600\" fill=\"#1e293b\" text-anchor=\"middle\">Deck</text>\n    <rect x=\"285\" y=\"92\" width=\"84\" height=\"22\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1\"/>\n    <text x=\"327\" y=\"107\" font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">NOT TO SCALE</text>\n    \n  <rect x=\"205\" y=\"34\" width=\"65\" height=\"135\" fill=\"#f59e0b\" fill-opacity=\"0.3\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><rect x=\"75\" y=\"124\" width=\"130\" height=\"45\" fill=\"#f59e0b\" fill-opacity=\"0.3\" stroke=\"#dc2626\" stroke-width=\"2.5\"/></svg>"
+              }
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(x=2\\text{ is the only complete answer}\\)"
             }
           ],
-          "hint": "Set \\(5x^2 + 25x + 30 = 100\\), divide through by \\(5\\), factorise, and reject the root that makes the pool dimensions negative.",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "keyPoints": [
             {
               "text": "area of the deck is \\(100\\text{ m}^2\\)",
@@ -3977,7 +4980,7 @@
             "\\(a = 6\\) and \\(a = 12\\)"
           ],
           "answer": 0,
-          "hint": "Factorise the non-monic quadratic by finding two numbers that multiply to \\(6 \\times (-3) = -18\\) and add to \\(17\\).",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "keyPoints": [
             {
               "text": "\\(6a^2 + 17a - 3 = 0\\)",
@@ -3986,16 +4989,56 @@
           ],
           "steps": [
             {
-              "explain": "Split the middle term: We need two numbers that multiply to \\(6 \\times (-3) = -18\\) and add to \\(17\\). These are \\(18\\) and \\(-1\\).",
-              "work": "\\(6a^2 + 18a - a - 3 = 0\\)"
+              "explain": "The equation must have zero on one side, so we can then use factorising on the standard form.",
+              "work": "\\(6a^2+17a-3=0\\)"
             },
             {
-              "explain": "Factorise by grouping: Factor \\(6a\\) from the first pair and \\(-1\\) from the second pair.",
-              "work": "\\(6a(a + 3) - 1(a + 3) = 0 \\implies (6a - 1)(a + 3) = 0\\)"
+              "explain": "Find two numbers that multiply to a times c and add to b. These let us split the middle term.",
+              "work": "\\(ac=-18,\\quad b=17\\)"
             },
             {
-              "explain": "Apply the Null Factor Law: Set each factor equal to zero and solve for \\(a\\).",
-              "work": "\\(6a - 1 = 0 \\implies a = \\dfrac{1}{6}, \\qquad a + 3 = 0 \\implies a = -3\\)"
+              "explain": "The pair that works is found by listing factors of the product and checking their sum.",
+              "work": "\\(18\\times(-1)=-18,\\quad 18+(-1)=17\\)"
+            },
+            {
+              "explain": "Rewrite the middle term using those two numbers so the four terms can be grouped.",
+              "work": "\\(6a^2+18a-a-3=0\\)"
+            },
+            {
+              "explain": "Take the common factor out of the first pair and out of the second pair. Both brackets come out the same.",
+              "work": "\\(6a(a+3)-1(a+3)=0\\)"
+            },
+            {
+              "explain": "Write the equation as a product of two brackets.",
+              "work": "\\((6a-1)(a+3)=0\\)"
+            },
+            {
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+              "work": "\\(6a-1=0\\quad\\text{or}\\quad a+3=0\\)"
+            },
+            {
+              "explain": "Solve the first factor: move the number across, then divide by the number in front of the variable.",
+              "work": "\\(6a=1,\\quad a=\\dfrac{1}{6}\\)"
+            },
+            {
+              "explain": "Solve the second factor by doing the opposite operation on both sides.",
+              "work": "\\(a=-3\\)"
+            },
+            {
+              "explain": "Check the first value by substituting it into the equation; it should give zero.",
+              "work": "\\(6(\\dfrac{1}{6})^2+17\\times(\\dfrac{1}{6})-3=0\\)"
+            },
+            {
+              "explain": "Check the second value by substituting it into the equation; it should give zero.",
+              "work": "\\(6(-3)^2+17\\times(-3)-3=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(a=\\dfrac{1}{6}\\ \\text{or}\\ a=-3\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(a=\\dfrac{1}{6},\\ -3\\text{ is the only complete answer}\\)"
             }
           ]
         },
@@ -4013,7 +5056,7 @@
             "\\(x = 0\\) or \\(x = \\dfrac{2}{5}\\)"
           ],
           "answer": 0,
-          "hint": "Factor out the common factor \\(x\\) — never divide both sides by \\(x\\) or you will lose the solution \\(x = 0\\)!",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "keyPoints": [
             {
               "text": "\\(2x^2 - 5x = 0\\)",
@@ -4022,12 +5065,40 @@
           ],
           "steps": [
             {
-              "explain": "Factor out \\(x\\) from both terms.",
-              "work": "\\(x(2x - 5) = 0\\)"
+              "explain": "The equation must have zero on one side, so we can then use factorising on the standard form.",
+              "work": "\\(2x^2-5x=0\\)"
             },
             {
-              "explain": "Apply the Null Factor Law to both factors.",
-              "work": "\\(x = 0 \\quad \\text{or} \\quad 2x - 5 = 0 \\implies x = \\dfrac{5}{2}\\)"
+              "explain": "There is no constant term, so the variable is a common factor of both terms. Take it out in front of a bracket.",
+              "work": "\\(x(2x-5)=0\\)"
+            },
+            {
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+              "work": "\\(2x-5=0\\quad\\text{or}\\quad x=0\\)"
+            },
+            {
+              "explain": "Solve the first factor: move the number across, then divide by the number in front of the variable.",
+              "work": "\\(2x=5,\\quad x=\\dfrac{5}{2}\\)"
+            },
+            {
+              "explain": "This factor is the variable itself, so it gives a solution straight away.",
+              "work": "\\(x=0\\)"
+            },
+            {
+              "explain": "Check the first value by substituting it into the equation; it should give zero.",
+              "work": "\\(2(\\dfrac{5}{2})^2-5\\times(\\dfrac{5}{2})=0\\)"
+            },
+            {
+              "explain": "Check the second value by substituting it into the equation; it should give zero.",
+              "work": "\\(20^2-5\\times0=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(x=\\dfrac{5}{2}\\ \\text{or}\\ x=0\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(x=\\dfrac{5}{2},\\ 0\\text{ is the only complete answer}\\)"
             }
           ]
         },
@@ -4045,7 +5116,7 @@
             "\\(u = -8\\) or \\(u = -7\\)"
           ],
           "answer": 0,
-          "hint": "Move \\(56\\) to the left-hand side to get \\(u^2 + u - 56 = 0\\), then factorise.",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "keyPoints": [
             {
               "text": "\\(u^2 + u = 56\\)",
@@ -4054,12 +5125,52 @@
           ],
           "steps": [
             {
-              "explain": "Subtract \\(56\\) from both sides and factorise.",
-              "work": "\\(u^2 + u - 56 = 0 \\implies (u + 8)(u - 7) = 0\\)"
+              "explain": "Subtract 56 from both sides.",
+              "work": "\\(u^2+u=56\\)"
             },
             {
-              "explain": "Apply the Null Factor Law.",
-              "work": "\\(u = -8 \\quad \\text{or} \\quad u = 7\\)"
+              "explain": "The equation must have zero on one side, so we can then use factorising on the standard form.",
+              "work": "\\(u^2+u-56=0\\)"
+            },
+            {
+              "explain": "Find two numbers that multiply to a times c and add to b. These let us split the middle term.",
+              "work": "\\(ac=-56,\\quad b=1\\)"
+            },
+            {
+              "explain": "The pair that works is found by listing factors of the product and checking their sum.",
+              "work": "\\(8\\times(-7)=-56,\\quad 8+(-7)=1\\)"
+            },
+            {
+              "explain": "Write the equation as a product of two brackets.",
+              "work": "\\((u-7)(u+8)=0\\)"
+            },
+            {
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+              "work": "\\(u-7=0\\quad\\text{or}\\quad u+8=0\\)"
+            },
+            {
+              "explain": "Solve the first factor by doing the opposite operation on both sides.",
+              "work": "\\(u=7\\)"
+            },
+            {
+              "explain": "Solve the second factor by doing the opposite operation on both sides.",
+              "work": "\\(u=-8\\)"
+            },
+            {
+              "explain": "Check the first value by substituting it into the equation; it should give zero.",
+              "work": "\\(7^2+1\\times7-56=0\\)"
+            },
+            {
+              "explain": "Check the second value by substituting it into the equation; it should give zero.",
+              "work": "\\((-8)^2+1\\times(-8)-56=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(u=7\\ \\text{or}\\ u=-8\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(u=7,\\ -8\\text{ is the only complete answer}\\)"
             }
           ]
         },
@@ -4077,7 +5188,7 @@
             "\\(x = -2\\) or \\(x = 3\\)"
           ],
           "answer": 0,
-          "hint": "Apply the Null Factor Law: set each bracket equal to zero.",
+          "hint": "Set each factor equal to zero.",
           "keyPoints": [
             {
               "text": "\\((2x + 1)(x - 3) = 0\\)",
@@ -4086,8 +5197,40 @@
           ],
           "steps": [
             {
-              "explain": "Apply the Null Factor Law.",
-              "work": "\\(2x + 1 = 0 \\implies x = -\\dfrac{1}{2},\\qquad x - 3 = 0 \\implies x = 3\\)"
+              "explain": "The equation is already a product of factors that equals zero, so there is no need to expand it.",
+              "work": "\\((2x+1)(x-3)=0\\)"
+            },
+            {
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law.",
+              "work": "\\(AB=0\\Rightarrow A=0\\text{ or }B=0\\)"
+            },
+            {
+              "explain": "Set each factor equal to zero.",
+              "work": "\\(2x+1=0\\quad\\text{or}\\quad x-3=0\\)"
+            },
+            {
+              "explain": "Solve the first equation by undoing the operations on the variable.",
+              "work": "\\(2x=-1,\\quad x=-\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Solve the second equation by undoing the operations on the variable.",
+              "work": "\\(x=3\\)"
+            },
+            {
+              "explain": "Check the first value: one factor becomes zero, so the whole product is zero.",
+              "work": "\\((2\\times(-\\dfrac{1}{2})+1)\\times((-\\dfrac{1}{2})-3)=0\\)"
+            },
+            {
+              "explain": "Check the second value: one factor becomes zero, so the whole product is zero.",
+              "work": "\\((2\\times3+1)\\times(3-3)=0\\)"
+            },
+            {
+              "explain": "State both solutions.",
+              "work": "\\(x=-\\dfrac{1}{2}\\ \\text{or}\\ x=3\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(x=-\\dfrac{1}{2},\\ 3\\text{ is the only complete answer}\\)"
             }
           ]
         },
@@ -4105,7 +5248,7 @@
             "\\(x = \\dfrac{2}{3},\\ x = -\\dfrac{4}{5}\\)"
           ],
           "answer": 2,
-          "hint": "Use the Null Factor Law: set each bracket equal to \\(0\\) separately and solve each linear equation.",
+          "hint": "Set each factor equal to zero.",
           "keyPoints": [
             {
               "text": "\\((3x + 2)(5x - 4) = 0\\)",
@@ -4114,12 +5257,40 @@
           ],
           "steps": [
             {
-              "explain": "Apply the Null Factor Law to each factor.",
-              "work": "\\(3x + 2 = 0 \\quad \\text{or} \\quad 5x - 4 = 0\\)"
+              "explain": "The equation is already a product of factors that equals zero, so there is no need to expand it.",
+              "work": "\\((3x+2)(5x-4)=0\\)"
             },
             {
-              "explain": "Solve each linear equation for \\(x\\).",
-              "work": "\\(3x = -2 \\implies x = -\\dfrac{2}{3}; \\qquad 5x = 4 \\implies x = \\dfrac{4}{5}\\)"
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law.",
+              "work": "\\(AB=0\\Rightarrow A=0\\text{ or }B=0\\)"
+            },
+            {
+              "explain": "Set each factor equal to zero.",
+              "work": "\\(3x+2=0\\quad\\text{or}\\quad 5x-4=0\\)"
+            },
+            {
+              "explain": "Solve the first equation by undoing the operations on the variable.",
+              "work": "\\(3x=-2,\\quad x=-\\dfrac{2}{3}\\)"
+            },
+            {
+              "explain": "Solve the second equation by undoing the operations on the variable.",
+              "work": "\\(5x=4,\\quad x=\\dfrac{4}{5}\\)"
+            },
+            {
+              "explain": "Check the first value: one factor becomes zero, so the whole product is zero.",
+              "work": "\\((3\\times(-\\dfrac{2}{3})+2)\\times(5\\times(-\\dfrac{2}{3})-4)=0\\)"
+            },
+            {
+              "explain": "Check the second value: one factor becomes zero, so the whole product is zero.",
+              "work": "\\((3\\times(\\dfrac{4}{5})+2)\\times(5\\times(\\dfrac{4}{5})-4)=0\\)"
+            },
+            {
+              "explain": "State both solutions.",
+              "work": "\\(x=-\\dfrac{2}{3}\\ \\text{or}\\ x=\\dfrac{4}{5}\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(x=-\\dfrac{2}{3},\\ \\dfrac{4}{5}\\text{ is the only complete answer}\\)"
             }
           ]
         },
@@ -4137,7 +5308,7 @@
             "\\(x = 14\\text{ or }x = -1\\)"
           ],
           "answer": 0,
-          "hint": "Find two numbers that multiply to \\(-14\\) and add to \\(-5\\), then apply the Null Factor Law.",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "keyPoints": [
             {
               "text": "\\(x^2 - 5x - 14 = 0\\)",
@@ -4146,12 +5317,48 @@
           ],
           "steps": [
             {
-              "explain": "Factorise the monic quadratic.",
-              "work": "\\((x - 7)(x + 2) = 0\\)"
+              "explain": "The equation must have zero on one side, so we can then use factorising on the standard form.",
+              "work": "\\(x^2-5x-14=0\\)"
             },
             {
-              "explain": "Apply the Null Factor Law.",
-              "work": "\\(x - 7 = 0 \\implies x = 7 \\quad \\text{or} \\quad x + 2 = 0 \\implies x = -2\\)"
+              "explain": "Find two numbers that multiply to a times c and add to b. These let us split the middle term.",
+              "work": "\\(ac=-14,\\quad b=-5\\)"
+            },
+            {
+              "explain": "The pair that works is found by listing factors of the product and checking their sum.",
+              "work": "\\(2\\times(-7)=-14,\\quad 2+(-7)=-5\\)"
+            },
+            {
+              "explain": "Write the equation as a product of two brackets.",
+              "work": "\\((x-7)(x+2)=0\\)"
+            },
+            {
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+              "work": "\\(x-7=0\\quad\\text{or}\\quad x+2=0\\)"
+            },
+            {
+              "explain": "Solve the first factor by doing the opposite operation on both sides.",
+              "work": "\\(x=7\\)"
+            },
+            {
+              "explain": "Solve the second factor by doing the opposite operation on both sides.",
+              "work": "\\(x=-2\\)"
+            },
+            {
+              "explain": "Check the first value by substituting it into the equation; it should give zero.",
+              "work": "\\(7^2-5\\times7-14=0\\)"
+            },
+            {
+              "explain": "Check the second value by substituting it into the equation; it should give zero.",
+              "work": "\\((-2)^2-5\\times(-2)-14=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(x=7\\ \\text{or}\\ x=-2\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(x=7,\\ -2\\text{ is the only complete answer}\\)"
             }
           ]
         },
@@ -4169,7 +5376,7 @@
             "\\(x = \\dfrac{3}{2}\\text{ or }x = -\\dfrac{2}{5}\\)"
           ],
           "answer": 0,
-          "hint": "Find two numbers that multiply to \\(6 \\times (-10) = -60\\) and add to \\(11\\): \\(+15\\) and \\(-4\\). Split the middle term and group.",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "keyPoints": [
             {
               "text": "\\(6x^2 + 11x - 10 = 0\\)",
@@ -4178,12 +5385,56 @@
           ],
           "steps": [
             {
-              "explain": "Split the middle term using \\(15\\) and \\(-4\\) and group in pairs.",
-              "work": "\\(6x^2 + 15x - 4x - 10 = 0 \\implies 3x(2x + 5) - 2(2x + 5) = 0\\)"
+              "explain": "The equation must have zero on one side, so we can then use factorising on the standard form.",
+              "work": "\\(6x^2+11x-10=0\\)"
             },
             {
-              "explain": "Factor out \\((2x + 5)\\) and solve each factor.",
-              "work": "\\((3x - 2)(2x + 5) = 0 \\implies x = \\dfrac{2}{3}\\text{ or }x = -\\dfrac{5}{2}\\)"
+              "explain": "Find two numbers that multiply to a times c and add to b. These let us split the middle term.",
+              "work": "\\(ac=-60,\\quad b=11\\)"
+            },
+            {
+              "explain": "The pair that works is found by listing factors of the product and checking their sum.",
+              "work": "\\(15\\times(-4)=-60,\\quad 15+(-4)=11\\)"
+            },
+            {
+              "explain": "Rewrite the middle term using those two numbers so the four terms can be grouped.",
+              "work": "\\(6x^2+15x-4x-10=0\\)"
+            },
+            {
+              "explain": "Take the common factor out of the first pair and out of the second pair. Both brackets come out the same.",
+              "work": "\\(3x(2x+5)-2(2x+5)=0\\)"
+            },
+            {
+              "explain": "Write the equation as a product of two brackets.",
+              "work": "\\((3x-2)(2x+5)=0\\)"
+            },
+            {
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+              "work": "\\(3x-2=0\\quad\\text{or}\\quad 2x+5=0\\)"
+            },
+            {
+              "explain": "Solve the first factor: move the number across, then divide by the number in front of the variable.",
+              "work": "\\(3x=2,\\quad x=\\dfrac{2}{3}\\)"
+            },
+            {
+              "explain": "Solve the second factor: move the number across, then divide by the number in front of the variable.",
+              "work": "\\(2x=-5,\\quad x=-\\dfrac{5}{2}\\)"
+            },
+            {
+              "explain": "Check the first value by substituting it into the equation; it should give zero.",
+              "work": "\\(6(\\dfrac{2}{3})^2+11\\times(\\dfrac{2}{3})-10=0\\)"
+            },
+            {
+              "explain": "Check the second value by substituting it into the equation; it should give zero.",
+              "work": "\\(6(-\\dfrac{5}{2})^2+11\\times(-\\dfrac{5}{2})-10=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(x=\\dfrac{2}{3}\\ \\text{or}\\ x=-\\dfrac{5}{2}\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(x=\\dfrac{2}{3},\\ -\\dfrac{5}{2}\\text{ is the only complete answer}\\)"
             }
           ]
         },
@@ -4201,7 +5452,7 @@
             "\\(y = 3\\text{ or }y = -5\\)"
           ],
           "answer": 0,
-          "hint": "NEVER divide both sides by \\(y\\) (you would lose \\(y = 0\\))! Move \\(-15y\\) to the left side and factor out \\(3y\\).",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "keyPoints": [
             {
               "text": "\\(3y^2 = -15y\\)",
@@ -4210,12 +5461,48 @@
           ],
           "steps": [
             {
-              "explain": "Add \\(15y\\) to both sides so the right-hand side is zero.",
-              "work": "\\(3y^2 + 15y = 0\\)"
+              "explain": "Add 15y to both sides. Do not divide by y, because y could be zero.",
+              "work": "\\(3y^2=-15y\\)"
             },
             {
-              "explain": "Factor out \\(3y\\) and apply the Null Factor Law.",
-              "work": "\\(3y(y + 5) = 0 \\implies y = 0\\text{ or }y = -5\\)"
+              "explain": "The equation must have zero on one side, so we can then use factorising on the standard form.",
+              "work": "\\(3y^2+15y=0\\)"
+            },
+            {
+              "explain": "Every term has a common factor, so divide both sides by it to make the numbers smaller.",
+              "work": "\\(\\text{divide by }3:\\quad y^2+5y=0\\)"
+            },
+            {
+              "explain": "There is no constant term, so the variable is a common factor of both terms. Take it out in front of a bracket.",
+              "work": "\\(y(y+5)=0\\)"
+            },
+            {
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+              "work": "\\(y=0\\quad\\text{or}\\quad y+5=0\\)"
+            },
+            {
+              "explain": "This factor is the variable itself, so it gives a solution straight away.",
+              "work": "\\(y=0\\)"
+            },
+            {
+              "explain": "Solve the second factor by doing the opposite operation on both sides.",
+              "work": "\\(y=-5\\)"
+            },
+            {
+              "explain": "Check the first value by substituting it into the equation; it should give zero.",
+              "work": "\\(0^2+5\\times0=0\\)"
+            },
+            {
+              "explain": "Check the second value by substituting it into the equation; it should give zero.",
+              "work": "\\((-5)^2+5\\times(-5)=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(y=0\\ \\text{or}\\ y=-5\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(y=0,\\ -5\\text{ is the only complete answer}\\)"
             }
           ]
         },
@@ -4233,7 +5520,7 @@
             "\\(x = 1\\text{ or }x = 9\\)"
           ],
           "answer": 3,
-          "hint": "Find two numbers that multiply to \\(+9\\) and add to \\(-10\\): \\(-1\\) and \\(-9\\).",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "keyPoints": [
             {
               "text": "\\(x^2 - 10x + 9 = 0\\)",
@@ -4242,8 +5529,48 @@
           ],
           "steps": [
             {
-              "explain": "Factorise and apply the Null Factor Law.",
-              "work": "\\((x - 1)(x - 9) = 0 \\implies x = 1\\text{ or }x = 9\\)"
+              "explain": "The equation must have zero on one side, so we can then use factorising on the standard form.",
+              "work": "\\(x^2-10x+9=0\\)"
+            },
+            {
+              "explain": "Find two numbers that multiply to a times c and add to b. These let us split the middle term.",
+              "work": "\\(ac=9,\\quad b=-10\\)"
+            },
+            {
+              "explain": "The pair that works is found by listing factors of the product and checking their sum.",
+              "work": "\\(-1\\times(-9)=9,\\quad -1+(-9)=-10\\)"
+            },
+            {
+              "explain": "Write the equation as a product of two brackets.",
+              "work": "\\((x-9)(x-1)=0\\)"
+            },
+            {
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+              "work": "\\(x-9=0\\quad\\text{or}\\quad x-1=0\\)"
+            },
+            {
+              "explain": "Solve the first factor by doing the opposite operation on both sides.",
+              "work": "\\(x=9\\)"
+            },
+            {
+              "explain": "Solve the second factor by doing the opposite operation on both sides.",
+              "work": "\\(x=1\\)"
+            },
+            {
+              "explain": "Check the first value by substituting it into the equation; it should give zero.",
+              "work": "\\(9^2-10\\times9+9=0\\)"
+            },
+            {
+              "explain": "Check the second value by substituting it into the equation; it should give zero.",
+              "work": "\\(1^2-10\\times1+9=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(x=9\\ \\text{or}\\ x=1\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(x=9,\\ 1\\text{ is the only complete answer}\\)"
             }
           ]
         },
@@ -4261,7 +5588,7 @@
             "\\(x = \\dfrac{5}{6}\\text{ or }x = -1\\)"
           ],
           "answer": 0,
-          "hint": "Find two numbers multiplying to \\(6 \\times (-5) = -30\\) and adding to \\(-7\\): \\(-10\\) and \\(+3\\). Split the middle term and factorise by grouping.",
+          "hint": "Make one side zero, factorise, then set each factor to zero.",
           "keyPoints": [
             {
               "text": "\\(6x^2 - 7x - 5 = 0\\)",
@@ -4270,12 +5597,56 @@
           ],
           "steps": [
             {
-              "explain": "Split the middle term using \\(-10\\) and \\(+3\\), then factorise by grouping.",
-              "work": "\\(6x^2 - 10x + 3x - 5 = 0 \\implies 2x(3x - 5) + 1(3x - 5) = 0 \\implies (2x + 1)(3x - 5) = 0\\)"
+              "explain": "The equation must have zero on one side, so we can then use factorising on the standard form.",
+              "work": "\\(6x^2-7x-5=0\\)"
             },
             {
-              "explain": "Apply the Null Factor Law.",
-              "work": "\\(x = -\\dfrac{1}{2}\\text{ or }x = \\dfrac{5}{3}\\)"
+              "explain": "Find two numbers that multiply to a times c and add to b. These let us split the middle term.",
+              "work": "\\(ac=-30,\\quad b=-7\\)"
+            },
+            {
+              "explain": "The pair that works is found by listing factors of the product and checking their sum.",
+              "work": "\\(3\\times(-10)=-30,\\quad 3+(-10)=-7\\)"
+            },
+            {
+              "explain": "Rewrite the middle term using those two numbers so the four terms can be grouped.",
+              "work": "\\(6x^2+3x-10x-5=0\\)"
+            },
+            {
+              "explain": "Take the common factor out of the first pair and out of the second pair. Both brackets come out the same.",
+              "work": "\\(3x(2x+1)-5(2x+1)=0\\)"
+            },
+            {
+              "explain": "Write the equation as a product of two brackets.",
+              "work": "\\((3x-5)(2x+1)=0\\)"
+            },
+            {
+              "explain": "A product is zero only when at least one factor is zero. This is the null factor law, so set each factor equal to zero.",
+              "work": "\\(3x-5=0\\quad\\text{or}\\quad 2x+1=0\\)"
+            },
+            {
+              "explain": "Solve the first factor: move the number across, then divide by the number in front of the variable.",
+              "work": "\\(3x=5,\\quad x=\\dfrac{5}{3}\\)"
+            },
+            {
+              "explain": "Solve the second factor: move the number across, then divide by the number in front of the variable.",
+              "work": "\\(2x=-1,\\quad x=-\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Check the first value by substituting it into the equation; it should give zero.",
+              "work": "\\(6(\\dfrac{5}{3})^2-7\\times(\\dfrac{5}{3})-5=0\\)"
+            },
+            {
+              "explain": "Check the second value by substituting it into the equation; it should give zero.",
+              "work": "\\(6(-\\dfrac{1}{2})^2-7\\times(-\\dfrac{1}{2})-5=0\\)"
+            },
+            {
+              "explain": "State the final answer.",
+              "work": "\\(x=\\dfrac{5}{3}\\ \\text{or}\\ x=-\\dfrac{1}{2}\\)"
+            },
+            {
+              "explain": "Why not the others: every other choice has a value that does not make the equation true, or leaves a solution out.",
+              "work": "\\(x=\\dfrac{5}{3},\\ -\\dfrac{1}{2}\\text{ is the only complete answer}\\)"
             }
           ]
         },
